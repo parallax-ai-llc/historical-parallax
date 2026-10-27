@@ -4,8 +4,8 @@ import { getMapLocations, MAP_CATEGORIES } from "@/lib/maps";
 import { InteractiveMap } from "@/components/interactive-map";
 import { MapTimeline } from "@/components/map-ui/map-timeline";
 
-// ISR: map data changes infrequently, cache for 1 hour
-export const revalidate = 3600;
+// ISR: map data only changes on deploy, so cache until the next deploy
+export const revalidate = false;
 export const dynamicParams = true;
 
 // Required for ISR on a dynamic segment (see app/a/[id]/page.tsx): render each

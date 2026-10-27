@@ -5,8 +5,10 @@ import { ArticleContent } from "@/components/article-content";
 
 const GITHUB_REPO = "https://github.com/parallax-ai-llc/historical-parallax";
 
-// ISR: generated on first request, revalidated every 24 hours
-export const revalidate = 86400;
+// ISR: generated on first request and cached until the next deploy. Articles are
+// files that only change on deploy; a daily revalidate rewrote every crawled
+// article each day and was billed as ISR writes.
+export const revalidate = false;
 export const dynamicParams = true;
 
 // Required for ISR on a dynamic segment: without generateStaticParams (even an
