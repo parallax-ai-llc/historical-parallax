@@ -4,6 +4,8 @@
   "name": "historical-parallax",
   "main": "worker/index.js",
   "compatibility_date": "2026-10-01",
+  // Rollback: remove this route and deploy; the host falls back to edge-router → Vercel.
+  "routes": [{ "pattern": "historical.parallax.kr/*", "zone_name": "parallax.kr" }],
   "assets": {
     "directory": "./out",
     "binding": "ASSETS",
