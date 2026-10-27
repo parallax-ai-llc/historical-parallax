@@ -1,23 +1,17 @@
 import { notFound } from "next/navigation";
-import { getArticle } from "@/lib/articles";
+import { getAllArticleIds, getArticle } from "@/lib/articles";
 import { SidebarToc } from "@/components/sidebar-toc";
 import { ArticleContent } from "@/components/article-content";
 
 const GITHUB_REPO = "https://github.com/parallax-ai-llc/historical-parallax";
 
-// ISR: generated on first request and cached until the next deploy. Articles are
-// files that only change on deploy; a daily revalidate rewrote every crawled
-// article each day and was billed as ISR writes.
-export const revalidate = false;
-export const dynamicParams = true;
+// Every article is prerendered at build time (static export on Cloudflare assets).
+// Articles are files that only change on deploy; on-demand ISR with a daily
+// revalidate rewrote every crawled article each day and was billed as ISR writes.
+export const dynamicParams = false;
 
-// Required for ISR on a dynamic segment: without generateStaticParams (even an
-// empty one) Next renders the route on every request and sends
-// `Cache-Control: private, no-store`, so revalidate above never applied and every
-// crawler hit ran a serverless function. Empty = render each article on its first
-// visit, then serve it from the cache.
 export function generateStaticParams() {
-  return [];
+  return getAllArticleIds().map((id) => ({ id }));
 }
 
 interface ArticlePageProps {

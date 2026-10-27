@@ -2,6 +2,8 @@ import { MetadataRoute } from "next";
 import { getAllArticleIds } from "@/lib/articles";
 import { MAP_CATEGORIES } from "@/lib/maps";
 
+export const dynamic = "force-static";
+
 const baseUrl = "https://historical.parallax.kr";
 
 // A single sitemap supports up to 50,000 URLs / 50 MB. We currently emit

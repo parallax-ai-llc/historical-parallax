@@ -4,14 +4,11 @@ import { getMapLocations, MAP_CATEGORIES } from "@/lib/maps";
 import { InteractiveMap } from "@/components/interactive-map";
 import { MapTimeline } from "@/components/map-ui/map-timeline";
 
-// ISR: map data only changes on deploy, so cache until the next deploy
-export const revalidate = false;
-export const dynamicParams = true;
+// Every map is prerendered at build time: map data only changes on deploy.
+export const dynamicParams = false;
 
-// Required for ISR on a dynamic segment (see app/a/[id]/page.tsx): render each
-// map on its first visit, then serve it from the cache.
 export function generateStaticParams() {
-  return [];
+  return MAP_CATEGORIES.map((c) => ({ mapId: c.id }));
 }
 
 interface MapPageProps {
