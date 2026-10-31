@@ -59,7 +59,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
   const editUrl = `${GITHUB_REPO}/edit/main/content/articles/${article.meta.id}.md`;
 
   return (
-    <div className="flex flex-1 py-8 px-4 md:px-6 lg:pl-96 2xl:pl-0">
+    <div className="flex flex-1 py-8 px-4 md:px-6 lg:pl-0">
       <SidebarToc items={article.toc} articleTitle={article.meta.name} />
 
       <div className="mx-auto w-full max-w-4xl">

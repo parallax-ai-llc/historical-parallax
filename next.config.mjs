@@ -8,6 +8,10 @@ const nextConfig = {
   output: "export",
   poweredByHeader: false,
 
+  // Each map page scans all ~14k articles; with every build worker doing that
+  // at once, the default 60s per-page limit is too tight.
+  staticPageGenerationTimeout: 300,
+
   // Render <title>/<meta> blockingly in <head> for ALL user-agents instead
   // of Next.js's default streaming-metadata behavior. The default only puts
   // metadata in <head> for a fixed list of bots; that list misses Lighthouse

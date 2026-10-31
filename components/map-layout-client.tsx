@@ -31,9 +31,9 @@ export function MapLayoutClient({ children }: MapLayoutClientProps) {
     <div className="flex min-h-screen flex-col">
       <MapHeader onSearchClick={() => setSearchOpen(true)} />
 
-      <main className="flex-1 relative">
+      <main className="flex flex-1">
         <MapSidebar />
-        <div className="lg:pl-72">
+        <div className="min-w-0 flex-1">
           <div className="mx-auto max-w-7xl px-4 md:px-6 py-6">
             <MapMobileNav />
             {children}

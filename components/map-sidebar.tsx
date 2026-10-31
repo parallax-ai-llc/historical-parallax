@@ -10,7 +10,7 @@ export function MapSidebar() {
   const pathname = usePathname();
 
   return (
-    <aside className="fixed top-14 left-0 z-0 hidden h-[calc(100vh-3.5rem)] bg-background lg:block lg:w-72">
+    <aside className="sticky top-14 hidden h-[calc(100vh-3.5rem)] w-72 shrink-0 self-start bg-background lg:block">
       <ScrollArea className="h-full py-6 pr-6 pl-4">
         <div className="mb-4 px-2">
           <h2 className="mb-2 px-2 text-lg font-semibold tracking-tight">Maps</h2>
