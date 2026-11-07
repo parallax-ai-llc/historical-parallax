@@ -1,8 +1,7 @@
 import { notFound } from "next/navigation";
 import { getAllArticles } from "@/lib/articles";
-import { getMapLocations, MAP_CATEGORIES } from "@/lib/maps";
-import { InteractiveMap } from "@/components/interactive-map";
-import { MapTimeline } from "@/components/map-ui/map-timeline";
+import { getMapLocations, getMapViewConfig, MAP_CATEGORIES, type UfoLocation } from "@/lib/maps";
+import { MapExplorer } from "@/components/globe/map-explorer";
 
 // Every map is prerendered at build time: map data only changes on deploy.
 export const dynamicParams = false;
@@ -29,6 +28,33 @@ export async function generateMetadata({ params }: MapPageProps) {
   };
 }
 
+/** Dates in the articles run from "-0551-09-28" to "1989" to "Unknown". */
+function displayYear(date: string | undefined): { label?: string; sort: number } {
+  const match = date?.match(/^(-?)(\d{1,4})/);
+  if (!match) return { sort: Number.POSITIVE_INFINITY };
+  const year = Number(match[2]);
+  return match[1]
+    ? { label: `${year} BCE`, sort: -year }
+    : { label: String(year), sort: year };
+}
+
+function initialViewFor(mapId: string, locations: UfoLocation[]) {
+  const custom = getMapViewConfig(mapId);
+  if (custom) return custom;
+  if (locations.length === 0) return { center: [0, 15] as [number, number], zoom: 1 };
+
+  const lons = locations.map((l) => l.coordinates[0]);
+  const lats = locations.map((l) => l.coordinates[1]);
+  const spanLon = Math.max(...lons) - Math.min(...lons);
+  const spanLat = Math.max(...lats) - Math.min(...lats);
+  const maxDiff = Math.max(spanLon, spanLat);
+  const zoom = maxDiff < 20 ? 4 : maxDiff < 60 ? 2.4 : maxDiff < 120 ? 1.5 : 1;
+  return {
+    center: [(Math.min(...lons) + Math.max(...lons)) / 2, (Math.min(...lats) + Math.max(...lats)) / 2] as [number, number],
+    zoom,
+  };
+}
+
 export default async function MapPage({ params }: MapPageProps) {
   const { mapId } = await params;
   const category = MAP_CATEGORIES.find((c) => c.id === mapId);
@@ -40,52 +66,29 @@ export default async function MapPage({ params }: MapPageProps) {
   const articles = getAllArticles();
   const locations = getMapLocations(mapId, articles);
 
-  const timelineItems = locations.map((loc) => {
-    const article = articles.find((a) => a.id === loc.id);
-    return {
-      id: loc.id,
-      name: loc.name,
-      date: article?.date || article?.birth || "Unknown",
-    };
-  });
+  const dated = locations
+    .map((loc) => {
+      const article = articles.find((a) => a.id === loc.id);
+      const { label, sort } = displayYear(article?.date || article?.birth);
+      return { ...loc, year: label, sort };
+    })
+    .sort((a, b) => a.sort - b.sort)
+    .map(({ sort: _sort, ...loc }) => loc);
 
   return (
     <div className="w-full">
-      <div className="flex flex-col xl:flex-row gap-8">
-        <div className="flex-1">
-          <div className="mb-4">
-            <h1 className="text-3xl font-bold tracking-tight mb-2 flex items-center gap-2">
-              {category.name}
-            </h1>
-            <p className="text-muted-foreground">
-              {category.description} Showing {locations.length} incidents.
-            </p>
-          </div>
-          <div className="min-h-[250px] xl:h-[600px] rounded-lg overflow-hidden bg-slate-950">
-            <InteractiveMap mapId={mapId} locations={locations} className="h-full border-none rounded-none" />
-          </div>
-
-          <div className="xl:hidden mt-8">
-            <div className="mb-4">
-              <h3 className="font-semibold text-lg">Timeline</h3>
-              <p className="text-xs text-muted-foreground">Chronological order</p>
-            </div>
-            <div className="rounded-lg bg-background/50 overflow-hidden">
-              <MapTimeline items={timelineItems} className="w-full bg-transparent [&_span]:text-sm [&_a]:text-base [&_.timeline-dot]:h-3 [&_.timeline-dot]:w-3 [&_.timeline-line]:w-[2px]" />
-            </div>
-          </div>
-        </div>
-
-        <div className="hidden xl:flex flex-col w-80">
-          <div className="px-2 md:px-0 h-[88px] flex flex-col justify-end pb-4">
-            <h3 className="font-semibold text-lg">Timeline</h3>
-            <p className="text-xs text-muted-foreground">Chronological order</p>
-          </div>
-          <div className="h-[600px] rounded-lg bg-background/50 overflow-hidden">
-            <MapTimeline items={timelineItems} className="w-80 h-full bg-transparent" />
-          </div>
-        </div>
+      <div className="mb-5 flex flex-wrap items-end justify-between gap-x-8 gap-y-2">
+        <h1 className="font-serif text-4xl font-normal leading-none tracking-[-0.02em] md:text-5xl">{category.name}</h1>
+        <p className="max-w-xl text-sm text-muted-foreground">
+          {category.description} <span className="font-mono text-xs">{locations.length} locations.</span>
+        </p>
       </div>
+      <MapExplorer
+        locations={dated}
+        initialView={initialViewFor(mapId, locations)}
+        timelineTitle="Timeline"
+        timelineHint="Oldest first. Pick one to fly there."
+      />
     </div>
   );
 }

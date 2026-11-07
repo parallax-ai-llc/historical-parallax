@@ -10,20 +10,20 @@ export function MapSidebar() {
   const pathname = usePathname();
 
   return (
-    <aside className="sticky top-14 hidden h-[calc(100vh-3.5rem)] w-72 shrink-0 self-start bg-background lg:block">
+    <aside className="sticky top-14 hidden h-[calc(100vh-3.5rem)] w-64 shrink-0 self-start border-e border-border bg-background lg:block">
       <ScrollArea className="h-full py-6 pr-6 pl-4">
         <div className="mb-4 px-2">
-          <h2 className="mb-2 px-2 text-lg font-semibold tracking-tight">Maps</h2>
+          <h2 className="mb-3 px-2 font-serif text-2xl font-normal tracking-[-0.02em]">Maps</h2>
           <div className="space-y-1">
             {MAP_CATEGORIES.map((category) => (
               <Link
                 key={category.id}
                 href={`/maps/${category.id}`}
                 className={cn(
-                  "flex items-center gap-2 rounded-md px-2 py-1.5 text-sm font-medium hover:underline",
+                  "flex items-center gap-2 rounded px-2 py-1.5 text-sm transition-colors",
                   pathname === `/maps/${category.id}`
                     ? "bg-accent text-accent-foreground"
-                    : "text-muted-foreground hover:bg-muted"
+                    : "text-muted-foreground hover:text-foreground"
                 )}
               >
                 {category.name}

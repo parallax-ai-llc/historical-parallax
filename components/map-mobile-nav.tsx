@@ -16,13 +16,13 @@ export function MapMobileNav() {
   const currentCategory = MAP_CATEGORIES.find(c => pathname === `/maps/${c.id}`)
 
   return (
-    <div className="lg:hidden mb-6 border rounded-lg bg-background shadow-sm">
+    <div className="lg:hidden mb-6 border rounded-lg bg-background">
       <Button 
         variant="ghost" 
         className="w-full flex justify-between items-center px-4 py-3 h-auto hover:bg-transparent"
         onClick={() => setIsOpen(!isOpen)}
       >
-        <span className="flex items-center gap-2 font-semibold">
+        <span className="flex items-center gap-2 font-medium">
           <MapIcon className="h-4 w-4" />
           {currentCategory ? currentCategory.name : "Select Map"}
         </span>

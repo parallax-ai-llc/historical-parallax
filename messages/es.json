@@ -20,7 +20,8 @@
     "documentsArchived": "{count} documentos archivados",
     "searchPlaceholder": "Buscar artículos...",
     "recentArticles": "Artículos Recientes",
-    "historicalFigure": "Figura Histórica"
+    "historicalFigure": "Figura Histórica",
+    "recentlyUpdated": "Actualizado recientemente"
   },
   "search": {
     "title": "Buscar artículos",
@@ -40,7 +41,34 @@
     "navAriaLabel": "Navegación del pie de página",
     "poweredByAriaLabel": "Parallax AI, LLC (se abre en una nueva pestaña)",
     "contact": "Contacto",
-    "status": "Estado del servicio"
+    "status": "Estado del servicio",
+    "products": "Productos",
+    "developers": "Desarrolladores",
+    "resources": "Recursos",
+    "communities": "Comunidades",
+    "policies": "Políticas",
+    "aboutUs": "Sobre nosotros",
+    "ourStory": "Nuestra historia",
+    "pricing": "Precios",
+    "changeLog": "Registro de cambios",
+    "territory": "Territory",
+    "aiMemory": "Memoria de IA",
+    "aiStorage": "Almacenamiento de IA",
+    "investors": "Inversores",
+    "statusShort": "Estado",
+    "blog": "Blog",
+    "helpCenter": "Centro de ayuda",
+    "whatsNew": "Novedades",
+    "ideas": "Ideas",
+    "cookiePolicy": "Política de cookies",
+    "emailLabel": "Correo",
+    "allRights": "Todos los derechos reservados.",
+    "contributeLink": "Contribuir",
+    "termsLink": "Términos de servicio",
+    "privacyLink": "Política de privacidad",
+    "stageLine1": "Una pregunta.",
+    "stageLine2": "Todos los ángulos.",
+    "goToApp": "Ir a la app"
   },
   "article": {
     "editPage": "Editar esta página en GitHub",
@@ -148,18 +176,31 @@
         "title": "2. Información que Recopilamos",
         "content": "Historical Parallax no requiere registro de usuario ni inicio de sesión. No recopilamos información personal de nuestros usuarios.",
         "analytics": "Podemos recopilar datos de uso anónimos a través de análisis web estándar para mejorar nuestro servicio, incluyendo:",
-        "items": ["Páginas visitadas", "Tiempo pasado en las páginas", "Tipo y versión del navegador", "Sistema operativo", "Fuente de referencia"]
+        "items": [
+          "Páginas visitadas",
+          "Tiempo pasado en las páginas",
+          "Tipo y versión del navegador",
+          "Sistema operativo",
+          "Fuente de referencia"
+        ]
       },
       "cookies": {
         "title": "3. Cookies",
         "content": "Podemos usar cookies para:",
-        "items": ["Preferencia de tema (modo claro/oscuro)", "Análisis anónimo"],
+        "items": [
+          "Preferencia de tema (modo claro/oscuro)",
+          "Análisis anónimo"
+        ],
         "control": "Puedes controlar la configuración de cookies a través de las preferencias de tu navegador."
       },
       "thirdParty": {
         "title": "4. Servicios de Terceros",
         "content": "Podemos usar servicios de terceros para:",
-        "items": ["Alojamiento web (Vercel)", "Análisis (solo datos anónimos)", "Medios externos (Wikimedia Commons)"]
+        "items": [
+          "Alojamiento web (Vercel)",
+          "Análisis (solo datos anónimos)",
+          "Medios externos (Wikimedia Commons)"
+        ]
       },
       "security": {
         "title": "5. Seguridad de Datos",

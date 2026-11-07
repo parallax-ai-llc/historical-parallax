@@ -19,7 +19,8 @@
   "home": {
     "documentsArchived": "{count}件のドキュメントが収録済み",
     "searchPlaceholder": "記事を検索...",
-    "recentArticles": "最新の記事"
+    "recentArticles": "最新の記事",
+    "recentlyUpdated": "Recently updated"
   },
   "footer": {
     "poweredBy": "提供",
@@ -32,7 +33,34 @@
     "navAriaLabel": "フッターナビゲーション",
     "poweredByAriaLabel": "Parallax AI, LLC（新しいタブで開く）",
     "contact": "お問い合わせ",
-    "status": "サービス状況"
+    "status": "サービス状況",
+    "products": "プロダクト",
+    "developers": "開発者",
+    "resources": "リソース",
+    "communities": "コミュニティ",
+    "policies": "ポリシー",
+    "aboutUs": "会社概要",
+    "ourStory": "私たちの物語",
+    "pricing": "料金",
+    "changeLog": "変更履歴",
+    "territory": "Territory",
+    "aiMemory": "AIメモリ",
+    "aiStorage": "AIストレージ",
+    "investors": "投資家",
+    "statusShort": "ステータス",
+    "blog": "ブログ",
+    "helpCenter": "ヘルプセンター",
+    "whatsNew": "新着情報",
+    "ideas": "アイデア",
+    "cookiePolicy": "Cookieポリシー",
+    "emailLabel": "メール",
+    "allRights": "全著作権所有。",
+    "contributeLink": "貢献する",
+    "termsLink": "利用規約",
+    "privacyLink": "プライバシーポリシー",
+    "stageLine1": "ひとつの問い。",
+    "stageLine2": "すべての視点。",
+    "goToApp": "アプリへ"
   },
   "article": {
     "editPage": "GitHubでこのページを編集する",
@@ -140,18 +168,31 @@
         "title": "2. 収集する情報",
         "content": "Historical Parallaxはユーザー登録やログインを必要としません。ユーザーから個人情報を収集することはありません。",
         "analytics": "サービスを改善するため、標準的なウェブ解析を通じて匿名の利用データを収集する場合があります。これには以下が含まれます：",
-        "items": ["閲覧ページ", "ページの滞在時間", "ブラウザの種類とバージョン", "オペレーティングシステム", "参照元"]
+        "items": [
+          "閲覧ページ",
+          "ページの滞在時間",
+          "ブラウザの種類とバージョン",
+          "オペレーティングシステム",
+          "参照元"
+        ]
       },
       "cookies": {
         "title": "3. クッキー",
         "content": "以下の目的でクッキーを使用する場合があります：",
-        "items": ["テーマ設定（ライト/ダークモード）", "匿名の解析"],
+        "items": [
+          "テーマ設定（ライト/ダークモード）",
+          "匿名の解析"
+        ],
         "control": "ブラウザの設定からクッキーの設定を管理できます。"
       },
       "thirdParty": {
         "title": "4. サードパーティサービス",
         "content": "以下の目的でサードパーティサービスを使用する場合があります：",
-        "items": ["ウェブホスティング（Vercel）", "解析（匿名データのみ）", "外部メディア（Wikimedia Commons）"]
+        "items": [
+          "ウェブホスティング（Vercel）",
+          "解析（匿名データのみ）",
+          "外部メディア（Wikimedia Commons）"
+        ]
       },
       "security": {
         "title": "5. データセキュリティ",

@@ -1,19 +1,25 @@
 import Script from "next/script";
 import type { Metadata } from "next";
-import { Cormorant_Garamond } from "next/font/google";
+import { Instrument_Serif, Geist_Mono } from "next/font/google";
 import { ThemeProvider } from "@/components/theme-provider";
 import { I18nProvider } from "@/components/i18n-provider";
 import { WebVitals } from "@/components/web-vitals";
+import { AsciiField } from "@/components/ascii/ascii-field";
 import { AndroidAppBanner } from "@/components/android-app-banner";
 import "./globals.css";
 
-const cormorant = Cormorant_Garamond({
+const instrumentSerif = Instrument_Serif({
   variable: "--font-serif",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  preload: true,
-  fallback: ["Times New Roman", "serif"],
-  adjustFontFallback: true,
+  weight: "400",
+  style: ["normal", "italic"],
+  fallback: ["Noto Serif KR", "Times New Roman", "serif"],
+});
+
+const geistMono = Geist_Mono({
+  variable: "--font-mono",
+  subsets: ["latin"],
+  fallback: ["ui-monospace", "Consolas", "monospace"],
 });
 
 export const metadata: Metadata = {
@@ -87,7 +93,7 @@ export default function RootLayout({
           `}
         </Script>
       </head>
-      <body className={`${cormorant.variable} font-sans antialiased`}>
+      <body className={`${instrumentSerif.variable} ${geistMono.variable} font-sans antialiased`}>
         <WebVitals />
         <ThemeProvider
           attribute="class"
@@ -99,6 +105,7 @@ export default function RootLayout({
             <a href="#main-content" className="skip-link">
               Skip to main content
             </a>
+            <AsciiField />
             <div id="main-content" role="main" tabIndex={-1}>
               {children}
             </div>

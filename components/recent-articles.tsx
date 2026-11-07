@@ -29,270 +29,32 @@ function getRelativeTime(dateString: string): string {
   return `${Math.floor(diffDays / 365)} years ago`;
 }
 
-function RecentArticlesSkeleton() {
-  return (
-    <section className="w-full max-w-xl h-[102px]">
-      <div className="relative h-20 overflow-hidden rounded-lg border border-border/50 bg-card px-4 py-4 md:px-5">
-        <div className="animate-pulse">
-          <div className="h-5 w-48 bg-muted rounded mb-2" />
-          <div className="flex items-center gap-2">
-            <div className="h-4 w-24 bg-muted rounded" />
-            <div className="h-3 w-16 bg-muted/50 rounded" />
-          </div>
-        </div>
-      </div>
-
-      <div className="flex justify-center gap-1.5 mt-4 h-1.5">
-        <div className="h-1.5 w-6 rounded-full bg-muted-foreground/30 invisible" />
-        <div className="h-1.5 w-1.5 rounded-full bg-muted-foreground/30 invisible" />
-        <div className="h-1.5 w-1.5 rounded-full bg-muted-foreground/30 invisible" />
-        <div className="h-1.5 w-1.5 rounded-full bg-muted-foreground/30 invisible" />
-        <div className="h-1.5 w-1.5 rounded-full bg-muted-foreground/30 invisible" />
-      </div>
-    </section>
-  );
-}
-
 export function RecentArticles({ articles }: RecentArticlesProps) {
   const { t } = useTranslations();
-  const [currentIndex, setCurrentIndex] = React.useState(0);
-  const [isAnimating, setIsAnimating] = React.useState(false);
-  const [direction, setDirection] = React.useState<"left" | "right">("left");
-
-  // Drag state
-  const [isDragging, setIsDragging] = React.useState(false);
-  const [dragStartX, setDragStartX] = React.useState(0);
-  const [dragOffset, setDragOffset] = React.useState(0);
-  const containerRef = React.useRef<HTMLDivElement>(null);
-
-  // Limit to 10 articles
-  const displayArticles = articles.slice(0, 10);
-
-  const goToIndex = React.useCallback(
-    (index: number, dir: "left" | "right") => {
-      if (isAnimating) return;
-      setDirection(dir);
-      setIsAnimating(true);
-
-      setTimeout(() => {
-        setCurrentIndex(index);
-        setIsAnimating(false);
-      }, 300);
-    },
-    [isAnimating]
-  );
-
-  const goNext = React.useCallback(() => {
-    const nextIndex = (currentIndex + 1) % displayArticles.length;
-    goToIndex(nextIndex, "left");
-  }, [currentIndex, displayArticles.length, goToIndex]);
-
-  const goPrev = React.useCallback(() => {
-    const prevIndex = (currentIndex - 1 + displayArticles.length) % displayArticles.length;
-    goToIndex(prevIndex, "right");
-  }, [currentIndex, displayArticles.length, goToIndex]);
-
-  // Auto-advance
-  React.useEffect(() => {
-    if (displayArticles.length <= 1 || isDragging) return;
-
-    const interval = setInterval(goNext, 5000);
-    return () => clearInterval(interval);
-  }, [displayArticles.length, isDragging, goNext]);
-
-  // Mouse drag handlers
-  const handleMouseDown = (e: React.MouseEvent) => {
-    setIsDragging(true);
-    setDragStartX(e.clientX);
-    setDragOffset(0);
-  };
-
-  const handleMouseMove = (e: React.MouseEvent) => {
-    if (!isDragging) return;
-    const offset = e.clientX - dragStartX;
-    setDragOffset(offset);
-  };
-
-  const handleMouseUp = () => {
-    if (!isDragging) return;
-
-    const threshold = 50;
-    if (dragOffset > threshold) {
-      goPrev();
-    } else if (dragOffset < -threshold) {
-      goNext();
-    }
-
-    setIsDragging(false);
-    setDragOffset(0);
-  };
-
-  const handleMouseLeave = () => {
-    if (isDragging) {
-      handleMouseUp();
-    }
-  };
-
-  // Touch handlers
-  const handleTouchStart = (e: React.TouchEvent) => {
-    setIsDragging(true);
-    setDragStartX(e.touches[0].clientX);
-    setDragOffset(0);
-  };
-
-  const handleTouchMove = (e: React.TouchEvent) => {
-    if (!isDragging) return;
-    const offset = e.touches[0].clientX - dragStartX;
-    setDragOffset(offset);
-  };
-
-  const handleTouchEnd = () => {
-    if (!isDragging) return;
-
-    const threshold = 50;
-    if (dragOffset > threshold) {
-      goPrev();
-    } else if (dragOffset < -threshold) {
-      goNext();
-    }
-
-    setIsDragging(false);
-    setDragOffset(0);
-  };
-
-  // SSR: only render on client
+  // Relative time depends on the visitor's clock, so it only renders after hydration.
   const [mounted, setMounted] = React.useState(false);
   React.useEffect(() => {
     setMounted(true);
   }, []);
 
-  if (!mounted || displayArticles.length === 0) {
-    return <RecentArticlesSkeleton />;
-  }
-
-  const currentArticle = displayArticles[currentIndex];
-
-  // Animation classes based on direction
-  const getAnimationClass = () => {
-    if (!isAnimating) return "opacity-100 translate-x-0";
-    return direction === "left" ? "opacity-0 -translate-x-4" : "opacity-0 translate-x-4";
-  };
-
-  const handleKeyDown = (e: React.KeyboardEvent) => {
-    if (e.key === "ArrowLeft") {
-      e.preventDefault();
-      goPrev();
-    } else if (e.key === "ArrowRight") {
-      e.preventDefault();
-      goNext();
-    }
-  };
-
-  if (displayArticles.length === 0) {
-    return <RecentArticlesSkeleton />;
-  }
-
   return (
-    <section
-      className="w-full max-w-xl h-[102px]"
-      aria-label="Recent articles carousel"
-      aria-roledescription="carousel"
-    >
-      <div
-        ref={containerRef}
-        className="relative h-20 overflow-hidden cursor-grab active:cursor-grabbing select-none"
-        onMouseDown={handleMouseDown}
-        onMouseMove={handleMouseMove}
-        onMouseUp={handleMouseUp}
-        onMouseLeave={handleMouseLeave}
-        onTouchStart={handleTouchStart}
-        onTouchMove={handleTouchMove}
-        onTouchEnd={handleTouchEnd}
-        onKeyDown={handleKeyDown}
-        tabIndex={0}
-        role="group"
-        aria-roledescription="slide"
-        aria-label={`Article ${currentIndex + 1} of ${displayArticles.length}: ${currentArticle.name}`}
-      >
-        <div aria-live="polite" aria-atomic="true" className="sr-only">
-          Showing article {currentIndex + 1} of {displayArticles.length}: {currentArticle.name}
-        </div>
-
-        <Link
-          href={`/a/${currentArticle.id}`}
-          onClick={(e) => {
-            // Prevent navigation if dragging
-            if (Math.abs(dragOffset) > 5) {
-              e.preventDefault();
-            }
-          }}
-          className={`
-            absolute inset-0 flex items-center
-            rounded-lg border border-border/50 bg-card px-4 py-4 md:px-5
-            transition-all duration-300 ease-out
-            hover:bg-accent hover:border-border
-            focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2
-            ${getAnimationClass()}
-          `}
-          style={{
-            transform: isDragging ? `translateX(${dragOffset}px)` : undefined,
-            transition: isDragging ? "none" : undefined,
-          }}
-          aria-label={`Read article: ${currentArticle.name}`}
-        >
-          <article className="min-w-0 flex-1">
-            <h3 className="font-medium text-foreground truncate text-left">
-              {currentArticle.name}
-            </h3>
-            <div className="flex items-center gap-2 mt-0.5">
-              <p className="text-sm text-muted-foreground">
-                {currentArticle.nationality || t("home.historicalFigure")}
-              </p>
-              {currentArticle.lastUpdated && (
-                <time
-                  className="text-xs text-muted-foreground/70"
-                  dateTime={currentArticle.lastUpdated}
-                >
-                  · {getRelativeTime(currentArticle.lastUpdated)}
-                </time>
+    <ul className="border-t border-border">
+      {articles.slice(0, 10).map((article) => (
+        <li key={article.id} className="border-b border-border">
+          <Link
+            href={`/a/${article.id}`}
+            className="group grid grid-cols-1 items-baseline gap-x-6 gap-y-1 py-4 transition-[padding] duration-300 ease-out hover:ps-2 sm:grid-cols-[minmax(0,1fr)_auto]"
+          >
+            <span className="min-w-0 truncate text-lg text-foreground">{article.name}</span>
+            <span className="flex items-baseline gap-3 font-mono text-xs text-muted-foreground">
+              <span>{article.nationality || t("home.historicalFigure")}</span>
+              {mounted && article.lastUpdated && (
+                <time dateTime={article.lastUpdated}>{getRelativeTime(article.lastUpdated)}</time>
               )}
-            </div>
-          </article>
-        </Link>
-      </div>
-
-      {/* Progress indicators */}
-      <nav
-        className="flex justify-center gap-1.5 mt-4 h-1.5"
-        aria-label="Article carousel navigation"
-        role="tablist"
-      >
-        {displayArticles.length > 1 ? (
-          displayArticles.map((article, index) => (
-            <button
-              key={index}
-              onClick={() => {
-                const dir = index > currentIndex ? "left" : "right";
-                goToIndex(index, dir);
-              }}
-              className={`
-                h-1.5 rounded-full transition-all duration-300
-                focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2
-                ${index === currentIndex
-                  ? "w-6 bg-primary"
-                  : "w-1.5 bg-muted-foreground/30 hover:bg-muted-foreground/50"
-                }
-              `}
-              role="tab"
-              aria-selected={index === currentIndex}
-              aria-label={`Go to article ${index + 1}: ${article.name}`}
-              tabIndex={index === currentIndex ? 0 : -1}
-            />
-          ))
-        ) : (
-          <div className="h-1.5 w-6 rounded-full bg-transparent" />
-        )}
-      </nav>
-    </section>
+            </span>
+          </Link>
+        </li>
+      ))}
+    </ul>
   );
 }

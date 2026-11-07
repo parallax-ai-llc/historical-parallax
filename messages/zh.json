@@ -20,7 +20,8 @@
     "documentsArchived": "已收录 {count} 份文档",
     "searchPlaceholder": "搜索文章...",
     "recentArticles": "最新文章",
-    "historicalFigure": "历史人物"
+    "historicalFigure": "历史人物",
+    "recentlyUpdated": "最近更新"
   },
   "search": {
     "title": "搜索文章",
@@ -40,7 +41,34 @@
     "navAriaLabel": "页脚导航",
     "poweredByAriaLabel": "Parallax AI, LLC（在新标签页中打开）",
     "contact": "联系我们",
-    "status": "服务状态"
+    "status": "服务状态",
+    "products": "产品",
+    "developers": "开发者",
+    "resources": "资源",
+    "communities": "社区",
+    "policies": "政策",
+    "aboutUs": "关于我们",
+    "ourStory": "我们的故事",
+    "pricing": "定价",
+    "changeLog": "更新日志",
+    "territory": "Territory",
+    "aiMemory": "AI 记忆",
+    "aiStorage": "AI 存储",
+    "investors": "投资者",
+    "statusShort": "状态",
+    "blog": "博客",
+    "helpCenter": "帮助中心",
+    "whatsNew": "最新动态",
+    "ideas": "想法",
+    "cookiePolicy": "Cookie 政策",
+    "emailLabel": "邮箱",
+    "allRights": "保留所有权利。",
+    "contributeLink": "贡献",
+    "termsLink": "服务条款",
+    "privacyLink": "隐私政策",
+    "stageLine1": "一个问题。",
+    "stageLine2": "每个角度。",
+    "goToApp": "前往应用"
   },
   "article": {
     "editPage": "在 GitHub 上编辑此页面",
@@ -148,18 +176,31 @@
         "title": "2. 我们收集的信息",
         "content": "历史视差不需要用户注册或登录。我们不收集用户的个人信息。",
         "analytics": "我们可能通过标准网络分析收集匿名使用数据以改进我们的服务，包括：",
-        "items": ["访问的页面", "在页面上花费的时间", "浏览器类型和版本", "操作系统", "引荐来源"]
+        "items": [
+          "访问的页面",
+          "在页面上花费的时间",
+          "浏览器类型和版本",
+          "操作系统",
+          "引荐来源"
+        ]
       },
       "cookies": {
         "title": "3. Cookie",
         "content": "我们可能使用 Cookie 用于：",
-        "items": ["主题偏好（亮色/暗色模式）", "匿名分析"],
+        "items": [
+          "主题偏好（亮色/暗色模式）",
+          "匿名分析"
+        ],
         "control": "您可以通过浏览器偏好设置来控制 Cookie 设置。"
       },
       "thirdParty": {
         "title": "4. 第三方服务",
         "content": "我们可能使用第三方服务用于：",
-        "items": ["网站托管（Vercel）", "分析（仅匿名数据）", "外部媒体（Wikimedia Commons）"]
+        "items": [
+          "网站托管（Vercel）",
+          "分析（仅匿名数据）",
+          "外部媒体（Wikimedia Commons）"
+        ]
       },
       "security": {
         "title": "5. 数据安全",

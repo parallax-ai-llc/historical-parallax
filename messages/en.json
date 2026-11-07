@@ -20,7 +20,8 @@
     "documentsArchived": "{count} documents archived",
     "searchPlaceholder": "Search articles...",
     "recentArticles": "Recent Articles",
-    "historicalFigure": "Historical Figure"
+    "historicalFigure": "Historical Figure",
+    "recentlyUpdated": "Recently updated"
   },
   "search": {
     "title": "Search articles",
@@ -40,7 +41,34 @@
     "navAriaLabel": "Footer navigation",
     "poweredByAriaLabel": "Parallax AI, LLC (opens in new tab)",
     "contact": "Contact",
-    "status": "Service Status"
+    "status": "Service Status",
+    "products": "Products",
+    "developers": "Developers",
+    "resources": "Resources",
+    "communities": "Communities",
+    "policies": "Policies",
+    "aboutUs": "About us",
+    "ourStory": "Our Story",
+    "pricing": "Pricing",
+    "changeLog": "Change Log",
+    "territory": "Territory",
+    "aiMemory": "AI Memory",
+    "aiStorage": "AI Storage",
+    "investors": "Investors",
+    "statusShort": "Status",
+    "blog": "Blog",
+    "helpCenter": "Help Center",
+    "whatsNew": "What's New",
+    "ideas": "Ideas",
+    "cookiePolicy": "Cookie Policy",
+    "emailLabel": "Email",
+    "allRights": "All rights reserved.",
+    "contributeLink": "Contribute",
+    "termsLink": "Terms of Service",
+    "privacyLink": "Privacy Policy",
+    "stageLine1": "One question.",
+    "stageLine2": "Every angle.",
+    "goToApp": "Go to App"
   },
   "article": {
     "editPage": "Edit this page on GitHub",
@@ -148,18 +176,31 @@
         "title": "2. Information We Collect",
         "content": "Historical Parallax does not require user registration or login. We do not collect personal information from our users.",
         "analytics": "We may collect anonymous usage data through standard web analytics to improve our service, including:",
-        "items": ["Pages visited", "Time spent on pages", "Browser type and version", "Operating system", "Referral source"]
+        "items": [
+          "Pages visited",
+          "Time spent on pages",
+          "Browser type and version",
+          "Operating system",
+          "Referral source"
+        ]
       },
       "cookies": {
         "title": "3. Cookies",
         "content": "We may use cookies for:",
-        "items": ["Theme preference (light/dark mode)", "Anonymous analytics"],
+        "items": [
+          "Theme preference (light/dark mode)",
+          "Anonymous analytics"
+        ],
         "control": "You can control cookie settings through your browser preferences."
       },
       "thirdParty": {
         "title": "4. Third-Party Services",
         "content": "We may use third-party services for:",
-        "items": ["Web hosting (Vercel)", "Analytics (anonymous data only)", "External media (Wikimedia Commons)"]
+        "items": [
+          "Web hosting (Vercel)",
+          "Analytics (anonymous data only)",
+          "External media (Wikimedia Commons)"
+        ]
       },
       "security": {
         "title": "5. Data Security",

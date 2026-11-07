@@ -19,7 +19,8 @@
   "home": {
     "documentsArchived": "{count}টি নথি সংরক্ষিত",
     "searchPlaceholder": "নিবন্ধ অনুসন্ধান করুন...",
-    "recentArticles": "সাম্প্রতিক নিবন্ধ"
+    "recentArticles": "সাম্প্রতিক নিবন্ধ",
+    "recentlyUpdated": "Recently updated"
   },
   "footer": {
     "poweredBy": "দ্বারা পরিচালিত",
@@ -32,7 +33,34 @@
     "navAriaLabel": "ফুটার নেভিগেশন",
     "poweredByAriaLabel": "Parallax AI, LLC (নতুন ট্যাবে খোলে)",
     "contact": "যোগাযোগ",
-    "status": "সেবার অবস্থা"
+    "status": "সেবার অবস্থা",
+    "products": "Products",
+    "developers": "Developers",
+    "resources": "Resources",
+    "communities": "Communities",
+    "policies": "Policies",
+    "aboutUs": "About us",
+    "ourStory": "Our Story",
+    "pricing": "Pricing",
+    "changeLog": "Change Log",
+    "territory": "Territory",
+    "aiMemory": "AI Memory",
+    "aiStorage": "AI Storage",
+    "investors": "Investors",
+    "statusShort": "Status",
+    "blog": "Blog",
+    "helpCenter": "Help Center",
+    "whatsNew": "What's New",
+    "ideas": "Ideas",
+    "cookiePolicy": "Cookie Policy",
+    "emailLabel": "Email",
+    "allRights": "All rights reserved.",
+    "contributeLink": "Contribute",
+    "termsLink": "Terms of Service",
+    "privacyLink": "Privacy Policy",
+    "stageLine1": "একটি প্রশ্ন।",
+    "stageLine2": "প্রতিটি দৃষ্টিকোণ।",
+    "goToApp": "অ্যাপে যান"
   },
   "article": {
     "editPage": "GitHub-এ এই পেজটি সম্পাদনা করুন",
@@ -140,18 +168,31 @@
         "title": "২. আমরা যে তথ্য সংগ্রহ করি",
         "content": "হিস্টোরিক্যাল প্যারালাক্সের জন্য ব্যবহারকারী নিবন্ধন বা লগইনের প্রয়োজন নেই। আমরা আমাদের ব্যবহারকারীদের কাছ থেকে ব্যক্তিগত তথ্য সংগ্রহ করি না।",
         "analytics": "আমরা আমাদের সেবা উন্নত করতে স্ট্যান্ডার্ড ওয়েব অ্যানালিটিক্সের মাধ্যমে বেনামী ব্যবহারের ডেটা সংগ্রহ করতে পারি, যার মধ্যে রয়েছে:",
-        "items": ["পরিদর্শন করা পেজ", "পেজে ব্যয় করা সময়", "ব্রাউজারের ধরন ও সংস্করণ", "অপারেটিং সিস্টেম", "রেফারেল উৎস"]
+        "items": [
+          "পরিদর্শন করা পেজ",
+          "পেজে ব্যয় করা সময়",
+          "ব্রাউজারের ধরন ও সংস্করণ",
+          "অপারেটিং সিস্টেম",
+          "রেফারেল উৎস"
+        ]
       },
       "cookies": {
         "title": "৩. কুকিজ",
         "content": "আমরা কুকিজ ব্যবহার করতে পারি:",
-        "items": ["থিম পছন্দ (লাইট/ডার্ক মোড)", "বেনামী অ্যানালিটিক্স"],
+        "items": [
+          "থিম পছন্দ (লাইট/ডার্ক মোড)",
+          "বেনামী অ্যানালিটিক্স"
+        ],
         "control": "আপনি আপনার ব্রাউজার পছন্দের মাধ্যমে কুকি সেটিংস নিয়ন্ত্রণ করতে পারেন।"
       },
       "thirdParty": {
         "title": "৪. তৃতীয় পক্ষের সেবা",
         "content": "আমরা তৃতীয় পক্ষের সেবা ব্যবহার করতে পারি:",
-        "items": ["ওয়েব হোস্টিং (Vercel)", "অ্যানালিটিক্স (শুধুমাত্র বেনামী ডেটা)", "বাহ্যিক মিডিয়া (Wikimedia Commons)"]
+        "items": [
+          "ওয়েব হোস্টিং (Vercel)",
+          "অ্যানালিটিক্স (শুধুমাত্র বেনামী ডেটা)",
+          "বাহ্যিক মিডিয়া (Wikimedia Commons)"
+        ]
       },
       "security": {
         "title": "৫. ডেটা সুরক্ষা",

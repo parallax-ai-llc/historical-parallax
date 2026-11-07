@@ -18,7 +18,7 @@ export function SiteHeader({ onSearchClick }: SiteHeaderProps) {
 
   return (
     <header
-      className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60"
+      className="sticky top-0 z-50 w-full border-b border-border bg-background"
       role="banner"
       suppressHydrationWarning
     >
@@ -28,7 +28,7 @@ export function SiteHeader({ onSearchClick }: SiteHeaderProps) {
           className="flex items-center gap-2 rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
           aria-label={t("header.homeAriaLabel")}
         >
-          <span className="font-serif text-xl md:text-2xl font-bold tracking-tight">
+          <span className="font-serif text-xl md:text-2xl tracking-[-0.02em]">
             {t("common.siteName")}
           </span>
         </Link>
@@ -36,7 +36,7 @@ export function SiteHeader({ onSearchClick }: SiteHeaderProps) {
         <nav aria-label="Main navigation" className="flex items-center gap-2">
           <Button
             variant="outline"
-            className="hidden h-9 w-64 justify-start px-3 text-sm text-muted-foreground md:flex"
+            className="hidden h-9 w-64 justify-start rounded-full border-input bg-transparent px-3.5 text-sm text-muted-foreground md:flex"
             onClick={onSearchClick}
             aria-label={t("header.searchAriaLabel")}
             aria-haspopup="dialog"

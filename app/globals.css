@@ -4,60 +4,58 @@
 
 @layer base {
   :root {
-    /* WCAG AAA 색상 대비 (7:1 이상) */
-    --background: 0 0% 100%;
-    --foreground: 0 0% 0%;
-    --card: 0 0% 100%;
-    --card-foreground: 0 0% 0%;
+    /* Ink on paper. Text pairs keep WCAG AAA contrast (7:1 or better). */
+    --background: 60 8% 97%;
+    --foreground: 0 0% 6%;
+    --card: 60 8% 97%;
+    --card-foreground: 0 0% 6%;
     --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 0%;
-    --primary: 0 0% 0%;
-    --primary-foreground: 0 0% 100%;
-    --secondary: 0 0% 95%;
-    --secondary-foreground: 0 0% 0%;
-    --muted: 0 0% 95%;
-    --muted-foreground: 0 0% 30%;
-    --accent: 0 0% 95%;
-    --accent-foreground: 0 0% 0%;
-    --destructive: 0 70% 40%;
+    --popover-foreground: 0 0% 6%;
+    --primary: 0 0% 6%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 60 5% 92%;
+    --secondary-foreground: 0 0% 6%;
+    --muted: 60 5% 92%;
+    --muted-foreground: 0 0% 28%;
+    --accent: 60 5% 91%;
+    --accent-foreground: 0 0% 6%;
+    --destructive: 0 70% 38%;
     --destructive-foreground: 0 0% 100%;
-    --border: 0 0% 75%;
-    --input: 0 0% 75%;
-    --ring: 210 100% 35%;
+    --border: 60 3% 84%;
+    --input: 0 0% 52%;
+    --ring: 169 76% 24%;
     --radius: 0.5rem;
-    --link: 210 100% 30%;
-
-    /* 포커스 링 색상 */
-    --focus-ring: 210 100% 40%;
-    --focus-ring-offset: 0 0% 100%;
+    --signal: 169 76% 24%;
+    --link: 169 76% 24%;
+    --focus-ring: 169 76% 24%;
+    --focus-ring-offset: 60 8% 97%;
   }
 
   .dark {
-    /* WCAG AAA 다크 모드 색상 대비 (7:1 이상) */
-    --background: 0 0% 7%;
-    --foreground: 0 0% 100%;
-    --card: 0 0% 7%;
-    --card-foreground: 0 0% 100%;
-    --popover: 0 0% 7%;
-    --popover-foreground: 0 0% 100%;
+    /* Light carved out of obsidian. */
+    --background: 0 0% 6.3%;
+    --foreground: 0 0% 95%;
+    --card: 0 0% 6.3%;
+    --card-foreground: 0 0% 95%;
+    --popover: 0 0% 8.5%;
+    --popover-foreground: 0 0% 95%;
     --primary: 0 0% 100%;
-    --primary-foreground: 0 0% 0%;
-    --secondary: 0 0% 15%;
-    --secondary-foreground: 0 0% 100%;
-    --muted: 0 0% 15%;
-    --muted-foreground: 0 0% 75%;
-    --accent: 0 0% 15%;
-    --accent-foreground: 0 0% 100%;
-    --destructive: 0 70% 55%;
-    --destructive-foreground: 0 0% 100%;
-    --border: 0 0% 30%;
-    --input: 0 0% 30%;
-    --ring: 210 100% 70%;
-    --link: 210 100% 75%;
-
-    /* 다크 모드 포커스 링 */
-    --focus-ring: 210 100% 70%;
-    --focus-ring-offset: 0 0% 7%;
+    --primary-foreground: 0 0% 4%;
+    --secondary: 0 0% 12%;
+    --secondary-foreground: 0 0% 95%;
+    --muted: 0 0% 12%;
+    --muted-foreground: 0 0% 68%;
+    --accent: 0 0% 13%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 70% 62%;
+    --destructive-foreground: 0 0% 4%;
+    --border: 0 0% 15%;
+    --input: 0 0% 44%;
+    --ring: 165 36% 62%;
+    --signal: 165 36% 62%;
+    --link: 165 36% 62%;
+    --focus-ring: 165 36% 62%;
+    --focus-ring-offset: 0 0% 6.3%;
   }
 }
 
@@ -68,6 +66,26 @@
 
   body {
     @apply bg-background text-foreground;
+  }
+
+  ::selection {
+    background: hsl(var(--signal) / 0.32);
+    color: hsl(var(--foreground));
+  }
+
+  * {
+    scrollbar-color: hsl(var(--border)) transparent;
+    scrollbar-width: thin;
+  }
+
+  input {
+    caret-color: hsl(var(--signal));
+  }
+
+  time,
+  kbd,
+  td {
+    font-variant-numeric: tabular-nums;
   }
 
   /* 스킵 네비게이션 링크 */
@@ -159,7 +177,8 @@
 /* h2는 아코디언 버튼에서 별도로 렌더링되므로 스타일 최소화 */
 .article-content h2 {
   font-size: 1.75rem;
-  font-weight: 700;
+  font-weight: 400;
+  letter-spacing: -0.02em;
   color: hsl(var(--foreground));
 }
 
@@ -190,17 +209,14 @@
 /* Links - Light Blue */
 .article-content a {
   color: hsl(var(--link));
-  text-decoration: none;
-  transition: color 0.15s ease;
+  text-decoration: underline;
+  text-decoration-color: hsl(var(--link) / 0.35);
+  text-underline-offset: 0.2em;
+  transition: text-decoration-color 0.15s ease;
 }
 
 .article-content a:hover {
-  text-decoration: underline;
-  color: hsl(210 100% 25%);
-}
-
-.dark .article-content a:hover {
-  color: hsl(210 100% 80%);
+  text-decoration-color: currentColor;
 }
 
 /* 링크 포커스 표시 */
@@ -250,14 +266,15 @@
 
 .article-content th,
 .article-content td {
-  padding: 0.75rem 1rem;
-  border: 1px solid hsl(var(--border));
-  text-align: left;
+  padding: 0.75rem 1rem 0.75rem 0;
+  border-bottom: 1px solid hsl(var(--border));
+  text-align: start;
+  vertical-align: top;
 }
 
 .article-content th {
-  background: hsl(var(--muted));
-  font-weight: 600;
+  font-weight: 500;
+  color: hsl(var(--muted-foreground));
 }
 
 .article-content tr:hover {
@@ -267,9 +284,8 @@
 /* Blockquotes */
 .article-content blockquote {
   margin: 1.5rem 0;
-  padding: 1rem 1.25rem;
-  border-left: 4px solid hsl(var(--link));
-  background: hsl(var(--muted) / 0.3);
+  padding: 0.25rem 0 0.25rem 1.25rem;
+  border-left: 1px solid hsl(var(--input));
   font-style: italic;
   color: hsl(var(--muted-foreground));
 }
@@ -367,8 +383,10 @@
 
 .prose h1 {
   font-family: var(--font-serif), serif;
-  font-size: 2.5rem;
-  font-weight: 700;
+  font-size: 3rem;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
   margin-bottom: 1rem;
   color: hsl(var(--foreground));
 }

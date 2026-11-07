@@ -20,7 +20,8 @@
     "documentsArchived": "{count}개의 문서가 보관됨",
     "searchPlaceholder": "문서 검색...",
     "recentArticles": "최근 문서",
-    "historicalFigure": "역사적 인물"
+    "historicalFigure": "역사적 인물",
+    "recentlyUpdated": "최근 업데이트"
   },
   "search": {
     "title": "문서 검색",
@@ -40,7 +41,34 @@
     "navAriaLabel": "하단 내비게이션",
     "poweredByAriaLabel": "Parallax AI, LLC (새 탭에서 열림)",
     "contact": "문의하기",
-    "status": "서비스 상태"
+    "status": "서비스 상태",
+    "products": "제품",
+    "developers": "개발자",
+    "resources": "리소스",
+    "communities": "커뮤니티",
+    "policies": "정책",
+    "aboutUs": "회사 소개",
+    "ourStory": "우리의 이야기",
+    "pricing": "요금제",
+    "changeLog": "변경 내역",
+    "territory": "테리토리",
+    "aiMemory": "AI 메모리",
+    "aiStorage": "AI 스토리지",
+    "investors": "투자자",
+    "statusShort": "상태",
+    "blog": "블로그",
+    "helpCenter": "고객센터",
+    "whatsNew": "새로운 소식",
+    "ideas": "아이디어",
+    "cookiePolicy": "쿠키 정책",
+    "emailLabel": "이메일",
+    "allRights": "모든 권리 보유.",
+    "contributeLink": "기여하기",
+    "termsLink": "이용약관",
+    "privacyLink": "개인정보 처리방침",
+    "stageLine1": "하나의 질문.",
+    "stageLine2": "모든 관점.",
+    "goToApp": "앱으로 이동"
   },
   "article": {
     "editPage": "GitHub에서 이 페이지 편집",
@@ -148,18 +176,31 @@
         "title": "2. 수집하는 정보",
         "content": "Historical Parallax는 회원가입이나 로그인을 요구하지 않습니다. 사용자의 개인정보를 수집하지 않습니다.",
         "analytics": "서비스 개선을 위해 표준 웹 분석을 통해 익명의 사용 데이터를 수집할 수 있습니다:",
-        "items": ["방문한 페이지", "페이지 체류 시간", "브라우저 종류 및 버전", "운영체제", "유입 경로"]
+        "items": [
+          "방문한 페이지",
+          "페이지 체류 시간",
+          "브라우저 종류 및 버전",
+          "운영체제",
+          "유입 경로"
+        ]
       },
       "cookies": {
         "title": "3. 쿠키",
         "content": "다음 목적으로 쿠키를 사용할 수 있습니다:",
-        "items": ["테마 설정 (라이트/다크 모드)", "익명 분석"],
+        "items": [
+          "테마 설정 (라이트/다크 모드)",
+          "익명 분석"
+        ],
         "control": "브라우저 설정에서 쿠키를 관리할 수 있습니다."
       },
       "thirdParty": {
         "title": "4. 제3자 서비스",
         "content": "다음 목적으로 제3자 서비스를 사용할 수 있습니다:",
-        "items": ["웹 호스팅 (Vercel)", "분석 (익명 데이터만)", "외부 미디어 (위키미디어 공용)"]
+        "items": [
+          "웹 호스팅 (Vercel)",
+          "분석 (익명 데이터만)",
+          "외부 미디어 (위키미디어 공용)"
+        ]
       },
       "security": {
         "title": "5. 데이터 보안",

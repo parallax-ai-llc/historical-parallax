@@ -19,7 +19,8 @@
   "home": {
     "documentsArchived": "{count} документов в архиве",
     "searchPlaceholder": "Поиск статей...",
-    "recentArticles": "Последние статьи"
+    "recentArticles": "Последние статьи",
+    "recentlyUpdated": "Recently updated"
   },
   "footer": {
     "poweredBy": "Работает на",
@@ -32,7 +33,34 @@
     "navAriaLabel": "Навигация нижнего колонтитула",
     "poweredByAriaLabel": "Parallax AI, LLC (открывается в новой вкладке)",
     "contact": "Контакты",
-    "status": "Статус сервиса"
+    "status": "Статус сервиса",
+    "products": "Products",
+    "developers": "Developers",
+    "resources": "Resources",
+    "communities": "Communities",
+    "policies": "Policies",
+    "aboutUs": "About us",
+    "ourStory": "Our Story",
+    "pricing": "Pricing",
+    "changeLog": "Change Log",
+    "territory": "Territory",
+    "aiMemory": "AI Memory",
+    "aiStorage": "AI Storage",
+    "investors": "Investors",
+    "statusShort": "Status",
+    "blog": "Blog",
+    "helpCenter": "Help Center",
+    "whatsNew": "What's New",
+    "ideas": "Ideas",
+    "cookiePolicy": "Cookie Policy",
+    "emailLabel": "Email",
+    "allRights": "All rights reserved.",
+    "contributeLink": "Contribute",
+    "termsLink": "Terms of Service",
+    "privacyLink": "Privacy Policy",
+    "stageLine1": "Один вопрос.",
+    "stageLine2": "Все ракурсы.",
+    "goToApp": "Открыть приложение"
   },
   "article": {
     "editPage": "Редактировать эту страницу на GitHub",
@@ -140,18 +168,31 @@
         "title": "2. Информация, которую мы собираем",
         "content": "Historical Parallax не требует регистрации или входа в систему. Мы не собираем личную информацию наших пользователей.",
         "analytics": "Мы можем собирать анонимные данные об использовании через стандартную веб-аналитику для улучшения нашего сервиса, в том числе:",
-        "items": ["Посещённые страницы", "Время, проведённое на страницах", "Тип и версия браузера", "Операционная система", "Источник перехода"]
+        "items": [
+          "Посещённые страницы",
+          "Время, проведённое на страницах",
+          "Тип и версия браузера",
+          "Операционная система",
+          "Источник перехода"
+        ]
       },
       "cookies": {
         "title": "3. Файлы cookie",
         "content": "Мы можем использовать файлы cookie для:",
-        "items": ["Настройки темы (светлый/тёмный режим)", "Анонимная аналитика"],
+        "items": [
+          "Настройки темы (светлый/тёмный режим)",
+          "Анонимная аналитика"
+        ],
         "control": "Вы можете управлять настройками файлов cookie через настройки вашего браузера."
       },
       "thirdParty": {
         "title": "4. Сторонние сервисы",
         "content": "Мы можем использовать сторонние сервисы для:",
-        "items": ["Веб-хостинга (Vercel)", "Аналитики (только анонимные данные)", "Внешних медиафайлов (Wikimedia Commons)"]
+        "items": [
+          "Веб-хостинга (Vercel)",
+          "Аналитики (только анонимные данные)",
+          "Внешних медиафайлов (Wikimedia Commons)"
+        ]
       },
       "security": {
         "title": "5. Безопасность данных",
