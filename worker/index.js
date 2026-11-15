@@ -1,7 +1,9 @@
 // Cloudflare Worker in front of the static export (wrangler.jsonc).
 // Only /api/search runs code: it filters the prebuilt /search-index.json the same
 // way lib/articles.ts searchArticles() does (name or nationality, at most 10).
-// Every other path is served straight from static assets.
+// Every other page request passes the bot gate (bot-gate.js), then is served from static assets.
+
+import { botGateReason, botGateResponse } from "./bot-gate.js";
 
 let indexPromise = null;
 
@@ -37,7 +39,10 @@ function search(index, query, limit) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    if (url.pathname !== "/api/search") return env.ASSETS.fetch(request);
+    if (url.pathname !== "/api/search") {
+      const reason = botGateReason(request);
+      return reason ? botGateResponse(request, reason) : env.ASSETS.fetch(request);
+    }
 
     const index = await loadIndex(env, url.origin);
     const results = search(index, url.searchParams.get("q") ?? "", 10);

@@ -83,7 +83,7 @@ export default function RootLayout({
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-            gtag('config', 'G-5SN32GV096');
+            gtag('config', 'G-5SN32GV096', { service: 'historical' });
           `}
         </Script>
       </head>

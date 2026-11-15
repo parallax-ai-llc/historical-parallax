@@ -1,5 +1,6 @@
 {
-  // Static export in ./out (`pnpm build`) plus a small Worker that only answers /api/search.
+  // Static export in ./out (`pnpm build`) plus a small Worker that answers /api/search and
+  // runs the bot gate (worker/bot-gate.js) on page requests. Next's build files skip the Worker.
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "historical-parallax",
   "main": "worker/index.js",
@@ -11,6 +12,8 @@
     "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/api/*"]
-  }
+    "run_worker_first": ["/*", "!/_next/*"]
+  },
+  // Bot gate refusals are logged with their network and user agent; see Workers Logs.
+  "observability": { "enabled": true }
 }
