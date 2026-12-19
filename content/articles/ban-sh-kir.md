@@ -5,11 +5,9 @@ birth: "0800-01-01"
 death: "0870-01-01"
 nationality: "Arab"
 occupation: ["Mathematicians", "Engineers"]
-image: "https://upload.wikimedia.org/wikipedia/commons/6/66/Dua_Lipa-69798_%28cropped%29.jpg"
-imageSource: "https://commons.wikimedia.org/wiki/File%3ADua_Lipa-69798_(cropped).jpg"
-imageCredit: "Harald Krichel, CC BY-SA 4.0"
+image: ""
 socialLinks:
-  wikipedia: "https://en.wikipedia.org/wiki/Ban%C5%AB_Sh%C4%81kir"
+  wikipedia: "https://en.wikipedia.org/wiki/Banu_Musa_brothers"
 lastUpdated: "2026-02-21"
 ---
 
