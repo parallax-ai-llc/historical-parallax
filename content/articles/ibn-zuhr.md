@@ -1,5 +1,6 @@
 ---
 id: "ibn-zuhr"
+aliases: ["abu-marwan-ibn-zuhr"]
 name: "Ibn Zuhr"
 birth: "1094-01-01"
 death: "1162-01-01"

@@ -1,9 +1,10 @@
 ---
 id: "lai-changxing"
+aliases: ["wu-changxing"]
 name: "Lai Changxing"
 birth: "1958-09-15"
 nationality: "China"
-occupation: ["Smuggler"]
+occupation: ["Smuggler", "Businessman"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lai_Changxing"

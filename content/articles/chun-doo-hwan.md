@@ -1,13 +1,15 @@
 ---
 id: "chun-doo-hwan"
+aliases: ["jeon-du-hwan"]
 name: "Chun Doo-hwan"
 birth: "1931-01-18"
+death: "2021-11-23"
 nationality: "South Korea"
 occupation: ["Military General", "Politician", "5th President of South Korea"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Chun_Doo-hwan_1980.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chun_Doo-hwan"
-lastUpdated: "2025-12-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary

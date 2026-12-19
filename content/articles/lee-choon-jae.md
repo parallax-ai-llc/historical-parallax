@@ -1,21 +1,22 @@
 ---
 id: "lee-choon-jae"
+aliases: ["lee-chun-jae"]
 name: "Lee Choon-jae"
-birth: "1963-01-01"
+birth: "1963-09-19"
 death: "Unknown"
 nationality: "South Korea"
-occupation: ["Serial Killer"]
+occupation: ["Serial killer (convicted)"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Leechoonjae.png"
 imageSource: "https://commons.wikimedia.org/wiki/File%3ALeechoonjae.png"
 imageCredit: "14F 일사에프, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Choon-jae"
-lastUpdated: "2026-02-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
 
-South Korean serial killer identified in 2019 as perpetrator of the Hwaseong serial murders that killed 10 women between 1986 and 1991. The case was unsolved for 33 years.
+South Korean serial killer identified in 2019 as perpetrator of the Hwaseong serial murders that killed 10 women between 1986 and 1991. The case was unsolved for 33 years, South Korea's most famous cold case, until DNA evidence identified him in 2019 while he was already serving a prison term for another murder. He later confessed to murdering 14 women and raping 9 more between 1986 and 1991.[^1]
 
 ## Career Timeline
 
@@ -23,11 +24,8 @@ South Korean serial killer identified in 2019 as perpetrator of the Hwaseong ser
 |------|-------|
 | 1986 | Began killing in Hwaseong |
 | 1991 | Last murder |
+| 1994 | Imprisoned for an unrelated rape and murder |
 | 2019 | Identified through DNA |
-
-
-
-[^1]: Wikipedia, "Lee Choon-jae" - https://en.wikipedia.org/wiki/Lee_Choon-jae
 
 ## Hwaseong Serial Murders (Context)
 
@@ -55,3 +53,5 @@ The Hwaseong case has been referenced in South Korean popular culture, including
 
 
 ## References
+
+[^1]: Wikipedia, "Lee Choon-jae" - https://en.wikipedia.org/wiki/Lee_Choon-jae

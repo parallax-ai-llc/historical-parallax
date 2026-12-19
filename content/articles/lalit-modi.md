@@ -1,21 +1,21 @@
 ---
 id: "lalit-modi"
+aliases: ["lalit-modi-ipl"]
 name: "Lalit Modi"
 birth: "1963-11-29"
-death: "Unknown"
 nationality: "India"
-occupation: ["Corrupt Sports Official"]
+occupation: ["Businessman", "Cricket Administrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/30/Modi_at_IPL_Players_Auction.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File%3AModi_at_IPL_Players_Auction.jpg"
 imageCredit: "http://www.topnews.in, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lalit_Modi"
-lastUpdated: "2026-02-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
 
-Founder of the Indian Premier League cricket tournament who was banned for life by the BCCI for financial irregularities and facilitating illegal bets. Fled to London.
+Founder of the Indian Premier League cricket tournament who was banned for life by the BCCI for financial irregularities and facilitating illegal bets. Fled to London in 2010, and was later accused of money laundering and tax evasion.[^1]
 
 ## Career Timeline
 
@@ -23,10 +23,8 @@ Founder of the Indian Premier League cricket tournament who was banned for life 
 |------|-------|
 | 2008 | Founded IPL |
 | 2010 | Suspended for financial irregularities |
-
-
-
-[^1]: Wikipedia, "Lalit Modi" - https://en.wikipedia.org/wiki/Lalit_Modi
+| 2010 | Fled to London |
+| 2013 | Life ban from cricket imposed by BCCI |
 
 ## Background
 
@@ -68,3 +66,5 @@ Regardless of the controversies, Modi’s role in the IPL’s launch is frequent
 
 
 ## References
+
+[^1]: Wikipedia, "Lalit Modi" - https://en.wikipedia.org/wiki/Lalit_Modi

@@ -1,21 +1,22 @@
 ---
 id: "jesse-jackson-jr"
+aliases: ["jesse-jackson-jr-corruption"]
 name: "Jesse Jackson Jr."
 birth: "1965-03-11"
 death: "Unknown"
 nationality: "United States"
-occupation: ["Corrupt Politician"]
+occupation: ["Politician", "U.S. Representative"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Jesse_Jackson%2C_Jr.%2C_official_photo_portrait.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File%3AJesse_Jackson%2C_Jr.%2C_official_photo_portrait.jpg"
 imageCredit: "United States Congress, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jesse_Jackson_Jr."
-lastUpdated: "2026-02-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
 
-American politician and son of Jesse Jackson who served in Congress for 17 years. He was convicted of using $750,000 in campaign funds for personal expenses including a Rolex watch, fur coats, and Michael Jackson memorabilia. Sentenced to 30 months.
+American politician and son of Jesse Jackson who served in Congress for 17 years. He was convicted of using $750,000 in campaign funds for personal expenses including a Rolex watch, fur coats, and Michael Jackson memorabilia. Sentenced to 30 months.[^1]
 
 ## Career Timeline
 
@@ -25,6 +26,7 @@ American politician and son of Jesse Jackson who served in Congress for 17 years
 | 2012 | Took medical leave and ultimately resigned from Congress |
 | 2013 | Pleaded guilty to misusing campaign funds |
 | 2013 | Sentenced to 30 months in federal prison |
+| 2015 | Released from prison |
 
 ## Early Life and Education
 

@@ -1,5 +1,6 @@
 ---
 id: "jacob-zuma"
+aliases: ["jacob-zuma-gupta"]
 name: "Jacob Zuma"
 birth: "1942-04-12"
 death: null
@@ -8,7 +9,7 @@ occupation: ["Politician", "Anti-Apartheid Activist", "President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Jacob_Zuma_2009.jpg/800px-Jacob_Zuma_2009.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jacob_Zuma"
-lastUpdated: "2025-12-24"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary

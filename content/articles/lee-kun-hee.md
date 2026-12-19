@@ -1,5 +1,6 @@
 ---
 id: "lee-kun-hee"
+aliases: ["lee-kun-hee-ii"]
 name: "Lee Kun-hee"
 birth: "1942-01-09"
 death: "2020-10-25"
@@ -23,7 +24,7 @@ Lee was born on 9 January 1942, during Japanese rule of Korea; Wikipedia gives h
 
 Lee joined Samsung in the 1960s, working first at the Tongyang Broadcasting Company, then a group affiliate, and serving as a quiet understudy to his father, who passed over two older sons as successor.[^1][^2] He became chairman of Samsung Group after his father's death in 1987.[^2][^3] The New York Times wrote that many in the West then knew Samsung's electronics arm only as a maker of cheap televisions and unreliable microwaves.[^3]
 
-In June 1993 Lee declared Samsung "second rate" by global standards and launched a "new management" drive, convening executives in Frankfurt and telling employees to change everything but their families.[^1][^2][^4] Britannica records reforms that put quality over quantity, encouraged subordinates to point out errors to bosses, and promoted women into senior posts.[^2] Samsung expanded abroad with plants in England, Texas and China, and by 1996 Samsung Electronics was the world's leading exporter of memory chips.[^2] Samsung overtook Sony as the largest television maker in 2006.[^1]
+In June 1993 Lee declared Samsung "second rate" by global standards and launched a "new management" drive, convening executives in Frankfurt and telling employees to change everything but their families.[^1][^2][^4] Britannica records reforms that put quality over quantity, encouraged subordinates to point out errors to bosses, and promoted women into senior posts.[^2] Samsung expanded abroad with plants in England, Texas and China, and by 1996 Samsung Electronics was the world's leading exporter of memory chips.[^2] Samsung overtook Sony as the largest television maker in 2006.[^1] His tenure is also associated with recruiting international talent, moving Samsung from OEM-style manufacturing toward higher-margin branded consumer electronics, and sustained investment in research and development.
 
 In 1996 Lee was among business leaders convicted over payments to former president Roh Tae-woo; he received a suspended two-year prison sentence and was pardoned by President Kim Young-sam.[^2] In 2008, after a special investigation into a Samsung slush fund, he was indicted for breach of trust and tax evasion, resigned as chairman in April, and in July received a suspended three-year sentence and a fine of about 110 billion won.[^2][^4] President Lee Myung-bak pardoned him in December 2009, citing the need for him to remain on the International Olympic Committee.[^1][^4]
 

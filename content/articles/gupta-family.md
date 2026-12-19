@@ -1,9 +1,10 @@
 ---
 id: "gupta-family"
+aliases: ["gupta-brothers"]
 name: "Gupta family"
 birth: "1969-06-03"
 nationality: "South Africa"
-occupation: ["Corrupt Politician", "Fraudster"]
+occupation: ["Businessman", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dc/Atul_Gupta_protest_banner_-_Cape_Town_Zuma_must_fall.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gupta_family"

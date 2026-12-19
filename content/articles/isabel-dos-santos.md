@@ -1,5 +1,6 @@
 ---
 id: "isabel-dos-santos"
+aliases: ["isabel-dos-santos-investigation"]
 name: "Isabel dos Santos"
 birth: "1973-04-20"
 nationality: "Angola"
@@ -33,6 +34,10 @@ In Portugal she became the largest shareholder of ZON Multimédia, with 28.8% in
 On 30 December 2019 a Luanda court froze her Angolan bank accounts and her stakes in companies including Unitel and BFA, after the Attorney General alleged that deals with Sonangol and the diamond company Sodiam had cost the state $1.14 billion.[^1] On 19 January 2020 the ICIJ and 36 media partners published the Luanda Leaks, based on more than 715,000 leaked documents provided by the Platform to Protect Whistleblowers in Africa.[^2] Portugal opened its own investigation, and she made the United Arab Emirates her official residence.[^1] Her husband died in a diving accident in Dubai in October 2020.[^1] PricewaterhouseCoopers, which had served her companies for years, ended those contracts and opened an internal investigation in 2020.[^4]
 
 The United States barred her from entry in December 2021, citing "significant corruption".[^1] A French court ruled in 2021 that she was liable to pay $340 million to PT Ventures, Interpol issued a red notice for her in November 2022, and Angola nationalised Unitel in 2022.[^1][^4] In December 2023 she lost a High Court battle in London to prevent a worldwide freeze of up to £580 million of her assets in a claim brought by Unitel, and in 2024 she lost an appeal against the freeze.[^1][^3] In January 2024 Angolan prosecutors charged her with 12 crimes, alleging losses of $219 million during her Sonangol tenure.[^4] On 21 November 2024 the UK government sanctioned her, stating that she had "embezzled at least £350 million".[^3] Her friend and business partner Paula Oliveira and her chief financial officer Sarju Raikundalia were sanctioned at the same time.[^3] ICIJ's 2024 Dubai Unlocked investigation linked her and her mother to several waterfront properties in Dubai.[^4]
+
+## Significance of the Luanda Leaks
+
+The Luanda Leaks reporting focused on her use of offshore structures and cross-border corporate arrangements, on state-linked contracts with Sonangol, and on the role of consulting, audit and legal firms, banks and other intermediaries that served companies in her network.[^2][^6] The disclosures became a prominent case study of how politically exposed persons interact with global finance, and fed debates on beneficial ownership transparency, procurement integrity, anti-money-laundering controls and resource governance in oil-dependent economies.[^6]
 
 ## Positive Perspectives
 
@@ -89,4 +94,5 @@ The United States barred her from entry in December 2021, citing "significant co
 [^2]: Sydney P. Freedberg et al., "How Africa's richest woman exploited family ties, shell companies and inside deals to build an empire", ICIJ (19 January 2020). https://www.icij.org/investigations/luanda-leaks/how-africas-richest-woman-exploited-family-ties-shell-companies-and-inside-deals-to-build-an-empire/
 [^3]: UK Foreign, Commonwealth & Development Office, "UK cracks down on dirty money with fresh sanctions" (21 November 2024). https://www.gov.uk/government/news/uk-cracks-down-on-dirty-money-with-fresh-sanctions
 [^4]: Dorcas Adeodun, "Angola stripped Isabel dos Santos of a $2 billion empire. She now posts poolside videos from Dubai", Billionaires.Africa (28 May 2026). https://www.billionaires.africa/2026/05/28/angola-stripped-isabel-dos-santos-of-a-2-billion-empire-she-now-posts-poolside-videos-from-dubai/
+[^6]: ICIJ, "Luanda Leaks" (project overview). https://www.icij.org/investigations/luanda-leaks/
 [^5]: Juliana Simões, "Isabel dos Santos reclama vitória no caso Efacec", Expresso (4 June 2026). https://expresso.pt/justica/2026-06-04-isabel-dos-santos-reclama-vitoria-no-caso-efacec-coloquei-os-interesses-das-empresas-e-de-angola-acima-de-interesses-pessoais-1fd778c4

@@ -1,9 +1,10 @@
 ---
 id: "gotabaya-rajapaksa"
+aliases: ["gotabaya-sri-lanka"]
 name: "Gotabaya Rajapaksa"
 birth: "1949-06-20"
 nationality: "Sri Lanka"
-occupation: ["War Criminal", "Corrupt Politician"]
+occupation: ["Politician", "Military Officer", "Defence Secretary"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Gotabaya_Rajapaksa_November_2019_crop.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File:Gotabaya_Rajapaksa_November_2019_crop.jpg"
 imageCredit: "Government of India, GODL-India"
@@ -36,7 +37,7 @@ After Mahinda's defeat in 2015, Gotabaya left office; in 2019 he became the pres
 
 In April 2019, while in the United States to renounce his U.S. citizenship ahead of a presidential run, he was served with a civil lawsuit in California by Wickrematunge's daughter; a district court dismissed it in October 2019 on foreign official immunity grounds.[^1] He renounced his U.S. citizenship before the election, becoming the first Sri Lankan president with a military background and no prior elected office.[^1] Britannica notes that he won along ethno-religious lines, lacking support among Tamil and Muslim voters.[^2]
 
-He called for constitutional reform to centralise government under a stronger executive, and in the August 2020 parliamentary elections the SLPP came close to the two-thirds majority needed; amendments were taken up in the following months.[^2] In July 2021 his brother Basil became finance minister, drawing attention to the concentration of power in the Rajapaksa family.[^2] His government's 2021 ban on synthetic fertilisers cut crop production, and tax cuts, the pandemic and rising fuel prices deepened a debt crisis; in April 2022 Sri Lanka suspended external debt payments and later defaulted.[^1][^2]
+He called for constitutional reform to centralise government under a stronger executive, and in the August 2020 parliamentary elections the SLPP came close to the two-thirds majority needed; amendments were taken up in the following months.[^2] In July 2021 his brother Basil became finance minister, drawing attention to the concentration of power in the Rajapaksa family.[^2] His government's 2021 ban on synthetic fertilisers cut crop production, and tax cuts, the pandemic and rising fuel prices deepened a debt crisis; in April 2022 Sri Lanka suspended external debt payments and later defaulted, and the crisis caused severe shortages of essentials.[^1][^2]
 
 Mass "Aragalaya" protests began in March 2022; on July 9 demonstrators occupied the presidential palace.[^1][^2] He fled to the Maldives on a military aircraft on July 13 and then to Singapore, from where he emailed his resignation on July 14, 2022.[^1] He returned to Sri Lanka on September 2, 2022.[^1] In November 2023 the Supreme Court found him, his brothers Mahinda and Basil and other officials responsible for economic mismanagement that violated citizens' fundamental rights.[^1]
 

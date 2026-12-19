@@ -6,7 +6,7 @@
   { "id": "rwandan-genocide-1994", "name": "Rwandan Genocide 1994", "coordinates": [30.06, -1.95] },
   { "id": "rwanda-genocide-1994", "name": "Rwanda Genocide 1994", "coordinates": [30.06, -1.95] },
   { "id": "cambodian-genocide", "name": "Cambodian Genocide", "coordinates": [104.87, 12.57] },
-  { "id": "cambodia-khmer-rouge-genocide-1975", "name": "Khmer Rouge Genocide 1975", "coordinates": [104.87, 12.57] },
+  { "id": "khmer-rouge-genocide", "name": "Khmer Rouge Genocide 1975", "coordinates": [104.87, 12.57] },
   { "id": "khmer-rouge-genocide", "name": "Khmer Rouge Genocide", "coordinates": [104.87, 12.57] },
   { "id": "bosnian-genocide", "name": "Bosnian Genocide", "coordinates": [18.41, 43.92] },
   { "id": "srebrenica-genocide", "name": "Srebrenica Genocide", "coordinates": [19.28, 43.79] },

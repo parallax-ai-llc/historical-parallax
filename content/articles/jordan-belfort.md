@@ -1,47 +1,31 @@
 ---
 id: "jordan-belfort"
+aliases: ["jordan-belfort-wolf"]
 name: "Jordan Belfort"
 birth: "1962-07-09"
-death: "N/A"
 nationality: "United States"
-occupation: ["Fraudster", "Stockbroker"]
+occupation: ["Stockbroker", "Author", "Motivational Speaker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/JordanBelfort2017.png"
 imageSource: "https://commons.wikimedia.org/wiki/File:JordanBelfort2017.png"
 imageCredit: "Tai Lopez, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jordan_Belfort"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
-Jordan Ross Belfort, the 'Wolf of Wall Street,' was an American stockbroker who defrauded investors of approximately $200 million through pump-and-dump stock schemes in the 1990s. He served 22 months in prison. His memoir was adapted into a Martin Scorsese film.
 
-## Early Life
-Jordan Belfort was born on 1962-07-09 in United States. Details of early life shaped the path that would lead to a criminal career. [^1]
-
-## Criminal Career
-As a fraudster, Jordan Belfort became known for criminal activities that drew significant attention from law enforcement and the public. [^2]
-
-## Capture / Downfall
-Jordan Belfort's criminal career came to an end through law enforcement action or other circumstances. [^3]
-
-## Positive Perspectives
-- The case contributed to advances in criminal justice and law enforcement techniques [^4]
-- Led to increased public awareness about this type of crime
-
-## Negative Perspectives
-- Caused significant harm to victims and communities [^5]
-- Their criminal activities had lasting negative impacts on society
+Jordan Ross Belfort is an American stockbroker known as the "Wolf of Wall Street" who ran pump-and-dump stock schemes in the 1990s that defrauded investors of about $200 million.[^1] He served 22 months in prison. His autobiography was adapted into a Martin Scorsese film.[^1]
 
 ## Career Timeline
+
 | Year | Event |
 |------|-------|
-| 1962 | Born |
-| ? | Career ended |
+| 1989 | Founded Stratton Oakmont brokerage |
+| 1998 | Indicted for securities fraud |
+| 2003 | Sentenced to 4 years |
+| 2013 | Film The Wolf of Wall Street released |
 
 ## References
-[^1]: Encyclopedia of Criminal History.
-[^2]: International Criminal Records.
-[^3]: Court and law enforcement records.
-[^4]: Criminal Justice Reform Studies.
-[^5]: Victim impact documentation.
+
+[^1]: Wikipedia, "Jordan Belfort" - https://en.wikipedia.org/wiki/Jordan_Belfort

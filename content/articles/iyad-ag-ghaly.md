@@ -1,10 +1,11 @@
 ---
 id: "iyad-ag-ghaly"
+aliases: ["iyad-ag-ghali"]
 name: "Iyad ag Ghaly"
 birth: "1958-01-01"
 nationality: "Mali"
-occupation: ["Militant"]
-image: ""
+occupation: ["Militant Leader", "Tuareg Political Leader", "Diplomat"]
+image: "https://upload.wikimedia.org/wikipedia/en/8/89/Iyad_Ag_Ghali_photo.png"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Iyad_ag_Ghaly"
 lastUpdated: "2026-12-19"
@@ -32,7 +33,7 @@ Back in Mali, he failed to win the leadership of the new National Movement for t
 
 ## Later Life
 
-On 2 March 2017 he announced the merger of Ansar Dine with other jihadist groups into Jama'at Nusrat al-Islam wal-Muslimin (JNIM), pledging allegiance to al-Qaeda leader Ayman al-Zawahiri; he has led the coalition since.[^1] JNIM has expanded across Mali, Burkina Faso and Niger and has been designated a terrorist organisation by the United States, United Kingdom, Australia and Canada.[^5]
+On 2 March 2017 he announced the merger of Ansar Dine with other jihadist groups into Jama'at Nusrat al-Islam wal-Muslimin (JNIM), pledging allegiance to al-Qaeda leader Ayman al-Zawahiri; he has led the coalition since.[^1] JNIM has expanded across Mali, Burkina Faso and Niger and has been designated a terrorist organisation by the United States, United Kingdom, Australia and Canada.[^5] Analysts credit him with coordinating several Sahel jihadist factions under one banner, and his leadership is discussed in relation to sustained pressure on Malian state authority and the cross-border regionalisation of the conflict.[^1]
 
 From 2023 his forces blockaded Timbuktu, and from September 2025 JNIM imposed a fuel blockade on Bamako, destroying more than 130 tankers by early December according to Bellingcat.[^1][^5] In 2024 JNIM began cooperating with Tuareg separatists, and El País describes him as the architect of the alliance between JNIM and the Azawad Liberation Front (FLA).[^3] In July 2024, with support from his fighters, Tuareg rebels killed more than 80 Malian soldiers and Russian mercenaries near Tinzaouaten.[^3] On 25 April 2026 the two groups launched the largest attacks on the Malian junta in more than a decade, killing Defence Minister Sadio Camara.[^4]
 

@@ -1,6 +1,6 @@
 ---
 id: "yoon-suk-yeol"
-aliases: ["yun-suk-yeol"]
+aliases: ["yun-suk-yeol", "yoon-seok-yeol"]
 name: "Yoon Suk-yeol"
 birth: "1960-12-18"
 nationality: "South Korea"
