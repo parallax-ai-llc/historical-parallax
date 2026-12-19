@@ -8,7 +8,7 @@ occupation: ["Military Officer", "Politician", "Nazi Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Bundesarchiv_Bild_102-13805%2C_Hermann_G%C3%B6ring.jpg/800px-Bundesarchiv_Bild_102-13805%2C_Hermann_G%C3%B6ring.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hermann_G%C3%B6ring"
-lastUpdated: "2025-12-27"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary

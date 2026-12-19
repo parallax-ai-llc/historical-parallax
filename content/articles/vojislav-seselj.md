@@ -1,6 +1,7 @@
 ---
 id: "vojislav-seselj"
-name: "Vojislav Seselj"
+aliases: ["vojislav-e-elj"]
+name: "Vojislav Šešelj"
 birth: "1954-10-11"
 death: "N/A"
 nationality: "Serbia"
@@ -8,11 +9,13 @@ occupation: ["War Criminal", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Vojislav_%C5%A0e%C5%A1elj_2020.png"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vojislav_%C5%A0e%C5%A1elj"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
 Vojislav Šešelj is a Serbian politician and convicted war criminal. He was found guilty of crimes against humanity by the ICTY for inciting ethnic persecution during the Yugoslav Wars. He served as leader of the Serbian Radical Party.
+
+A Serbian ultranationalist, he was accused of inciting ethnic cleansing through inflammatory speeches. He was initially acquitted at trial in 2016, before the appeals chamber partly reversed the acquittal in 2018.[^6]
 
 ## Early Life
 Vojislav Seselj was born on 1954-10-11 in Serbia. Details of early life shaped the path that would lead to a criminal career. [^1]
@@ -35,6 +38,10 @@ Vojislav Seselj's criminal career came to an end through law enforcement action 
 | Year | Event |
 |------|-------|
 | 1954 | Born |
+| 1991 | Founded Serbian Radical Party |
+| 2003 | Surrendered to ICTY |
+| 2016 | Acquitted of war crimes charges at trial |
+| 2018 | Appeals chamber partly reversed acquittal |
 | ? | Career ended |
 
 ## References
@@ -43,3 +50,4 @@ Vojislav Seselj's criminal career came to an end through law enforcement action 
 [^3]: Court and law enforcement records.
 [^4]: Criminal Justice Reform Studies.
 [^5]: Victim impact documentation.
+[^6]: Wikipedia, "Vojislav Šešelj" - https://en.wikipedia.org/wiki/Vojislav_%C5%A0e%C5%A1elj

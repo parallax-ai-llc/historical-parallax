@@ -3,7 +3,7 @@ id: "lisa-su"
 name: "Lisa Su"
 birth: "1969-11-07"
 nationality: "Taiwanese-American"
-occupation: ["Entrepreneur", "Technologist"]
+occupation: ["Entrepreneur", "Technologist", "Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Lisa_Su_-_3076_%28cropped%29.jpg/800px-Lisa_Su_-_3076_%28cropped%29.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lisa_Su"
@@ -38,6 +38,10 @@ Lisa Su became CEO of AMD in 2014 and transformed it from a struggling chipmaker
 | 2024 | AMD launched MI300X AI accelerator |
 | 2025 | Signed 6-gigawatt GPU partnership with OpenAI; set long-term growth targets at Financial Analyst Day |
 | 2026 | Unveiled Helios rack and MI455X at CES; announced Meta and Anthropic GPU deployments; AMD posted record quarterly revenue |
+
+## Career and Leadership at AMD
+
+Su is a Taiwanese-American business executive and engineer whose prior industry experience included roles at IBM as well as Texas Instruments before she joined AMD, where she serves as President and CEO.[^1] At AMD she focused on high-performance CPU and GPU roadmaps, improving execution and product cadence; the Ryzen consumer CPUs and EPYC data-center CPUs became the company's major product families during her tenure. The Xilinx acquisition, completed in 2022, expanded AMD's portfolio into FPGAs and adaptive computing.[^1]
 
 ## References
 

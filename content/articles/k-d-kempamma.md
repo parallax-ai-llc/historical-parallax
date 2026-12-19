@@ -1,5 +1,6 @@
 ---
 id: "k-d-kempamma"
+aliases: ["kd-kempamma"]
 name: "K.D. Kempamma"
 birth: "1960-06-01"
 death: "Unknown"
@@ -8,12 +9,14 @@ occupation: ["Serial Killer"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/K.D._Kempamma"
-lastUpdated: "2026-02-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
 
-Indian serial killer known as 'Cyanide Mallika' who lured women with promises of helping them get jobs at temples, then robbed and poisoned them with cyanide.
+Indian serial killer known as 'Cyanide Mallika' who lured women with promises of helping them get jobs at temples, then robbed and poisoned them with cyanide.[^1]
+
+Some accounts describe her as poisoning at least three women in Karnataka and Kerala between 1999 and 2007, befriending them at temples and taking their jewelry. She was sentenced to death.[^2]
 
 ## Overview
 
@@ -56,3 +59,4 @@ The case is sometimes referenced in discussions of:
 ## References
 
 [^1]: Wikipedia, "K.D. Kempamma" - https://en.wikipedia.org/wiki/K.D._Kempamma
+[^2]: Wikipedia, "K. D. Kempamma" - https://en.wikipedia.org/wiki/K._D._Kempamma

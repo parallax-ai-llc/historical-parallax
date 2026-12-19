@@ -1,5 +1,6 @@
 ---
 id: "gwanghae-gun"
+aliases: ["gwanghaegun"]
 name: "Gwanghae-gun"
 birth: "1575-06-04"
 death: "1641-08-07"
@@ -8,7 +9,7 @@ occupation: ["King", "Military Commander", "Political Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Gwanghaegun.jpg/220px-Gwanghaegun.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gwanghaegun_of_Joseon"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -53,7 +54,7 @@ The king prioritized rebuilding the nation's physical infrastructure. He ordered
 
 ### Tax Reform and Land Redistribution
 
-In domestic policy, Gwanghaegun implemented the Daedong law (Daedongbeop), a revolutionary tax reform that allowed subjects to pay their taxes more easily.[^33] Originally called Jakmibeop or Seonhyejibeop, it was implemented on a trial basis in Gyeonggi Province by establishing Seonhyecheong in the first year of Gwanghaegun's reign in 1608.[^34] The reform simplified the complex tax system and reduced the burden on common people during the reconstruction period.[^35] Although initially activated only in Gyeonggi Province, the largest granary zone at that time, it would take a century for the law to be extended across the whole kingdom, gradually expanding to Chungcheong and Jeolla provinces.[^36] Historian Lee Duk-il praised the king for creating this tax system "that was enforced for the benefit of the people."[^37]
+In domestic policy, Gwanghaegun implemented the Daedong law (Daedongbeop), a revolutionary tax reform that allowed subjects to pay their taxes more easily.[^33] Originally called Jakmibeop or Seonhyejibeop, it was implemented on a trial basis in Gyeonggi Province by establishing Seonhyecheong in the first year of Gwanghaegun's reign in 1608.[^34] The reform simplified the complex tax system and reduced the burden on common people during the reconstruction period.[^35] In place of the old tribute system, under which households paid in special local products and which was prone to corruption by middlemen, the Daedong law let taxes be paid in rice, greatly relieving the burden on peasants.[^144] Although initially activated only in Gyeonggi Province, the largest granary zone at that time, it would take a century for the law to be extended across the whole kingdom, gradually expanding to Chungcheong and Jeolla provinces.[^36] Historian Lee Duk-il praised the king for creating this tax system "that was enforced for the benefit of the people."[^37]
 
 Gwanghae also revised land ordinances and redistributed land to the people, helping to restore agricultural productivity and provide economic relief to those devastated by years of war.[^38] He was responsible for the reintroduction of the hopae identification system after a long period of disuse, helping to maintain social order and administrative control.[^39]
 
@@ -382,3 +383,5 @@ This variation of the previous quote appears in the 1616 records and has become 
 [^141]: Gwanghae-gun of Joseon - Wikiquote (quotes and sayings). https://en.wikiquote.org/wiki/Gwanghae-gun_of_Joseon
 [^142]: QUOTES BY GWANGHAEGUN OF JOSEON - A-Z Quotes (compiled quotations). https://www.azquotes.com/author/47831-Gwanghaegun_of_Joseon
 [^143]: Masquerade (2012 film) - Wikipedia (cultural legacy and portrayal). https://en.wikipedia.org/wiki/Masquerade_(2012_film)
+
+[^144]: Daedong Law and Tax Reform - Naver Knowledge Encyclopedia. https://terms.naver.com/

@@ -9,7 +9,7 @@ occupation: ["Oligarch"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Roman_Abramovich_%28cropped%29.png"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roman_Abramovich"
-lastUpdated: "2026-02-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -31,13 +31,14 @@ Russian oligarch who amassed billions during the controversial 'loans for shares
 
 ### Business and political profile
 
-- Rose to prominence during Russia’s **post-Soviet privatization era**, associated with major commodity and energy assets.
+- Rose to prominence during Russia’s **post-Soviet privatization era**, associated with major commodity and energy assets.[^3]
 - Served as **Governor of Chukotka Autonomous Okrug** (2000–2008), a role frequently mentioned in profiles of his political connections and regional spending.
+- Widely described as a Russian-Israeli businessman, holding Israeli as well as Russian citizenship.[^1]
 
 ### Football ownership
 
-- Became internationally well known as the owner of **Chelsea F.C.**, with his tenure associated with major investment in players, facilities, and trophies.
-- Following Russia’s full-scale invasion of Ukraine, his ownership became politically and financially contested amid sanctions and governance restrictions.
+- Became internationally well known as the owner of **Chelsea F.C.**, with his tenure associated with major investment in players, facilities, and trophies.[^2]
+- Following Russia’s full-scale invasion of Ukraine, his ownership became politically and financially contested amid sanctions and governance restrictions, and he is now the club's former owner.
 
 ### Sanctions and public scrutiny
 

@@ -8,7 +8,7 @@ occupation: ["Physician", "Politician", "Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/42/Francois_Duvalier_1968.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Duvalier"
-lastUpdated: "2025-12-20"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -37,7 +37,7 @@ When Magloire was forced to resign in December 1956, Haiti entered a period of p
 
 The September 1957 election was marked by widespread fraud and intimidation. Duvalier's supporters, including armed groups that would later form the nucleus of the Tonton Macoutes, intimidated voters and opposition supporters. Official results gave Duvalier an overwhelming victory with claims of receiving over 679,000 votes to Déjoie's 266,000, though the actual population of voting age was estimated at only around 1 million, making these figures highly suspect. Nevertheless, Duvalier was inaugurated as president on October 22, 1957, taking office during a period when Haiti's democratic institutions were already fragile.[^15][^16]
 
-Once in power, Duvalier moved quickly to consolidate his control. Within his first year, he survived several coup attempts and used each one as justification for purging potential opponents from the military, government, and civil society. In 1958, he created his personal militia, officially known as the Volunteers for National Security (VSN) but commonly called the Tonton Macoutes after a Vodou bogeyman figure. Unlike the regular army, which maintained some institutional independence, the Tonton Macoutes answered directly to Duvalier and served as his instrument of terror, operating outside legal constraints.[^17][^18]
+Once in power, Duvalier moved quickly to consolidate his control. Within his first year, he survived several coup attempts and used each one as justification for purging potential opponents from the military, government, and civil society. In 1958, he created his personal militia, officially known as the Volunteers for National Security (VSN; in French, Milice de Volontaires de la Sécurité Nationale) but commonly called the Tonton Macoutes after a Vodou bogeyman figure. Unlike the regular army, which maintained some institutional independence, the Tonton Macoutes answered directly to Duvalier and served as his instrument of terror, operating outside legal constraints.[^17][^18][^104]
 
 By 1964, Duvalier had fully transformed Haiti from a constitutional republic into a totalitarian dictatorship. Following a staged referendum in which he claimed 100% support, he declared himself "President for Life" on June 22, 1964. This constitutional change removed even the nominal constraints on his power and signaled that he intended to rule until death. The transformation was complete: the physician who had promised to heal Haiti's social wounds had instead become one of the most repressive dictators in the Western Hemisphere.[^19][^20]
 
@@ -395,3 +395,5 @@ International relations scholars have criticized the United States and other pow
 [^102]: Heinl, Robert Debs, and Nancy Gordon Heinl. _Written in Blood_, 587. University Press of America, 2005.
 
 [^103]: Duvalier, François. _Oeuvres Essentielles_. Presses Nationales d'Haïti, 1968.
+
+[^104]: Wikipedia, "François Duvalier" - https://en.wikipedia.org/wiki/Fran%C3%A7ois_Duvalier

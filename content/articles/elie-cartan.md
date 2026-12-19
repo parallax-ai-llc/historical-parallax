@@ -1,12 +1,15 @@
 ---
-name: "Elie Cartan"
+id: "elie-cartan"
+aliases: ["lie-cartan"]
+name: "Élie Cartan"
 birth: "1869-04-09"
 death: "1951-05-06"
 nationality: "French"
 occupation: ["Mathematician"]
+image: "https://upload.wikimedia.org/wikipedia/en/e/e8/Elie_Cartan.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/%C3%89lie_Cartan"
-lastUpdated: "2026-03-12"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -39,7 +42,24 @@ Cartan's contributions span several fields. He developed the **theory of exterio
 
 He classified **symmetric spaces** (1926–1927), a monumental project producing a complete list of Riemannian symmetric spaces that deeply influenced geometry and harmonic analysis. His work on **Cartan connections** generalized the notion of a connection on a manifold, unifying and extending earlier ideas by Levi-Civita and Weyl.
 
-Cartan also introduced **spinors** into geometry in 1913, objects that proved essential to quantum mechanics and relativistic field theory. His correspondence with Albert Einstein in the 1920s explored applications of his geometric ideas to unified field theories.
+Cartan also introduced **spinors** into geometry in 1913, objects that proved essential to quantum mechanics and relativistic field theory. His correspondence with Albert Einstein in the 1920s explored applications of his geometric ideas to unified field theories, and in 1922 he published work bearing on Einstein's general relativity.
+
+---
+
+## Career Timeline
+
+| Year | Event |
+|------|-------|
+| 1869 | Born in Dolomieu, Isère, France |
+| 1888 | Entered the École Normale Supérieure |
+| 1894 | Received doctorate (classification of Lie algebras) |
+| 1909 | Joined the Sorbonne |
+| 1913 | Developed theory of spinors |
+| 1922 | Published work on Einstein's general relativity |
+| 1926–1927 | Classified symmetric spaces |
+| 1931 | Elected to the French Academy of Sciences |
+| 1940 | Retired |
+| 1951 | Died in Paris |
 
 ---
 
@@ -51,9 +71,9 @@ Cartan's work suffered from a prolonged lack of recognition, partly due to its d
 
 ## Legacy & Influence
 
-Cartan was elected to the French Academy of Sciences in 1931 and received the Wolf Prize's precursor honors and the Sylvester Medal in 1937. His son Henri Cartan became a distinguished mathematician in his own right and a founding member of Bourbaki.
+Cartan was elected to the French Academy of Sciences in 1931 and received the Wolf Prize's precursor honors and the Sylvester Medal in 1937. His son Henri Cartan became a distinguished mathematician in his own right and a founding member of Bourbaki. Cartan died in Paris on 6 May 1951.
 
-The concepts Cartan developed — differential forms, fiber bundles, connections, symmetric spaces, and spinors — are indispensable in contemporary differential geometry, topology, and theoretical physics, including general relativity and gauge theory. His work is cited as a direct antecedent of much of twentieth-century geometry.
+The concepts Cartan developed — differential forms, fiber bundles, connections, symmetric spaces, and spinors — are indispensable in contemporary differential geometry, topology, and theoretical physics, including general relativity and gauge theory. His work is cited as a direct antecedent of much of twentieth-century geometry, and he is considered one of the greatest geometers of the 20th century.
 
 ---
 

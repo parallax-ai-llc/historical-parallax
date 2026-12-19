@@ -8,7 +8,7 @@ occupation: ["Steel Magnate", "Industrialist", "Businessman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Lakshmi_Mittal_-_India_Economic_Summit_2011.jpg/800px-Lakshmi_Mittal_-_India_Economic_Summit_2011.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lakshmi_Mittal"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -267,4 +267,4 @@ The opulence of Mittal's personal lifestyle, particularly during periods when th
 [^99]: Interview with Lakshmi Mittal, *The Times of India*, November 2010.
 [^100]: "Mittal Bullish on India's Future," *Economic Times*, January 2015.
 [^101]: Quoted in "The Passion for Steel," *Industry Week*, March 2008.
-[^102]: ArcelorMittal Sustainability Report 2020 (Luxembourg: ArcelorMittal, 2021), introduction.
+[^102]: ArcelorMittal Sustainability Report 2020 (Luxembourg: ArcelorMittal, 2021), introduction.

@@ -1,12 +1,14 @@
 ---
-name: "Marc Marquez"
+id: "marc-marquez"
+aliases: ["marc-m-rquez"]
+name: "Marc Márquez"
 birth: "1993-02-17"
 nationality: "Spanish"
-occupation: ["Racing Driver", "MotoGP Champion", "Athlete"]
+occupation: ["Racing Driver", "MotoGP Champion", "Athlete", "Motorcycle Racer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Marc_M%C3%A1rquez_at_Estrella_Galicia_stand_during_2025_Dutch_TT.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marc_M%C3%A1rquez"
-lastUpdated: "2026-03-12"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -38,6 +40,14 @@ He followed with titles in 2014, 2016, 2017, 2018, and 2019. The 2014 season was
 - 59 MotoGP race victories as of early 2026
 - Six consecutive MotoGP titles (2013–2014, 2016–2019, with an injury-interrupted 2015)
 - Multiple records for fastest laps and pole positions in the premier class
+
+## Competitive Context
+
+- MotoGP is the premier class of Grand Prix motorcycle racing, with lower classes (125cc/Moto3 and Moto2) feeding riders into the top series.
+- Titles are awarded on points accumulated across a season of races, so consistency matters as much as outright wins.
+- Riders are often evaluated on qualifying speed, race craft (overtaking and tyre management) and performance across different circuits and conditions.
+- Multi-title champions influence technical development as well as sporting narratives, as teams often build strategies and bike setups around a rider's strengths.
+- Championships are compared across eras with caution, because regulations and competition formats change over time.
 
 ## Controversies & Criticism
 

@@ -7,7 +7,7 @@ occupation: ["Professional Footballer", "France National Team Captain", "Forward
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c0/Kylian_Mbapp%C3%A9_2023.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -128,6 +128,8 @@ However, his legacy remains incomplete. The absence of a Ballon d'Or and, more s
 
 Beyond statistics and trophies, Mbappé's legacy includes his willingness to use his platform for social and political causes. His outspoken opposition to far-right politics in France and his activism for youth voting demonstrates a maturity and social consciousness that extends his influence beyond the pitch. His charitable foundation's work with underprivileged children ensures that his impact will outlast his playing career.
 
+As a player, Mbappé is commonly described as a forward valued for his acceleration, off-ball runs, and high-volume goal scoring, and he has played both as a central striker and from wide starting positions depending on club and national-team tactics[^36]. His career is also often used as a case study in modern elite-player career management, including contract leverage, image rights, and the interaction of sporting goals with commercial power, and he is a representative figure for the post-2010s generation of global football superstars shaped by social media, sponsorship ecosystems, and club-state geopolitics[^36].
+
 ---
 
 ## Historical Assessment
@@ -233,3 +235,4 @@ Political commentators on the right criticized his intervention in French electi
 [^33]: [The path to greatness of a Ronaldo-obsessed kid - Goal.com](https://www.goal.com/story/mbappe-path-to-greatness/index.html)
 [^34]: [Kylian Mbappé: The Rise of a Football Legend Shaping the Future of the Game - Iconik Magazine](https://www.iconikmagazine.com/post/kylian-mbapp%C3%A9-the-rise-of-a-football-legend-shaping-the-future-of-the-game)
 [^35]: [The Rise and Influence of Kylian Mbappé - eLearn College](https://elearncollege.com/sport-and-fitness/the-rise-and-influence-of-kylian-mbappe/)
+[^36]: Wikipedia, "Kylian Mbappé" - https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9

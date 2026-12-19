@@ -1,11 +1,12 @@
 ---
+id: "xanana-gusmao"
 name: "Xanana Gusmão"
 birth: "1946-06-20"
 nationality: "Timorese"
-occupation: ["President", "Independence Leader", "Guerrilla Leader"]
+occupation: ["President", "Independence Leader", "Guerrilla Leader", "Resistance Leader", "Prime Minister"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Xanana_Gusm%C3%A3o"
-lastUpdated: "2026-09-14"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -43,10 +44,11 @@ Critics have accused Gusmão of personalising politics and undermining instituti
 
 ## Legacy & Influence
 
-Gusmão is widely regarded as the father of Timorese independence. His insistence on national unity over party ideology defined the resistance and the post-independence settlement, and his handling of the Australia boundary dispute is cited as a model for small states using international law. At the same time, his continued dominance raises questions about succession and the resilience of institutions built around one person.
+Gusmão is widely regarded as the father of Timorese independence. His insistence on national unity over party ideology defined the resistance and the post-independence settlement, and his handling of the Australia boundary dispute is cited as a model for small states using international law. He is often described as a bridge between the resistance generation and the institutions of the new state, and his career is frequently used as a lens for understanding Timor-Leste's transition from occupation to independence and the challenges of consolidating democratic governance. Between his terms in office he remained an influential figure in coalition-building and national policy debates on security, governance and development priorities. At the same time, his continued dominance raises questions about succession and the resilience of institutions built around one person.
 
 ## References
 
 | Source | Link |
 |--------|------|
 | Wikipedia | https://en.wikipedia.org/wiki/Xanana_Gusm%C3%A3o |
+| Encyclopaedia Britannica, "Xanana Gusmão" | https://www.britannica.com/biography/Xanana-Gusmao |

@@ -1,36 +1,37 @@
 ---
 id: "francois-jacob"
-name: "Francois Jacob"
+aliases: ["fran-ois-jacob"]
+name: "François Jacob"
 birth: "1920-06-17"
 death: "2013-04-19"
 nationality: "French"
-occupation: ["Geneticist"]
+occupation: ["Geneticist", "Biologist"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Francois_Jacob"
-lastUpdated: "2026-02-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
 
-Francois Jacob shared the 1965 Nobel Prize for discovering genetic regulation through the operon model.
+François Jacob shared the 1965 Nobel Prize in Physiology or Medicine for discovering genetic regulation of enzyme synthesis through the operon model. He co-discovered messenger RNA and the operon model of gene regulation with Jacques Monod; his work revealed how genes are switched on and off, a fundamental mechanism in biology. He was also a decorated WWII veteran.[^1]
 
 ## Career Timeline
 
 | Year | Event |
 |------|-------|
-| 1920 | Born in Nancy |
-| 1961 | Proposed operon model |
-| 1965 | Nobel Prize |
-| 2013 | Died |
-
-
-
-[^1]: Wikipedia, "Francois Jacob" - https://en.wikipedia.org/wiki/Francois_Jacob
+| 1920 | Born in Nancy, France |
+| 1940 | Joined Free French Forces; severely wounded in Normandy |
+| 1950 | Received PhD from University of Paris |
+| 1960 | Discovered messenger RNA |
+| 1961 | Proposed operon model with Monod |
+| 1965 | Nobel Prize in Physiology or Medicine |
+| 1996 | Published autobiography 'The Statue Within' |
+| 2013 | Died in Paris |
 
 ## Additional Context
 
-- Jacob was trained as a physician and served in the Free French forces during World War II before moving into laboratory research.
+- Jacob was trained as a physician and served in the Free French forces during World War II, where he was severely wounded in Normandy, before moving into laboratory research.
 - At the Pasteur Institute, he collaborated closely with Jacques Monod; their work connected genetics to molecular mechanisms of gene expression.
 - The operon model provided a general framework for how cells switch genes on and off in response to environmental signals.
 
@@ -52,5 +53,6 @@ These principles generalized beyond bacteria and became part of the conceptual t
 - Gene regulation
 - Molecular biology
 
-
 ## References
+
+[^1]: Wikipedia, "Francois Jacob" - https://en.wikipedia.org/wiki/Francois_Jacob

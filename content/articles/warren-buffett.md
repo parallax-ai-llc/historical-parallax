@@ -1,4 +1,5 @@
 ---
+id: "warren-buffett"
 aliases: ["warren-buffett-dup2","warren-buffett-dup99","warren-buffett-duplicate"]
 name: "Warren Buffett"
 birth: "1930-08-30"
@@ -52,6 +53,9 @@ Learned from Benjamin Graham:
 - Understand the business
 - Management quality matters
 - Circle of competence—stay in what you know
+- Avoid leverage-heavy speculation
+- Willingness to hold concentrated positions when conviction is high
+- Temperament and discipline over short-term forecasting
 
 ### Famous Rules
 
@@ -70,6 +74,10 @@ Textile company Buffett took over (1965). Textile business eventually closed; co
 - Hold stocks in public companies
 - Float from insurance operations (GEICO, etc.)
 - Reinvest profits; never pay dividends
+- Acquire controlling stakes in durable businesses, often letting existing management continue running day-to-day operations
+- Keep significant cash and short-term investments for flexibility and risk management
+
+**Business mix:** Insurance, regulated utilities and energy infrastructure, railroads, consumer brands, manufacturing, retail and industrial businesses, plus a large portfolio of public equities (portfolio disclosed in SEC Form 10-K and 13F filings).
 
 **Holdings (partial):**
 - Apple
@@ -193,6 +201,7 @@ Buffett famous for folksy, quotable advice at meetings and in letters.
 - Roger Lowenstein, *Buffett: The Making of an American Capitalist*
 - Alice Schroeder, *The Snowball*
 - Annual meeting transcripts
+- U.S. SEC filings (Form 10-K/13F) for Berkshire Hathaway, for portfolio disclosures
 
 [^1]: CBS News, report on Greg Abel succeeding Warren Buffett as Berkshire Hathaway CEO (2026). https://www.cbsnews.com/amp/news/greg-abel-berkshire-hathaway-warren-buffett-successor
 [^2]: Entrepreneur, "Here's Everything Warren Buffett Announced in His Thanksgiving Letter" (2025). https://www.entrepreneur.com/business-news/what-warren-buffett-wrote-in-his-thanksgiving-letter/499418

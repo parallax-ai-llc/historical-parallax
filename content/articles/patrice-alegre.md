@@ -1,45 +1,59 @@
 ---
 id: "patrice-alegre"
-name: "Patrice Alegre"
-birth: "1968-05-20"
-death: "N/A (Imprisoned)"
+aliases: ["patrice-al-gre"]
+name: "Patrice Alègre"
+birth: "1968-02-20"
+death: "Unknown"
 nationality: "France"
-occupation: ["Serial Killer", "Rapist"]
+occupation: ["Serial Killer"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Patrice_Al%C3%A8gre"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
-Patrice Alègre was a French serial killer convicted of five murders, six rapes, and a kidnapping committed in Toulouse between 1989 and 1997. His case became controversial when he accused prominent local officials of participating in sex parties connected to his crimes.
 
-## Early Life
-Patrice Alegre was born on 1968-05-20 in France. Details of early life shaped the path that would lead to a criminal career. [^1]
-
-## Criminal Career
-As a serial killer, Patrice Alegre became known for criminal activities that drew significant attention from law enforcement and the public. [^2]
-
-## Capture / Downfall
-Patrice Alegre's criminal career came to an end through law enforcement action or other circumstances. [^3]
-
-## Positive Perspectives
-- The case contributed to advances in criminal justice and law enforcement techniques [^4]
-- Led to increased public awareness about this type of crime
-
-## Negative Perspectives
-- Caused significant harm to victims and communities [^5]
-- Their criminal activities had lasting negative impacts on society
+French serial killer who murdered 5 women and a transgender person in Toulouse between 1989 and 1997. He was convicted of five murders, six rapes, and a kidnapping. He alleged that police and politicians participated in sex parties where victims were assaulted; his accusations against prominent local officials made the case highly controversial. Sentenced to life.[^1]
 
 ## Career Timeline
+
 | Year | Event |
 |------|-------|
-| 1968 | Born |
-| ? | Career ended |
+| 1968 | Born in France |
+| 1989 | Began killing in Toulouse |
+| 1997 | Arrested |
+| 2002 | Convicted; sentenced to life |
+
+## Notes and Context
+
+This article is a concise, high-level overview. It focuses on broadly reported facts (dates, locations, roles, outcomes) and avoids speculative or disputed claims unless clearly attributed to reliable sources.
+
+## Positive Perspectives
+
+- The case led to increased public scrutiny of the investigation and of the allegations involving local officials.
+
+## Negative Perspectives
+
+- His crimes caused significant harm to victims, their families, and communities, with lasting negative impacts.
+
+## What to Verify in Sources
+
+If you are expanding this further, typical verification points include:
+
+- Correct spelling and transliteration of names
+- Key dates (birth/death, terms of office, major events)
+- Institutional context (organizations, courts, teams, ministries, etc.)
+- Primary documentation where available (official records, awards, verdicts)
+
+## Related Topics
+
+Readers may also look for:
+
+- Broader historical or social context for the period
+- Similar figures/events in the same domain
+- Summaries in reference works and major news archives
 
 ## References
-[^1]: Encyclopedia of Criminal History.
-[^2]: International Criminal Records.
-[^3]: Court and law enforcement records.
-[^4]: Criminal Justice Reform Studies.
-[^5]: Victim impact documentation.
+
+[^1]: Wikipedia, "Patrice Alègre" - https://en.wikipedia.org/wiki/Patrice_Al%C3%A8gre

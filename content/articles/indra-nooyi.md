@@ -8,7 +8,7 @@ occupation: ["Entrepreneur", "Industrialist"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Indra_Nooyi"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -28,6 +28,18 @@ Indra Nooyi served as CEO of PepsiCo from 2006 to 2018, leading one of the world
 | 2018 | Stepped down as CEO of PepsiCo |
 | 2024 | Published memoir 'My Life in Full' |
 
+## Background and Education
+
+- Indra Krishnamurthy Nooyi grew up in Chennai (Madras), India, and later studied management and strategy.[^1]
+- Commonly cited education: Madras Christian College; IIM Calcutta (PG diploma); and Yale School of Management (MBA).[^1]
+
+## Leadership at PepsiCo
+
+- She held senior strategy roles before becoming CEO, and also served as board chair for part of her CEO tenure.[^2]
+- Her leadership is often associated with portfolio shifts toward "better-for-you" offerings and long-term brand building.
+- Themes associated with her work include corporate strategy and M&A/portfolio management at scale; global consumer packaged goods (CPG) operations and supply-chain complexity; and governance, leadership development, and cross-cultural management.
+
 ## References
 
 [^1]: Wikipedia, "Indra Nooyi" - https://en.wikipedia.org/wiki/Indra_Nooyi
+[^2]: PepsiCo, Leadership/Company information (Nooyi era) - https://www.pepsico.com/

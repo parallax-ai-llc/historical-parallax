@@ -8,7 +8,7 @@ occupation: ["Professional Tennis Player", "Entrepreneur", "Fashion Designer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Bjorn_Borg_1979.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bj%C3%B6rn_Borg"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary

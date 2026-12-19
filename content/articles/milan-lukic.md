@@ -1,35 +1,37 @@
 ---
 id: "milan-lukic"
-name: "Milan Lukic"
+aliases: ["milan-luki"]
+name: "Milan Lukić"
 birth: "1967-09-06"
-death: "Unknown"
 nationality: "Bosnia and Herzegovina"
-occupation: ["War Criminal"]
+occupation: ["War Criminal", "Paramilitary Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dc/LUKIC_Milan_copy.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Milan_Lukic"
-lastUpdated: "2026-02-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
 
-Bosnian Serb war criminal who led the Visegrad massacres, locking Bosniak civilians in houses and setting them on fire, killing over 120.
+Bosnian Serb war criminal who led the Visegrad massacres, locking Bosniak civilians in houses and setting them on fire, killing over 120.[^1] He was convicted of burning alive Bosniak civilians in two houses in Višegrad during the Bosnian War, and led the White Eagles paramilitary group in brutal ethnic cleansing.[^2]
 
 ## Career Timeline
 
 | Year | Event |
 |------|-------|
 | 1992 | Led massacres in Visegrad |
+| 1992 | Burned civilians alive in Pionirska Street house fire |
 | 2005 | Arrested in Argentina |
 | 2009 | Sentenced to life by ICTY |
 
+## Historical Context
 
-
-[^1]: Wikipedia, "Milan Lukic" - https://en.wikipedia.org/wiki/Milan_Lukic
+- The Bosnian War (1992–1995) involved large-scale displacement, ethnic violence, and systematic attacks on civilians.[^2]
+- The ICTY (International Criminal Tribunal for the former Yugoslavia) was created to prosecute serious violations of international humanitarian law.
 
 ## Višegrad Atrocities (Context)
 
-During the Bosnian War, the town of Višegrad became the site of systematic violence against Bosniak civilians. The events associated with Lukic are commonly discussed as part of a broader campaign of persecution, killings, and forced displacement in eastern Bosnia.
+During the Bosnian War, the town of Višegrad became the site of systematic violence against Bosniak civilians. The events associated with Lukic are commonly discussed as part of a broader campaign of persecution, killings, and forced displacement in eastern Bosnia. He was associated with Serb paramilitary activity during the war.
 
 ## Crimes and Conviction (High Level)
 
@@ -49,7 +51,10 @@ In 2009, the ICTY sentenced Lukic to life imprisonment. The case is frequently c
 
 - the prosecution of mass-atrocity crimes;
 - evidentiary reconstruction of events long after the fact;
-- accountability for violence against civilians in ethnic conflicts.
+- accountability for violence against civilians in ethnic conflicts;
+- how international courts document mass-atrocity patterns and chain-of-command responsibility.
+
+The Višegrad atrocities remain a focal point in remembrance and reconciliation debates in Bosnia and Herzegovina.[^2]
 
 ## Related Topics
 
@@ -57,5 +62,13 @@ In 2009, the ICTY sentenced Lukic to life imprisonment. The case is frequently c
 - International Criminal Tribunal for the former Yugoslavia (ICTY)
 - Višegrad (1992 violence and displacement)
 
+## Notes
+
+- This article is a high-level overview intended as a starting point.
+- For detailed chronology and primary sources, consult reputable historical references.
+- When multiple narratives exist, prefer well-sourced scholarship and contemporaneous records.
 
 ## References
+
+[^1]: Wikipedia, "Milan Lukic" - https://en.wikipedia.org/wiki/Milan_Lukic
+[^2]: Wikipedia, "Milan Lukić" - https://en.wikipedia.org/wiki/Milan_Luki%C4%87

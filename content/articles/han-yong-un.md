@@ -1,5 +1,6 @@
 ---
 id: "han-yong-un"
+aliases: ["han-yongun"]
 name: "Han Yong-un"
 birth: "1879-08-29"
 death: "1944-06-29"
@@ -8,7 +9,7 @@ occupation: ["Buddhist Monk", "Poet", "Independence Activist", "Reformer", "Writ
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Han_Yongun.jpg/186px-Han_Yongun.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Han_Yong-un"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary

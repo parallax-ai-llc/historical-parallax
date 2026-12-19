@@ -8,7 +8,7 @@ occupation: ["Entrepreneur", "Industrialist"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Cash_Penney"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -26,6 +26,10 @@ James Cash Penney founded the J.C. Penney department store chain, which grew int
 | 1929 | Lost personal fortune in stock market crash |
 | 1940 | Rebuilt fortune; company continued growing |
 | 1971 | Died in New York City |
+
+## Background
+
+Penney began his retail career in the western United States; his early stores were associated with the name "Golden Rule" in historical accounts, and over time they expanded into a national chain operating department stores across many states.[^1]
 
 ## References
 

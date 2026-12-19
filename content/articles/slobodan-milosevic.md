@@ -4,11 +4,11 @@ name: "Slobodan Milošević"
 birth: "1941-08-20"
 death: "2006-03-11"
 nationality: "Serbia"
-occupation: ["Politician", "Banker", "Lawyer", "President"]
+occupation: ["Politician", "Banker", "Lawyer", "President", "Dictator", "War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Stevan_Kragujevic%2C_Slobodan_Milosevic%2C_portret.jpg/800px-Stevan_Kragujevic%2C_Slobodan_Milosevic%2C_portret.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Slobodan_Milošević"
-lastUpdated: "2025-12-25"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -71,7 +71,7 @@ With the help of the JNA and Serbia, Croatian Serbs rebelled, declaring nearly a
 
 The single most horrific event linked to Milošević's policies was the Srebrenica massacre of July 1995. On July 11, 1995, Bosnian Serb troops led by Ratko Mladić and supported by Milošević's Serbian government seized the UN-protected "safe area" of Srebrenica, ordered the departure of peacekeepers, and carried out what would be legally recognized as genocide.[^57] More than 8,000 Bosniak Muslim men and boys were killed in and around the town in what constituted "the first legally recognised genocide in Europe since the end of World War II."[^58] While Milošević died before a verdict could be reached in his trial, the International Court of Justice (ICJ) concluded there was no evidence directly linking him to genocide committed by Bosnian Serb forces, but found he had violated the Genocide Convention by failing to prevent genocide from occurring and to hold those involved accountable.[^59]
 
-The Kosovo conflict brought Milošević into direct confrontation with NATO and the international community. In 1999, he ordered a program of ethnic cleansing of Kosovar Albanians that drove hundreds of thousands of them into neighboring countries as refugees.[^60] NATO responded with an aerial bombing campaign against the Federal Republic of Yugoslavia lasting 78 days, from March 24 to June 10, 1999.[^61] The NATO intervention was prompted by Yugoslavia's bloodshed and ethnic cleansing, which had the potential to destabilize the entire region.[^62] The indictment against Milošević alleged that forces under his command expelled some 800,000 Kosovo Albanian civilians, murdered hundreds of Kosovo Albanian men, women and children, sexually assaulted many women, and destroyed and looted Kosovo Albanian property.[^63] The overall civilian death toll from NATO's bombing campaign was estimated at around 500 by Human Rights Watch, though the Serbian government placed the figure much higher at 2,500 dead and 12,500 injured.[^64]
+The Kosovo conflict brought Milošević into direct confrontation with NATO and the international community. In 1999, he ordered a program of ethnic cleansing of Kosovar Albanians that drove hundreds of thousands of them into neighboring countries as refugees.[^60] NATO responded with an aerial bombing campaign against the Federal Republic of Yugoslavia lasting 78 days, from March 24 to June 10, 1999.[^61] The NATO intervention was prompted by Yugoslavia's bloodshed and ethnic cleansing, which had the potential to destabilize the entire region.[^62] The indictment against Milošević alleged that forces under his command expelled some 800,000 Kosovo Albanian civilians, murdered hundreds of Kosovo Albanian men, women and children, sexually assaulted many women, and destroyed and looted Kosovo Albanian property.[^63] The overall civilian death toll from NATO's bombing campaign was estimated at around 500 by Human Rights Watch, though the Serbian government placed the figure much higher at 2,500 dead and 12,500 injured.[^64] The bombing campaign remains a watershed event that is still heavily debated in terms of its legality, humanitarian justification, and long-term regional consequences.[^122]
 
 Milošević's economic policies brought Serbia to the brink of collapse. Under heavy economic sanctions from the United Nations due to his perceived role in the Yugoslav wars, Serbia's economy entered a prolonged period of collapse and isolation beginning in April 1992.[^65] The combination of sanctions and the National Bank of Yugoslavia's war-related easy money policies contributed to hyperinflation that reached the alarming rate of 313 million percent in January 1994, with daily rates reaching 62 percent.[^66] According to the World Bank, Serbia's economy contracted by 27.2 and 30.5 percent in 1992 and 1993 respectively.[^67] Serbia's GDP dropped from $24 billion in 1990 to below $10 billion in 1993, and just $8.66 billion in 2000.[^68]
 
@@ -107,7 +107,9 @@ Politically, the legacy of Milošević's rule continues to shape Serbian politic
 
 The regional impact has been equally profound. The scars of the wars Milošević helped start continue to shape politics and society throughout the Balkans, where ethnic tensions remain high and reconciliation remains incomplete.[^97] Bosnia and Herzegovina remains divided along ethnic lines as established by the Dayton Accords. Kosovo declared independence in 2008, which Serbia still refuses to recognize. Croatia joined the European Union in 2013, while Serbia's path to EU membership remains complicated by unresolved issues stemming from the 1990s wars.
 
-Milošević's trial at The Hague, despite ending without a verdict due to his death, set important precedents in international law. It demonstrated that even sitting heads of state could be held accountable for war crimes and crimes against humanity, establishing principles that would influence later tribunals and the International Criminal Court.[^98]
+Milošević's trial at The Hague, despite ending without a verdict due to his death, set important precedents in international law. It demonstrated that even sitting heads of state could be held accountable for war crimes and crimes against humanity, establishing principles that would influence later tribunals and the International Criminal Court.[^98] Milošević conducted much of his own defense in a lengthy and complex trial spanning multiple conflict theaters and an extensive evidentiary record; his death left the case without a final judicial determination of guilt or innocence.[^122]
+
+In post-Yugoslav politics, his era is often used as a reference point in debates about democratization, nationalism, international intervention, and transitional justice.[^122]
 
 ---
 
@@ -309,3 +311,4 @@ Human rights organizations and international legal scholars view the Milošević
 [^119]: [Slobodan Milošević - Wikiquote](https://en.wikiquote.org/wiki/Slobodan_Milošević)
 [^120]: [Gazimestan speech - Wikipedia](https://en.wikipedia.org/wiki/Gazimestan_speech)
 [^121]: [Ten-Day War - Wikipedia](https://en.wikipedia.org/wiki/Ten-Day_War)
+[^122]: [Slobodan Milošević - Wikipedia](https://en.wikipedia.org/wiki/Slobodan_Milo%C5%A1evi%C4%87)

@@ -8,12 +8,16 @@ occupation: ["Entrepreneur", "Industrialist"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Liu_Chuanzhi"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
 
-Liu Chuanzhi founded Legend Holdings (later Lenovo) in 1984, building it into the world's largest PC manufacturer. Under his leadership, Lenovo acquired IBM's PC division for $1.75 billion in 2005, one of the first major Chinese acquisitions of an iconic American brand. He is considered the godfather of Chinese technology entrepreneurship. Lenovo went on to become the world's largest PC vendor by market share.
+Liu Chuanzhi founded Legend Holdings (later Lenovo) in 1984, building it into the world's largest PC manufacturer. Under his leadership, Lenovo acquired IBM's PC division for $1.75 billion in 2005, one of the first major Chinese acquisitions of an iconic American brand. He is considered the godfather of Chinese technology entrepreneurship. Lenovo went on to become the world's largest PC vendor by market share.[^1]
+
+## Context
+
+Liu Chuanzhi's career is closely associated with China's post-1978 wave of state-adjacent research-to-market commercialization, especially in Beijing's technology ecosystem, where Legend grew out of the Chinese Academy of Sciences.
 
 ## Career Timeline
 

@@ -1,5 +1,6 @@
 ---
 id: "jorge-paulo-lemann"
+aliases: ["jorge-paulo-lemann-dup99","jorge-paulo-lemann-duplicate"]
 name: "Jorge Paulo Lemann"
 birth: "1939-08-26"
 death: "Unknown"
@@ -8,7 +9,7 @@ occupation: ["Entrepreneur", "Financier"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jorge_Paulo_Lemann"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -26,6 +27,20 @@ Jorge Paulo Lemann is a Brazilian-Swiss billionaire who co-founded 3G Capital an
 | 2008 | InBev acquired Anheuser-Busch for $52 billion |
 | 2013 | 3G Capital merged Heinz with Kraft |
 | 2024 | AB InBev remained world's largest brewer |
+
+## Business Philosophy
+
+Lemann's career is commonly associated with a distinctive investment partnership model, popularized through 3G Capital and related entities, built around three recurring themes:[^1]
+
+- **Merger-led growth**: building global platforms through large, transformative consolidation in sectors such as beer and packaged food.
+- **Operational discipline**: an emphasis on efficiency, cost control, standardized operating metrics, performance measurement, and incentive-driven management.
+- **Long-term ownership**: maintaining significant stakes over long periods through holding structures and investment vehicles.
+
+## See Also
+
+- 3G Capital
+- Anheuser-Busch InBev
+- Kraft Heinz
 
 ## References
 

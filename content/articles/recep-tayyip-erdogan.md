@@ -8,7 +8,7 @@ occupation: ["Politician", "President", "Prime Minister", "Mayor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Recep_Tayyip_Erdo%C4%9Fan_2017.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan"
-lastUpdated: "2025-12-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -73,7 +73,7 @@ Erdoğan's handling of the Kurdish issue represents a significant failure and so
 
 Economic management under Erdoğan has become increasingly problematic, particularly since 2018 when Turkey experienced a currency crisis.[^52] His unorthodox belief that high interest rates cause inflation led him to pressure the central bank to cut rates despite rising inflation, undermining monetary policy independence.[^53] By 2025, Turkey faced persistent high inflation, currency volatility, and declining foreign exchange reserves, eroding the economic gains of earlier years.[^54] His dismissal of multiple central bank governors who resisted his pressure further damaged investor confidence and economic stability.[^55]
 
-Corruption allegations have plagued Erdoğan's government, most notably the 2013 corruption scandal involving cabinet ministers and their families.[^56] When prosecutors launched investigations based on extensive wiretap evidence, Erdoğan dismissed the case as a conspiracy by the Gülen movement and responded by purging thousands of police officers and prosecutors.[^57] No serious judicial proceedings occurred, and constitutional changes later granted the president immunity from prosecution.[^58] Critics argue that Erdoğan's family has amassed substantial wealth through business connections facilitated by political power, though detailed investigations remain impossible due to restrictions on press freedom and judicial independence.[^59]
+Corruption allegations have plagued Erdoğan's government, most notably the 2013 corruption scandal involving cabinet ministers and their families.[^56] When prosecutors launched investigations based on extensive wiretap evidence, Erdoğan dismissed the case as a conspiracy by the Gülen movement and responded by purging thousands of police officers and prosecutors.[^57] No serious judicial proceedings occurred, and constitutional changes later granted the president immunity from prosecution.[^58] Critics argue that Erdoğan's family has amassed substantial wealth through business connections facilitated by political power, though detailed investigations remain impossible due to restrictions on press freedom and judicial independence.[^59] The scandal became public in late 2013 through corruption investigations and leaked audio recordings that included allegations of bribery; the government disputed the allegations and framed the disclosures as politically motivated, and the episode remains a major reference point in debates over policing, state institutions, and judicial independence in Turkey.[^135]
 
 ---
 
@@ -99,7 +99,7 @@ His impact on Turkey's political institutions may prove his most enduring legacy
 
 Economically, Erdoğan's legacy is mixed, combining genuine infrastructure development and initial economic growth with later mismanagement and increasing economic instability.[^81] The massive construction projects and improved services in Turkish cities represent real improvements in quality of life for millions, but the economic model relied heavily on construction, foreign borrowing, and political favoritism rather than sustainable development.[^82] The long-term costs of his unorthodox economic policies and central bank interference may burden Turkey for years.[^83]
 
-In foreign policy, Erdoğan repositioned Turkey as a more assertive regional power willing to challenge Western preferences and pursue independent military interventions.[^84] His involvement in Syria, Libya, and the Eastern Mediterranean demonstrated Turkey's military capabilities and willingness to project power, but also strained relations with NATO allies and isolated Turkey diplomatically.[^85] His relationships with both Russia and the West reflect a transactional, nationalist approach that prioritizes Turkish interests over ideological alignment.[^86]
+In foreign policy, Erdoğan repositioned Turkey as a more assertive regional power willing to challenge Western preferences and pursue independent military interventions.[^84] His involvement in Syria, Libya, and the Eastern Mediterranean demonstrated Turkey's military capabilities and willingness to project power, but also strained relations with NATO allies and isolated Turkey diplomatically.[^85] Turkey's role in managing migration flows arising from regional conflicts, particularly the war in Syria, became another central element of its relations with Europe and its neighbors.[^135] His relationships with both Russia and the West reflect a transactional, nationalist approach that prioritizes Turkish interests over ideological alignment.[^86]
 
 Erdoğan's social legacy includes both expanded welfare and public services for previously marginalized conservative Turks and increased polarization between secular and religious segments of society.[^87] He gave political voice and economic opportunity to the "Black Turks" – religious conservatives who felt excluded by the Kemalist elite – but deepened societal divisions in the process.[^88] Turkish society became increasingly fractured between his devoted supporters and equally passionate opponents, with little middle ground remaining.[^89]
 
@@ -454,3 +454,5 @@ Scholars studying authoritarianism place Erdoğan in the context of a global wav
 [^133]: Speech at rally, April 2015, widely reported in Turkish and international media.
 
 [^134]: Public address, 2016, cited in Danforth, "Empire Strikes Back."
+
+[^135]: Wikipedia, "Recep Tayyip Erdoğan" - https://en.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan

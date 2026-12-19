@@ -1,4 +1,5 @@
 ---
+id: "rene-descartes"
 name: "René Descartes"
 birth: "1596-03-31"
 death: "1650-02-11"
@@ -7,12 +8,12 @@ occupation: ["Philosopher", "Mathematician", "Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg/800px-Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/René_Descartes"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
 
-René Descartes (1596-1650) was a French philosopher, mathematician, and scientist widely considered the father of modern Western philosophy. His famous declaration "Cogito, ergo sum" ("I think, therefore I am") established the foundation for his philosophical system based on systematic doubt and the certainty of the thinking self. Descartes pioneered rationalism, arguing that knowledge comes primarily through reason rather than sensory experience. He also invented the Cartesian coordinate system, linking algebra and geometry. His dualism—the distinction between mind (thinking substance) and body (extended substance)—profoundly influenced philosophy of mind, though it remains controversial.
+René Descartes (1596-1650) was a French philosopher, mathematician, and scientist widely considered the father of modern Western philosophy. His famous declaration "Cogito, ergo sum" ("I think, therefore I am") established the foundation for his philosophical system based on systematic doubt and the certainty of the thinking self. Descartes pioneered rationalism, arguing that knowledge comes primarily through reason rather than sensory experience. He also invented the Cartesian coordinate system, linking algebra and geometry and founding analytic geometry, and made major contributions to optics, physiology, and the scientific method. His dualism—the distinction between mind (thinking substance) and body (extended substance)—profoundly influenced philosophy of mind, though it remains controversial.
 
 ---
 
@@ -25,6 +26,9 @@ René Descartes (1596-1650) was a French philosopher, mathematician, and scienti
 - Jesuit college of La Flèche (1607-1615)
 - Classical education, mathematics, scholastic philosophy
 - University of Poitiers (law degree)
+
+**Military Service:**
+In 1618 he joined the army of Maurice of Nassau in the Dutch Republic.
 
 **Formative Experience:**
 In stove-heated room (November 10, 1619), had revelatory dreams/visions. Resolved to rebuild philosophy from foundations.
@@ -61,7 +65,7 @@ Introduced four rules for inquiry:
 3. Proceed from simple to complex
 4. Review thoroughly
 
-Includes famous autobiographical passages.
+Includes famous autobiographical passages. Published together with appendices including *La Géométrie*, which set out his analytic geometry.
 
 ### Meditations on First Philosophy (1641)
 
@@ -180,12 +184,14 @@ Originally in Sweden; remains moved to Paris (1667). Now in Saint-Germain-des-Pr
 
 | Year | Event |
 |------|-------|
-| 1596 | Born in France |
+| 1596 | Born in La Haye en Touraine, France |
+| 1618 | Joined army of Maurice of Nassau |
 | 1619 | Revelatory visions |
-| 1628 | Moved to Netherlands |
-| 1637 | *Discourse on the Method* |
+| 1628 | Moved to Netherlands (settled in the Dutch Republic) |
+| 1637 | *Discourse on the Method* and *La Géométrie* |
 | 1641 | *Meditations on First Philosophy* |
-| 1649 | Moved to Sweden |
+| 1644 | *Principles of Philosophy* |
+| 1649 | Moved to Stockholm at invitation of Queen Christina |
 | 1650 | Died in Stockholm |
 
 ---
@@ -196,3 +202,4 @@ Originally in Sweden; remains moved to Paris (1667). Now in Saint-Germain-des-Pr
 - Biographies (Grayling, etc.)
 - Cambridge Companion to Descartes
 - Philosophical commentary
+- Wikipedia, "René Descartes" - https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes

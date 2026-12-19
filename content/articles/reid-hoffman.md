@@ -1,4 +1,5 @@
 ---
+id: "reid-hoffman"
 aliases: ["reid-hoffman-duplicate"]
 name: Reid Hoffman
 birth: "1967-08-05"
@@ -7,7 +8,7 @@ occupation: ["Entrepreneur", "Venture Capitalist", "Author", "Podcaster"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Reid_Hoffman_%287982126507%29.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Reid_Hoffman"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary

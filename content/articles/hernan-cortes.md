@@ -1,14 +1,15 @@
 ---
 id: "hernan-cortes"
+aliases: ["hern-n-cort-s"]
 name: "Hernán Cortés"
 birth: "1485-12-01"
 death: "1547-12-02"
 nationality: "Spain"
-occupation: ["Conquistador", "Military Leader", "Colonial Administrator"]
+occupation: ["Conquistador", "Military Leader", "Colonial Administrator", "War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Retrato_de_Hern%C3%A1n_Cort%C3%A9s.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s"
-lastUpdated: "2025-12-25"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -183,6 +184,7 @@ Recent scholarship has also questioned narratives that emphasize indigenous agen
 | October 1519 | Cholula massacre; thousands of indigenous people killed |
 | November 1519 | Entered Tenochtitlan; took Moctezuma II hostage |
 | May 1520 | Toxcatl massacre ordered by Pedro de Alvarado |
+| June 1520 | Moctezuma II killed amid the uprising that culminated in La Noche Triste[^64] |
 | June 30, 1520 | La Noche Triste (Night of Sorrows); Spanish forced to flee Tenochtitlan with heavy casualties |
 | July 1520 | Regrouped in Tlaxcala; began preparing for siege |
 | December 1520 | Smallpox epidemic devastated indigenous population of central Mexico |
@@ -354,3 +356,4 @@ Cortés's response when Diego Velázquez attempted to have him arrested before h
 [^62]: López de Gómara, Francisco. *Cortés: The Life of the Conqueror by His Secretary*. Translated by Lesley Byrd Simpson. Berkeley: University of California Press, 1964, p. 56.
 
 [^63]: Thomas, Hugh. *Conquest*, p. 172.
+[^64]: Wikipedia, "Hernán Cortés" - https://en.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s

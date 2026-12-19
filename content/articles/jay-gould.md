@@ -9,7 +9,7 @@ occupation: ["Railroad Magnate", "Financier", "Speculator", "Telegraph Industry 
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Jay_Gould_by_Rockwood.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jay_Gould"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary

@@ -37,7 +37,7 @@ The key turning point in Son's career came with his early internet investments i
 
 However, Son's most legendary investment came in 2000 when he met Jack Ma, the founder of a then-unknown Chinese startup called Alibaba. After a six-minute conversation in Son's office, Son agreed to invest $20 million in Alibaba—an investment that would eventually be worth over $150 billion at its peak, making it one of the most profitable venture capital investments in history.[^14] This single decision transformed SoftBank from a Japanese telecommunications and internet company into a global technology investment powerhouse.
 
-The early 2000s saw Son expand SoftBank's operations beyond software distribution into telecommunications, acquiring Japan Telecom in 2004 and Vodafone Japan in 2006 for approximately $15 billion, creating what would become SoftBank Mobile.[^15] He also acquired Sprint Corporation in the United States in 2013 for $21.6 billion, attempting to break into the American telecommunications market, though this investment would prove problematic.[^16]
+The early 2000s saw Son expand SoftBank's operations beyond software distribution into telecommunications, acquiring Japan Telecom in 2004 and Vodafone Japan in 2006 for approximately $15 billion, creating what would become SoftBank Mobile.[^15] He also acquired Sprint Corporation in the United States in 2013 for $21.6 billion, attempting to break into the American telecommunications market, though this investment would prove problematic.[^16] Sprint was later merged with T-Mobile US, leaving SoftBank with a large U.S. telecom position. Along the way SoftBank expanded into broadband and built a long-running joint venture around Yahoo! Japan, and in 2016 it acquired the British semiconductor IP company ARM, positioned as a strategic bet on the proliferation of connected devices and computing at the edge.[^103][^104]
 
 ---
 
@@ -302,3 +302,5 @@ The ethical dimensions of Son's partnerships have also attracted criticism. Beyo
 [^100]: Reuters via The Star, "SoftBank profit more than triples to $12 billion on OpenAI stake gains," May 13, 2026. https://www.thestar.com.my/tech/tech-news/2026/05/13/softbank-records-12-billion-fourth-quarter-profit
 [^101]: Euronews, "'Creating thousands of high-skilled jobs': SoftBank to invest EUR 75bn in French AI data centres," June 1, 2026. https://www.euronews.com/business/2026/06/01/creating-thousands-of-high-skilled-jobs-softbank-to-invest-75bn-in-french-ai-data-centres
 [^102]: The Star, "SoftBank overtakes Toyota as Japan's most valuable company," June 1, 2026. https://www.thestar.com.my/aseanplus/aseanplus-news/2026/06/01/softbank-overtakes-toyota-as-japan039s-most-valuable-company
+[^103]: Wikipedia, "SoftBank Group" — https://en.wikipedia.org/wiki/SoftBank_Group
+[^104]: Wikipedia, "ARM (company)" — https://en.wikipedia.org/wiki/Arm_(company)

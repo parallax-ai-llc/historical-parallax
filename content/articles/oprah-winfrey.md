@@ -5,11 +5,11 @@ name: "Oprah Winfrey"
 birth: "1954-01-29"
 death: "Unknown"
 nationality: "American"
-occupation: ["Entrepreneur", "Media Mogul"]
+occupation: ["Entrepreneur", "Media Mogul", "Television Host", "Producer", "Actress", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Oprah_in_2014.jpg/800px-Oprah_in_2014.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oprah_Winfrey"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Career Timeline
@@ -17,6 +17,11 @@ lastUpdated: "2026-02-21"
 | Year | Event |
 |------|-------|
 | 1954 | Duplicate |
+| 1980s–2010s | *The Oprah Winfrey Show* becomes a nationally syndicated daytime program and a major platform for interviews and book/media promotion[^3] |
+| 1980s | Becomes a nationally prominent talk show host in the United States[^3] |
+| 1985 | Appears as an actress in the film *The Color Purple*[^2] |
+| 2000s | Harpo Productions expands across TV, film, and publishing-related ventures[^2] |
+| 2010 | OWN launches as a U.S. cable television network[^4] |
 
 [^1]: Wikipedia, "Oprah dup2" - https://en.wikipedia.org/wiki/Oprah_dup2
 
@@ -24,7 +29,7 @@ lastUpdated: "2026-02-21"
 
 This article appears to be a **duplicate/placeholder record** rather than a complete biographical entry:
 
-- The title and slug (`oprah-dup2`) suggest an intentionally duplicated entity.
+- The title and slug (`oprah-dup2`) suggest an intentionally duplicated entity.[^1]
 - The summary and timeline both state "Duplicate" without additional detail.
 - The linked Wikipedia URL may not correspond to a real biography page; it could be an artifact created during dataset generation.
 
@@ -34,6 +39,28 @@ Because of this, the content below focuses on **how to verify and safely disambi
 
 - This entry is **not sufficient** to identify the person as any well-known "Oprah" by itself.
 - The best-known public figure with the single name "Oprah" is **Oprah Winfrey** (American talk show host, media executive, and philanthropist), but this file does **not** provide evidence that it refers to her.
+
+## Likely Intended Subject: Oprah Winfrey (High-Level Context)
+
+- **Birth name:** Orpah Gail Winfrey.[^2]
+- **Known for:** Hosting *The Oprah Winfrey Show* (a long-running U.S. daytime talk show) and building a large media business.[^3]
+- **Business/brands:** Founder of Harpo Productions; later launched the Oprah Winfrey Network (OWN).[^4]
+- **Public role:** Widely known for philanthropy and cultural influence in the United States.[^2]
+- **Roles:** American media executive, television host, producer, actress, and philanthropist.[^2]
+
+## Selected Milestones (Contextual)
+
+- **1980s–2010s:** *The Oprah Winfrey Show* becomes a nationally syndicated daytime program and a major platform for interviews and book/media promotion.[^3]
+- **2000s:** Harpo Productions expands across TV, film, and publishing-related ventures.[^2]
+- **2010:** OWN launches as a U.S. cable television network.[^4]
+
+## Public Impact
+
+Commonly cited areas of influence include:
+
+- Popularizing long-form, guest-centered interview formats in mainstream TV[^3]
+- Building a media brand that spans television, publishing, and digital platforms[^2]
+- High-visibility philanthropy, including education-focused initiatives[^2]
 
 ## What Should Be Verified Before Expanding Further
 
@@ -64,3 +91,11 @@ When the subject is verified, expand using a consistent high-level structure:
 
 - Dataset hygiene: deduplication and entity resolution
 - Disambiguation pages and naming conventions in biographical datasets
+- Harpo Productions
+- Oprah Winfrey Network (OWN)
+
+## References
+
+[^2]: Wikipedia, "Oprah Winfrey" - https://en.wikipedia.org/wiki/Oprah_Winfrey
+[^3]: Wikipedia, "The Oprah Winfrey Show" - https://en.wikipedia.org/wiki/The_Oprah_Winfrey_Show
+[^4]: Wikipedia, "Oprah Winfrey Network" - https://en.wikipedia.org/wiki/Oprah_Winfrey_Network

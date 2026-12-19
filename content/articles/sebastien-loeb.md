@@ -1,12 +1,14 @@
 ---
-name: "Sebastien Loeb"
+id: "sebastien-loeb"
+aliases: ["s-bastien-loeb"]
+name: "Sébastien Loeb"
 birth: "1974-02-26"
 nationality: "French"
 occupation: ["Rally Driver", "WRC Champion", "Athlete"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/41/Sebastien_Loeb_2014_WTCC_Race_of_Japan.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/S%C3%A9bastien_Loeb"
-lastUpdated: "2026-03-12"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -27,6 +29,16 @@ Loeb made his WRC debut in 2000 and secured his first WRC victory at Rally Deuts
 
 During those nine championship years, Loeb won 78 WRC rallies, a record that stood unchallenged for years. He and co-driver Daniel Elena formed one of the most effective partnerships in the sport's history. Loeb's ability to extract maximum performance on gravel, tarmac, snow, and ice with equal composure made him nearly unbeatable across the full calendar.
 
+## Dominance in the WRC Era
+
+Loeb's nine straight championships are frequently used as a benchmark for sustained excellence in modern rallying. The achievement required both speed and consistency across varied surfaces and changing rally calendars.[^1] His success is closely associated with the Citroën works program, where continuity in team structure and car development helped create a long competitive window.
+
+What made the streak notable:
+
+- **Adaptability:** performing across different terrains and rally formats.
+- **Consistency:** converting strong pace into points over full seasons.
+- **Partnership:** a long-running driver–co-driver pairing and stable team operations.
+
 ## Key Achievements
 
 - **9 consecutive WRC Drivers' Championships (2004–2012)** — the most in WRC history
@@ -42,10 +54,30 @@ Loeb's dominance occasionally drew criticism that it diminished competition with
 
 ## Legacy & Influence
 
-Loeb transformed expectations for what a rally driver could achieve. His nine titles inspired a generation of drivers, including Sébastien Ogier, who later surpassed the title record. Loeb's longevity and success across disciplines demonstrated that elite motorsport talent is transferable, influencing how teams and manufacturers approach driver development. His partnership with Citroën remains one of the defining manufacturer-driver relationships in WRC history, and his name is synonymous with the sport's modern era.
+Loeb transformed expectations for what a rally driver could achieve. His nine titles inspired a generation of drivers, including Sébastien Ogier, who later surpassed the title record. Loeb's longevity and success across disciplines demonstrated that elite motorsport talent is transferable, influencing how teams and manufacturers approach driver development. His partnership with Citroën remains one of the defining manufacturer-driver relationships in WRC history, and his name is synonymous with the sport's modern era. His record is often discussed in debates about the greatest rally drivers, in part because it combines multiple titles with a consecutive-run statistic that is rare in top-level motorsport.[^1]
+
+## Career Timeline
+
+| Year | Event |
+|------|-------|
+| 1974 | Born February 26 in Haguenau, Alsace |
+| 1999 | Runner-up in the Citroën Spider Trophy |
+| 2000 | WRC debut |
+| 2002 | First WRC victory at Rally Deutschland |
+| 2003 | Runner-up in the drivers' championship |
+| 2004 | Won first WRC title |
+| 2012 | Won ninth consecutive title |
+| 2013 | Retired from full-time WRC; set Pikes Peak course record |
+
+## Key Terms
+
+- **WRC (World Rally Championship):** the top international championship for rallying.
+- **Works team:** manufacturer-backed team operating with factory support.
 
 ## References
 
 | Source | Link |
 |--------|------|
 | Wikipedia | https://en.wikipedia.org/wiki/S%C3%A9bastien_Loeb |
+
+[^1]: Wikipedia, "Sébastien Loeb" - https://en.wikipedia.org/wiki/S%C3%A9bastien_Loeb

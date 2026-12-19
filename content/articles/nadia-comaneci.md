@@ -3,11 +3,11 @@ id: "nadia-comaneci"
 name: "Nadia Comăneci"
 birth: "1961-11-12"
 nationality: "Romania"
-occupation: ["Gymnast", "Olympic Champion", "Businesswoman", "Humanitarian"]
+occupation: ["Gymnast", "Olympic Champion", "Businesswoman", "Humanitarian", "Athlete"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Nadia_Comaneci_1977b.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary

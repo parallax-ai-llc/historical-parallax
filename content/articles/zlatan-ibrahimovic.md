@@ -1,12 +1,14 @@
 ---
-name: "Zlatan Ibrahimovic"
+id: "zlatan-ibrahimovic"
+aliases: ["zlatan-ibrahimovi"]
+name: "Zlatan Ibrahimović"
 birth: "1981-10-03"
 nationality: "Swedish"
 occupation: ["Footballer", "Athlete", "Executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Zlatan_Ibrahimovi%C4%87_June_2018.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zlatan_Ibrahimovi%C4%87"
-lastUpdated: "2026-03-12"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -30,6 +32,17 @@ He joined Malmö FF's youth academy at age six and progressed through the ranks,
 Ibrahimović moved to Ajax in 2001, where he won two Eredivisie titles and attracted attention across Europe. A €16 million transfer to Juventus in 2004 marked his arrival among Europe's elite, and he won back-to-back Serie A titles before those were stripped due to the Calciopoli scandal.
 
 He joined Inter Milan in 2006 and won three consecutive Serie A titles (2007, 2008, 2009). A landmark €69.5 million move to Barcelona in 2009 — then one of the most expensive transfers in history — ended after a single difficult season. He subsequently flourished at AC Milan (2010–2012), Paris Saint-Germain (2012–2016, winning four consecutive Ligue 1 titles), Manchester United (2016–2018), LA Galaxy (2018–2019), and returned to AC Milan (2020–2023), winning the Serie A title in 2022 at age 40.
+
+---
+
+## Career Timeline
+
+| Year | Event |
+|------|-------|
+| 2004 | Joined Juventus |
+| 2009 | Joined Barcelona |
+| 2012 | Scored four goals vs England including bicycle kick |
+| 2023 | Retired at AC Milan |
 
 ---
 

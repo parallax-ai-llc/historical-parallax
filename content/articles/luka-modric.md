@@ -1,12 +1,14 @@
 ---
-name: "Luka Modric"
+id: "luka-modric"
+aliases: ["luka-modri"]
+name: "Luka Modrić"
 birth: "1985-09-09"
 nationality: "Croatian"
-occupation: ["Footballer", "Midfielder", "Athlete"]
+occupation: ["Footballer", "Midfielder", "Athlete", "Football Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Ofrenda_de_la_Liga_y_la_Champions-57-L.Mill%C3%A1n_%2852109310843%29_%28Luka_Modri%C4%87%29.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luka_Modri%C4%87"
-lastUpdated: "2026-03-12"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -33,6 +35,12 @@ At Spurs he developed into one of the Premier League's most technically refined 
 
 ---
 
+## Playing Style
+
+Modric is primarily a central midfielder valued for press-resistance, ball progression and tempo control. He is often described as a complete midfielder, able to defend, carry the ball and create chances, and his longevity at an elite club is frequently highlighted as a sign of professionalism and tactical intelligence. For Croatia he has been the long-term captain and central figure of the national team's modern peak, including its deep tournament runs.
+
+---
+
 ## Key Achievements
 
 - **5 UEFA Champions League titles** with Real Madrid (2014, 2016, 2017, 2018, 2022)
@@ -41,7 +49,7 @@ At Spurs he developed into one of the Premier League's most technically refined 
 - **4 La Liga titles** and **2 Copa del Rey titles** with Real Madrid
 - Croatia's **2018 World Cup** runner-up and **2022 World Cup** third place finish
 - UEFA Champions League Final Man of the Match in 2018
-- Named to the UEFA Team of the Year multiple times
+- Named to the UEFA Team of the Year multiple times, along with other "team of the year" style selections tied to major competitions
 
 ---
 
@@ -58,6 +66,12 @@ His slow start at Real Madrid in 2012–13 also attracted criticism, with some o
 Modric has reshaped perceptions of what a central midfielder can achieve at the highest level well into their late 30s. Still active at Real Madrid as of 2026, he has played past his 40th year at elite level, an exceptional rarity. His 2018 Ballon d'Or win was widely interpreted as a broader recognition that collective, positional intelligence could be valued alongside the pure goal-scoring metrics that had dominated the award for over a decade.
 
 In Croatia, he is a national hero — the most-capped player in the country's history with over 170 international appearances — and a symbol of resilience given his upbringing during wartime. His influence on a generation of technically-minded midfielders is broadly acknowledged by coaches and players alike.
+
+---
+
+## Notes
+
+The spelling of his surname includes the diacritic (Modrić), though it is often written as "Modric" in contexts where special characters are omitted.
 
 ---
 

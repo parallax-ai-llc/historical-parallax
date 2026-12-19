@@ -8,7 +8,7 @@ occupation: ["Entrepreneur", "Technologist"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Xavier_Niel"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -26,6 +26,10 @@ Xavier Niel is a French billionaire who founded Iliad SA and its subsidiary Free
 | 2012 | Launched Free Mobile, disrupting French telecom |
 | 2017 | Opened Station F startup campus in Paris |
 | 2024 | Iliad expanded across Europe and Africa |
+
+## Investment and Influence
+
+Beyond Iliad, Niel has been active as a technology investor in startups and French tech ecosystem initiatives, and he is frequently referenced in discussions of European telecom competition and innovation because of Free's disruptive pricing and consumer-focused offerings.[^1]
 
 ## References
 

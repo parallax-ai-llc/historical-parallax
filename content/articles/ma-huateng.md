@@ -8,7 +8,7 @@ occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Pony_Ma_in_2007.jpg/800px-Pony_Ma_in_2007.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ma_Huateng"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -28,6 +28,15 @@ Ma Huateng (Pony Ma) co-founded Tencent Holdings in 1998, building it into China
 | 2021 | Tencent faced regulatory crackdown from Chinese government |
 | 2024 | Tencent remained China's most valuable tech company |
 
+## Profile
+
+Ma has served in Tencent's top executive roles, including chairman and CEO.[^1] QQ, launched in 1999, grew into China's dominant instant messaging platform in the late 1990s and 2000s and is often cited as Tencent's foundational product, while WeChat became one of the world's most widely used messaging apps. Beyond messaging, Tencent is known for large-scale consumer internet platforms, a major presence in video games, and digital services.[^1][^2]
+
+## See Also
+
+- Tencent (company)
+
 ## References
 
 [^1]: Wikipedia, "Ma Huateng" - https://en.wikipedia.org/wiki/Ma_Huateng
+[^2]: Tencent, "About Tencent" (corporate overview) - https://www.tencent.com/en-us/about.html

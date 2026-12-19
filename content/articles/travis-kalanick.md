@@ -8,7 +8,7 @@ occupation: ["Entrepreneur", "Investor", "Business Executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/87/Travis_Kalanick_Web_Summit_2016.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Travis_Kalanick"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary

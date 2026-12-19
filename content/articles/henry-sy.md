@@ -8,7 +8,7 @@ occupation: ["Entrepreneur", "Industrialist"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_Sy"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -27,6 +27,12 @@ Henry Sy Sr. was the Philippines' richest person and founder of SM Group, the la
 | 2014 | Philippines' richest person for 12th consecutive year |
 | 2019 | Died in Manila |
 
+## Background and Business
+
+- Sy was born in Xiamen (Amoy) in Fujian and moved to the Philippines as a child.[^1]
+- Starting in retail, he expanded into department stores, shopping malls, and conglomerate investments, organized under the holding company **SM Investments Corporation** (SM Group), making him a major figure in Philippine retail, banking, and property development.[^2]
+
 ## References
 
 [^1]: Wikipedia, "Henry Sy" - https://en.wikipedia.org/wiki/Henry_Sy
+[^2]: SM Investments Corporation (company overview) - https://www.sminvestments.com/

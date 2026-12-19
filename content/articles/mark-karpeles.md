@@ -1,52 +1,74 @@
 ---
 id: "mark-karpeles"
-name: "Mark Karpeles"
+name: "Mark Karpelès"
+aliases: ["mark-karpel-s"]
 birth: "1985-06-01"
 death: "Unknown"
 nationality: "France"
-occupation: ["Fraudster"]
+occupation: ["Business Criminal"]
 image: ""
 socialLinks:
-  wikipedia: "https://en.wikipedia.org/wiki/Mark_Karpeles"
-lastUpdated: "2026-02-26"
+  wikipedia: "https://en.wikipedia.org/wiki/Mark_Karpel%C3%A8s"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
 
-French CEO of Mt. Gox bitcoin exchange who was convicted of manipulating exchange data. The exchange lost 850,000 bitcoins belonging to customers.
+French CEO of Mt. Gox Bitcoin exchange who was convicted of manipulating financial records after the exchange lost 850,000 Bitcoin to hackers. He received a suspended sentence.[^1]
 
 ## Career Timeline
 
 | Year | Event |
 |------|-------|
-| 2014 | Mt. Gox collapsed |
+| 2014 | Mt. Gox collapsed under his management |
 | 2015 | Arrested in Tokyo |
-| 2019 | Convicted of data manipulation |
+| 2019 | Convicted of financial record manipulation |
 
-## Mt. Gox and early bitcoin markets
+## Background
 
-Mt. Gox was one of the most prominent early bitcoin exchanges, at times handling a large share of global bitcoin trading volume. Its rapid growth occurred in an ecosystem with limited regulation, immature security practices, and high operational risk.
+Karpelès is a French software engineer who became prominent in the early Bitcoin economy after taking control of **Mt. Gox**, a Tokyo-based exchange that at its peak handled a large share of global Bitcoin trading.
 
-## Collapse and losses (high level)
+## Mt. Gox and the Early Exchange Era
 
-The 2014 failure of Mt. Gox became one of the defining crises of early cryptocurrency history. The reported losses—often summarized as hundreds of thousands of bitcoins missing—triggered:
+In the early 2010s, Bitcoin exchanges were still experimental financial infrastructure: security practices, auditing, and regulatory expectations were immature compared with traditional finance.
 
-- bankruptcy and rehabilitation processes
-- long-running creditor claims and distribution planning
-- intense scrutiny of custody, auditing, and exchange governance
+Under Karpelès’s leadership, Mt. Gox grew rapidly, but it also faced recurring operational problems, including security incidents and withdrawal disruptions.
 
-## Legal proceedings
+## Collapse (2014)
 
-Karpeles was arrested in Japan and faced multiple allegations related to Mt. Gox's operation. Court outcomes have been reported as including a conviction on charges related to record/data manipulation, while other more severe accusations were not upheld.
+Mt. Gox halted withdrawals and ultimately filed for bankruptcy in 2014 after reporting that a very large number of bitcoins had been lost or stolen (commonly cited as **~850,000 BTC** in public reporting at the time).
 
-## Broader impact
+The collapse became one of the defining failures of the first “crypto exchange” generation and shaped later expectations around custody, proof-of-reserves concepts, and exchange governance.
 
-The Mt. Gox episode is frequently cited in discussions of:
+The failure triggered bankruptcy and rehabilitation processes, followed by long-running creditor claims and distribution planning that continued for years afterward.[^2]
 
-- why exchanges adopted stronger security and custody practices
-- the push for licensing, compliance, and transparency in crypto markets
-- the risks of centralized custody compared with self-custody
+## Legal Proceedings and Conviction
+
+Japanese authorities pursued criminal charges related to Mt. Gox’s operations. Karpelès was arrested in Tokyo in 2015 and faced multiple allegations related to the exchange's operation.[^2] In broad summary:
+
+- The most enduring legal outcome discussed in mainstream accounts is his **conviction for manipulating/altering financial records**.
+- He received a **suspended sentence**, distinguishing the record-manipulation finding from more severe accusations that were contested in court.
+
+## Impact on Crypto Industry
+
+Mt. Gox’s failure influenced:
+
+- Greater emphasis on exchange security and segregation of customer assets.
+- The push for clearer regulation and licensing of digital-asset service providers.
+- The cultural expectation that centralized exchanges can be systemic points of failure.
+- Discussion of the risks of centralized custody compared with self-custody.[^2]
+
+## Legacy
+
+Karpelès is remembered less for technological contributions and more as a central figure in a formative crypto-era scandal—useful for understanding how quickly financial platforms can grow beyond their governance and risk controls.
+
+## See also
+
+- Mt. Gox
+- Bitcoin
+- Cryptocurrency exchange
 
 ## References
 
-[^1]: Wikipedia, "Mark Karpeles" - https://en.wikipedia.org/wiki/Mark_Karpeles
+[^1]: Wikipedia, "Mark Karpelès" - https://en.wikipedia.org/wiki/Mark_Karpel%C3%A8s
+[^2]: Wikipedia, "Mark Karpeles" - https://en.wikipedia.org/wiki/Mark_Karpeles

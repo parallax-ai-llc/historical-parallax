@@ -8,7 +8,7 @@ occupation: ["Entrepreneur", "Business Magnate", "Investor", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/89/Sir_Richard_Branson_in_2015.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Branson"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary

@@ -1,45 +1,54 @@
 ---
 id: "miguel-rodriguez-orejuela"
-name: "Miguel Rodriguez Orejuela"
+aliases: ["miguel-rodr-guez-orejuela"]
+name: "Miguel Rodríguez Orejuela"
 birth: "1943-08-15"
-death: "N/A (Imprisoned)"
+death: "Unknown"
 nationality: "Colombia"
 occupation: ["Drug Lord", "Cartel Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Traqueticomiguelrodriguez.png"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Miguel_Rodr%C3%ADguez_Orejuela"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
-Miguel Ángel Rodríguez Orejuela was the co-founder of the Cali Cartel alongside his brother Gilberto. He oversaw the cartel's military operations and intelligence gathering. Extradited to the US in 2005, he was sentenced to 30 years in federal prison.
 
-## Early Life
-Miguel Rodriguez Orejuela was born on 1943-08-15 in Colombia. Details of early life shaped the path that would lead to a criminal career. [^1]
+Colombian drug lord who co-led the Cali Cartel with brother Gilberto. He managed the cartel's operations and was known for his use of technology and business acumen. Extradited and sentenced in the US.
 
-## Criminal Career
-As a drug lord, Miguel Rodriguez Orejuela became known for criminal activities that drew significant attention from law enforcement and the public. [^2]
-
-## Capture / Downfall
-Miguel Rodriguez Orejuela's criminal career came to an end through law enforcement action or other circumstances. [^3]
-
-## Positive Perspectives
-- The case contributed to advances in criminal justice and law enforcement techniques [^4]
-- Led to increased public awareness about this type of crime
-
-## Negative Perspectives
-- Caused significant harm to victims and communities [^5]
-- Their criminal activities had lasting negative impacts on society
+His full name is Miguel Ángel Rodríguez Orejuela. Within the cartel he oversaw military operations and intelligence gathering; after his extradition in 2005 he was sentenced to 30 years in US federal prison.[^1]
 
 ## Career Timeline
+
 | Year | Event |
 |------|-------|
-| 1943 | Born |
-| ? | Career ended |
+| 1970 | Co-founded Cali Cartel |
+| 1995 | Arrested in Cali |
+| 2005 | Extradited to United States |
+| 2006 | Sentenced to 30 years |
+
+## Additional Context
+
+### Business integration and laundering risks
+
+Rodríguez Orejuela is commonly characterized as an organizer who emphasized operational management. In organized crime studies, “business-like” cartel models are often associated with systematic money laundering, use of intermediaries, and attempts to reduce overt violence by relying on bribery, legal fronts, and disciplined logistics—though outcomes vary widely across cases.
+
+### Technology and surveillance dynamics
+
+References to “technology” in cartel operations typically involve communications security, information gathering, and coordination tools. Over time, law enforcement has also adopted more sophisticated surveillance and financial-tracking techniques, making long-term concealment harder and shifting the balance toward financial investigations.
+
+### Extradition and transnational prosecution
+
+Extradition to the United States highlights how major trafficking cases can be pursued through international cooperation. Such prosecutions often focus on conspiracy, racketeering, and financial crimes, and they can include asset forfeiture aimed at reducing an organization’s ability to regenerate.
+
+## Key Takeaways
+
+- Financial networks and front businesses are central to large-scale trafficking organizations.
+- Technology and enforcement co-evolve, pushing adaptation on both sides.
+- Extradition is a strategic tool that can alter incentives and power structures.
 
 ## References
-[^1]: Encyclopedia of Criminal History.
-[^2]: International Criminal Records.
-[^3]: Court and law enforcement records.
-[^4]: Criminal Justice Reform Studies.
-[^5]: Victim impact documentation.
+
+[^1]: Wikipedia, "Miguel Rodríguez Orejuela" - https://en.wikipedia.org/wiki/Miguel_Rodr%C3%ADguez_Orejuela
+
+*Note: details about internal cartel decision-making are often reconstructed from investigations and testimony and may vary across accounts.*

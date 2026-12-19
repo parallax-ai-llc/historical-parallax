@@ -1,19 +1,20 @@
 ---
 id: "juan-carlos-ramirez-abadia"
-name: "Juan Carlos Ramirez Abadia"
+aliases: ["juan-carlos-ram-rez-abad-a"]
+name: "Juan Carlos Ramírez Abadía"
 birth: "1963-02-06"
 death: "Unknown"
 nationality: "Colombia"
 occupation: ["Drug Lord"]
 image: ""
 socialLinks:
-  wikipedia: "https://en.wikipedia.org/wiki/Juan_Carlos_Ramirez_Abadia"
-lastUpdated: "2026-02-26"
+  wikipedia: "https://en.wikipedia.org/wiki/Juan_Carlos_Ram%C3%ADrez_Abad%C3%ADa"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
 
-Colombian drug lord known as Chupeta from the Norte del Valle Cartel. Underwent extensive plastic surgery to change appearance.
+Colombian drug lord known as Chupeta from the Norte del Valle Cartel. Underwent extensive plastic surgery to change appearance. He confessed to ordering over 150 murders and was arrested in Brazil in 2007.[^1]
 
 ## Career Timeline
 
@@ -21,11 +22,8 @@ Colombian drug lord known as Chupeta from the Norte del Valle Cartel. Underwent 
 |------|-------|
 | 1990s | Rose in cartel |
 | 2007 | Arrested in Sao Paulo |
+| 2007 | Extradited to United States |
 | 2012 | Sentenced to 35 years |
-
-
-
-[^1]: Wikipedia, "Juan Carlos Ramirez Abadia" - https://en.wikipedia.org/wiki/Juan_Carlos_Ramirez_Abadia
 
 ## Norte del Valle Cartel context
 
@@ -75,5 +73,6 @@ His story is often used as a case study in how high-value fugitives attempt to:
 - exploit cross-jurisdiction gaps and documentation systems
 - rely on professional enablers (false papers, corrupt facilitators, and laundering channels)
 
-
 ## References
+
+[^1]: Wikipedia, "Juan Carlos Ramírez Abadía" - https://en.wikipedia.org/wiki/Juan_Carlos_Ram%C3%ADrez_Abad%C3%ADa

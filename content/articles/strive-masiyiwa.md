@@ -8,12 +8,12 @@ occupation: ["Entrepreneur", "Technologist"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Strive_Masiyiwa"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
 
-Strive Masiyiwa is a Zimbabwean billionaire who founded Econet Wireless, one of Africa's largest telecommunications companies. He fought a five-year legal battle against the Zimbabwean government to win a mobile phone license. Econet now operates mobile networks across Africa, and Masiyiwa expanded into fintech, media, and renewable energy. He serves on the boards of several major international organizations and is one of Africa's most respected business leaders.
+Strive Masiyiwa is a Zimbabwean billionaire who founded Econet Wireless, one of Africa's largest telecommunications companies. He fought a five-year legal battle against the Zimbabwean government to win a mobile phone license. Econet now operates mobile networks across Africa, and Masiyiwa expanded into fintech, media, and renewable energy. He serves on the boards of several major international organizations and is one of Africa's most respected business leaders, often discussed in the context of mobile network expansion and private-sector infrastructure investment. His philanthropic work focuses on education and opportunity, including scholarship and youth-support initiatives.[^1]
 
 ## Career Timeline
 

@@ -8,7 +8,7 @@ occupation: ["Media Mogul", "Business Magnate", "Publisher", "Investor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Rupert_Murdoch_2011_Shankbone_3.JPG"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rupert_Murdoch"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary

@@ -9,7 +9,7 @@ occupation: ["Aviation Pioneer", "Film Producer", "Business Magnate", "Engineer"
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Howard_Hughes_1938.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Howard_Hughes"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -354,4 +354,4 @@ The circumstances of Hughes's final decade, controlled by aides who allegedly ex
 [^126]: [Howard Hughes Quotes - BrainyQuote](https://www.brainyquote.com/authors/howard-hughes-quotes)
 [^127]: [Top 20 Howard Hughes Quotes - QuoteFancy](https://quotefancy.com/howard-hughes-quotes)
 [^128]: [Howard Hughes Quotes - BrainyQuote](https://www.brainyquote.com/authors/howard-hughes-quotes)
-[^129]: [TOP 24 QUOTES BY HOWARD HUGHES | A-Z Quotes](https://www.azquotes.com/author/7010-Howard_Hughes)
+[^129]: [TOP 24 QUOTES BY HOWARD HUGHES | A-Z Quotes](https://www.azquotes.com/author/7010-Howard_Hughes)

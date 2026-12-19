@@ -1,29 +1,32 @@
 ---
 id: "jose-eduardo-dos-santos"
-name: "Jose Eduardo dos Santos"
+name: "José Eduardo dos Santos"
 birth: "1942-08-28"
 death: "2022-07-08"
 nationality: "Angola"
-occupation: ["Corrupt Politician"]
+occupation: ["Politician"]
 image: ""
 socialLinks:
-  wikipedia: "https://en.wikipedia.org/wiki/Jose_Eduardo_dos_Santos"
-lastUpdated: "2026-02-21"
+  wikipedia: "https://en.wikipedia.org/wiki/Jos%C3%A9_Eduardo_dos_Santos"
+aliases: ["jos-eduardo-dos-santos"]
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
 
-Former president of Angola who ruled for 38 years and whose family accumulated billions in wealth while most Angolans lived in poverty. His daughter Isabel dos Santos became Africa's richest woman through state contracts.
+Angolan president who ruled for 38 years and created a family kleptocracy. His daughter Isabel became Africa's richest woman, largely through state contracts. His regime embezzled billions from oil revenues while most Angolans lived in poverty.[^1][^2]
 
 ## Career Timeline
 
 | Year | Event |
 |------|-------|
-| 1979 | Became president of Angola |
-| 2017 | Stepped down as president |
-| 2020 | Luanda Leaks exposed family's corrupt dealings |
+| 1979 | Became president |
+| 2016 | Appointed daughter to head state oil company |
+| 2017 | Stepped down; succeeded by João Lourenço |
+| 2020 | Luanda Leaks exposed the family's corrupt dealings[^2] |
 | 2022 | Died in Barcelona |
 
 ## References
 
-[^1]: Wikipedia, "Jose Eduardo dos Santos" - https://en.wikipedia.org/wiki/Jose_Eduardo_dos_Santos
+[^1]: Wikipedia, "José Eduardo dos Santos" - https://en.wikipedia.org/wiki/Jos%C3%A9_Eduardo_dos_Santos
+[^2]: Wikipedia, "Jose Eduardo dos Santos" - https://en.wikipedia.org/wiki/Jose_Eduardo_dos_Santos

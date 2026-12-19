@@ -1,4 +1,5 @@
 ---
+id: "peter-thiel"
 aliases: ["peter-thiel-duplicate"]
 name: Peter Thiel
 birth: "1967-10-11"

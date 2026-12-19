@@ -13,6 +13,10 @@ export interface ArticleMeta {
   nationality?: string;
   occupation?: string[];
   image?: string;
+  /** Attribution for `image`, e.g. "Jane Doe, CC BY-SA 4.0". */
+  imageCredit?: string;
+  /** Page of the image file (Wikimedia Commons), linked from the credit. */
+  imageSource?: string;
   socialLinks?: {
     wikipedia?: string;
     twitter?: string;
@@ -151,6 +155,8 @@ async function parseArticleFile(fullPath: string, id: string): Promise<Article |
       nationality: data.nationality,
       occupation: data.occupation,
       image: data.image,
+      imageCredit: data.imageCredit,
+      imageSource: data.imageSource,
       socialLinks: data.socialLinks,
       lastUpdated: data.lastUpdated,
     };

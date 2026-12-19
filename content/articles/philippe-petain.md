@@ -1,14 +1,15 @@
 ---
 id: "philippe-petain"
+aliases: ["philippe-p-tain"]
 name: "Philippe Pétain"
 birth: "1856-04-24"
 death: "1951-07-23"
 nationality: "France"
-occupation: ["Military Officer", "Marshal of France", "Head of State", "Diplomat"]
+occupation: ["Military Officer", "Marshal of France", "Head of State", "Diplomat", "War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Philippe_P%C3%A9tain_%281941%29.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Philippe_P%C3%A9tain"
-lastUpdated: "2025-12-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary

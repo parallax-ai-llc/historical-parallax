@@ -1,11 +1,13 @@
 ---
-name: "Nikola Jokic"
+id: "nikola-jokic"
+aliases: ["nikola-joki"]
+name: "Nikola Jokić"
 birth: "1995-02-19"
 nationality: "Serbian"
 occupation: ["Basketball Player", "Athlete", "Center"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nikola_Joki%C4%87"
-lastUpdated: "2026-09-14"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -28,13 +30,24 @@ In 2014–15 Jokić was named MVP of the Adriatic League after averaging 15.4 po
 
 Coach Michael Malone moved Jokić into the starting lineup permanently in December 2016, building the offense around his passing. He earned his first All-Star and All-NBA First Team selections in 2019 as Denver reached the Western Conference semifinals. In 2020 he led the Nuggets to the conference finals after two 3–1 comeback series wins in the Orlando bubble.
 
+## Playing Style
+
+- **Playmaking center**: Jokić is widely known for running offense from the high post and elbows, functioning as a primary passer despite playing center.[^1]
+- **Scoring efficiency**: He combines touch around the rim with mid-range shooting and strong finishing angles, enabling high-percentage looks.
+- **Rebounding and positioning**: Rather than relying only on vertical athleticism, he often wins possessions with timing, leverage, and anticipation.
+
 ## Key Achievements
 
 - **NBA champion and Finals MVP (2023).** Denver defeated the Miami Heat 4–1. Jokić averaged 30.2 points, 14.0 rebounds, and 7.2 assists in the Finals and became the first player to lead all playoff performers in points, rebounds, and assists in a single postseason.
 - **Three-time MVP (2021, 2022, 2024).** He was the lowest draft pick ever to win the award and the first center to win since Shaquille O'Neal in 2000.
 - **Statistical firsts.** In 2021–22 he became the first player to record 2,000 points, 1,000 rebounds, and 500 assists in one season. In February 2025 he posted the first 30-point, 20-rebound, 20-assist game in NBA history, and in April 2025 he scored a career-high 61 points.
 - **Season-long triple-double (2024–25).** He averaged 29.6 points, 12.7 rebounds, and 10.2 assists, joining Oscar Robertson and Russell Westbrook as the only players to do so.
+- **All-NBA recognition.** Across his prime seasons he has been a frequent All-NBA selection, reflecting sustained elite performance.
 - **International medals.** He won Olympic silver with Serbia in 2016 and bronze in 2024.
+
+## International Career
+
+Jokić has represented Serbia in major international competitions, contributing to a national program with a strong post-Yugoslav basketball tradition.[^1]
 
 ## Controversies & Criticism
 
@@ -42,10 +55,27 @@ Jokić was suspended one game and fined $25,000 in November 2021 after shoving M
 
 ## Legacy & Influence
 
-Jokić's career has changed the profile of the modern center, proving that a big man can run an offense as its primary playmaker. His selection at 41st overall is widely cited as the greatest draft steal in league history and has pushed teams to scout European leagues more aggressively. In Serbia he is regarded as the country's most accomplished basketball player since Vlade Divac and Dejan Bodiroga, and his low-key demeanor and refusal to court celebrity have become part of his public image.
+Jokić's career has changed the profile of the modern center, proving that a big man can run an offense as its primary playmaker. His selection at 41st overall is widely cited as the greatest draft steal in league history and has pushed teams to scout European leagues more aggressively. Many modern impact metrics rate him among the most valuable players of his era due to efficiency, passing volume, and on-court results. In Serbia he is regarded as the country's most accomplished basketball player since Vlade Divac and Dejan Bodiroga, and his low-key demeanor and refusal to court celebrity have become part of his public image.
+
+## Career Timeline
+
+| Year | Event |
+|------|-------|
+| 1995 | Born 19 February in Sombor, Serbia |
+| 2012 | Joins Mega Vizura in Belgrade |
+| 2014 | Drafted 41st overall by Denver |
+| 2015 | Named Adriatic League MVP; arrives in Denver |
+| 2019 | First All-Star and All-NBA First Team selections |
+| 2021 | Won first MVP |
+| 2022 | Won second MVP |
+| 2023 | Won NBA championship and Finals MVP |
+| 2024 | Won third MVP; Olympic bronze with Serbia |
+| 2025 | Completes season-long triple-double average |
 
 ## References
 
 | Source | Link |
 |--------|------|
 | Wikipedia | https://en.wikipedia.org/wiki/Nikola_Joki%C4%87 |
+
+[^1]: Wikipedia, "Nikola Jokić" - https://en.wikipedia.org/wiki/Nikola_Joki%C4%87

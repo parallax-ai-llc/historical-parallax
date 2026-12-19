@@ -7,7 +7,7 @@ occupation: ["Lawyer", "Politician", "President", "Vice President", "Senator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/28/Cristina_Fern%C3%A1ndez_de_Kirchner_-_Foto_Oficial_2019_%28cropped%29.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cristina_Fern%C3%A1ndez_de_Kirchner"
-lastUpdated: "2025-12-20"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -71,6 +71,8 @@ Her presidency also faced severe economic criticisms. In early 2008, her attempt
 Fernández's relationship with the media and judiciary became increasingly adversarial. Critics accused her of attempting to undermine judicial independence and press freedom, while she characterized the justice system as corrupt and politically motivated against her.[^43] This mutual antagonism contributed to Argentina's political polarization, with society divided between fervent supporters who saw her as a champion of social justice and critics who viewed her as authoritarian and corrupt.
 
 Several other criminal cases against Fernández have been dismissed by judges who ruled there was insufficient evidence, including allegations related to Iran, money laundering, and dollar futures market fraud.[^44] While supporters cite these dismissals as evidence of politically motivated persecution, critics argue they demonstrate her ability to influence the judicial system.
+
+On September 1, 2022, while serving as Vice President, Fernández survived an assassination attempt outside her residence in Buenos Aires; the suspect was detained, and the incident prompted a major political and security response.[^85]
 
 ---
 
@@ -159,6 +161,7 @@ International observers and financial analysts criticize her administration's ha
 | 2013 | Underwent surgery to remove brain blood clot (October)                                                               |
 | 2015 | Presidential term ended December 10; succeeded by Mauricio Macri                                                     |
 | 2019 | Elected Vice President; inaugurated December 10                                                                      |
+| 2022 | Survived assassination attempt outside her Buenos Aires residence (September 1)                                      |
 | 2022 | Convicted of corruption and sentenced to six years in prison with lifetime ban from public office (December)         |
 | 2023 | Vice presidential term ended December 10; succeeded by Victoria Villarruel                                           |
 | 2024 | Became president of Justicialist Party; conviction upheld by federal appeals court (November)                        |
@@ -351,3 +354,5 @@ International observers and financial analysts criticize her administration's ha
 [^83]: https://www.azquotes.com/author/20070-Cristina_Fernandez_de_Kirchner
 
 [^84]: https://www.batimes.com.ar/news/argentina/cristinas-key-quotes-ex-president-speaks-out-before-supreme-court-ruling.phtml
+
+[^85]: https://en.wikipedia.org/wiki/Cristina_Fern%C3%A1ndez_de_Kirchner

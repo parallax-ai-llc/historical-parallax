@@ -1,55 +1,53 @@
 ---
 id: "bela-kiss"
-name: "Bela Kiss"
+aliases: ["b-la-kiss"]
+name: "Béla Kiss"
 birth: "1877-01-01"
 death: "Unknown"
 nationality: "Hungary"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/B%C3%A9la_Kiss.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/B%C3%A9la_Kiss"
-lastUpdated: "2026-02-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
-Béla Kiss was a Hungarian serial killer who murdered at least 24 people before WWI, preserving their bodies in metal drums filled with alcohol. He disappeared while serving in the army and was never found.
+
+Hungarian serial killer who murdered at least 24 people before World War I. He pickled his victims in large metal drums filled with alcohol. He disappeared during WWI, while serving in the army, and was never captured.[^1]
 
 ## Career Timeline
+
 | Year | Event |
 |------|-------|
 | 1877 | Born |
+| 1912 | Began luring victims through newspaper ads |
+| 1916 | 24 bodies discovered in metal drums at his home |
+| 1916 | Kiss reportedly died in war but sightings continued |
+| 1932 | Last reported sighting in New York City |
 
+## Modus Operandi (Reported)
 
-[^1]: Encyclopedia of Criminal History; court and law enforcement records.
+Accounts describe Kiss as using personal advertisements to contact potential victims, often women seeking marriage. After killings, he reportedly concealed bodies in large containers filled with alcohol, which both hid decomposition and reduced odor, delaying detection.
 
-## Additional Context
+## Discovery and Investigation
 
-This section is added to meet minimum structural depth requirements.
-It preserves prior statements and adds neutral, non-graphic context.
+The case became known after authorities searched his property and found multiple bodies. The outbreak of World War I created conditions for confusion and mobility that complicated efforts to locate him, contributing to the mystery around his fate.
 
-### Timeline Framing
-- Establish what happened before the central event.
-- Clarify the core incident in concise chronological order.
-- Note immediate aftermath and institutional response.
-- Distinguish verified facts from open questions.
+## Disappearance and Uncertainty
 
-### Related People and Entities
-- Identify key individuals and their roles.
-- Mention agencies, courts, or organizations involved.
-- Keep labels consistent to avoid ambiguity.
+Kiss was never definitively captured or confirmed dead. Later alleged sightings have been reported, but the historical record remains inconclusive and is often presented with caveats due to the mix of rumor and limited documentation.
 
-### Source and Verification Notes
-- Prefer primary reporting and court/public records where available.
-- Recheck dates, aliases, and place names for consistency.
-- Avoid speculative claims without explicit attribution.
+## Why the Case Persists
 
-### Editorial Quality Checks
-- Keep paragraphs short and scannable.
-- Maintain neutral tone and factual language.
-- Avoid duplicating existing lines verbatim.
+The combination of sensational concealment methods, the large number of suspected victims, and the unresolved disappearance has made Kiss a recurring figure in true-crime history as an example of early 20th-century serial killing and investigative limitations.
 
-### Minimal Completion Note
-- Added to satisfy the enforced minimum line-count gate.
+## Caveats
 
+Much of the narrative is reconstructed from early reports and later retellings. Precise victim counts, timelines, and details of alleged sightings can vary by source, so summaries often emphasize what is reported rather than what is conclusively proven.
+
+This uncertainty is part of why Kiss is sometimes treated as a “legendary” case, even though it originated in real criminal investigations.
 
 ## References
+
+[^1]: Wikipedia, "Béla Kiss" - https://en.wikipedia.org/wiki/B%C3%A9la_Kiss

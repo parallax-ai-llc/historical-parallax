@@ -1,5 +1,6 @@
 ---
 id: "irene-joliot-curie"
+aliases: ["ir-ne-joliot-curie"]
 name: "Irène Joliot-Curie"
 birth: "1897-09-12"
 death: "1956-03-17"
@@ -8,21 +9,27 @@ occupation: ["Physicist", "Chemist"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ir%C3%A8ne_Joliot-Curie"
-lastUpdated: "2026-02-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
 
-French physicist and chemist who, with Frédéric Joliot-Curie, helped establish the phenomenon of artificial radioactivity and shared the 1935 Nobel Prize in Chemistry. She also played roles in scientific institutions and public life in France.
+French physicist and chemist who, with Frédéric Joliot-Curie, helped establish the phenomenon of artificial radioactivity and shared the 1935 Nobel Prize in Chemistry. She also played roles in scientific institutions and public life in France. She was the daughter of Marie and Pierre Curie and continued the family legacy in nuclear physics; she also contributed to research leading to the discovery of nuclear fission and served as undersecretary of state for scientific research.[^1]
 
 ## Career Timeline
 
 | Year | Event |
 |------|-------|
+| 1897 | Born in Paris, France |
+| 1918 | Served as nurse radiographer during World War I |
 | 1920s | Worked at the Curie Institute and pursued radiochemistry research |
+| 1925 | Received PhD from University of Paris |
+| 1926 | Married Frédéric Joliot |
 | 1934 | Key work on induced (artificial) radioactivity |
 | 1935 | Shared Nobel Prize in Chemistry with Frédéric Joliot-Curie |
+| 1936 | Appointed undersecretary of state for scientific research |
 | 1950s | Senior scientific leadership and public responsibilities |
+| 1956 | Died of leukemia attributed to radiation exposure |
 
 
 

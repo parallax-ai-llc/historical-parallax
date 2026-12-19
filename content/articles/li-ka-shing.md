@@ -9,7 +9,7 @@ occupation: ["Business Magnate", "Investor", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Sir_Li_Ka-shing.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Li_Ka-shing"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -20,7 +20,7 @@ Li Ka-shing is a Hong Kong business magnate, investor, and philanthropist who bu
 
 ## Early Life and Background
 
-Li Ka-shing was born on July 29, 1928, in Chaozhou, Guangdong Province, China, into a family of educators. His father, Li Yun-jing, was a headmaster at a local primary school, providing the family with modest but stable means during Li's early childhood. The family enjoyed relative comfort until the Japanese invasion of China in 1937 disrupted their lives dramatically. As Japanese forces advanced through mainland China, the Li family faced increasing danger and economic hardship.
+Li Ka-shing was born on July 29, 1928, in Chaozhou (Teochew), Guangdong Province, China, into a family of educators. His father, Li Yun-jing, was a headmaster at a local primary school, providing the family with modest but stable means during Li's early childhood. The family enjoyed relative comfort until the Japanese invasion of China in 1937 disrupted their lives dramatically. As Japanese forces advanced through mainland China, the Li family faced increasing danger and economic hardship.
 
 In 1940, when Li was just 12 years old, the family made the fateful decision to flee to Hong Kong seeking refuge from the war. The transition was traumatic—the family went from middle-class stability to poverty almost overnight. Shortly after arriving in Hong Kong, Li's father contracted tuberculosis and died in 1943, leaving the 15-year-old Li as the primary breadwinner for his mother and siblings. This tragedy forced Li to abandon his education and enter the workforce to support his family.
 
@@ -52,7 +52,7 @@ In telecommunications, Li made prescient investments that generated enormous ret
 
 Li demonstrated remarkable market timing throughout his career. His strategic shift away from mainland Chinese property investments before the 2015 market correction, and his sale of Hong Kong assets before the 2019 political crisis, showed his ability to anticipate market trends. Between 2013 and 2015, Li sold over HK$200 billion worth of Chinese and Hong Kong properties while acquiring European infrastructure assets, moves that appeared prudent in retrospect.
 
-Beyond business, Li established himself as one of Asia's leading philanthropists. His Li Ka Shing Foundation, endowed with over US$10 billion, has donated extensively to education and healthcare, including establishing Shantou University in China, funding cancer research centers, and supporting numerous charitable causes. He has pledged to donate one-third of his wealth to philanthropy, following his philosophy of "building a business to build a reputation to build philanthropy." His charitable donations are estimated to exceed US$2.5 billion to date.
+Beyond business, Li established himself as one of Asia's leading philanthropists. His Li Ka Shing Foundation, endowed with over US$10 billion, has donated extensively to education and healthcare, including establishing Shantou University in China, funding cancer research centers, and supporting numerous charitable causes. He has pledged to donate one-third of his wealth to philanthropy, following his philosophy of "building a business to build a reputation to build philanthropy." His charitable donations are estimated to exceed US$2.5 billion to date. Beyond universities and medical research, the foundation's giving has extended to scholarships, disaster relief and social welfare programs, and it is frequently framed around long-term institution-building rather than one-off relief.[^36]
 
 Li also pioneered Chinese business involvement in European infrastructure. His acquisitions of British utilities, ports, and telecommunications assets made him the largest Chinese investor in the UK. His purchase of UK Power Networks, supplying electricity to London and southeastern England, and investments in Northumbrian Water and various energy projects, demonstrated confidence in Western markets at a time when most Asian investors focused regionally.[^6][^7][^8][^9]
 
@@ -251,3 +251,5 @@ Critics of capitalism more broadly use Li as an example of wealth inequality's e
 [^34]: Zhang, W. W. (2000). *Transforming China: Economic Reform and Its Political Implications*. Palgrave Macmillan.
 
 [^35]: "Billionaire Li Ka-shing retires: End of an era for Hong Kong's 'Superman'." *BBC News*, March 16, 2018.
+
+[^36]: Wikipedia, "Li Ka-shing" - https://en.wikipedia.org/wiki/Li_Ka-shing

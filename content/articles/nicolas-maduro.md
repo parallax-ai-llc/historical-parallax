@@ -3,11 +3,11 @@ id: "nicolas-maduro"
 name: "Nicolás Maduro"
 birth: "1962-11-23"
 nationality: "Venezuela"
-occupation: ["Politician", "President of Venezuela", "Former Bus Driver", "Trade Union Leader"]
+occupation: ["Politician", "President of Venezuela", "Former Bus Driver", "Trade Union Leader", "Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/12/Nicol%C3%A1s_Maduro_in_2023_%28cropped%29.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nicol%C3%A1s_Maduro"
-lastUpdated: "2025-12-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -34,7 +34,7 @@ Maduro's entry into national politics began in the early 1990s when he joined th
 
 It was during this period that Maduro met Cilia Flores, the lawyer working on Chávez's case, who would later become his wife and political partner.[^11] After Chávez was pardoned in 1994, Maduro played an instrumental role in founding the Movement of the Fifth Republic (MVR), the political party that would carry Chávez to the presidency.[^12] This early loyalty to Chávez when his political future was uncertain earned Maduro a reputation as one of the movement's most faithful adherents.
 
-When Chávez won the presidency in 1998 with 56.2% of the vote, launching the Bolivarian Revolution, Maduro's political ascent accelerated.[^13] In 2000, he was elected to the National Assembly, beginning his formal career in government.[^14] Over the next twelve years, Maduro steadily climbed the ranks of Chávez's administration, demonstrating unwavering loyalty to the leader he referred to as "Comandante."
+When Chávez won the presidency in 1998 with 56.2% of the vote, launching the Bolivarian Revolution, Maduro's political ascent accelerated.[^13] In 2000, he was elected to the National Assembly, beginning his formal career in government.[^14] Over the next twelve years, Maduro steadily climbed the ranks of Chávez's administration, demonstrating unwavering loyalty to the leader he referred to as "Comandante." He rose within the Chavista movement as it consolidated into the United Socialist Party of Venezuela (PSUV), the ruling party he would later lead.[^134]
 
 Maduro's most significant appointments came in the latter half of Chávez's presidency. From 2005 to 2006, he served as President of the National Assembly, gaining valuable legislative experience.[^15] In 2006, Chávez appointed him Minister of Foreign Affairs, a position he held until 2012.[^16] As foreign minister, Maduro traveled extensively, building relationships with leftist governments throughout Latin America and strengthening Venezuela's ties with countries like Cuba, Bolivia, Ecuador, and Nicaragua, as well as with more distant allies such as Iran, Russia, and China.[^17]
 
@@ -489,3 +489,5 @@ Context: Maduro's warning against perceived threats of foreign-backed coups, inv
 [^132]: BrainyQuote. "Nicolas Maduro Quotes." https://www.brainyquote.com/authors/nicolas-maduro-quotes
 
 [^133]: BrainyQuote. "Nicolas Maduro Quotes." https://www.brainyquote.com/authors/nicolas-maduro-quotes
+
+[^134]: Wikipedia, "Nicolás Maduro" - https://en.wikipedia.org/wiki/Nicol%C3%A1s_Maduro

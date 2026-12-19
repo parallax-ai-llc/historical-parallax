@@ -9,32 +9,33 @@ occupation: ["Entrepreneur", "Industrialist"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Kuok"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Career Timeline
 
 | Year | Event |
 |------|-------|
-| 1923 | Duplicate |
+| 1923 | Born |
 
-[^1]: Wikipedia, "Tan Sri Robert Kuok dup" - https://en.wikipedia.org/wiki/Tan_Sri_Robert_Kuok_dup
+[^1]: Wikipedia, "Robert Kuok" - https://en.wikipedia.org/wiki/Robert_Kuok
 
 ## Note on This Entry
 
-This file appears to be a duplicate placeholder for Malaysian businessman Robert Kuok. In many datasets he is listed as "Tan Sri Robert Kuok" and also simply as "Robert Kuok"; this article provides a high-level overview to make the entry usable even if the linked page title is not canonical.
+In many datasets he is listed as "Tan Sri Robert Kuok" and also simply as "Robert Kuok"; his full name is Robert Kuok Hock Nien.[^1]
 
 ## Overview
 
-Robert Kuok (born 1923) is a Malaysian entrepreneur and investor best known for building a diversified business group spanning commodities trading, agribusiness, shipping/logistics, and hospitality. He is frequently described in business journalism as one of Malaysia’s wealthiest figures and an influential regional investor.
+Robert Kuok (born 1923) is a Malaysian entrepreneur and investor best known for building a diversified business group spanning commodities trading, agribusiness, shipping/logistics, real estate, and hospitality. He is frequently described in business journalism as one of Malaysia’s wealthiest figures and an influential regional investor.[^1]
 
 ## Business Activities (High Level)
 
 Commonly reported elements of his career include:
 
-- **Commodities and sugar**: early business success tied to trading and distribution, particularly in sugar markets.
+- **Commodities and sugar**: early business success tied to trading and distribution, particularly in sugar markets, which led to the nickname "Sugar King of Asia" in many secondary sources.
 - **Diversified holdings**: expansion into multiple sectors through a group structure and long-term investments.
-- **Hospitality**: association with major Asian hotel operations (often reported under the Shangri-La brand).
+- **Hospitality**: association with major Asian hotel operations (often reported under the Shangri-La brand, i.e. **Shangri-La Hotels and Resorts**).
+- **Real estate and logistics**: companies often linked to the Kuok group include **Kerry Group** / **Kerry Properties** (real estate and related businesses) and **Kerry Logistics** (corporate structures may vary over time).
 - **Regional footprint**: significant activity across Malaysia, Singapore, Hong Kong, and broader Asia.
 
 ## Career Timeline (Expanded)
@@ -56,7 +57,7 @@ Robert Kuok is often cited for:
 
 ## References (Additional)
 
-Because this page is labeled as a duplicate, readers may prefer the canonical biography entry when available. The following sources are commonly used starting points:
+The following sources are commonly used starting points:
 
 - Wikipedia: Robert Kuok — https://en.wikipedia.org/wiki/Robert_Kuok
 - General coverage via major business outlets (profiles, interviews, and company histories)

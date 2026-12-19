@@ -1,5 +1,6 @@
 ---
 id: "santiago-ramon-y-cajal"
+aliases: ["santiago-ram-n-y-cajal"]
 name: "Santiago Ramón y Cajal"
 birth: "1852-05-01"
 death: "1934-10-17"
@@ -8,7 +9,7 @@ occupation: ["Neuroscientist", "Pathologist", "Histologist", "Physician", "Artis
 image: "https://upload.wikimedia.org/wikipedia/commons/8/88/Santiago_Ram%C3%B3n_y_Cajal%2C_en_su_laboratorio%2C_por_Jalón_Ángel.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Santiago_Ram%C3%B3n_y_Cajal"
-lastUpdated: "2025-12-28"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary

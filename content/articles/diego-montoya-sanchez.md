@@ -1,6 +1,6 @@
 ---
 id: "diego-montoya-sanchez"
-name: "Diego Montoya Sanchez"
+name: "Diego Montoya Sánchez"
 birth: "1958-11-01"
 death: "N/A (Imprisoned)"
 nationality: "Colombia"
@@ -8,23 +8,26 @@ occupation: ["Drug Lord", "Norte del Valle Cartel"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diego_Montoya_S%C3%A1nchez"
-lastUpdated: "2026-02-26"
+lastUpdated: "2026-12-19"
+aliases: ["diego-montoya-s-nchez"]
 ---
 
 ## Summary
-Diego León Montoya Sánchez, known as 'Don Diego,' was the head of the Norte del Valle Cartel. He was once on the FBI's Ten Most Wanted list. Captured in 2007 and extradited to the US.
+Diego León Montoya Sánchez, known as 'Don Diego,' was the head of the Norte del Valle Cartel. He was once on the FBI's Ten Most Wanted list. Captured in 2007 after a massive manhunt and extradited to the US.[^2]
 
 ## Career Timeline
 | Year | Event |
 |------|-------|
 | 1958 | Born |
+| 2007 | Captured by Colombian authorities |
 
 
 [^1]: Encyclopedia of Criminal History; court and law enforcement records.
 
 ## Background
-- Diego León Montoya Sánchez is a Colombian narcotrafficker associated with the **Norte del Valle Cartel**, a major cocaine-trafficking organization that operated after the fragmentation of larger Medellín and Cali-era structures.
+- Diego León Montoya Sánchez is a Colombian narcotrafficker associated with the **Norte del Valle Cartel**, a major cocaine-trafficking organization that operated after the fragmentation of larger Medellín and Cali-era structures.[^1]
 - He became widely known by the nickname **“Don Diego”** and was identified by U.S. authorities as a high-value fugitive during the mid-2000s.
+- The cartel era in which he operated overlaps with intensified Colombian and international counter-narcotics efforts, including large-scale manhunts for senior figures.[^2]
 
 ## Role in the Norte del Valle Cartel
 - Public reporting and law-enforcement accounts describe Montoya as a **senior leader** who helped coordinate large-scale cocaine shipments out of Colombia.
@@ -37,6 +40,7 @@ Diego León Montoya Sánchez, known as 'Don Diego,' was the head of the Norte de
 
 ## Capture and Extradition
 - He was **captured in Colombia in 2007** and later **extradited to the United States**, where federal courts have jurisdiction over drug trafficking conspiracies tied to U.S. markets.
+- His capture is frequently cited as a notable law-enforcement outcome because it followed sustained operational pressure and public attention; coverage often focuses on cartel leadership dynamics, the scale of the manhunt, and the symbolic impact of capturing a top fugitive.[^2]
 - Extradition in this era was a central Colombian strategy to reduce the influence of major traffickers and weaken their ability to command operations from prison.
 
 ## Legal Outcomes (High-Level)
@@ -54,6 +58,9 @@ Diego León Montoya Sánchez, known as 'Don Diego,' was the head of the Norte de
 - The Norte del Valle era illustrates how Colombian trafficking groups adapted after state pressure on earlier cartels: **decentralized networks**, frequent splintering, and shifting partnerships.
 - Extradition policy was controversial domestically, but it materially altered incentives for cartel leaders by increasing the likelihood of long U.S. sentences.
 
+## Notes on Sources
+- Many operational details (finances, internal hierarchy, and specific incidents) are inconsistently reported across sources; where details differ, it is safer to document only the widely repeated, high-level facts (identity, affiliation, and capture date).
+
 ## See Also
 - Norte del Valle Cartel
 - Colombian conflict and organized crime
@@ -61,3 +68,5 @@ Diego León Montoya Sánchez, known as 'Don Diego,' was the head of the Norte de
 
 
 ## References
+
+[^2]: Wikipedia, "Diego Montoya Sánchez" - https://en.wikipedia.org/wiki/Diego_Montoya_S%C3%A1nchez

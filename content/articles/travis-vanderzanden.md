@@ -9,12 +9,12 @@ occupation: ["Entrepreneur", "Technologist"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Travis_VanderZanden"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
 
-Travis VanderZanden founded Bird, one of the first electric scooter sharing companies, pioneering the micromobility industry. Before Bird, he was an executive at Lyft and Uber. Bird deployed thousands of electric scooters in cities worldwide, disrupting urban transportation. The company went public via SPAC in 2021, though it later faced financial challenges and filed for bankruptcy in 2023.
+Travis VanderZanden founded Bird, one of the first electric scooter sharing companies, pioneering the micromobility industry. Before Bird, he co-founded the on-demand car wash startup Cherry and was an executive at Lyft and Uber, working early in ride-hailing and transportation technology.[^1] Bird deployed thousands of electric scooters in cities worldwide, disrupting urban transportation. The company went public via SPAC in 2021, though it later faced financial challenges and filed for bankruptcy in 2023.
 
 ## Career Timeline
 

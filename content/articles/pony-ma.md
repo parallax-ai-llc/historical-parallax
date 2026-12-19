@@ -8,7 +8,7 @@ occupation: ["Entrepreneur", "Software Engineer", "Business Executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Pony_Ma_2020.jpg/440px-Pony_Ma_2020.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ma_Huateng"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary

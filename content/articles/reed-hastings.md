@@ -9,7 +9,7 @@ occupation: ["Entrepreneur", "Philanthropist", "Software Engineer", "Business Ex
 image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Reed_Hastings_2014.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Reed_Hastings"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary

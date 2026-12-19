@@ -8,7 +8,7 @@ occupation: ["Entrepreneur", "Fashion Designer"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giorgio_Armani"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -26,6 +26,12 @@ Giorgio Armani founded the Armani fashion empire, building one of the most influ
 | 2000 | Launched Armani Hotel concept |
 | 2010 | Opened Armani Hotel Dubai in Burj Khalifa |
 | 2024 | Continued as sole owner and creative director |
+
+## Style and Brand
+
+Armani is associated with clean lines and understated tailoring, reshaping late-20th-century tailoring toward lighter construction and more relaxed silhouettes, particularly in menswear and power-dressing-era suiting. The brand gained global visibility through high-profile film costuming and red-carpet dressing.[^1]
+
+The Armani group spans apparel, accessories, cosmetics, and hospitality, and the Armani name is used across a tiered set of lines (e.g., Giorgio Armani, Emporio Armani, Armani Exchange), reflecting a brand architecture common in luxury fashion groups.[^1]
 
 ## References
 

@@ -9,17 +9,18 @@ occupation: ["Controversial Businessman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Carlos_Slim_Hel%C3%BA.jpg/800px-Carlos_Slim_Hel%C3%BA.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carlos_Slim"
-lastUpdated: "2026-02-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
 
-Mexican telecommunications magnate who became the world's richest man through a near-monopoly on Mexican phone services acquired through controversial privatization deals.
+Mexican telecommunications magnate who became the world's richest man through a near-monopoly on Mexican phone services acquired through controversial privatization deals.[^1]
 
 ## Career Timeline
 
 | Year | Event |
 |------|-------|
+| 1940 | Born Carlos Slim Helú in Mexico City |
 | 1990 | Acquired Telmex in controversial privatization |
 | 2010 | Became world's richest person |
 
@@ -29,11 +30,11 @@ Mexican telecommunications magnate who became the world's richest man through a 
 
 ## Early Life and Business Formation
 
-Slim was born in Mexico City to a family of Lebanese-Mexican background and began investing at a young age. Over time he consolidated holdings across retail, industrial, and financial sectors, building what became Grupo Carso and related entities.
+Carlos Slim Helú was born in Mexico City to a family of Lebanese-Mexican background and began investing at a young age. Over time he consolidated holdings across retail, industrial, financial, construction, and infrastructure-related sectors, building what became Grupo Carso and related entities. His long-term leadership and ownership of Grupo Carso remains central to his business identity.[^2]
 
 ## Telecommunications Expansion
 
-The acquisition of Telmex during Mexico’s privatization era became the cornerstone of Slim’s wealth, with later growth through América Móvil and other telecom assets across Latin America. Critics have argued that market concentration contributed to high prices and limited competition, while supporters have pointed to investment, network expansion, and modernization.
+The acquisition of Telmex during Mexico’s privatization era became the cornerstone of Slim’s wealth, with later growth through América Móvil and other telecom assets across Latin America.[^3] Critics have argued that market concentration contributed to high prices and limited competition, while supporters have pointed to investment, network expansion, and modernization. His companies have played a significant role in expanding mobile and fixed-line telecom access across Latin America, and his prominence increased substantially during the period of telecom privatization and expansion in Mexico and the broader region.[^2]
 
 ## Regulation and Competition Debates
 
@@ -45,7 +46,13 @@ Slim was at times ranked as the world’s richest person in major wealth lists, 
 
 ## Philanthropy
 
-Through foundations and charitable programs, Slim has funded health, education, culture, and disaster-relief initiatives. Evaluations of his philanthropy vary, but it has been a significant component of his public image.
+Through foundations and charitable programs, most prominently the Carlos Slim Foundation (Fundación Carlos Slim), Slim has funded health, education, culture, and disaster-relief initiatives. Evaluations of his philanthropy vary, but it has been a significant component of his public image.
+
+## See Also
+
+- Grupo Carso
+- América Móvil
+- Telmex
 
 ## References (Additional)
 

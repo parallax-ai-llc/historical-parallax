@@ -1,4 +1,6 @@
 ---
+id: "andres-iniesta"
+aliases: ["andr-s-iniesta"]
 name: "Andrés Iniesta"
 birth: "1984-05-11"
 nationality: "Spanish"
@@ -6,7 +8,7 @@ occupation: ["Footballer", "Midfielder", "Athlete"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/Andr%C3%A9s_Iniesta_%28cropped%29.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta"
-lastUpdated: "2026-03-12"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -29,6 +31,10 @@ Iniesta made his first-team debut for FC Barcelona in October 2002 under coach L
 
 Iniesta's trophy cabinet is among the most decorated in football history. With FC Barcelona, he won nine La Liga titles, four UEFA Champions League titles, and six Copa del Rey trophies between 2002 and 2018. Internationally, he was a core member of the Spanish national team that won three consecutive major tournaments: UEFA Euro 2008, the 2010 FIFA World Cup, and UEFA Euro 2012. He was named UEFA Best Player in Europe in 2012 and finished third in the Ballon d'Or that same year. He scored the extra-time winner in the 2010 World Cup Final against the Netherlands, a goal that secured Spain's 1–0 victory in Johannesburg. After leaving Barcelona in 2018, he joined Vissel Kobe in Japan, later moving to UAE club Emirates Club before retiring in 2023.
 
+## Style of Play
+
+Iniesta was used mainly as an interior midfielder in Barcelona's possession-oriented system. He was a technical playmaker with elite ball retention, press resistance, and spatial awareness, effective at carrying the ball through midfield pressure, creating overloads, and enabling team structure through quick combination passing in tight spaces and intelligent positioning. His influence is often described as less about raw goal totals and more about tempo control, chance creation, and decisive contributions in major matches.
+
 ## Controversies & Criticism
 
 Iniesta's career was notably free of major controversies. He was widely respected for his professionalism and sportsmanship. He has spoken publicly about his struggles with depression following the death of close friend Dani Jarque in 2009, helping to raise awareness of mental health issues in professional sport. His shirt dedication to Jarque after the World Cup Final goal was widely praised. Some critics noted that his quieter demeanor meant he was occasionally undervalued in Ballon d'Or rankings relative to his actual impact on matches and titles won.
@@ -36,6 +42,20 @@ Iniesta's career was notably free of major controversies. He was widely respecte
 ## Legacy & Influence
 
 Iniesta is considered a defining figure of the tiki-taka era that transformed football tactics globally. His style — economical, intelligent, and devastatingly effective — influenced a generation of midfielders. He departed Barcelona in 2018 as a club legend, having made 674 official appearances and scored 57 goals. In 2023, he was honored with a statue outside Camp Nou. His willingness to discuss mental health publicly added a dimension of importance to his public legacy beyond sport.
+
+## Career Timeline
+
+| Year | Event |
+|------|-------|
+| 1984 | Born in Fuentealbilla, Spain |
+| 1996 | Joined FC Barcelona's La Masia academy |
+| 2002 | First-team debut for FC Barcelona |
+| 2008 | Won UEFA Euro 2008 with Spain |
+| 2009 | Won the treble with Barcelona (La Liga, Copa del Rey, Champions League) |
+| 2010 | Scored the World Cup-winning goal in the final against the Netherlands |
+| 2012 | Won UEFA Euro 2012; named UEFA Best Player in Europe |
+| 2018 | Left Barcelona for Vissel Kobe |
+| 2023 | Retired from professional football |
 
 ## References
 

@@ -8,7 +8,7 @@ occupation: ["Mathematician", "Physicist", "Philosopher of Science"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/73/Henri_Poincar%C3%A9-2.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henri_Poincar%C3%A9"
-lastUpdated: "2025-12-29"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary

@@ -1,14 +1,15 @@
 ---
 id: "antonio-de-oliveira-salazar"
+aliases: ["ant-nio-de-oliveira-salazar"]
 name: "António de Oliveira Salazar"
 birth: "1889-04-28"
 death: "1970-07-27"
 nationality: "Portugal"
-occupation: ["Economist", "Politician", "Prime Minister", "University Professor"]
+occupation: ["Economist", "Politician", "Prime Minister", "University Professor", "Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Ant%C3%B3nio_de_Oliveira_Salazar_1940.png"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ant%C3%B3nio_de_Oliveira_Salazar"
-lastUpdated: "2025-12-20"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -237,6 +238,17 @@ Said on April 13, 1961, this order marked the beginning of Portugal's colonial w
 > "Teach your sons to work, teach your daughters modesty, teach all the virtue of economy. And if not make them saints, at least make them Christians."
 
 This quote encapsulated the Estado Novo's conservative social ideology, emphasizing traditional gender roles, economic thrift, and Catholic values.[^113]
+
+---
+
+## Related Topics
+
+- Estado Novo (Portugal)
+- PIDE/DGS (Portuguese political police)
+- Carnation Revolution (1974)
+- Portuguese Colonial War (1961–1974)
+- Corporatism and authoritarian political theory in 20th-century Europe
+- Decolonization and the collapse of European empires after World War II
 
 ---
 

@@ -8,7 +8,7 @@ occupation: ["Politician", "Prime Minister", "Lawyer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d1/Orb%C3%A1n_Viktor_2023.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Viktor_Orb%C3%A1n"
-lastUpdated: "2025-12-25"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary

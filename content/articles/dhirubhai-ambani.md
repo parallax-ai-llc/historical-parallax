@@ -9,7 +9,7 @@ occupation: ["Businessman", "Industrialist", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Dhirubhai_Ambani_2002_stamp_of_India.jpg/237px-Dhirubhai_Ambani_2002_stamp_of_India.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dhirubhai_Ambani"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary

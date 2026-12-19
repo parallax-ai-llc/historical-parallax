@@ -8,7 +8,7 @@ occupation: ["Computer Scientist", "Entrepreneur", "Business Executive", "Philan
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Sergey_Brin_Ted_2010.jpg/1200px-Sergey_Brin_Ted_2010.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sergey_Brin"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -117,7 +117,7 @@ As an immigrant who arrived in America as a six-year-old refugee from Soviet ant
 
 Brin's decision to return from retirement in 2023 to work on artificial intelligence research, particularly Google's Gemini system, demonstrates his continued influence and adaptability[^99]. At a time when AI represents the next major technological disruption, his active participation ensures his legacy will extend into this new era rather than remaining confined to the search engine age[^100].
 
-The institutional structures Brin helped create will likely endure for decades. Alphabet Inc., the holding company he served as president, represents an organizational model for managing diverse technological initiatives under one corporate umbrella[^101]. The "moonshot" approach to innovation he championed—pursuing ambitious, potentially transformative projects even when commercial success is uncertain—has influenced how other technology companies think about research and development[^102].
+The institutional structures Brin helped create will likely endure for decades. Alphabet Inc., the holding company he served as president, represents an organizational model for managing diverse technological initiatives under one corporate umbrella[^101]. The "moonshot" approach to innovation he championed—pursuing ambitious, potentially transformative projects even when commercial success is uncertain—has influenced how other technology companies think about research and development[^102]. Google's advertising systems, built during Brin's years of technical leadership, also helped define how many free internet services would be funded and optimized, while the company's blend of academic-style research with production engineering made it a widely cited example of scaling a research organization[^1].
 
 ---
 

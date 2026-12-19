@@ -9,7 +9,7 @@ occupation: ["Entrepreneur", "Business Executive", "Investor", "Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Lei_Jun_at_Xiaomi_launch_event.jpg/440px-Lei_Jun_at_Xiaomi_launch_event.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lei_Jun"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary

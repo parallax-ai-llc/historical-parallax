@@ -8,7 +8,7 @@ occupation: ["Entrepreneur", "Chef"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Alain_Ducasse.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alain_Ducasse"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -25,6 +25,10 @@ Alain Ducasse is a Monegasque-French chef and restaurateur who built the world's
 | 2000 | Earned three Michelin stars at Alain Ducasse au Plaza Athénée, Paris |
 | 2005 | Opened Ducasse training school |
 | 2024 | Ducasse group operated 30+ restaurants globally |
+
+## Culinary Approach and Education
+
+Monaco-based, Ducasse is known for contemporary French cuisine, hospitality operations, and culinary education initiatives; his group encompasses fine-dining restaurants in France, Monaco, and other global cities as well as culinary schools, with a long-running presence in the Michelin Guide through multiple restaurants operating under his name.[^1]
 
 ## References
 

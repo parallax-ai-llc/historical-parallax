@@ -1,4 +1,5 @@
 ---
+id: "elon-musk"
 aliases: ["elon-musk-dup2","elon-musk-dup3","elon-musk-dup4","elon-musk-duplicate"]
 name: Elon Musk
 birth: "1971-06-28"
@@ -321,6 +322,12 @@ Born June 28, 1971, in Pretoria, South Africa:
 - Stock manipulation accusations
 - Conspiracy theories
 - Reinstated controversial accounts on X
+- Public statements on social media and in interviews frequently scrutinized for their market and regulatory implications
+
+### Promises vs. Timelines
+
+**Missed Targets**:
+- Criticized for ambitious product and mission targets that repeatedly slip relative to initial public expectations
 
 ### Personal Life
 

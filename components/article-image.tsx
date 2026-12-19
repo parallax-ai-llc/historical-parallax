@@ -7,9 +7,13 @@ interface ArticleImageProps {
   src: string;
   alt: string;
   priority?: boolean;
+  /** Attribution shown under the image (author and license). */
+  credit?: string;
+  /** Image file page the credit links to. */
+  source?: string;
 }
 
-export function ArticleImage({ src, alt, priority = false }: ArticleImageProps) {
+export function ArticleImage({ src, alt, priority = false, credit, source }: ArticleImageProps) {
   const [hasError, setHasError] = React.useState(false);
 
   if (hasError) {
@@ -33,7 +37,20 @@ export function ArticleImage({ src, alt, priority = false }: ArticleImageProps) 
         loading={priority ? "eager" : "lazy"}
         sizes="(max-width: 768px) 100vw, 320px"
       />
-      <figcaption className="sr-only">{alt}</figcaption>
+      {credit ? (
+        <figcaption className="mt-2 max-w-[320px] text-xs text-muted-foreground">
+          <span className="sr-only">{alt}. </span>
+          {source ? (
+            <a href={source} target="_blank" rel="noopener noreferrer" className="hover:underline">
+              {credit}
+            </a>
+          ) : (
+            credit
+          )}
+        </figcaption>
+      ) : (
+        <figcaption className="sr-only">{alt}</figcaption>
+      )}
     </figure>
   );
 }

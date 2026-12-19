@@ -8,12 +8,12 @@ occupation: ["Venture Capitalist", "Journalist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/63/Michael_Moritz_2013.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michael_Moritz"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
 
-Michael Moritz is a Welsh-American venture capitalist and former partner at Sequoia Capital, one of Silicon Valley's most successful firms. He led investments in Google, Yahoo, PayPal, YouTube, LinkedIn, and many other major tech companies. Before venture capital, he was a journalist at Time magazine and wrote a book about Apple. His investments have generated some of the highest returns in venture capital history.
+Michael Moritz is a Welsh-American venture capitalist and former partner at Sequoia Capital, one of Silicon Valley's most successful firms. He led investments in Google, Yahoo, PayPal, YouTube, LinkedIn, and many other major tech companies. Before venture capital, he was a journalist at Time magazine and wrote a book about Apple. His investments have generated some of the highest returns in venture capital history.[^1]
 
 ## Career Timeline
 

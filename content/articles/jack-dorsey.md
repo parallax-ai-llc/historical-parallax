@@ -8,7 +8,7 @@ occupation: ["Entrepreneur", "Software Engineer", "Business Executive", "Philant
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Jack_Dorsey_2014_%28cropped%29.jpg/800px-Jack_Dorsey_2014_%28cropped%29.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jack_Dorsey"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -406,4 +406,4 @@ Technology ethicists argue that Dorsey's advocacy for decentralization and Bitco
 [^161]: [Jack Dorsey Quotes - BrainyQuote](https://www.brainyquote.com/authors/jack-dorsey-quotes)
 [^162]: [58 Jack Dorsey Quotes - Wisdomly](https://www.wisdomly.net/jack-dorsey-6450.php)
 [^163]: [Africa 'Will Define' the Future of Bitcoin - Cointelegraph](https://cointelegraph.com/news/africa-will-define-the-future-of-bitcoin-twitter-ceo-jack-dorsey)
-[^164]: [Why Jack Dorsey Started Meditating - EastWesticism](https://www.eastwesticism.org/why-jack-dorsey-meditates/)
+[^164]: [Why Jack Dorsey Started Meditating - EastWesticism](https://www.eastwesticism.org/why-jack-dorsey-meditates/)

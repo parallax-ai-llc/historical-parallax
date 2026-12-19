@@ -8,12 +8,12 @@ occupation: ["Software engineer", "Technology entrepreneur"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Beom-su"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
 
-Kim Beom-su is a Korean software engineer who founded Kakao Corporation, the company behind KakaoTalk, South Korea's dominant messaging platform used by over 90% of the population. His engineering innovations in mobile messaging, payments, and AI have made Kakao one of Korea's most important technology companies.
+Kim Beom-su is a Korean software engineer who founded Kakao Corporation, the company behind KakaoTalk, South Korea's dominant messaging platform used by over 90% of the population. His engineering innovations in mobile messaging, payments, and AI have made Kakao one of Korea's most important technology companies.[^1]
 
 ## Career Timeline
 

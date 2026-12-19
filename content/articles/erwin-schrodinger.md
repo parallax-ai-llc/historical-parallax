@@ -8,7 +8,7 @@ occupation: ["Theoretical Physicist", "Professor", "Philosopher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Erwin_Schr%C3%B6dinger_%281933%29.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger"
-lastUpdated: "2025-12-28"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -31,7 +31,7 @@ In fall 1906, Schrödinger entered the University of Vienna, where he studied un
 
 ## Rise to Prominence
 
-Following his doctorate, Schrödinger returned to the Second Physical Institute of the University of Vienna in October 1911 as an assistant to Franz Exner.[^15] His academic progress was temporarily interrupted by World War I, during which he served in the Austrian military. Despite the disruption, he completed his habilitation (venia legendi) on September 1, 1914, which granted him the right to teach at universities.[^16]
+Following his doctorate, Schrödinger returned to the Second Physical Institute of the University of Vienna in October 1911 as an assistant to Franz Exner.[^15] His academic progress was temporarily interrupted by World War I, during which he served in the Austrian military as an artillery officer.[^1] Despite the disruption, he completed his habilitation (venia legendi) on September 1, 1914, which granted him the right to teach at universities.[^16]
 
 After the war, in 1920, Schrödinger married Annemarie Bertel and took up an academic position as assistant to Max Wien, followed by positions at Stuttgart and Breslau.[^17] In the early 1920s, he accepted a position at the University of Zurich, replacing Max von Laue, where he would settle for six years in what became the most fruitful period of his career.[^18] During his time in Zurich, Schrödinger focused intensely on theoretical physics while also pursuing diverse interests including color theory and statistical mechanics.
 
@@ -190,7 +190,7 @@ Educational institutions and physics departments face ongoing challenges in how 
 | 1906 | Began studies at University of Vienna |
 | 1910 | Received doctorate under Friedrich Hasenöhrl |
 | 1911 | Returned to University of Vienna as assistant to Franz Exner |
-| 1914 | Awarded habilitation degree on September 1; World War I service began |
+| 1914 | Awarded habilitation degree on September 1; World War I service began as an artillery officer |
 | 1920 | Married Annemarie Bertel; appointed to University of Zurich |
 | 1921 | Appointed to University of Zurich (replacing von Laue) |
 | 1926 | Published wave equation papers in January; revolutionized quantum mechanics |

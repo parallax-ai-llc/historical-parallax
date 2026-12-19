@@ -7,7 +7,7 @@ occupation: ["Politician", "Trade Union Leader", "President of Brazil"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Luiz_In%C3%A1cio_Lula_da_Silva_2023.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luiz_In%C3%A1cio_Lula_da_Silva"
-lastUpdated: "2025-12-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary

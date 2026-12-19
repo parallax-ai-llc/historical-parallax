@@ -4,11 +4,11 @@ aliases: ["jack-ma-dup2","jack-ma-dup3","jack-ma-duplicate"]
 name: "Jack Ma"
 birth: "1964-09-10"
 nationality: "China"
-occupation: ["Entrepreneur", "Businessman", "Philanthropist", "Former Teacher"]
+occupation: ["Entrepreneur", "Businessman", "Philanthropist", "Former Teacher", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Enabling_eCommerce-_Small_Enterprises%2C_Global_Players_%2839008130265%29_%28cropped%29.jpg/440px-Enabling_eCommerce-_Small_Enterprises%2C_Global_Players_%2839008130265%29_%28cropped%29.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jack_Ma"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary

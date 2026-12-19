@@ -1,45 +1,54 @@
 ---
 id: "felicien-kabuga"
-name: "Felicien Kabuga"
+aliases: ["f-licien-kabuga"]
+name: "Félicien Kabuga"
 birth: "1935-01-01"
-death: "N/A (Imprisoned)"
+death: "Unknown"
 nationality: "Rwanda"
 occupation: ["War Criminal", "Financier"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/F%C3%A9licien_Kabuga"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
-Félicien Kabuga is a Rwandan businessman and alleged financier of the 1994 Rwandan genocide. He funded Radio Télévision Libre des Mille Collines which incited genocide. He was one of the most wanted fugitives for 25 years before being arrested in Paris in 2020.
 
-## Early Life
-Felicien Kabuga was born on 1935-01-01 in Rwanda. Details of early life shaped the path that would lead to a criminal career. [^1]
-
-## Criminal Career
-As a war criminal, Felicien Kabuga became known for criminal activities that drew significant attention from law enforcement and the public. [^2]
-
-## Capture / Downfall
-Felicien Kabuga's criminal career came to an end through law enforcement action or other circumstances. [^3]
-
-## Positive Perspectives
-- The case contributed to advances in criminal justice and law enforcement techniques [^4]
-- Led to increased public awareness about this type of crime
-
-## Negative Perspectives
-- Caused significant harm to victims and communities [^5]
-- Their criminal activities had lasting negative impacts on society
+Rwandan businessman who financed the 1994 genocide and helped establish Radio Télévision Libre des Mille Collines, which broadcast anti-Tutsi propaganda. Long one of the world's most wanted fugitives, he evaded capture for 26 years before arrest in Paris.[^1]
 
 ## Career Timeline
+
 | Year | Event |
 |------|-------|
-| 1935 | Born |
-| ? | Career ended |
+| 1935 | Born in Rwanda |
+| 1994 | Financed Interahamwe militias and genocide |
+| 1997 | Indicted by ICTR |
+| 2020 | Arrested in Paris after 26 years as fugitive |
+| 2023 | Trial ongoing at UN mechanism in The Hague |
+
+## Additional Context
+
+Kabuga is widely described as a key financial figure linked to the 1994 genocide against the Tutsi in Rwanda. Allegations against him emphasized the enabling role of money, procurement, and media influence in mass violence, rather than direct battlefield command.
+
+### Alleged Forms of Support
+
+- **Financing and procurement**: Prosecutors alleged he helped fund or facilitate the acquisition of resources for extremist militias.
+- **Media**: His association with RTLM is often highlighted because broadcasts are widely documented as inciting violence and reinforcing anti-Tutsi ideology.
+
+### International Justice Process
+
+- The **ICTR indictment (1997)** placed him among high-profile fugitives sought for genocide-related crimes.
+- After the ICTR closed, related cases were handled by successor mechanisms under the United Nations framework.
+- His **2020 arrest in France** was treated as a major development because he had evaded capture for decades using false identities and support networks.
+
+### Broader Significance
+
+Kabuga’s prosecution is commonly discussed as part of a broader effort to demonstrate that genocide accountability extends to alleged financiers and propagandists, not only direct perpetrators.
+
+### Proceedings Note
+
+Accounts of the case note that complex procedural issues and questions of fitness to stand trial can affect the pace of international-crimes proceedings.
 
 ## References
-[^1]: Encyclopedia of Criminal History.
-[^2]: International Criminal Records.
-[^3]: Court and law enforcement records.
-[^4]: Criminal Justice Reform Studies.
-[^5]: Victim impact documentation.
+
+[^1]: Wikipedia, "Félicien Kabuga" - https://en.wikipedia.org/wiki/F%C3%A9licien_Kabuga

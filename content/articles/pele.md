@@ -1,13 +1,14 @@
 ---
+id: "pele"
 name: "Pelé"
 birth: "1940-10-23"
 death: "2022-12-29"
 nationality: "Brazilian"
-occupation: ["Football Player", "Sports Minister", "Ambassador"]
+occupation: ["Football Player", "Sports Minister", "Ambassador", "Athlete"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Pele_by_John_Mathew_Smith.jpg/800px-Pele_by_John_Mathew_Smith.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pel%C3%A9"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -48,6 +49,10 @@ Joined at 15. Became star immediately.
 - Vision, creativity
 - Acrobatic goals
 - Made teammates better
+- Two-footed shooting and strong aerial ability
+- Creativity in tight spaces, combining playmaking with goal scoring
+
+Santos' international tours made him a central figure of the club's global profile, and he won major domestic and continental titles there.
 
 ### New York Cosmos (1975-1977)
 
@@ -101,7 +106,7 @@ Official estimates vary (different counting methods):
 - National hero
 
 **Commercial:**
-Endorsed products globally. Among first football superstars to become global brand.
+Endorsed products globally. Among first football superstars to become global brand. One of the first truly global sports superstars, his name became closely associated with the international commercialization of football and with Brazil's national sporting identity.
 
 ---
 
@@ -126,6 +131,8 @@ Debate (Pelé vs. Maradona vs. Messi) continues. Pelé's accomplishments in era 
 - Made Brazil synonymous with "beautiful game"
 - Helped globalize football
 - Standard for greatness
+- Shaped the worldwide image of Brazilian football
+- At the New York Cosmos, increased attention to football (soccer) in the United States
 
 **"The King":**
 Only athlete universally called "king" of their sport.
@@ -167,3 +174,5 @@ Only athlete universally called "king" of their sport.
 - FIFA records
 - Historical footage
 - Sports journalism
+- Wikipedia, "Pelé" — https://en.wikipedia.org/wiki/Pel%C3%A9
+- Britannica, "Pelé" (overview) — https://www.britannica.com/biography/Pele-Brazilian-athlete

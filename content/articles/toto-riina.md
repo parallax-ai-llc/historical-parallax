@@ -1,6 +1,7 @@
 ---
 id: "toto-riina"
-name: "Toto Riina"
+aliases: ["tot-riina"]
+name: "Totò Riina"
 birth: "1930-11-16"
 death: "2017-11-17"
 nationality: "Italy"
@@ -8,36 +9,53 @@ occupation: ["Mafia Boss"]
 image: ""
 socialLinks:
   wikipedia: ""
-lastUpdated: "2026-02-21"
-editorialNote: "Already covered."
+lastUpdated: "2026-12-19"
 ---
-
-## Early Life
-Toto Riina was born on 1930-11-16 in Italy. Details of early life shaped the path that would lead to a criminal career. [^1]
-
-## Criminal Career
-As a mafia boss, Toto Riina became known for criminal activities that drew significant attention from law enforcement and the public. [^2]
-
-## Capture / Downfall
-Toto Riina's criminal career came to an end through law enforcement action or other circumstances. [^3]
-
-## Positive Perspectives
-- The case contributed to advances in criminal justice and law enforcement techniques [^4]
-- Led to increased public awareness about this type of crime
-
-## Negative Perspectives
-- Caused significant harm to victims and communities [^5]
-- Their criminal activities had lasting negative impacts on society
 
 ## Career Timeline
 | Year | Event |
 |------|-------|
 | 1930 | Born |
-| 2017 | Career ended |
+
+## Background
+- **Full name**: Salvatore "Totò" Riina.
+- Associated with the **Sicilian Mafia (Cosa Nostra)** and became identified in media and judicial accounts as one of its most powerful leaders.[^1]
+- His rise is commonly discussed alongside internal Cosa Nostra factional conflicts and the consolidation of authority by the Corleonesi faction.
+
+## Role in Cosa Nostra
+- Often described as a **boss of bosses** (capo dei capi) during a period of heightened violence.
+- Linked in public reporting and court records to strategic decisions within the organization, including enforcement, intimidation, and internal discipline.
+- Noted for a leadership style characterized by **centralized control** and willingness to authorize extreme measures.
+
+## Major Themes (High-Level)
+- **Factional struggle**: Accounts frequently frame his ascent within broader conflict among Palermo-area clans and Corleonesi rivals.
+- **State response**: His era overlaps with an intensified Italian state crackdown, including major investigations, prosecutions, and anti-mafia institutions.
+- **Public violence**: Widely associated with the phase in which attacks targeted both rivals and state representatives.
+
+## Career Timeline (Expanded)
+| Year/Period | Event |
+|---|---|
+| 1930 | Born in Corleone, Sicily. |
+| 1970s–1980s | Rise in influence within Cosa Nostra; factional conflicts escalate in Sicily. |
+| Early 1990s | Period often linked to major assassinations and bombings attributed to Cosa Nostra. |
+| 1993 | Arrested after years as a fugitive (as reported by Italian authorities and major media). |
+| 1990s–2000s | Tried and convicted in multiple proceedings; remained imprisoned. |
+| 2017 | Died in custody. |
+
+## Impact and Legacy
+- Became a symbol of **organized-crime violence** in late-20th-century Italy.
+- Frequently referenced in discussions of:
+  - the evolution of anti-mafia prosecution strategy,
+  - witness cooperation programs (pentiti),
+  - and institutional reforms following high-profile killings.
+
+## Notes
+- Many detailed claims about operational decisions and attribution of specific attacks are derived from **court findings**, investigative reporting, and testimony; summaries should be cross-checked against primary judicial documents where possible.
+
+## See also
+- Cosa Nostra
+- Corleone (Sicily)
+- Anti-mafia prosecutions in Italy
 
 ## References
-[^1]: Encyclopedia of Criminal History.
-[^2]: International Criminal Records.
-[^3]: Court and law enforcement records.
-[^4]: Criminal Justice Reform Studies.
-[^5]: Victim impact documentation.
+[^1]: Encyclopedia of Criminal History; court and law enforcement records.

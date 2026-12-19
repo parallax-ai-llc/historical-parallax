@@ -8,7 +8,7 @@ occupation: ["Entrepreneur", "Technologist"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cho_Won-hyuk"
-lastUpdated: "2026-02-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -25,7 +25,7 @@ Placeholder for additional Korean entrepreneur coverage.
 
 ### Overview
 
-- This page is a short biographical stub for **Cho Won-hyuk**, a South Korean entrepreneur/technologist.
+- This page is a short biographical stub for **Cho Won-hyuk**, a South Korean entrepreneur/technologist.[^1]
 - The current entry is intentionally **high-level** and is meant to be expanded as more independent sources are added.
 
 ### Why the coverage is brief
@@ -42,7 +42,9 @@ Placeholder for additional Korean entrepreneur coverage.
 
 ### Research notes
 
-- Use consistent romanization (e.g., "Cho Won-hyuk") and include Korean name spelling if a reliable source provides it.
+- Use consistent romanization (e.g., "Cho Won-hyuk") and include Korean name spelling if a reliable source provides it. Alternative romanizations such as "Won-hyeok" or "Wonhyuk" have caused duplicate entries and should be checked during disambiguation.
+- Confirm whether "Cho Won-hyuk" is the intended individual or a name collision, and verify date and place of birth (the current 1960-01-01 date is a placeholder-style value) and education before expanding the profile.
+- Use Wikipedia as an index to source discovery rather than as the sole authority.
 - Prefer primary/archival sources where possible (official company records, filings) and corroborate with reputable secondary reporting.
 
 ## References

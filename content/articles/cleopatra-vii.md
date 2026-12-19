@@ -8,7 +8,7 @@ occupation: ["Pharaoh", "Queen", "Political Leader", "Diplomat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Posthumous_painted_portrait_of_Cleopatra_VII_of_Egypt%2C_from_Herculaneum%2C_Italy.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cleopatra"
-lastUpdated: "2025-12-20"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -383,7 +383,7 @@ Defenders of the casting argued that challenging Eurocentric historical narrativ
 
 ### Political Legacy
 
-Cleopatra's political legacy is paradoxical—she failed to preserve Egyptian independence yet became an enduring symbol of resistance against imperial domination. Her defeat and Egypt's absorption into Rome marked the end of three millennia of independent Egyptian civilization, making her reign simultaneously the culmination and termination of pharaonic tradition. However, the manner of her resistance—attempting to manipulate Roman politics rather than futilely opposing Roman military might—demonstrated sophisticated understanding of power dynamics and political strategy. [^243][^244]
+Cleopatra's political legacy is paradoxical—she failed to preserve Egyptian independence yet became an enduring symbol of resistance against imperial domination. Her defeat and Egypt's absorption into Rome marked the end of three millennia of independent Egyptian civilization, making her reign simultaneously the culmination and termination of pharaonic tradition. However, the manner of her resistance—attempting to manipulate Roman politics rather than futilely opposing Roman military might—demonstrated sophisticated understanding of power dynamics and political strategy. She remained the last significant independent ruler of Egypt until the twentieth century. [^243][^244][^319]
 
 Her relationships with Caesar and Antony influenced the Roman Republic's final transformation into the Empire. The resources gained from conquering Egypt provided Octavian/Augustus with wealth essential for establishing the Principate and maintaining his position as first emperor. Some historians argue that Caesar's experience with Hellenistic monarchy in Egypt influenced his own political ambitions and the imperial system that followed his death. In this sense, Cleopatra indirectly contributed to Rome's political evolution, though not in ways she intended or desired. [^245][^246]
 
@@ -403,7 +403,7 @@ Cleopatra has appeared in more artistic works than virtually any historical figu
 
 Visual arts have depicted Cleopatra across centuries and styles. Renaissance and Baroque painters created numerous works showing Cleopatra's death, her meetings with Caesar and Antony, or her legendary beauty. Notable examples include Giovanni Battista Tiepolo's "The Banquet of Cleopatra" (1743-1744), Alexandre Cabanel's "Cleopatra Testing Poisons on Condemned Prisoners" (1887), and countless other paintings. These visual representations often revealed more about their creators' contemporary concerns—sexuality, Orientalism, exoticism, power—than historical accuracy. [^257][^258]
 
-Cinema has particularly embraced Cleopatra, producing numerous film adaptations. The 1963 film "Cleopatra" starring Elizabeth Taylor became legendary for its extravagant production, massive budget overruns, and the real-life romance between Taylor and Richard Burton (who played Antony). This film solidified popular imagination's image of Cleopatra as extraordinarily beautiful, lavishly dressed, and irresistibly seductive—an image drawing more from Hollywood glamour than historical evidence but nonetheless profoundly influential. Other notable films include the 1934 Cecil B. DeMille version with Claudette Colbert and various television adaptations. [^259][^260]
+Cinema has particularly embraced Cleopatra, producing numerous film adaptations. The 1963 film "Cleopatra" starring Elizabeth Taylor became legendary for its extravagant production, massive budget overruns, and the real-life romance between Taylor and Richard Burton (who played Antony). This film solidified popular imagination's image of Cleopatra as extraordinarily beautiful, lavishly dressed, and irresistibly seductive—an image drawing more from Hollywood glamour than historical evidence but nonetheless profoundly influential. Other notable films include the silent-era "Cleopatra" (1917) starring Theda Bara, the 1934 Cecil B. DeMille version with Claudette Colbert and various television adaptations. [^259][^260][^319]
 
 ### Monuments and Memorials
 
@@ -864,5 +864,7 @@ In terms of cultural impact and legacy, Cleopatra ranks among history's most inf
 [^146]: Nexus Newsfeed, ["The final fates of the children of Cleopatra VII"](https://nexusnewsfeed.com/article/ancient-origins/the-final-fates-of-the-children-of-cleopatra-vii/)
 
 [^147]: Bartleby, ["Cleopatra Impact"](https://www.bartleby.com/essay/Cleopatra-Impact-C6A26129C197EC29)
+
+[^319]: Plutarch, *Life of Antony*; Stacy Schiff, *Cleopatra: A Life* (2010); archaeological evidence and modern scholarship
 
 **Note on Sources:** This article draws from 147+ diverse sources including academic journals, historical encyclopedias, museum collections, archaeological reports, news outlets, and scholarly analyses. Sources span multiple countries and perspectives (Egyptian, British, American, Greek, international) and include both recent scholarship (2023-2025) and established historical references. The variety reflects commitment to balanced, comprehensive research beyond Wikipedia-centric approaches.

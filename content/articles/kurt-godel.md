@@ -8,7 +8,7 @@ occupation: ["Mathematician", "Logician", "Philosopher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/1925_kurt_g%C3%B6del.png/800px-1925_kurt_g%C3%B6del.png"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kurt_G%C3%B6del"
-lastUpdated: "2025-12-29"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -53,7 +53,7 @@ In set theory, Gödel made equally significant contributions. His 1938 monograph
 
 Gödel also made important contributions to philosophy, particularly in metaphysics and the philosophy of mathematics. He was a committed mathematical Platonist, believing that mathematical objects have objective existence independent of human minds[^29]. This philosophical stance, while controversial, influenced his mathematical work and his interpretation of his own theorems. In the 1940s and 1950s, he wrote extensively on philosophical topics, including critiques of logical positivism and defenses of mathematical realism[^30].
 
-One of Gödel's most intriguing contributions came in the field of general relativity. In 1949, he discovered a solution to Einstein's field equations that described a rotating universe in which closed timelike curves exist, meaning that time travel to the past would theoretically be possible[^31]. These "Gödel universes" or "Gödel metrics" demonstrated that Einstein's equations permit strange cosmological models, though our actual universe does not appear to have the properties of Gödel's solution[^32]. Einstein was both fascinated and troubled by this result, which highlighted unexpected features of his own theory[^33].
+One of Gödel's most intriguing contributions came in the field of general relativity. In 1949, he discovered a solution to Einstein's field equations that described a rotating universe in which closed timelike curves exist, meaning that time travel to the past would theoretically be possible[^31]. These "Gödel universes" or "Gödel metrics" demonstrated that Einstein's equations permit strange cosmological models, though our actual universe does not appear to have the properties of Gödel's solution[^32]. Einstein was both fascinated and troubled by this result, which highlighted unexpected features of his own theory[^33]. In 1951, Gödel received the first Albert Einstein Award in recognition of his contributions to logic and mathematics[^117].
 
 In his later years, Gödel worked on what he called his ontological proof of God's existence, a modern version of the ontological argument originally proposed by Anselm of Canterbury and later developed by Leibniz[^34]. Though he did not publish this work during his lifetime, it was discovered among his papers after his death and has since been the subject of considerable philosophical discussion and formal analysis[^35]. The proof attempts to demonstrate God's existence through pure logic and the concept of positive properties, though it remains controversial among philosophers[^36].
 
@@ -168,7 +168,7 @@ Mental health professionals and biographers have discussed whether Gödel's psyc
 | 1946 | Becomes permanent member of Institute for Advanced Study |
 | 1948 | Becomes U.S. citizen; nearly derails citizenship hearing by discussing constitutional loophole |
 | 1949 | Publishes solution to Einstein's field equations allowing time travel (Gödel universes) |
-| 1951 | Delivers Gibbs Lecture to the American Mathematical Society |
+| 1951 | Delivers Gibbs Lecture to the American Mathematical Society; receives the first Albert Einstein Award |
 | 1955 | Death of Albert Einstein, his closest friend at IAS |
 | 1970 | Works on ontological proof of God's existence (unpublished during lifetime) |
 | 1974 | Receives National Medal of Science |
@@ -424,3 +424,5 @@ Mental health professionals and biographers have discussed whether Gödel's psyc
 [^115]: Quoted in Wang (1987), p. 186.
 
 [^116]: Wang (1987), p. 120.
+
+[^117]: Wikipedia, "Kurt Gödel" - https://en.wikipedia.org/wiki/Kurt_G%C3%B6del

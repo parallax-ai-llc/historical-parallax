@@ -8,12 +8,14 @@ occupation: ["Entrepreneur", "Financier"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carl_Icahn"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
 
-Carl Icahn is one of Wall Street's most feared activist investors, known for taking large stakes in companies and pushing for changes to increase shareholder value. He gained fame with his hostile takeover of TWA in 1985. His investment style, known as the 'Icahn Lift,' involves buying undervalued companies and pressuring management for change. He has targeted major corporations including Apple, eBay, and Herbalife.
+Carl Icahn is one of Wall Street's most feared activist investors, known for taking large stakes in companies and pushing for changes to increase shareholder value. He gained fame with his hostile takeover of TWA in 1985. His investment style, known as the 'Icahn Lift,' involves buying undervalued companies and pressuring management for change. He has targeted major corporations including Apple, eBay, and Herbalife.[^1]
+
+Carl C. Icahn is widely associated with the public investment holding company Icahn Enterprises. His activist approach involves buying significant stakes and pushing for changes such as divestitures, governance reforms, or strategic alternatives; themes often associated with his public profile include shareholder activism and proxy contests, corporate restructurings and spin-offs, and an emphasis on capital allocation (buybacks and dividends) and management accountability.[^1]
 
 ## Career Timeline
 

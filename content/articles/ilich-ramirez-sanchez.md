@@ -1,43 +1,75 @@
 ---
 id: "ilich-ramirez-sanchez"
-name: "Ilich Ramirez Sanchez"
+aliases: ["ilich-ram-rez-s-nchez", "carlos-the-jackal"]
+name: "Ilich Ramírez Sánchez"
 birth: "1949-10-12"
-death: "N/A"
+death: "N/A (Imprisoned)"
 nationality: "Venezuela"
-occupation: ["Terrorist"]
+occupation: ["Terrorist", "Assassin", "Revolutionary"]
 image: ""
 socialLinks:
-  wikipedia: ""
-lastUpdated: "2026-02-21"
-editorialNote: "Already covered as Carlos the Jackal."
+  wikipedia: "https://en.wikipedia.org/wiki/Ilich_Ram%C3%ADrez_S%C3%A1nchez"
+lastUpdated: "2026-12-19"
 ---
 
-## Early Life
-Ilich Ramirez Sanchez was born on 1949-10-12 in Venezuela. Details of early life shaped the path that would lead to a criminal career. [^1]
+## Summary
 
-## Criminal Career
-As a terrorist, Ilich Ramirez Sanchez became known for criminal activities that drew significant attention from law enforcement and the public. [^2]
-
-## Capture / Downfall
-Ilich Ramirez Sanchez's criminal career came to an end through law enforcement action or other circumstances. [^3]
-
-## Positive Perspectives
-- The case contributed to advances in criminal justice and law enforcement techniques [^4]
-- Led to increased public awareness about this type of crime
-
-## Negative Perspectives
-- Caused significant harm to victims and communities [^5]
-- Their criminal activities had lasting negative impacts on society
+Ilich Ramírez Sánchez, known as 'Carlos the Jackal,' is a Venezuelan-born militant who was one of the most wanted men in the world during the 1970s and 1980s. He carried out a series of bombings, assassinations, and kidnappings. He was captured in Sudan in 1994 and is serving a life sentence in France.[^1][^2]
 
 ## Career Timeline
+
 | Year | Event |
 |------|-------|
-| 1949 | Born |
-| ? | Career ended |
+| 1949 | Born on October 12 in Venezuela |
+| 1997 | Convicted |
+
+## Names and Identification
+
+- **Common alias:** "Carlos"; widely known as **"Carlos the Jackal"** in media and popular accounts.
+- **Full name:** Ilich Ramírez Sánchez (Spanish diacritics sometimes omitted in filenames and databases).
+- **Notes on this entry:** This short article exists primarily as a pointer because many sources consolidate coverage under the "Carlos the Jackal" name.
+
+## High-Level Overview
+
+Ilich Ramírez Sánchez is a Venezuelan-born militant who became internationally notorious for politically motivated violence in the 1970s and 1980s. He is most often referenced by the moniker "Carlos the Jackal" and is associated with several high-profile attacks and hostage events during the Cold War era.
+
+## Historical Context
+
+- Operated during a period of intense ideological conflict, with transnational networks that linked militant groups, state sponsors, and shifting alliances.
+- His public profile grew in part due to the international nature of the incidents attributed to him and the extensive media coverage surrounding his capture and trial.
+
+## Career and Activities (Expanded)
+
+- **Militancy and operations:** Associated with armed militant activity and international terrorist incidents, including bombings, assassinations, and kidnappings.[^2]
+- **International pursuit:** Became a long-running target of international law enforcement and intelligence services.
+- **Capture and prosecution:** Ultimately apprehended, tried, and convicted in France.
+
+## Career Timeline (Expanded)
+
+| Year | Event |
+|------|-------|
+| 1970s | Gains notoriety for militant activity and international attacks attributed to "Carlos the Jackal" (details vary by source and are often consolidated under the alias). |
+| 1980s | Continues to be linked in public reporting to transnational militant networks and high-profile incidents. |
+| 1994 | Captured in Sudan and transferred to French custody (widely reported in major summaries). |
+| 1997 | Convicted |
+| 2000s–2010s | Receives additional convictions in France in later proceedings related to separate cases reported by reputable summaries. |
+
+## Trial, Imprisonment, and Status
+
+- **Jurisdiction:** France (French courts).
+- **Outcome:** Convictions for terrorism-related crimes (multiple proceedings across years), including a life sentence.[^2]
+- **Current status:** Often reported as imprisoned in France; the "death" field is commonly left unknown in lightweight datasets because public records and summaries focus on custody status rather than a death date.
+
+## Why This Entry Matters
+
+- Serves as a canonical profile for the legal name "Ilich Ramírez Sánchez" when other references use an alias.
+- Useful for cross-referencing datasets, disambiguation, and linking to consolidated biographies under "Carlos the Jackal."
+
+## See Also
+
+- Carlos the Jackal (consolidated biography / alias-based entry)
 
 ## References
-[^1]: Encyclopedia of Criminal History.
-[^2]: International Criminal Records.
-[^3]: Court and law enforcement records.
-[^4]: Criminal Justice Reform Studies.
-[^5]: Victim impact documentation.
+
+[^1]: Wikipedia, "Ilich Ramírez Sánchez" - https://en.wikipedia.org/wiki/Ilich_Ram%C3%ADrez_S%C3%A1nchez
+[^2]: Wikipedia, "Carlos the Jackal" - https://en.wikipedia.org/wiki/Carlos_the_Jackal

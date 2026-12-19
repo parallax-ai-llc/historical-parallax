@@ -8,12 +8,20 @@ occupation: ["Merchant", "Entrepreneur"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Im_Sang-ok"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
 
-Im Sang-ok (Lim Sang-ok) was one of the most famous merchants in Korean history during the late Joseon Dynasty. Known as a 'great merchant' (geosang), he built a vast trading network connecting Korea with China and Japan. He is celebrated in Korean popular culture as a symbol of Korean entrepreneurial spirit. His story has been depicted in multiple Korean TV dramas and films about Joseon-era commerce.
+Im Sang-ok (Lim Sang-ok) was one of the most famous merchants in Korean history during the late Joseon Dynasty. Known as a 'great merchant' (geosang), he built a vast trading network connecting Korea with China and Japan. He is celebrated in Korean popular culture as a symbol of Korean entrepreneurial spirit. His story has been depicted in multiple Korean TV dramas and films about Joseon-era commerce.[^1]
+
+## Themes in Modern Retellings
+
+Im Sang-ok (Korean: 임상옥) is associated with long-distance trade and commercial networks in late Joseon Korea. Common themes in modern retellings of his life include:
+
+- **Merchant ethics and trust** as a competitive advantage
+- **Logistics and risk management** in pre-modern trade (transport, credit, price volatility)
+- **Reputation** as an enforceable social asset in markets with limited formal enforcement
 
 ## Career Timeline
 

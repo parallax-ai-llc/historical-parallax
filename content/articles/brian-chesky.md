@@ -8,7 +8,7 @@ occupation: ["Entrepreneur", "Industrial Designer", "CEO of Airbnb"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Brian_Chesky_2013.jpg/220px-Brian_Chesky_2013.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brian_Chesky"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -39,7 +39,7 @@ Facing near-bankruptcy and desperate for cash, the founders demonstrated the kin
 
 This entrepreneurial creativity caught the attention of Paul Graham, founder of the prestigious startup incubator Y Combinator. Graham invited the founders to the January 2009 winter training session, providing them with training and $20,000 in funding in exchange for a 6% interest in the company.[^24] This marked the turning point for Airbnb. With Y Combinator's mentorship and resources, Chesky and his co-founders refined their product, focusing intensely on user experience and building a trusted community platform.
 
-Over the next several years, Airbnb grew exponentially, expanding from a few listings in San Francisco to millions of properties worldwide. Chesky's leadership emphasized design thinking, user-centricity, and the concept of "belonging anywhere," which resonated with travelers seeking authentic local experiences rather than standardized hotel rooms.[^25] By 2015, Forbes named Chesky one of America's Richest Entrepreneurs under 40, and he was recognized on Time Magazine's list of the 100 Most Influential People in the World.[^26][^27]
+Over the next several years, Airbnb grew exponentially, expanding from a few listings in San Francisco to millions of properties worldwide. Chesky's leadership emphasized design thinking, user-centricity, and the concept of "belonging anywhere," which resonated with travelers seeking authentic local experiences rather than standardized hotel rooms.[^25] By 2015, Forbes named Chesky one of America's Richest Entrepreneurs under 40, and he was recognized on Time Magazine's list of the 100 Most Influential People in the World.[^26][^27] Through the 2010s the company expanded internationally and professionalized its platform, including trust and safety, payments, and supply acquisition.[^121] In 2014 Airbnb introduced the "Bélo" symbol as part of a major brand refresh, and in 2016 it expanded beyond stays with Airbnb Experiences, activities hosted by locals.[^120]
 
 ---
 
@@ -65,7 +65,7 @@ Chesky's design-led philosophy has been central to Airbnb's success. He implemen
 
 ### Crisis Management
 
-Chesky demonstrated exceptional leadership during the COVID-19 pandemic. When Airbnb lost 80 percent of its business in eight weeks, he made the difficult decision to lay off nearly 1,900 employees—about 25 percent of the workforce.[^46][^47] However, his approach was distinguished by compassionate support for affected employees, including a minimum of 14 weeks' severance, a full year of health coverage, equity in the company, and a public directory to help laid-off employees find new jobs.[^48][^49] He personally reviewed every single one of the 1,900 layoffs, ensuring decisions weren't made by algorithm or middle management.[^50] Just six months later, Airbnb went public at a $100 billion valuation, vindicating his crisis management decisions.
+Chesky demonstrated exceptional leadership during the COVID-19 pandemic. When Airbnb lost 80 percent of its business in eight weeks, he made the difficult decision to lay off nearly 1,900 employees—about 25 percent of the workforce.[^46][^47] However, his approach was distinguished by compassionate support for affected employees, including a minimum of 14 weeks' severance, a full year of health coverage, equity in the company, and a public directory to help laid-off employees find new jobs.[^48][^49] He personally reviewed every single one of the 1,900 layoffs, ensuring decisions weren't made by algorithm or middle management.[^50] Just six months later, Airbnb went public on NASDAQ (ticker: ABNB) at a $100 billion valuation, vindicating his crisis management decisions.[^120]
 
 ---
 
@@ -186,9 +186,11 @@ The company's governance challenges, including Congressional scrutiny over scams
 | 2008 | Sold presidential-themed cereal boxes to fund struggling startup |
 | 2009 | Accepted into Y Combinator accelerator program |
 | 2013 | Met Elissa Patel on Tinder |
+| 2014 | Airbnb introduced the "Bélo" symbol in a major brand refresh |
 | 2015 | Named one of Time Magazine's 100 Most Influential People |
 | 2015 | Named Presidential Ambassador for Global Entrepreneurship by President Obama |
 | 2015 | Named one of America's Richest Entrepreneurs under 40 by Forbes |
+| 2016 | Launched Airbnb Experiences, expanding beyond stays |
 | 2016 | Faced racial discrimination lawsuit and scandal |
 | 2016 | Hired former Attorney General Eric Holder to address discrimination issues |
 | 2016 | Named to Forbes Youngest Forbes 400 list |
@@ -348,3 +350,5 @@ The company's governance challenges, including Congressional scrutiny over scams
 [^117]: [Airbnb CEO Brian Chesky: 'I Think We Were Late to' Issue of Racism - Fortune](https://fortune.com/2016/07/13/airbnb-chesky-discrimination/)
 [^118]: [Airbnb CEO Brian Chesky doesn't believe in giving employees full autonomy - Fortune](https://fortune.com/2024/11/11/airbnb-ceo-brian-chesky-founder-mode-leadership-management/)
 [^119]: [Top 25 Quotes by Brian Chesky - AZ Quotes](https://www.azquotes.com/author/30582-Brian_Chesky)
+[^120]: [Airbnb - Wikipedia](https://en.wikipedia.org/wiki/Airbnb)
+[^121]: [About Us - Airbnb](https://www.airbnb.com/about)

@@ -8,7 +8,7 @@ occupation: ["Military Officer", "Politician", "President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/69/Hugo_Chavez_2011.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hugo_Ch%C3%A1vez"
-lastUpdated: "2025-12-20"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary

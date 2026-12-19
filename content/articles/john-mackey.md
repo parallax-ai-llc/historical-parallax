@@ -8,7 +8,7 @@ occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/55/John_Mackey_%2853859179447%29_%28cropped%29.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Mackey"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -26,6 +26,15 @@ John Mackey co-founded Whole Foods Market in 1980, building it into the largest 
 | 2007 | Published 'The Whole Foods Diet' |
 | 2017 | Amazon acquired Whole Foods for $13.7 billion |
 | 2022 | Stepped down as CEO of Whole Foods |
+
+## Background and Business Context
+
+- **Origins:** Mackey co-founded Whole Foods Market in Austin after earlier natural foods ventures.[^1]
+- **Leadership:** He served as Whole Foods Market's long-time chief executive, with periods as chairman as well.[^1]
+- **Industry context:** Whole Foods rose alongside the growth of U.S. natural/organic grocery retail and the mainstreaming of "health foods" consumer preferences.
+- **Business model:** The company is commonly described as having premium positioning with an emphasis on product quality, prepared foods, and store experience.
+- **Labor and politics:** Mackey has been a polarizing figure in some coverage for public commentary on healthcare and business regulation, while also being praised in other circles for philanthropy and stakeholder rhetoric.
+- **Acquisition implications (2017):** The Amazon purchase is often discussed as a milestone in the e-commerce/logistics-driven transformation of grocery retail.
 
 ## References
 

@@ -8,7 +8,7 @@ occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Sara_Blakely.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sara_Blakely"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary

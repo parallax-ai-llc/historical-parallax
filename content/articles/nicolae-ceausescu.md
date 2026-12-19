@@ -1,12 +1,15 @@
 ---
 id: "nicolae-ceausescu"
+aliases: ["nicolae-ceau-escu"]
 name: "Nicolae Ceaușescu"
 birth: "1918-01-26"
 death: "1989-12-25"
 nationality: "Romania"
-occupation: ["General Secretary of Romanian Communist Party", "President of Romania"]
+occupation: ["General Secretary of Romanian Communist Party", "President of Romania", "Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Nicolae_Ceau%C8%99escu_1986.png/800px-Nicolae_Ceau%C8%99escu_1986.png"
-lastUpdated: "2025-12-22"
+socialLinks:
+  wikipedia: "https://en.wikipedia.org/wiki/Nicolae_Ceau%C8%99escu"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -41,9 +44,7 @@ Born January 26, 1918, in Scornicești, Romania:
 - Communist Party illegal until 1944
 - Soviet occupation of Romania (1944)
 - Communists seized power
-- Ceau
-
-șescu rose through party ranks
+- Ceaușescu rose through party ranks
 
 ---
 
@@ -158,9 +159,7 @@ Born January 26, 1918, in Scornicești, Romania:
 - Borrowed heavily in 1970s
 - Crashed when oil prices rose
 - Determined to pay off debt rapidly
-- Exported food while
-
- Romanians starved
+- Exported food while Romanians starved
 
 **Rationing** (1980s):
 - Electricity cut (2-3 hours daily)
@@ -217,9 +216,7 @@ Born January 26, 1918, in Scornicești, Romania:
 
 ## The 1989 Revolution
 
-### Timișoara Uprising (December
-
- 15-17)
+### Timișoara Uprising (December 15-17)
 
 **Spark**:
 - Eviction of Hungarian Reformed pastor László Tőkés
@@ -396,6 +393,7 @@ Born January 26, 1918, in Scornicești, Romania:
 | 1965 | Became General Secretary |
 | 1971 | Visited North Korea; cult intensified |
 | 1974 | Became President |
+| 1984 | Demolition of historic Bucharest districts for the Palace of the Parliament |
 | 1980s | Austerity, rationing, suffering |
 | Dec 15-17, 1989 | Timișoara uprising |
 | Dec 21, 1989 | Bucharest rally disaster |
@@ -412,3 +410,4 @@ Born January 26, 1918, in Scornicești, Romania:
 - Securitate archives
 - Orphanage investigations
 - Human Rights Watch reports
+- Wikipedia, "Nicolae Ceaușescu" - https://en.wikipedia.org/wiki/Nicolae_Ceau%C8%99escu

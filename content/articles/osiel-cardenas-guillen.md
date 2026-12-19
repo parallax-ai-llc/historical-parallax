@@ -1,14 +1,15 @@
 ---
 id: "osiel-cardenas-guillen"
-name: "Osiel Cardenas Guillen"
+aliases: ["osiel-c-rdenas-guill-n"]
+name: "Osiel Cárdenas Guillén"
 birth: "1967-05-18"
 death: "N/A (Imprisoned)"
 nationality: "Mexico"
 occupation: ["Drug Lord", "Cartel Leader"]
 image: ""
 socialLinks:
-  wikipedia: "https://en.wikipedia.org/wiki/Osiel_Cardenas_Guillen"
-lastUpdated: "2026-02-21"
+  wikipedia: "https://en.wikipedia.org/wiki/Osiel_C%C3%A1rdenas_Guill%C3%A9n"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -22,6 +23,24 @@ Cárdenas Guillén transformed the Gulf Cartel by recruiting elite Mexican Army 
 
 ## Capture / Downfall
 He was arrested on March 14, 2003, in Matamoros by the Mexican military. He was extradited to the US in 2007. In 2010, he was sentenced to 25 years in prison after cooperating with prosecutors. His arrest triggered a power struggle that split the Gulf Cartel and Los Zetas into warring factions. [^3]
+
+## Gulf Cartel and Cross-Border Trafficking
+- The Gulf Cartel has been one of the prominent Mexican organized-crime groups involved in trafficking corridors along the U.S.–Mexico border. [^6]
+- Control of plazas (key smuggling routes and local territories) has historically been a major driver of conflict among rival groups.
+
+## Los Zetas and the "Paramilitary" Model
+- The recruitment of defectors from military or police units is often discussed as a turning point because it professionalized coercion and expanded the scale of violence. [^6]
+- This model influenced later cartel fragmentation and the formation of heavily armed enforcement wings.
+
+## State Response and Extradition
+Commonly noted dynamics in reporting and scholarship include:
+
+- Targeted captures of cartel leaders, sometimes followed by splintering and succession struggles
+- The use of **extradition** to the United States to reduce local corruption risks and to apply U.S. federal charges
+- Long sentences that can disrupt direct command-and-control but do not necessarily eliminate networked criminal activity
+
+## Broader Significance
+- Cárdenas Guillén's era is frequently referenced in debates over "kingpin" strategies and unintended consequences such as cartel fragmentation. [^6]
 
 ## Positive Perspectives
 - His cooperation provided valuable intelligence on cartel operations [^4]
@@ -40,9 +59,14 @@ He was arrested on March 14, 2003, in Matamoros by the Mexican military. He was 
 |------|-------|
 | 1999 | Took control of Gulf Cartel |
 | 1999 | Confronted DEA agents |
-| 2003 | Arrested |
+| 2003 | Arrested by the Mexican military |
 | 2007 | Extradited to US |
-| 2010 | Sentenced to 25 years |
+| 2010 | Sentenced to 25 years in US prison |
+
+## See Also
+- Mexican Drug War
+- Gulf Cartel
+- Los Zetas
 
 ## References
 [^1]: Grayson, George. *The Executioner's Men*.
@@ -50,3 +74,4 @@ He was arrested on March 14, 2003, in Matamoros by the Mexican military. He was 
 [^3]: US District Court, Southern District of Texas.
 [^4]: DOJ press releases.
 [^5]: DEA intelligence reports.
+[^6]: Wikipedia, "Osiel Cárdenas Guillén" - https://en.wikipedia.org/wiki/Osiel_C%C3%A1rdenas_Guill%C3%A9n

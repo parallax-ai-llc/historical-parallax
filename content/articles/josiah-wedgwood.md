@@ -4,11 +4,11 @@ name: "Josiah Wedgwood"
 birth: "1730-07-12"
 death: "1795-01-03"
 nationality: "English"
-occupation: ["Entrepreneur", "Industrialist"]
+occupation: ["Entrepreneur", "Industrialist", "Potter"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Josiah_Wedgwood"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -26,6 +26,13 @@ Josiah Wedgwood founded the Wedgwood pottery company and is considered the fathe
 | 1774 | Developed jasperware, his most famous creation |
 | 1787 | Produced abolitionist cameo medallion |
 | 1795 | Died in Etruria, Staffordshire |
+
+## Business, Products, and Networks
+
+- **Products:** Wedgwood built his business into a major manufacturer of high-quality earthenware. His **Jasperware** is noted for its matte, colored body with classical relief decoration.[^1]
+- **Industrial management:** By combining design, quality control, and branding with scale production, he offered an early example of modern industrial management in consumer goods, and he is often cited in discussions of the **Industrial Revolution** for applying systematic production methods to ceramics.[^1]
+- **Markets:** He pursued elite patronage and international markets, using product lines and consistent standards to support growth.
+- **Networks:** He interacted with leading scientific and industrial circles of the period, commonly associated with the Midlands innovation networks. The Wedgwood family later became connected to the Darwin family through marriage, linking his legacy to prominent figures in British intellectual history.
 
 ## References
 

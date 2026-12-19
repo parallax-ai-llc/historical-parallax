@@ -37,7 +37,7 @@ In July 1960 the newly independent Congo asked the UN for help as it faced an ar
 
 In September 1961, after fighting broke out in Katanga between UN forces and Katangese troops, Hammarskjöld flew to meet Katangese leader Moise Tshombe to negotiate a ceasefire.[^1] On the night of September 17-18, 1961, his DC-6 airliner crashed near Ndola, Northern Rhodesia. He and all 15 others on board died.[^1][^2] A 1962 Rhodesian inquiry blamed pilot error, while a later UN investigation could not determine the cause. Witness testimony has suggested the plane may have been shot down.[^2] He was awarded the 1961 Nobel Peace Prize after his death, the only person to receive it posthumously.[^2] He is buried in Uppsala.[^2]
 
-His private journal, published in 1963 as *Markings*, revealed a deeply spiritual inner life. In a covering letter he described it as "a sort of White Book concerning my negotiations with myself – and with God."[^1]
+His private journal, published in 1963 as *Markings*, revealed a deeply spiritual inner life. In a covering letter he described it as "a sort of White Book concerning my negotiations with myself – and with God."[^1] The book (first published in Swedish as *Vägmärken*; the English translation followed in 1964) established him as a profound Christian mystic, and his integration of public service with private devotion made him a unique figure in modern Christianity.[^2]
 
 ## Positive Perspectives
 

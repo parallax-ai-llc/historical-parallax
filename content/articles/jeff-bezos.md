@@ -1,4 +1,5 @@
 ---
+id: "jeff-bezos"
 aliases: ["jeff-bezos-dup2"]
 name: "Jeff Bezos"
 birth: "1964-01-12"
@@ -69,6 +70,8 @@ By 2020s, Amazon:
 - Major in streaming, advertising, devices
 - One of most valuable companies globally
 
+Under Bezos, Amazon grew from a startup into a global company spanning retail, logistics, devices, and subscription services, and he oversaw the growth of Amazon Web Services into a major cloud computing platform. He served as CEO from 1994 until stepping down in 2021, when he became Executive Chair.[^6][^7]
+
 ---
 
 ## Blue Origin
@@ -80,11 +83,19 @@ Founded Blue Origin (2000), space company. Goal: millions of people living and w
 
 **2021:** Bezos flew to space on New Shepard.
 
+Blue Origin was founded with the goal of lowering the cost of access to space and enabling a long-term human presence in space; it has developed both suborbital flight systems and orbital launch vehicles.[^6]
+
 ---
 
 ## Washington Post
 
-Purchased *The Washington Post* (2013) for $250 million personally. Invested in digital transformation. Credited with revitalization.
+Purchased *The Washington Post* (2013) for $250 million personally, through his holding company Nash Holdings.[^6] Invested in digital transformation. Credited with revitalization.
+
+---
+
+## Other Investments
+
+Bezos leads **Bezos Expeditions**, his personal investment vehicle, which invests in technology and other sectors.[^6]
 
 ---
 
@@ -127,7 +138,7 @@ Known transformation from nerdy appearance to muscular physique in middle age.
 
 **Bezos Earth Fund (2020):** $10 billion for climate change
 
-**Day One Fund (2018):** Homeless families, preschools
+**Day One Fund (2018):** Homeless families, preschools (also announced as the Day 1 Families Fund, with commitments focused on homelessness and early childhood education)[^6]
 
 **Other:** Various donations; criticized for giving relatively small percentage of wealth.
 
@@ -146,6 +157,8 @@ Known transformation from nerdy appearance to muscular physique in middle age.
 
 **"Day 1" vs. "Day 2":**
 Day 2 is stasis, irrelevance, decline. Always maintain Day 1 startup mentality.
+
+**Commonly cited themes:** willingness to invest ahead of demand (notably in infrastructure and cloud) and an emphasis on experimentation and scalable operational processes.[^7]
 
 ---
 
@@ -200,3 +213,5 @@ Day 2 is stasis, irrelevance, decline. Always maintain Day 1 startup mentality.
 [^3]: Deseret News, "Blue Origin launches NASA's Mars-bound satellites — and sticks the landing" (2025). https://www.deseret.com/business/2025/11/13/blue-origin-launches-rocket-lands-booster
 [^4]: Engadget, "Jeff Bezos will head a new engineering-focused AI startup called Project Prometheus" (2025). https://www.engadget.com/ai/jeff-bezos-will-head-a-new-engineering-focused-ai-startup-called-project-prometheus-122115977.html
 [^5]: Al Jazeera, "Washington Post announces massive layoffs in blow to storied paper" (2026). https://www.aljazeera.com/news/2026/2/4/washington-post-announces-massive-layoffs-in-blow-to-storied-paper
+[^6]: Wikipedia, "Jeff Bezos" - https://en.wikipedia.org/wiki/Jeff_Bezos
+[^7]: Amazon, "About Amazon" - https://www.aboutamazon.com/

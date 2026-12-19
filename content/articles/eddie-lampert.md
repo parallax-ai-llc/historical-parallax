@@ -4,11 +4,11 @@ name: "Eddie Lampert"
 birth: "1962-07-19"
 death: "Unknown"
 nationality: "American"
-occupation: ["Investor", "Entrepreneur"]
+occupation: ["Investor", "Entrepreneur", "Hedge Fund Manager"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eddie_Lampert"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -26,6 +26,10 @@ Eddie Lampert is the founder of ESL Investments and the former chairman and CEO 
 | 2013 | Became CEO of Sears Holdings |
 | 2018 | Sears filed for bankruptcy |
 | 2019 | Acquired Sears out of bankruptcy; continued as chairman |
+
+## Career Notes
+
+Lampert is an American investor and hedge-fund manager; ESL Investments, which he founded after an early career in finance, is a hedge fund. After becoming a major stakeholder in Kmart in the 2000s and steering its merger into Sears Holdings, he remained involved with Sears-related entities through the 2010s via restructurings and asset transactions.[^1]
 
 ## References
 

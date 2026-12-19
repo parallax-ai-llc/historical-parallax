@@ -8,12 +8,12 @@ occupation: ["Entrepreneur", "Industrialist"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Howard_Schultz"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
 
-Howard Schultz transformed Starbucks from a small Seattle coffee bean retailer into the world's largest coffeehouse chain. He introduced the Italian espresso bar concept to America and built a company with over 35,000 stores worldwide. Schultz was known for progressive employee policies including health insurance for part-time workers and stock options. He served as CEO in multiple stints and briefly explored a presidential run in 2019.
+Howard Schultz transformed Starbucks from a small Seattle coffee bean retailer into the world's largest coffeehouse chain. He introduced the Italian espresso bar concept to America and built a company with over 35,000 stores worldwide. Schultz was known for progressive employee policies including health insurance for part-time workers and stock options. He served as CEO in multiple stints and briefly explored a presidential run in 2019. Beyond his executive roles, he has been an active public commentator on business leadership and corporate strategy.[^1]
 
 ## Career Timeline
 

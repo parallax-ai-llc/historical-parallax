@@ -8,7 +8,7 @@ occupation: ["Entrepreneur", "Banker"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jamie_Dimon"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary

@@ -1,11 +1,14 @@
 ---
-name: "Xavi Hernandez"
+id: "xavi-hernandez"
+aliases: ["xavi-hern-ndez"]
+name: "Xavi Hernández"
 birth: "1980-01-25"
 nationality: "Spanish"
-occupation: ["Footballer", "Coach", "Athlete"]
+occupation: ["Footballer", "Coach", "Athlete", "Manager"]
+image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Xavi"
-lastUpdated: "2026-03-12"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -22,19 +25,40 @@ Xavi grew up in Terrassa, a city near Barcelona, in a football-loving family —
 
 ## Rise to Prominence
 
-Xavi made his first-team debut for Barcelona on August 18, 1998, at age 18. He quickly established himself as the team's midfield orchestrator, but it was the arrival of Pep Guardiola as manager in 2008 that elevated Xavi to the peak of his powers. Under Guardiola, Barcelona played a suffocating, pass-and-move style in which Xavi averaged over 90 passes per game with a completion rate frequently exceeding 90%. He became the heartbeat of arguably the greatest club side ever assembled.
+Xavi made his first-team debut for Barcelona on August 18, 1998, at age 18. He quickly established himself as the team's midfield orchestrator, but it was the arrival of Pep Guardiola as manager in 2008 that elevated Xavi to the peak of his powers. Under Guardiola, Barcelona played a suffocating, pass-and-move style in which Xavi averaged over 90 passes per game with a completion rate frequently exceeding 90%. He became the heartbeat of arguably the greatest club side ever assembled, and the 2008–09 season brought Barcelona a treble.
 
 Internationally, Xavi was central to Spain's golden generation. He won the UEFA Euro 2008, FIFA World Cup 2010, and UEFA Euro 2012 in succession — an unprecedented international treble. At Euro 2008, he was named Player of the Tournament.
+
+## Playing Style and Reputation
+
+- **Ball retention and progression:** Emphasis on keeping possession and advancing play through quick combinations.
+- **Chance creation:** Frequently contributed to build-up play and assists rather than high goal totals.
+- **Leadership:** Served as a captain for Barcelona and was viewed as an influential senior figure in midfield.
 
 ## Key Achievements
 
 - **8 La Liga titles** with FC Barcelona (1998–2015)
 - **4 UEFA Champions League titles** (1999, 2006, 2009, 2011)
+- **Treble** with FC Barcelona in 2008–09
 - **FIFA World Cup 2010** with Spain
 - **UEFA Euro 2008 and 2012** with Spain; Player of the Tournament in 2008
 - **FIFA World Player of the Year** runner-up three times (2009, 2010, 2011)
 - Set a then-record **898 consecutive passes** in La Liga during the 2010–11 season
 - Left Barcelona in 2015 for Qatari club Al Sadd, where he later began his coaching career before returning to Barça as manager in November 2021
+
+## Career Timeline
+
+| Year | Event |
+|------|-------|
+| 1991 | Joined FC Barcelona's La Masia academy |
+| 1998 | First-team debut for Barcelona |
+| 2008 | Won UEFA Euro 2008; Player of the Tournament |
+| 2009 | Won treble with Barcelona, including the Champions League |
+| 2010 | Won World Cup with Spain |
+| 2012 | Won UEFA Euro 2012 |
+| 2015 | Joined Al Sadd |
+| 2021 | Returned to Barcelona as head coach |
+| 2024 | Left Barcelona as manager |
 
 ## Controversies & Criticism
 
@@ -51,3 +75,4 @@ Xavi's legacy is inseparable from the evolution of modern football. The tiki-tak
 | Source | Link |
 |--------|------|
 | Wikipedia | https://en.wikipedia.org/wiki/Xavi |
+| Wikipedia, "Xavi Hernández" | https://en.wikipedia.org/wiki/Xavi_Hern%C3%A1ndez |

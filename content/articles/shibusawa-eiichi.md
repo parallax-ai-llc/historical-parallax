@@ -9,7 +9,7 @@ occupation: ["Businessman", "Industrialist", "Banker", "Economic Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/sixty/Eiichi_Shibusawa.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eiichi_Shibusawa"
-lastUpdated: "2026-01-08"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary

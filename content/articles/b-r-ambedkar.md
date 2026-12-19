@@ -5,11 +5,12 @@ birth: "1891-04-14"
 death: "1956-12-06"
 nationality: "India"
 occupation:
-  ["Jurist", "Economist", "Social Reformer", "Political Leader", "Constitutional Architect"]
+  ["Jurist", "Economist", "Social Reformer", "Political Leader", "Politician", "Constitutional Architect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Dr._Bhimrao_Ambedkar.jpg/800px-Dr._Bhimrao_Ambedkar.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/B._R._Ambedkar"
-lastUpdated: "2025-12-20"
+aliases: ["br-ambedkar"]
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -38,7 +39,7 @@ From Columbia, Ambedkar proceeded to the London School of Economics, where he st
 
 Upon returning to India, Ambedkar attempted to work as a military secretary in the princely state of Baroda but faced such severe caste discrimination that he had to resign within weeks. This experience reinforced his conviction that social reform must precede or accompany political independence. In 1924, he established the Bahishkrit Hitakarini Sabha (Society for the Welfare of the Excluded) for the social upliftment of marginalized sections, with the powerful motto "Educate, Agitate, Organize."[^13]
 
-Ambedkar's national prominence grew through a series of dramatic public actions challenging caste restrictions. On March 20, 1927, he led the historic Mahad Satyagraha, where thousands of Dalits asserted their right to access the public Chavdar Tank, from which they were traditionally barred. This symbolic act of defiance became a watershed moment in the Dalit rights movement. In 1930, he launched the Kalaram Temple Entry Satyagraha at Nashik, demanding the right for untouchables to enter Hindu temples.[^14][^15]
+Ambedkar's national prominence grew through a series of dramatic public actions challenging caste restrictions. On March 20, 1927, he led the historic Mahad Satyagraha, where thousands of Dalits asserted their right to access the public Chavdar Tank, from which they were traditionally barred. This symbolic act of defiance became a watershed moment in the Dalit rights movement. In December 1927, at a second Mahad conference, he publicly burned the _Manusmriti_, the ancient law code that sanctioned caste hierarchy.[^1] In 1930, he launched the Kalaram Temple Entry Satyagraha at Nashik, demanding the right for untouchables to enter Hindu temples.[^14][^15]
 
 The British government, seeking Indian participation in constitutional discussions, invited Ambedkar as a representative of the Depressed Classes to the Round Table Conferences in London (1930-1932). There, Ambedkar eloquently argued that untouchables constituted a distinct minority—some 43 million people, or one-fifth of British India's population—separate from caste Hindus and deserving of special political safeguards. He demanded separate electorates for untouchables, which would allow them to elect their own representatives without depending on the votes of caste Hindus.[^16][^17]
 
@@ -50,7 +51,7 @@ This demand brought Ambedkar into direct conflict with Mahatma Gandhi, who oppos
 
 Ambedkar's achievements spanned constitutional law, economic policy, social reform, and mass mobilization, making him one of twentieth-century India's most consequential figures.
 
-**Architect of the Indian Constitution**: Ambedkar's crowning achievement was chairing the Drafting Committee of the Constituent Assembly of India, earning him the title "Father of the Indian Constitution." Appointed Law Minister in Prime Minister Jawaharlal Nehru's first cabinet in 1947, Ambedkar brought his vast legal expertise and commitment to equality to bear on the constitution-making process. The Constitution of India, adopted on November 26, 1949, and effective from January 26, 1950, reflects his vision of a democratic, secular republic committed to social justice.[^20][^21]
+**Architect of the Indian Constitution**: Ambedkar's crowning achievement was chairing the Drafting Committee of the Constituent Assembly of India, earning him the title "Father of the Indian Constitution." Before independence he had already served in government as the Labour member of the Viceroy's Executive Council from 1942 to 1946.[^1] Appointed Law Minister in Prime Minister Jawaharlal Nehru's first cabinet in 1947, and named chairman of the Constituent Assembly's Drafting Committee on August 29, 1947, Ambedkar brought his vast legal expertise and commitment to equality to bear on the constitution-making process. The Constitution of India, adopted on November 26, 1949, and effective from January 26, 1950, reflects his vision of a democratic, secular republic committed to social justice.[^20][^21]
 
 The Constitution incorporated several revolutionary provisions championed by Ambedkar: the abolition of untouchability (Article 17), the outlawing of all forms of discrimination (Articles 14-15), extensive fundamental rights including freedom of religion, and a comprehensive system of reservations (affirmative action) in government jobs, educational institutions, and legislative bodies for Scheduled Castes, Scheduled Tribes, and Other Backward Classes. These provisions represented Ambedkar's understanding that formal political equality would be meaningless without concrete measures to address historical injustice and create substantive equality.[^22][^23]
 
@@ -62,7 +63,7 @@ Ambedkar also championed labor rights, playing a significant role in bringing ab
 
 **Conversion to Buddhism**: Ambedkar's most dramatic act of resistance came on October 14, 1956, when he publicly converted to Buddhism in Nagpur, along with approximately 400,000 to 600,000 followers. After decades of fighting within Hinduism for Dalit rights, Ambedkar concluded that the theological foundations of caste discrimination made true equality impossible within Hinduism. In 1935, he had declared, "I was born a Hindu, but I will not die as a Hindu." His conversion to Buddhism—which he interpreted as a rational, egalitarian philosophy without caste—represented both a symbolic rejection of Hindu supremacy and a practical strategy for Dalit liberation. This sparked the Dalit Buddhist movement, with millions subsequently converting. By the 1961 census, over 90% of Maharashtra's 3 million Mahars had become Buddhists.[^29][^30][^31]
 
-**Literary and Intellectual Output**: Ambedkar was a prolific writer and editor. He founded several periodicals including the Marathi fortnightly _Bahishkrit Bharat_ (1927) and the English weekly _Janata_ (1930). His most influential work, _Annihilation of Caste_ (1936), was an undelivered speech that became a devastating critique of the caste system, arguing that inter-caste dining and marriage were insufficient remedies and that the religious foundations of caste must be destroyed. The book remains one of the most powerful anti-caste texts ever written. His final work, _The Buddha and His Dhamma_ (1957), published posthumously, articulated his vision of Buddhism as a philosophy for social change.[^32][^33]
+**Literary and Intellectual Output**: Ambedkar was a prolific writer and editor. He founded several periodicals including the Marathi fortnightly _Bahishkrit Bharat_ (1927) and the English weekly _Janata_ (1930). His most influential work, _Annihilation of Caste_ (1936), was an undelivered speech, written for a Lahore caste-reform group that cancelled the event after seeing the text,[^1] that became a devastating critique of the caste system, arguing that inter-caste dining and marriage were insufficient remedies and that the religious foundations of caste must be destroyed. The book remains one of the most powerful anti-caste texts ever written. His final work, _The Buddha and His Dhamma_ (1957), published posthumously, articulated his vision of Buddhism as a philosophy for social change.[^32][^33]
 
 ---
 
@@ -70,19 +71,19 @@ Ambedkar also championed labor rights, playing a significant role in bringing ab
 
 Despite his towering achievements, Ambedkar's life and thought have been subject to significant controversies and criticisms, both during his lifetime and in posthumous assessments.
 
-**Conflict with Gandhi and the Nationalist Movement**: Ambedkar's most famous controversy was his bitter conflict with Mahatma Gandhi, whom he saw as a defender of the caste system despite Gandhi's rhetoric about uplifting "Harijans" (God's children), his patronizing term for untouchables. Ambedkar rejected this terminology and Gandhi's approach as paternalistic and inadequate. In _Annihilation of Caste_ and other writings, Ambedkar delivered searing critiques not just of the caste system but of Gandhi and Jawaharlal Nehru's leadership of the independence movement, accusing them of prioritizing political independence while neglecting social revolution.[^34]
+**Conflict with Gandhi and the Nationalist Movement**: Ambedkar's most famous controversy was his bitter conflict with Mahatma Gandhi, whom he saw as a defender of the caste system despite Gandhi's rhetoric about uplifting "Harijans" (God's children), his patronizing term for untouchables. Ambedkar rejected this terminology and Gandhi's approach as paternalistic and inadequate. In _Annihilation of Caste_ and other writings, Ambedkar delivered searing critiques not just of the caste system but of Gandhi and Jawaharlal Nehru's leadership of the independence movement, accusing them of prioritizing political independence while neglecting social revolution.[^34] He set out the case at book length in _What Congress and Gandhi Have Done to the Untouchables_ (1945).[^1]
 
 Ambedkar has been criticized for his "one-sided views on the issue of caste at the expense of cooperation with the larger nationalist movement." Some historians argue that his focus on caste conflicts diverted energy from the anti-colonial struggle and that his acceptance of British invitations to constitutional conferences made him appear collaborationist. Gandhi and Congress leaders often portrayed Ambedkar as divisive and a tool of British divide-and-rule policies.[^35]
 
 **Views on Hinduism and Islam**: Ambedkar's critique of Hinduism was unsparing and has remained controversial. Scholar Bhikhu Parekh describes Ambedkar's view as "quasi-Manichaean," seeing Hinduism and Hindu society in starkly black-and-white terms without acknowledging reform movements or positive elements. While Ambedkar's critique was rooted in lived experience of oppression, critics argue it sometimes lacked nuance and alienated potential allies in upper-caste reform movements.[^36]
 
-Ambedkar was also critical of Islam, despite Muslims being fellow sufferers of caste Hindu dominance. In his book _Pakistan or the Partition of India_ (1940), Ambedkar opposed the creation of Pakistan but also provided detailed criticisms of Islamic society and history, arguing that Islam had its own forms of intolerance and inequality. These views have been controversial, with some seeing them as necessary criticism and others as unfairly harsh.[^37]
+Ambedkar was also critical of Islam, despite Muslims being fellow sufferers of caste Hindu dominance. In his book _Pakistan or the Partition of India_ (1940), Ambedkar opposed the creation of Pakistan but also provided detailed criticisms of Islamic society and history, arguing that Islam had its own forms of intolerance and inequality. These views have been controversial, with some seeing them as necessary criticism and others as unfairly harsh.[^37] Passages in his posthumously published _Riddles in Hinduism_ triggered protests in Maharashtra in 1987, and some scholars have also criticised his characterisation of tribal communities in his early writings.[^1]
 
 **Organizational Weaknesses**: Some biographers have criticized Ambedkar for neglecting organization-building. Despite founding the Independent Labour Party (1936) and the All India Scheduled Castes Federation (1942), these political formations never achieved mass organizational strength comparable to the Indian National Congress. Ambedkar's focus on intellectual and legal work, some argue, came at the expense of building durable grassroots political structures that could sustain the movement beyond his lifetime.[^38]
 
 **Criticism of Communism**: Ambedkar was deeply critical of communism and Marxist movements in India, accusing Communists of "exploiting the workers' cause to advance their own career" according to scholar Christophe Jaffrelot. While Ambedkar championed economic justice, he rejected class-only analyses that ignored caste, arguing that Marxists in India failed to understand the specificity of caste oppression. This put him at odds with leftist movements that might have been natural allies.[^39]
 
-**Electoral Failures**: Ambedkar's political career included significant electoral setbacks. He lost his parliamentary seat in the 1952 general elections, a humiliating defeat that reflected the limited electoral base of explicitly Dalit parties in India's majoritarian system. This defeat highlighted the gap between Ambedkar's intellectual influence and his direct political power.[^40]
+**Electoral Failures**: Ambedkar's political career included significant electoral setbacks. He lost the Bombay North seat in the 1952 general elections (entering Parliament instead through the Rajya Sabha),[^1] a humiliating defeat that reflected the limited electoral base of explicitly Dalit parties in India's majoritarian system. This defeat highlighted the gap between Ambedkar's intellectual influence and his direct political power.[^40]
 
 **The Poona Pact Debate**: Ambedkar's agreement to the Poona Pact remains controversial. Some Dalit activists argue he should have held firm on separate electorates despite pressure, believing that reserved seats within joint electorates left Dalits dependent on caste Hindu voters and prevented genuine Dalit representation. Others defend the decision as pragmatic given Gandhi's fast and the risk of anti-Dalit violence.[^41]
 
@@ -118,7 +119,7 @@ The reservation system Ambedkar championed has enabled millions of Dalits and ot
 
 **Social and Political Movements**: Ambedkar became an icon for Dalit assertion and dignity. His slogan "Educate, Agitate, Organize" continues to inspire social movements. Political parties explicitly claiming his legacy, such as the Bahujan Samaj Party (BSP), have achieved significant power in states like Uttar Pradesh, demonstrating the enduring political mobilization of Dalit communities around Ambedkarite principles.[^54]
 
-Ambedkar's statues are ubiquitous across India, adorning public squares, government buildings, and Dalit neighborhoods. His birthday, April 14, is celebrated as Ambedkar Jayanti, a public holiday in India. Dalits often display his portraits in their homes and workplaces as symbols of pride and resistance. This iconography represents a dramatic reversal—from a caste condemned as "unseeable" to venerating a leader from that caste as a national founding father.[^55]
+Ambedkar's statues are ubiquitous across India, adorning public squares, government buildings, and Dalit neighborhoods. His birthday, April 14, is celebrated as Ambedkar Jayanti, a public holiday in India, and since 2015 India has marked November 26, the day the Constitution was adopted, as Constitution Day. A 125-foot statue of Ambedkar was unveiled in Hyderabad in 2023.[^1] Dalits often display his portraits in their homes and workplaces as symbols of pride and resistance. This iconography represents a dramatic reversal—from a caste condemned as "unseeable" to venerating a leader from that caste as a national founding father.[^55]
 
 **Dalit Buddhist Movement**: Ambedkar's conversion to Buddhism initiated a mass religious movement. Millions of Dalits, particularly in Maharashtra, have converted to Buddhism, creating a distinct Navayana ("new vehicle") Buddhist tradition that emphasizes Buddhism's social justice dimensions. Major Buddhist sites associated with Ambedkar, particularly Deekshabhoomi in Nagpur where he converted, have become pilgrimage centers. Buddhist organizations continue to promote Ambedkarite Buddhism as a path of Dalit liberation.[^56][^57]
 
@@ -189,18 +190,19 @@ Despite these criticisms, the scholarly and popular consensus increasingly recog
 | 1920 | Leaves for London School of Economics                                                                  |
 | 1923 | Awarded D.Sc. from London School of Economics; called to the Bar at Gray's Inn                         |
 | 1924 | Establishes Bahishkrit Hitakarini Sabha with motto "Educate, Agitate, Organize"                        |
-| 1927 | Leads historic Mahad Satyagraha for water rights (March 20); starts _Bahishkrit Bharat_ periodical     |
+| 1927 | Leads historic Mahad Satyagraha for water rights (March 20); starts _Bahishkrit Bharat_ periodical; burns the _Manusmriti_ (December) |
 | 1930 | Starts Kalaram Temple Entry Satyagraha; attends First Round Table Conference in London                 |
 | 1932 | Attends Second and Third Round Table Conferences; signs Poona Pact with Gandhi (September 24)          |
 | 1935 | Ramabai dies (May 27); Yeola Conversion Conference declaration: "I will not die as a Hindu"            |
 | 1936 | Forms Independent Labour Party; publishes _Annihilation of Caste_ (May 15)                             |
-| 1942 | Forms All India Scheduled Castes Federation                                                            |
+| 1942 | Forms All India Scheduled Castes Federation; joins Viceroy's Executive Council as Labour member (to 1946) |
+| 1945 | Publishes _What Congress and Gandhi Have Done to the Untouchables_                                     |
 | 1947 | Appointed Law Minister in Nehru's cabinet; begins work as Chairman of Constitution Drafting Committee  |
 | 1948 | Marries Dr. Sharada Kabir (Savita Ambedkar) on April 15                                                |
 | 1949 | Constituent Assembly adopts Constitution (November 26)                                                 |
 | 1950 | Constitution of India comes into effect (January 26)                                                   |
 | 1951 | Introduces Hindu Code Bill (February); resigns as Law Minister (September)                             |
-| 1952 | Loses parliamentary election                                                                           |
+| 1952 | Loses Bombay North in the general election; enters the Rajya Sabha                                     |
 | 1956 | Converts to Buddhism at Nagpur with 400,000-600,000 followers (October 14); dies in Delhi (December 6) |
 | 1990 | Posthumously awarded Bharat Ratna, India's highest civilian honor                                      |
 

@@ -8,7 +8,7 @@ occupation: ["Entrepreneur", "Industrialist"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nicky_Oppenheimer"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -26,6 +26,19 @@ Nicky Oppenheimer was the chairman of De Beers, the world's largest diamond mini
 | 2012 | Sold family's 40% stake in De Beers for $5.1 billion |
 | 2024 | Continued philanthropy and conservation work |
 
+## Family and Business Context
+
+- Nicholas F. "Nicky" Oppenheimer belongs to the Oppenheimer family, historically influential in South Africa's mining sector, and public biographies associate him with the stewardship and restructuring of diamond and mining interests across multiple decades.[^1]
+- Besides De Beers itself, he is commonly described as having held leadership positions within De Beers group entities and related family investment structures.[^2]
+
+## Strategic Themes Often Discussed in Profiles
+
+- **Industry consolidation and governance:** oversight of corporate governance, global operations, and long-horizon asset management.
+- **Market structure:** De Beers historically influenced diamond supply-chain organization and pricing mechanisms.
+- **Capital reallocation:** the transition from concentrated diamond exposure toward diversified investment holdings.[^3]
+
 ## References
 
 [^1]: Wikipedia, "Nicky Oppenheimer" - https://en.wikipedia.org/wiki/Nicky_Oppenheimer
+[^2]: De Beers corporate history pages and press releases (for verifiable leadership changes); South African business registries and reputable biographies
+[^3]: Major business profiles (e.g., Financial Times, The Economist) for secondary coverage

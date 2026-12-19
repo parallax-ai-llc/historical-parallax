@@ -8,12 +8,16 @@ occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/C.V._Whitney.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cornelius_Vanderbilt_Whitney"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
 
-Cornelius Vanderbilt Whitney was an American business executive, film producer, and philanthropist. He was a co-founder of Pan American Airways and helped produce several major Hollywood films including Gone with the Wind. He also served as Undersecretary of Commerce under President Truman. He represented the diversification of the Vanderbilt-Whitney family interests into aviation and entertainment.
+Cornelius Vanderbilt Whitney was an American business executive, film producer, and philanthropist. He was a co-founder of Pan American Airways and helped produce several major Hollywood films including Gone with the Wind. He also served as Undersecretary of Commerce under President Truman. He represented the diversification of the Vanderbilt-Whitney family interests into aviation and entertainment.[^1]
+
+## Background and Interests
+
+As a member of the prominent Whitney and Vanderbilt families, Whitney is often listed among wealthy American industrial and financial figures who participated in multiple sectors rather than a single trade, with interests spanning finance, transportation, and sport. Biographical summaries frequently link him to aviation initiatives during the era when U.S. civil and military aviation expanded rapidly, and to thoroughbred horse racing operations and patronage, a recurring theme among elite American families of his period.[^1]
 
 ## Career Timeline
 

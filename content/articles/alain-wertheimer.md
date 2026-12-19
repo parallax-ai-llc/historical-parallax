@@ -8,7 +8,7 @@ occupation: ["Entrepreneur", "Industrialist"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alain_Wertheimer"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -25,6 +25,11 @@ Alain Wertheimer is the co-owner and chairman of Chanel, one of the world's most
 | 2002 | Acquired artisan workshops to protect craftsmanship |
 | 2019 | Published financial results for first time (over $11 billion revenue) |
 | 2024 | Chanel revenue exceeded $17 billion |
+
+## See Also
+
+- Wertheimer family (business family context)
+- Chanel (company / brand context)
 
 ## References
 

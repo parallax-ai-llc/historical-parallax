@@ -9,7 +9,7 @@ occupation: ["Entrepreneur", "Business Executive", "Retailer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Sam_Walton.jpg/220px-Sam_Walton.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sam_Walton"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
