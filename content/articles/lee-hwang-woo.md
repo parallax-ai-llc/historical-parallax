@@ -5,9 +5,7 @@ birth: "1920-01-21"
 death: "2011-11-14"
 nationality: "Korean"
 occupation: ["Physicist"]
-image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Hwang_Woo-seul-hye_in_December_2024.png"
-imageSource: "https://commons.wikimedia.org/wiki/File%3AHwang_Woo-seul-hye_in_December_2024.png"
-imageCredit: "K-POPIT 케이팝잇, CC BY 3.0"
+image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Hwang-woo"
 lastUpdated: "2026-02-21"

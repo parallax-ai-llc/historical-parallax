@@ -34,7 +34,11 @@ In 2022 Michael Werner Gallery in New York showed "Time Sensitive", her second N
 
 Wood has had solo exhibitions at the Ilmin Museum of Art in Seoul and Lafayette Anticipations in Paris (2023), at TANK Shanghai (2024) and at the Schinkel Pavillon in Berlin (2025).[^2] She is now represented by Carlos/Ishikawa in London and VeneKlasen in New York and London.[^2]
 
-Her first major Nordic exhibition, "Fish, Fish, Duck", ran at the Kistefos Museum in Jevnaker, Norway, from 9 May to 11 October 2026, combining self-portraits with paintings of animals and household objects and a painted chaise longue made for the show.[^2] In autumn 2026 the National Portrait Gallery in London opened "Issy Wood: Self-Portraits", the first presentation in its new Artist Focus series, running until 28 February 2027.[^5]
+Her first major Nordic exhibition, "Fish, Fish, Duck", ran at the Kistefos Museum in Jevnaker, Norway, from 9 May to 11 October 2026, combining self-portraits with paintings of animals and household objects and a painted chaise longue made for the show.[^2]
+
+The Kistefos exhibition was organised around two themes: "Ways of Seeing", drawing on John Berger to examine vision and the gaze, and "The Artist as Archivist", focused on her habit of collecting and reworking images and objects.[^2] In autumn 2026 the National Portrait Gallery in London opened "Issy Wood: Self-Portraits", the first presentation in its new Artist Focus series, running until 28 February 2027.[^5]
+
+It was her first large-scale treatment of her own face: the paintings show her in a face mask sipping Diet Coke, pressed against a mirror, bleeding, crying and leaning against her guitar.[^5]
 
 ## Positive Perspectives
 
@@ -67,8 +71,10 @@ Her first major Nordic exhibition, "Fish, Fish, Duck", ran at the Kistefos Museu
 | 2019 | Signed with Mark Ronson's Zelig Records |
 | 2020 | Creates major works acquired by institutions |
 | 2020 | First New York solo exhibition; released EP *Cries Real Tears!* |
+| 2021 | Released EP *If It's Any Constellation* |
 | 2022 | Exhibition at the Kunsthalle Zurich |
 | 2022 | "Time Sensitive" at Michael Werner Gallery, New York |
+| 2022 | Released *My Body Your Choice* |
 | 2023 | Continues exhibiting |
 | 2023 | Solo exhibitions at the Ilmin Museum of Art, Seoul, and Lafayette Anticipations, Paris |
 | 2024 | Solo exhibition at TANK Shanghai |

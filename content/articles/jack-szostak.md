@@ -71,8 +71,11 @@ In December 2024 he was among the co-authors of a commentary in *Science* led by
 | 1984 | Moved to Massachusetts General Hospital |
 | 1988 | Became full professor at Harvard Medical School |
 | 1989 | Showed with Victoria Lundblad that telomere shortening causes premature cell ageing |
+| 1994 | NAS Award in Molecular Biology |
 | 2006 | Lasker Award for Basic Medical Research |
+| 2008 | Heineken Prize for Biochemistry and Biophysics |
 | 2009 | Awarded Nobel Prize in Physiology or Medicine |
+| 2011 | Received the Oparin Medal |
 | 2017 | Retracted a 2016 *Nature Chemistry* paper that could not be reproduced |
 | 2022 | Joined the University of Chicago to lead the Origins of Life Initiative |
 | 2024 | Co-authored *Science* commentary on the risks of mirror life |

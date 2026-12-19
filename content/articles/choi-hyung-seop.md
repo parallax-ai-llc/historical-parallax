@@ -61,18 +61,25 @@ Choi died on 29 May 2004. His funeral was held at KIST, and he became the second
 | 1950 | Commissioned in the Air Force; headed the aircraft repair depot during the Korean War[^5] |
 | 1955 | MS from the University of Notre Dame[^2] |
 | 1958 | PhD in chemical metallurgy from the University of Minnesota[^2][^3] |
+| 1961 | His Korea Tungsten laboratory became the Metals and Fuels Research Institute[^3] |
 | 1962 | Became director of the Atomic Energy Research Institute[^2] |
 | 1966 | Became founding director of KIST[^2] |
 | 1969 | KIST began the feasibility study for an integrated steel mill (to 1975)[^4] |
 | 1971 | Appointed Minister of Science and Technology[^2] |
+| 1976 | Elected to the National Academy of Sciences[^2] |
 | 1973 | POSCO began steel production |
 | 1977 | Became chairman of the Korea Science and Engineering Foundation[^2] |
 | 1978 | Left the ministry after about seven years and seven months[^3] |
+| 1980 | Briefly president of the Korea Advanced Institute of Science[^2] |
+| 1981 | Korea Technology Banking Corporation (later KTB) launched[^4] |
 | 1984 | Became adviser to POSCO (to 1987)[^2] |
 | 1988 | Joined the UN Advisory Committee on Science and Technology for Development[^2] |
+| 1991 | Member of the Presidential Advisory Council on Science and Technology (to 1993)[^2] |
 | 1994 | Elected foreign member of the Russian Academy of Sciences[^5] |
 | 2003 | Named to the Hall of Fame for Korean scientists[^2] |
 | 2004 | Died in South Korea |
+| 2018 | KIST installed two busts of him[^3] |
+| 2020 | KIST and STEPI held a symposium for his birth centenary[^3] |
 
 ## References
 

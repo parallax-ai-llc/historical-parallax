@@ -66,6 +66,8 @@ Gusuryak (九數略), in four parts, sets out arithmetic and the Chinese mathema
 | 1676 | Dismissed after criticising Yun Hyu in a memorial[^3] |
 | 1680 | Rose through government ranks |
 | 1686 | Travelled to Beijing to resolve a border incident[^3] |
+| 1689 | Posted to provincial offices including Andong after the Gisa change of government[^3] |
+| 1694 | Became Magistrate of Hanseong and Inspector-General after the Gapsul change of government[^3] |
 | 1697 | Became Right State Councillor; went to Qing as envoy for the crown prince's investiture[^3] |
 | 1699 | Became Left State Councillor[^3] |
 | 1700 | Authored Gusuryak (九數略), including an order-9 orthogonal Latin square (date per Kyujanggak; some sources suggest 1710-1715)[^2][^4] |
@@ -74,6 +76,7 @@ Gusuryak (九數略), in four parts, sets out arithmetic and the Chinese mathema
 | 1701 | Opposed the execution of Royal Consort Jang; dismissed and briefly exiled[^3] |
 | 1710 | Retired from government service |
 | 1711 | Withdrew to Misa after Noron attacks[^3] |
+| 1715 | Entered the Hall of Elders (Giroso)[^3] |
 | 1715 | Died in Korea |
 | 2013 | Inducted into Korea's science and technology Hall of Fame[^4] |
 | 2021 | Choi Seok-jeong Award established[^2] |

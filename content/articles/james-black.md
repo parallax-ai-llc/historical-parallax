@@ -71,6 +71,7 @@ He kept working into old age; his last manuscript, a short memoir titled "A Life
 | 1976 | Elected Fellow of the Royal Society; Lasker Award |
 | 1978 | Director of therapeutic research at Wellcome Research Laboratories |
 | 1981 | Knighted |
+| 1982 | Wolf Prize in Medicine |
 | 1984 | Professor of analytical pharmacology at King's College London |
 | 1988 | Nobel Prize |
 | 1988 | Founded the James Black Foundation |

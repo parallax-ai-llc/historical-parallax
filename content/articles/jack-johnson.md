@@ -68,13 +68,17 @@ On 10 June 1946, after a segregated diner refused to serve him, Johnson crashed 
 | 1898 | Professional debut; won Texas state middleweight title |
 | 1901 | Knocked out by Joe Choynski; both jailed for prizefighting |
 | 1903 | Won Colored Heavyweight Championship |
+| 1907 | Knocked out former champion Bob Fitzsimmons in two rounds |
 | 1908 | Became first Black heavyweight champion |
+| 1909 | Knocked out Stanley Ketchel in the 12th round |
 | 1910 | Defeated Jim Jeffries in 'Fight of the Century' |
 | 1912 | Opened the Café de Champion in Chicago; arrested under the Mann Act |
 | 1913 | Fled US to avoid prison for violating Mann Act |
 | 1915 | Lost the title to Jess Willard in Havana |
 | 1920 | Surrendered to US authorities; served sentence at Leavenworth until 1921 |
 | 1927 | Published *Jack Johnson in the Ring and Out* |
+| 1938 | Lost his final professional bout, to Walter Price |
+| 1945 | Final ring appearance, in a war-bond exhibition |
 | 1946 | Died in car crash |
 | 1990 | Inducted into the International Boxing Hall of Fame |
 | 2005 | Johnson–Jeffries fight film added to the National Film Registry |

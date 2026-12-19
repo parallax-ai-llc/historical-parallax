@@ -62,12 +62,17 @@ Korean sources describe him in the 1860s as an advocate of opening the country t
 | 1825 | Passed the saengwon and jinsa examinations; did not pursue office[^3] |
 | 1830 | Began studying Western scientific texts |
 | 1830 | Compiled Nongjeong hoeyo, an agricultural compendium[^4] |
+| 1834 | Wrote Yukhaebeop on water-raising techniques[^4] |
 | 1834 | Wrote the preface to Kim Jeong-ho's map Cheonggudo[^4] |
 | 1836 | Published Singi Tongchi (comprehensive theory of vital force) |
 | 1836 | Completed Chucheungnok; with Singi tong it formed Gicheuk cheui[^4] |
 | 1839 | Wrote on astronomy and cosmology |
+| 1842 | Wrote Simgi doseol, an illustrated work on machines[^4] |
+| 1850 | Wrote Seupsan jinbeol on mathematics[^4] |
+| 1851 | Moved to Sangdong near Namdaemun, where he spent the rest of his life[^3] |
 | 1857 | Wrote Gihak (Learning of Vital Force) and the world geography Jigu jeonyo[^4] |
 | 1860 | Advanced empirical scientific methodology |
+| 1860 | Wrote Unhwa cheukheom[^4] |
 | 1860 | Completed Injeong (Government by Humanity), a theory of personnel administration[^6] |
 | 1866 | Compiled Singi cheonheom on Western medicine[^4] |
 | 1867 | Published Seonggi unhwa, adapted from Herschel's astronomy via the Chinese Tantian[^4] |

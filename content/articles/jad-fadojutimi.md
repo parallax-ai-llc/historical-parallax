@@ -68,13 +68,16 @@ Her work is held by the Albertina, the British Museum, the Hirshhorn Museum, LAC
 | 2015 | Graduated with a BA from the Slade School of Fine Art |
 | 2016 | Four-month exchange in Kyoto |
 | 2017 | Graduates from the Royal College of Art |
+| 2017 | "Heliophobia" at Pippy Houldsworth Gallery, London |
 | 2019 | Solo exhibition at PEER, London |
 | 2020 | First major gallery show |
 | 2021 | Works acquired by Tate and MoMA |
 | 2021 | First solo museum exhibition at ICA Miami; Liverpool Biennial |
 | 2022 | Joined Gagosian; Venice Biennale; solo exhibition at the Hepworth Wakefield |
+| 2022 | "Memory in Translation" at Taka Ishii Gallery, Tokyo, her first solo show in Asia |
 | 2023 | Continues rapid rise |
 | 2024 | Named to the TIME100 Next list; first New York solo show at Gagosian |
+| 2024 | *The Woven Warped Garden of Ponder* sold for $2 million |
 | 2025 | Moved her studio base to Tokyo; "Our Inner Tide" at Taka Ishii Gallery |
 | 2026 | Third exhibition with Galerie Gisela Capitain, Cologne |
 

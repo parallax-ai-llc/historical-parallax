@@ -61,17 +61,26 @@ He survived in hiding, transmitted the leadership to Son Byong-hi in December 18
 | 1861 | Became a follower of Choe Je-u |
 | 1863 | Named Master of the Northern Circuit and, by tradition, designated successor[^3] |
 | 1864 | Took over leadership after Choe Je-u's execution |
+| 1865 | Moved to Uljin to care for Choe Je-u's family, then to Yeongyang[^4] |
+| 1866 | Organised a fraternity (gye) to regroup scattered followers[^4] |
 | 1871 | Fled renewed persecution after Yi Pil-je's revolt at Yeonghae[^3] |
 | 1875 | Adopted the name Si-hyeong[^4] |
+| 1878 | Introduced the gaejeop assembly system[^3] |
 | 1880 | Organized Donghak communities across Korea |
 | 1880 | Printed the Donggyeong daejeon at Inje[^3] |
 | 1881 | Printed the Yongdam yusa at Danyang[^3] |
 | 1884 | Introduced the six-office (yugim) organisation[^3] |
+| 1885 | Moved his base to Jangnae-ri, Boeun[^3] |
+| 1892 | Convened the Samnye gathering to demand exoneration of Choe Je-u[^3][^4] |
 | 1893 | Led the petition at the palace gate and the Boeun rally[^3][^4] |
 | 1894 | Led the northern Donghak assembly into the Donghak Peasant Revolution (headed in the field by Jeon Bong-jun)[^2] |
 | 1894 | Ordered northern followers to join Jeon Bong-jun's second uprising after initially opposing it[^2][^4] |
 | 1897 | Transferred leadership to Son Byong-hi[^4] |
 | 1898 | Captured and executed |
+| 1898 | Arrested at Wonju in April; hanged in Seoul on 20 July (2 June lunar)[^2][^3][^4] |
+| 1905 | Son Byong-hi renamed Donghak as Cheondogyo[^2] |
+| 1991 | Portrayed by Lee Deok-hwa in the film Fly High Run Far[^2] |
+| 2019 | Depicted in the TV series Nokdu Flower[^2] |
 
 ## References
 
