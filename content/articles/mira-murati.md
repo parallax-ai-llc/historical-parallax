@@ -16,7 +16,7 @@ Ermira "Mira" Murati is an Albanian-American engineer and technology executive w
 
 ## Early Life
 
-Murati was born on December 16, 1988, in Vlorë, Albania.[^1] As a teenager she won a United World Colleges scholarship to attend Pearson College on Vancouver Island, British Columbia, Canada.[^1][^6] She then completed a dual-degree program, earning a Bachelor of Arts in mathematics from Colby College in 2011 and a Bachelor of Engineering in mechanical engineering from Dartmouth College's Thayer School of Engineering in 2012.[^1]
+Murati was born on December 16, 1988, in Vlorë, Albania.[^1] As a teenager she won a United World Colleges scholarship to attend Pearson College on Vancouver Island, British Columbia, Canada.[^1] She then completed a dual-degree program, earning a Bachelor of Arts in mathematics from Colby College in 2011 and a Bachelor of Engineering in mechanical engineering from Dartmouth College's Thayer School of Engineering in 2012.[^1]
 
 ## Middle Years
 
@@ -32,7 +32,7 @@ On September 25, 2024, Murati announced on X that she was leaving OpenAI after a
 
 In February 2025 Murati launched Thinking Machines Lab as CEO, with OpenAI co-founder John Schulman as chief scientist and Barret Zoph as CTO; at launch the company listed 29 employees drawn from OpenAI, Character AI, Google DeepMind and other firms. It said it aimed to make AI systems "more widely understood, customizable, and generally capable," with a focus on multimodal, collaborative systems and on safety.[^3] In July 2025 it closed a $2 billion seed round led by Andreessen Horowitz, with Nvidia, Accel, ServiceNow, Cisco, AMD and Jane Street participating, at a $12 billion valuation.[^4]
 
-Its first product, Tinker, a service for fine-tuning open-weight models, was announced on October 1, 2025.[^9] In 2026 the company signed a strategic partnership with Nvidia, and in July 2026 it released Inkling, a natively multimodal open-weight model with 975 billion total parameters under the Apache 2.0 license, followed by smaller variants.[^5][^9] The startup also lost several co-founders, including Andrew Tulloch to Meta in October 2025 and Zoph and Luke Metz to OpenAI in January 2026; Soumith Chintala replaced Zoph as CTO.[^9][^10]
+Its first product, Tinker, a service for fine-tuning open-weight models, was announced on October 1, 2025.[^13] In March 2026 the company signed a strategic partnership with Nvidia,[^15] and in July 2026 it released Inkling, a natively multimodal open-weight model with 975 billion total parameters under the Apache 2.0 license,[^5] followed by smaller variants.[^9] The startup also lost several co-founders, including Andrew Tulloch to Meta in October 2025 and Zoph and Luke Metz to OpenAI in January 2026; Soumith Chintala replaced Zoph as CTO.[^14][^10]
 
 ## Positive Perspectives
 
@@ -48,7 +48,7 @@ Its first product, Tinker, a service for fine-tuning open-weight models, was ann
 - At a June 2024 Dartmouth event she said "some creative jobs maybe will go away," suggesting some of those jobs may not have been justified if their output was low quality; the comment drew criticism amid wider concerns from artists about AI training on their work without consent.[^11]
 - Her role in the November 2023 OpenAI crisis has been scrutinized: according to Keach Hagey's reporting, she helped gather evidence against Altman before the board fired him, and then signed the employee letter calling for his return.[^8]
 - Thinking Machines Lab lost several co-founders within its first year, and Wired reported that the split with CTO Barret Zoph was not amicable.[^10]
-- The startup's governance gives Murati unusual control, including a deciding board vote and founding-shareholder votes weighted far above those of regular shareholders.[^9]
+- The startup's governance gives Murati unusual control: her board vote was reported to be structured to equal all other directors' votes combined, plus one,[^16] and founding-shareholder votes are weighted far above those of regular shareholders.[^9]
 - The company raised billions at a $12 billion valuation before revealing what product it was building.[^4]
 
 ## Recent News
@@ -56,11 +56,11 @@ Its first product, Tinker, a service for fine-tuning open-weight models, was ann
 - **February 18, 2025:** Thinking Machines Lab was publicly launched with Murati as CEO, John Schulman as chief scientist and Barret Zoph as CTO.[^3]
 - **March 29, 2025:** A book excerpt by Keach Hagey detailed Murati's role in gathering evidence that preceded Sam Altman's 2023 firing.[^8]
 - **July 15, 2025:** Thinking Machines Lab closed a $2 billion seed round led by Andreessen Horowitz at a $12 billion valuation.[^4]
-- **October 2025:** The company announced its first product, Tinker, a fine-tuning API for open-weight models; co-founder Andrew Tulloch left for Meta the same month.[^9]
+- **October 2025:** The company announced its first product, Tinker, a fine-tuning API for open-weight models; co-founder Andrew Tulloch left for Meta the same month.[^13][^14]
 - **January 14, 2026:** Murati announced the company had "parted ways" with co-founder and CTO Barret Zoph, who returned to OpenAI along with co-founder Luke Metz; Soumith Chintala became CTO.[^10]
-- **March 2026:** Thinking Machines Lab announced a strategic partnership with Nvidia that included an investment and a multi-year deal to deploy one gigawatt of Nvidia Vera Rubin computing capacity.[^9]
+- **March 2026:** Thinking Machines Lab announced a strategic partnership with Nvidia that included an investment and a multi-year deal to deploy at least one gigawatt of Nvidia Vera Rubin systems.[^15]
 - **July 15, 2026:** The company released Inkling, a 975-billion-parameter open-weight multimodal model, with weights on Hugging Face and access through Tinker.[^5]
-- **2026:** Murati is portrayed by Monica Barbaro in Luca Guadagnino's film *Artificial*, about the OpenAI leadership crisis, which premiered at the New York Film Festival on October 5, 2026.[^12]
+- **2026:** Murati is portrayed by Monica Barbaro in Luca Guadagnino's film *Artificial*, about the OpenAI leadership crisis, which was scheduled to have its world premiere at the New York Film Festival on October 5, 2026.[^17]
 
 ## Career Timeline
 
@@ -86,10 +86,13 @@ Its first product, Tinker, a service for fine-tuning open-weight models, was ann
 [^3]: Kyle Wiggers, TechCrunch, "Thinking Machines Lab is ex-OpenAI CTO Mira Murati's new startup" (February 18, 2025). https://techcrunch.com/2025/02/18/thinking-machines-lab-is-ex-openai-cto-mira-muratis-new-startup/
 [^4]: Maxwell Zeff, TechCrunch, "Mira Murati's Thinking Machines Lab is worth $12B in seed round" (July 15, 2025). https://techcrunch.com/2025/07/15/mira-muratis-thinking-machines-lab-is-worth-12b-in-seed-round/
 [^5]: Carl Franzen, VentureBeat, "Thinking Machines open sources first multimodal language model, Inkling" (July 15, 2026). https://venturebeat.com/technology/thinking-machines-open-sources-first-multimodal-language-model-inkling-focused-on-low-cost-and-resistance-to-censorship
-[^6]: Wikipedia, "Mira Murati" (accessed December 19, 2026). https://en.wikipedia.org/wiki/Mira_Murati
 [^7]: Fortune, "Mira Murati" (Most Powerful Women 2023, No. 57). https://fortune.com/ranking/most-powerful-women/2023/mira-murati/
 [^8]: Anthony Ha, TechCrunch, "Sam Altman firing drama detailed in new book excerpt" (March 29, 2025). https://techcrunch.com/2025/03/29/sam-altman-firing-drama-detailed-in-new-book-excerpt/
 [^9]: Wikipedia, "Thinking Machines Lab" (accessed December 19, 2026). https://en.wikipedia.org/wiki/Thinking_Machines_Lab
 [^10]: Lucas Ropek, TechCrunch, "Mira Murati's startup, Thinking Machines Lab, is losing two of its co-founders to OpenAI" (January 14, 2026). https://techcrunch.com/2026/01/14/mira-muratis-startup-thinking-machines-lab-is-losing-two-of-its-co-founders-to-openai/
 [^11]: Cheyenne DeVon, CNBC, "OpenAI's CTO says AI tools can 'expand our intelligence,' but may cause some creative jobs to disappear" (June 26, 2024). https://www.cnbc.com/2024/06/26/openai-cto-mira-murati-ai-may-cause-some-creative-jobs-to-disappear.html
-[^12]: Wikipedia, "Artificial (2026 film)" (accessed December 19, 2026). https://en.wikipedia.org/wiki/Artificial_(2026_film)
+[^13]: Thinking Machines Lab, "Announcing Tinker" (2025-10-01). https://thinkingmachines.ai/news/announcing-tinker/
+[^14]: TechCrunch, "Thinking Machines Lab co-founder Andrew Tulloch heads to Meta" (2025-10-11). https://techcrunch.com/2025/10/11/thinking-machines-lab-co-founder-andrew-tulloch-heads-to-meta/
+[^15]: NVIDIA, "NVIDIA and Thinking Machines Lab Announce Long-Term Gigawatt-Scale Strategic Partnership" (2026-03-10). https://blogs.nvidia.com/blog/nvidia-thinking-machines-lab/
+[^16]: Fortune, "The new extreme in 'founder friendly' deals: Complete board control" (2025-05-02). https://fortune.com/2025/05/02/the-new-extreme-in-founder-friendly-deals-complete-board-control/
+[^17]: Variety, "Luca Guadagnino's 'Artificial' to World Premiere at New York Film Festival (EXCLUSIVE)" (2026-09-01). https://variety.com/2026/film/news/artificial-movie-new-york-film-festival-premiere-1236827485/
