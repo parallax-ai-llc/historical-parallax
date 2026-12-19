@@ -5,7 +5,9 @@ birth: "1948-06-10"
 death: "Unknown"
 nationality: "India"
 occupation: ["Financial Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Subroto_Roy_at_Esha_Deol%27s_wedding_reception_02_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Subroto_Roy_at_Esha_Deol's_wedding_reception_02_(cropped).jpg"
+imageCredit: "Bollywood Hungama, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Subrata_Roy"
 lastUpdated: "2026-02-26"

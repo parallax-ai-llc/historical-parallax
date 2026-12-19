@@ -5,7 +5,9 @@ birth: "1950-12-23"
 death: "Unknown"
 nationality: "Brazilian"
 occupation: ["Entrepreneur", "Financier"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Marcel_Herrmann_Telles.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marcel_Herrmann_Telles.png"
+imageCredit: "Fundação Estudar, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marcel_Herrmann_Telles"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/29/Michael_Freedman_2010.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMichael_Freedman_2010.jpg"
+imageCredit: "Søren Fuglede Jørgensen, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michael_Freedman"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1995-01-02"
 nationality: "Somalia"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/59/Official_portrait_of_Major_General_Siad_Barre.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOfficial_portrait_of_Major_General_Siad_Barre.jpg"
+imageCredit: "Government of Somalia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Siad_Barre"
 lastUpdated: "2026-02-26"

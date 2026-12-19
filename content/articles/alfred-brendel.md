@@ -6,6 +6,9 @@ occupation: ["Pianist", "Author"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alfred_Brendel"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Alfredbrendel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alfredbrendel.jpg"
+imageCredit: "Jiyang Chen, CC BY-SA 4.0"
 ---
 
 ## Summary

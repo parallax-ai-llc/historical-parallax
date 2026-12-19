@@ -6,6 +6,8 @@ death: "0615-11-23"
 nationality: "Irish"
 occupation: ["Missionary", "Abbot", "Saint"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/San_Colombano.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASan_Colombano.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Columban"
 lastUpdated: "2026-02-21"

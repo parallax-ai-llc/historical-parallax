@@ -6,6 +6,8 @@ death: "1028-01-03"
 nationality: "Japan"
 occupation: ["Statesman", "Regent", "Court Noble", "Diarist", "Cultural Patron"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Fujiwara_no_Michinaga.jpg/800px-Fujiwara_no_Michinaga.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFujiwara_no_Michinaga.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fujiwara_no_Michinaga"
 lastUpdated: "2026-01-07"

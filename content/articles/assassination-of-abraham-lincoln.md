@@ -6,6 +6,8 @@ death: "1865-04-15"
 nationality: "United States"
 occupation: ["Historical Event", "Political", "American History"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/37/Lincoln_assassination_slide_c1900_-_Restoration.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALincoln_assassination_slide_c1900_-_Restoration.jpg"
+imageCredit: "Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Assassination_of_Abraham_Lincoln"
 lastUpdated: "2026-02-21"

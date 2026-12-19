@@ -6,6 +6,8 @@ death: "1142-01-27"
 nationality: "China"
 occupation: ["Military General", "Poet", "Martial Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Portrait_of_Yue_Fei_LACMA_M.80.215.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_Yue_Fei_LACMA_M.80.215.jpg"
+imageCredit: "Tsubaki Chinzan (Japan, 1801-1854), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yue_Fei"
 lastUpdated: "2025-12-20"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Palestine"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Marwan_Barghouti.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marwan_Barghouti.jpg"
+imageCredit: "BDalim, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marwan_Barghouti"
 lastUpdated: "2026-02-26"

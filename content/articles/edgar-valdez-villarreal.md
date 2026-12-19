@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "United States / Mexico"
 occupation: ["Drug Lord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/%C3%89dgar_Valdez_Villarreal.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%C3%89dgar_Valdez_Villarreal.jpg"
+imageCredit: "U.S. Government, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edgar_Valdez_Villarreal"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "0177-01-01"
 death: "0249-01-01"
 nationality: "Chinese"
 occupation: ["Scholar", "Musician", "Writer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/%E7%95%AB%E9%BA%97%E7%8F%A0%E8%90%83%E7%A7%80_Gathering_Gems_of_Beauty_%28%E6%BC%A2%E8%94%A1%E6%96%87%E5%A7%AC%29_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E7%95%AB%E9%BA%97%E7%8F%A0%E8%90%83%E7%A7%80_Gathering_Gems_of_Beauty_(%E6%BC%A2%E8%94%A1%E6%96%87%E5%A7%AC)_2.jpg"
+imageCredit: "Identified as He Dazi (赫達資), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cai_Wenji"
 lastUpdated: "2026-02-21"

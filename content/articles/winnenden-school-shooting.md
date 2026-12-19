@@ -5,7 +5,9 @@ birth: "2009-03-11"
 death: "Unknown"
 nationality: "Germany"
 occupation: ["Criminal Incident"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/39/Winnenden_2009_-Albertville-Realschule-_by-RaBoe_005.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Winnenden_2009_-Albertville-Realschule-_by-RaBoe_005.jpg"
+imageCredit: "Ra Boe, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Winnenden_School_Shooting"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1986-05-06"
 nationality: "Soviet Union"
 occupation: ["Historical Event", "Disaster", "Evacuation"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/70/Checkpoint_ditkatky_chernobyl_zone.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Checkpoint_ditkatky_chernobyl_zone.JPG"
+imageCredit: "Nick Rush-Cooper (Cooper42), CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chernobyl_Exclusion_Zone"
 lastUpdated: "2026-02-21"

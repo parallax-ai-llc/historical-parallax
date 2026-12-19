@@ -5,7 +5,9 @@ birth: "1404-09-10"
 death: "1440-10-26"
 nationality: "France"
 occupation: ["Serial Killer", "Knight"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/F%C3%A9ron_-_Gilles_de_Rais_%281405-1440%29_-_MV_962.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:F%C3%A9ron_-_Gilles_de_Rais_(1405-1440)_-_MV_962.jpg"
+imageCredit: "Éloi Firmin Féron, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gilles_de_Rais"
 lastUpdated: "2026-02-21"

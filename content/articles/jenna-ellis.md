@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Election Conspirator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Jenna_Ellis_%2851250278023%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jenna_Ellis_(51250278023)_(cropped).jpg"
+imageCredit: "Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jenna_Ellis"
 lastUpdated: "2026-02-26"

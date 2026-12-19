@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Bulgaria"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/OneCoin_logo_on_their_office_door_in_Sofia%2C_Bulgaria.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:OneCoin_logo_on_their_office_door_in_Sofia%2C_Bulgaria.jpg"
+imageCredit: "Ronny Martin Junnilainen, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/OneCoin"
 lastUpdated: "2026-02-26"

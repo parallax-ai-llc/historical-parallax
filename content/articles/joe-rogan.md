@@ -4,6 +4,8 @@ birth: "1967-08-11"
 nationality: "American"
 occupation: ["Podcaster", "Comedian", "UFC Commentator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dc/Joe_Rogan.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJoe_Rogan.png"
+imageCredit: "Steven Crowder, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joe_Rogan"
 lastUpdated: "2026-03-12"

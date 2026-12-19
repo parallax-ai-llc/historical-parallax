@@ -6,6 +6,8 @@ death: "1206-01-01"
 nationality: "Arab"
 occupation: ["Engineer", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Ismail_al_jazari.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIsmail_al_jazari.jpg"
+imageCredit: "Fahads1982, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ismail_al-Jazari"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1950-04-26"
 death: "Unknown"
 nationality: "Sweden"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/40/Sture_Bergwall_2016_%28PICT9015%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sture_Bergwall_2016_(PICT9015).jpg"
+imageCredit: "Per A.J. Andersson, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sture_Bergwall"
 lastUpdated: "2026-02-26"

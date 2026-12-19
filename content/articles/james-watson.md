@@ -6,6 +6,8 @@ death: "2025-11-06"
 nationality: "United States"
 occupation: ["Molecular Biologist", "Geneticist", "Zoologist", "Academic Administrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/13/James_D_Watson.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJames_D_Watson.jpg"
+imageCredit: "James_D_Watson_Genome_Image.jpg: Cold Spring Harbor Laboratory derivative work: Jan Arkesteijn, Copyrighted free use"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Watson"
 lastUpdated: "2025-12-28"

@@ -6,6 +6,9 @@ occupation: ["Chess Player"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fabiano_Caruana"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Fabiano_Caruana_in_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fabiano_Caruana_in_2025.jpg"
+imageCredit: "Frans Peeters, CC BY-SA 2.0"
 ---
 
 ## Summary

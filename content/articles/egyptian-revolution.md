@@ -6,6 +6,8 @@ death: "2011-02-11"
 nationality: "Egypt"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Nasser_and_Naguib%2C_1954.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANasser_and_Naguib%2C_1954.jpg"
+imageCredit: "Not credited, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Egyptian_Revolution"
 lastUpdated: "2026-02-26"

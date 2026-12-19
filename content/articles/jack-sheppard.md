@@ -5,7 +5,9 @@ birth: "1702-03-04"
 death: "1724-11-16"
 nationality: "United Kingdom"
 occupation: ["Thief"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8b/Jack_Sheppard_-_Thornhill.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jack_Sheppard_-_Thornhill.jpg"
+imageCredit: "James Thornhill, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jack_Sheppard"
 lastUpdated: "2026-02-26"

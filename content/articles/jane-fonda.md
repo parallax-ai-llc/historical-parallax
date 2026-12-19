@@ -6,6 +6,9 @@ occupation: ["Actress", "Activist", "Fitness Instructor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jane_Fonda"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Jane_Fonda_gaslit-65.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jane_Fonda_gaslit-65.jpg"
+imageCredit: "Colleen Sturtevant, CC BY-SA 4.0"
 ---
 
 ## Summary

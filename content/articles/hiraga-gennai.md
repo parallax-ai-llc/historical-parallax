@@ -5,7 +5,9 @@ birth: "1728-01-01"
 death: "1780-01-24"
 nationality: "Japanese"
 occupation: ["Pharmacologist", "Inventor", "Writer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/45/A_Portrait_of_Ky%C5%ABkei_Hiraga.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:A_Portrait_of_Ky%C5%ABkei_Hiraga.jpg"
+imageCredit: "木村黙老 / Momuō Kimura, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hiraga_Gennai"
 lastUpdated: "2026-02-21"

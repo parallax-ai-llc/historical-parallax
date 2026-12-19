@@ -6,6 +6,8 @@ death: "2009-06-01"
 nationality: "Global"
 occupation: ["Historical Event", "Economic Crisis", "Financial"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Lehman_Brothers_Times_Square_by_David_Shankbone.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALehman_Brothers_Times_Square_by_David_Shankbone.jpg"
+imageCredit: "David Shankbone, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2008_Global_Financial_Crisis"
 lastUpdated: "2026-02-21"

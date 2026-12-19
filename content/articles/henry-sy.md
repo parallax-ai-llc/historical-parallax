@@ -5,7 +5,9 @@ birth: "1924-12-25"
 death: "2019-01-19"
 nationality: "Filipino-Chinese"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/21st_Presentation_of_SM_Scholar_-Graduates_Batch_2017_Henry_Sy_tribute_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:21st_Presentation_of_SM_Scholar_-Graduates_Batch_2017_Henry_Sy_tribute_(cropped).jpg"
+imageCredit: "Avito C. Dalan for the Philippine News Agency, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_Sy"
 lastUpdated: "2026-12-19"

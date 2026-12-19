@@ -5,7 +5,9 @@ birth: "1952-01-01"
 death: "Unknown"
 nationality: "Niger"
 occupation: ["Controversial Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Mahamadou_Issoufou-IMG_3648.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mahamadou_Issoufou-IMG_3648.jpg"
+imageCredit: "Rama, CC BY-SA 2.0 fr"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mahamadou_Issoufou"
 lastUpdated: "2026-02-26"

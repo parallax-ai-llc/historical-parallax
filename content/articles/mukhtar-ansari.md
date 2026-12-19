@@ -5,7 +5,9 @@ birth: "1963-06-16"
 death: "2024-03-28"
 nationality: "India"
 occupation: ["Organized Crime", "Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/07/Mukhtar_ansari_image.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mukhtar_ansari_image.jpg"
+imageCredit: "Cooljangra, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mukhtar_Ansari"
 lastUpdated: "2026-02-26"

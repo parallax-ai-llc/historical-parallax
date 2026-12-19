@@ -6,6 +6,8 @@ death: "1189-06-15"
 nationality: "Japan"
 occupation: ["Military Commander", "Samurai", "General"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Yoshitsune_with_benkei.jpg/800px-Yoshitsune_with_benkei.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYoshitsune_with_benkei.jpg"
+imageCredit: "Yoshitoshi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Minamoto_no_Yoshitsune"
 lastUpdated: "2026-01-07"

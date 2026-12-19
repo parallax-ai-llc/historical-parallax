@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Investor", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/Paul_Tudor_Jones_2006.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaul_Tudor_Jones_2006.jpg"
+imageCredit: "Department of the Interior. National Business Center. Administrative Operations Directorate. Division of Employee and Pu, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Tudor_Jones"
 lastUpdated: "2026-02-21"

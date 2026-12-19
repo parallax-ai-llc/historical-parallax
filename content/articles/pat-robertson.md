@@ -6,6 +6,8 @@ death: "2023-06-08"
 nationality: "American"
 occupation: ["Televangelist", "Media Executive", "Political Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Pat_Robertson_Paparazzo_Photography.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APat_Robertson_Paparazzo_Photography.jpg"
+imageCredit: "Paparazzo Presents, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pat_Robertson"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Belgium"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/13/Antwerpen_Hoveniersstraat.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAntwerpen_Hoveniersstraat.JPG"
+imageCredit: "Thorsten1997, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Antwerp_Diamond_Heist"
 lastUpdated: "2026-02-26"

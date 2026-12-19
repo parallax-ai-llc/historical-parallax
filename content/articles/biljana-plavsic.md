@@ -6,7 +6,9 @@ birth: "1930-07-07"
 death: "Unknown"
 nationality: "Bosnia and Herzegovina"
 occupation: ["War Criminal", "President"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/37/Biljana_Plav%C5%A1i%C4%87_%281996%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Biljana_Plav%C5%A1i%C4%87_(1996).jpg"
+imageCredit: "SSGT Lance Cheung, USAF, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Biljana_Plav%C5%A1i%C4%87"
 lastUpdated: "2026-12-19"

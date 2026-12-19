@@ -6,6 +6,8 @@ death: "1984-03-30"
 nationality: "German"
 occupation: ["Theologian", "Priest"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Karl_Rahner_by_Letizia_Mancino_Cremer.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKarl_Rahner_by_Letizia_Mancino_Cremer.jpg"
+imageCredit: "Letizia Mancino Cremer (foto / upload Andy Nestl), CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Karl_Rahner"
 lastUpdated: "2026-02-21"

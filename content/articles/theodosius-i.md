@@ -6,6 +6,8 @@ death: "395-01-17"
 nationality: "Roman Empire"
 occupation: ["Roman Emperor", "Military Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/90/Theodosius1cng11100822obverse.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATheodosius1cng11100822obverse.jpg"
+imageCredit: "Classical Numismatic Group, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theodosius_I"
 lastUpdated: "2025-12-20"

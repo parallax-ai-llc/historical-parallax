@@ -5,7 +5,9 @@ birth: "1942-01-02"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Dennis_Hastert_109th_pictorial_photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dennis_Hastert_109th_pictorial_photo.jpg"
+imageCredit: "United States Congress, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dennis_Hastert"
 lastUpdated: "2026-02-26"

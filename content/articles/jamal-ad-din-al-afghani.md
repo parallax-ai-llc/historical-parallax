@@ -5,7 +5,9 @@ birth: "1838-01-01"
 death: "1897-03-09"
 nationality: "Afghan-Iranian"
 occupation: ["Activist", "Philosopher", "Reformer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Al_afghani.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Al_afghani.jpg"
+imageCredit: "Yacquub cAbd al-cAziiz Abul Ala Maududi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jamal_ad-Din_al-Afghani"
 lastUpdated: "2026-02-21"

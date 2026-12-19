@@ -5,7 +5,9 @@ birth: "1377-01-01"
 death: "1527-01-01"
 nationality: "Indian"
 occupation: ["Poet", "Saint", "Social Reformer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ac/Ravidas%2C_detail_of_a_painting_of_Kabir_with_Ravidas%2C_Mughal%2C_1625_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ravidas%2C_detail_of_a_painting_of_Kabir_with_Ravidas%2C_Mughal%2C_1625_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ravidas"
 lastUpdated: "2026-02-21"

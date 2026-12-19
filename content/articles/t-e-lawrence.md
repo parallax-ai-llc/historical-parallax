@@ -6,6 +6,8 @@ death: "1935-05-19"
 nationality: "Great Britain"
 occupation: ["Military Officer", "Archaeologist", "Writer", "Diplomat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/T._E._Lawrence.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AT._E._Lawrence.jpg"
+imageCredit: "Goslett Raymond (Capt.), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/T._E._Lawrence"
 lastUpdated: "2025-12-27"

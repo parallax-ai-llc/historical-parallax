@@ -5,6 +5,8 @@ birth: "1975-09-04"
 nationality: "United Kingdom, United States"
 occupation: ["Record Producer", "Musician", "Songwriter", "DJ"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/TaylorHawkTributeWemb030922_%28117_of_281%29_%2852333465977%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:TaylorHawkTributeWemb030922_(117_of_281)_(52333465977)_(cropped).jpg"
+imageCredit: "Raph_PH, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mark_Ronson"
 lastUpdated: "2026-12-19"

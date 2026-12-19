@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Barbadian"
 occupation: ["Entrepreneur", "Musician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Rihanna_Fenty_2018.png/800px-Rihanna_Fenty_2018.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARihanna_Fenty_2018.png"
+imageCredit: "SIGMA, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rihanna"
 lastUpdated: "2026-02-21"

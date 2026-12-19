@@ -6,6 +6,8 @@ death: "1867-01-14"
 nationality: "France"
 occupation: ["Painter", "Artist", "Neoclassical Master"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Ingres%2C_Self-portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIngres%2C_Self-portrait.jpg"
+imageCredit: "Jean-Auguste-Dominique Ingres, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean-Auguste-Dominique_Ingres"
 lastUpdated: "2025-12-29"

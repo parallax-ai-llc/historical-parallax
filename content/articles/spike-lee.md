@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Film Director", "Screenwriter", "Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Spike_Lee_at_the_2009_Tribeca_Film_Festival.jpg/800px-Spike_Lee_at_the_2009_Tribeca_Film_Festival.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Spike_Lee_at_the_2009_Tribeca_Film_Festival.jpg"
+imageCredit: "David Shankbone, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Spike_Lee"
 lastUpdated: "2026-02-21"

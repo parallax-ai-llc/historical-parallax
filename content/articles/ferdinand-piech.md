@@ -5,7 +5,9 @@ birth: "1937-04-17"
 death: "2019-08-25"
 nationality: "Austrian"
 occupation: ["Entrepreneur", "Automotive Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Ferdinand_Piech_by_Stuart_Mentiply_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ferdinand_Piech_by_Stuart_Mentiply_(cropped).jpg"
+imageCredit: "Stuart Mentiply, GFDL 1.2"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ferdinand_Piech"
 lastUpdated: "2026-02-21"

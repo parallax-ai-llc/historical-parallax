@@ -6,6 +6,8 @@ death: "1940-12-21"
 nationality: "United States"
 occupation: ["Novelist", "Short Story Writer", "Screenwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/42/F_Scott_Fitzgerald_1921.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AF_Scott_Fitzgerald_1921.jpg"
+imageCredit: "Photographer unknown. The publicity photo was distributed by Fitzgerald's publisher, Scribner's (source: Curtis, William, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/F._Scott_Fitzgerald"
 lastUpdated: "2025-12-30"

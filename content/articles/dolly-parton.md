@@ -4,6 +4,8 @@ birth: "1946-01-19"
 nationality: "American"
 occupation: ["Musician", "Singer", "Songwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Dolly_Parton_at_%27Blue_Smoke_World_Tour%27_in_Knoxville.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADolly_Parton_at_'Blue_Smoke_World_Tour'_in_Knoxville.jpg"
+imageCredit: "Kristopher Harris, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dolly_Parton"
 lastUpdated: "2026-03-12"

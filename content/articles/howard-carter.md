@@ -7,6 +7,9 @@ occupation: ["Archaeologist", "Egyptologist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Howard_Carter"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Howard_carter.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Howard_carter.jpg"
+imageCredit: "Chicago Daily News, Inc., photographer, Public domain"
 ---
 
 ## Summary

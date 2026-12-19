@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Colombia"
 occupation: ["Drug Lord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Daniel_Barrera_Barrera_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADaniel_Barrera_Barrera_(cropped).jpg"
+imageCredit: "National Police of Colombia, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daniel_Barrera_Barrera"
 lastUpdated: "2026-02-26"

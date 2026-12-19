@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Chinese"
 occupation: ["Biotechnologist", "Agricultural geneticist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/17/Li_Ling_during_2008_Summer_Olympics_opening_ceremony.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALi_Ling_during_2008_Summer_Olympics_opening_ceremony.jpg"
+imageCredit: "Tim Hipps, U.S. Army, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Li_Ning"
 lastUpdated: "2026-02-21"

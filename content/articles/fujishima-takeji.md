@@ -5,7 +5,9 @@ birth: "1867-10-15"
 death: "1943-03-19"
 nationality: "Japanese"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/Fujishima_Takeji.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fujishima_Takeji.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fujishima_Takeji"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1960-02-20"
 nationality: "British"
 occupation: ["Archaeologist", "Writer", "Intelligence officer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Leonard_Woolley_Getty.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALeonard_Woolley_Getty.jpg"
+imageCredit: "Hulton-Deutsch Collection, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leonard_Woolley"
 lastUpdated: "2026-12-19"

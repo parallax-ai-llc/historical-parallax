@@ -7,6 +7,8 @@ death: "1956-09-28"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/45/William_E._Boeing.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWilliam_E._Boeing.jpg"
+imageCredit: "San Diego Air &amp; Space Museum Archives, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_Boeing"
 lastUpdated: "2026-12-19"

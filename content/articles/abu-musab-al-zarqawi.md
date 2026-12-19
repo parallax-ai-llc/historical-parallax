@@ -6,6 +6,8 @@ death: "2006-06-07"
 nationality: "Jordan"
 occupation: ["Terrorist", "Al-Qaeda in Iraq Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/78/Abu_Musab_al-Zarqawi_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAbu_Musab_al-Zarqawi_portrait.jpg"
+imageCredit: "United States Department of State employee, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abu_Musab_al-Zarqawi"
 lastUpdated: "2026-02-26"

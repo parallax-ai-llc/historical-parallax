@@ -5,7 +5,9 @@ birth: "1942-06-26"
 death: "Unknown"
 nationality: "Brazilian"
 occupation: ["Singer", "Songwriter", "Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/50/22.05.2026_-_Gilberto_Gil_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:22.05.2026_-_Gilberto_Gil_(cropped).jpg"
+imageCredit: "Ricardo Stuckert / PR, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gilberto_Gil"
 lastUpdated: "2026-02-21"

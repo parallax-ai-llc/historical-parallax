@@ -6,6 +6,8 @@ death: "1953-07-27"
 nationality: "Korea"
 occupation: ["Historical Event", "War", "Cold War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Chosin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChosin.jpg"
+imageCredit: "Photo by Corporal Peter McDonald, USMC, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Korean_War"
 lastUpdated: "2026-02-21"

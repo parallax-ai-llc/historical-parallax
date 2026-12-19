@@ -5,7 +5,9 @@ birth: "1865-04-28"
 death: "1950-05-08"
 nationality: "Brazilian"
 occupation: ["Physician", "Biomedical Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/23/DR._VITAL_BRAZIL_LCCN2016866669_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:DR._VITAL_BRAZIL_LCCN2016866669_(cropped).jpg"
+imageCredit: "Harris &amp; Ewing, photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vital_Brazil"
 lastUpdated: "2026-02-21"

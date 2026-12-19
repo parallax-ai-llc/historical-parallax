@@ -5,7 +5,9 @@ birth: "1911-10-10"
 death: "1912-02-12"
 nationality: "China"
 occupation: ["Historical Event", "Revolution", "Political"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/20/Opstanden%2C_revolutie%2C_SFA022823302.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Opstanden%2C_revolutie%2C_SFA022823302.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Xinhai_Revolution"
 lastUpdated: "2026-02-26"

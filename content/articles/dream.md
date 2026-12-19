@@ -6,6 +6,9 @@ occupation: ["YouTuber", "Content Creator", "Minecraft Player"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dream_(YouTuber)"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Dream_YouTube_icon.webp"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dream_YouTube_icon.webp"
+imageCredit: "Dream, Public domain"
 ---
 
 ## Summary

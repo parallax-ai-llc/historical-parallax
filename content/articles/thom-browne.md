@@ -6,6 +6,9 @@ occupation: ["Fashion Designer", "Businessman", "Creative Director"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thom_Browne"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/06/Thom_Browne_-_2024_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Thom_Browne_-_2024_(cropped).jpg"
+imageCredit: "UKinUSA, CC BY-SA 2.0"
 ---
 
 ## Summary

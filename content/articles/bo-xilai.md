@@ -5,7 +5,9 @@ birth: "1949-07-03"
 death: "N/A (Imprisoned)"
 nationality: "China"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Bo-_Ferrero-Waldner_meeting_%282007%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bo-_Ferrero-Waldner_meeting_(2007).jpg"
+imageCredit: "Georges Boulougouris, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bo_Xilai"
 lastUpdated: "2026-02-21"

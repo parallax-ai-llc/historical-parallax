@@ -5,6 +5,8 @@ death: "1966-08-03"
 nationality: "American"
 occupation: ["Comedian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Lenny_Bruce_1961.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALenny_Bruce_1961.jpg"
+imageCredit: "Unknown. New York World-Telegram and the Sun Newspaper Photograph Collection (Library of Congress)., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lenny_Bruce"
 lastUpdated: "2026-03-12"

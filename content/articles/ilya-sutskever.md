@@ -5,7 +5,9 @@ birth: "1986-01-01"
 death: "living"
 nationality: "Russian-Israeli-Canadian"
 occupation: ["Computer Scientist", "AI Researcher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Ilya_Sutskever_and_Sam_Altman_in_TAU_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ilya_Sutskever_and_Sam_Altman_in_TAU_(cropped).jpg"
+imageCredit: "Eladkarmel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ilya_Sutskever"
 lastUpdated: "2026-12-19"

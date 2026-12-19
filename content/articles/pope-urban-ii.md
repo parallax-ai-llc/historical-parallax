@@ -6,6 +6,8 @@ death: "1099-07-29"
 nationality: "France"
 occupation: ["Pope", "Religious Leader", "Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b9/Pope_Urban_II.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APope_Urban_II.jpg"
+imageCredit: "Artaud de Montor (1772–1849), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pope_Urban_II"
 lastUpdated: "2025-12-31"

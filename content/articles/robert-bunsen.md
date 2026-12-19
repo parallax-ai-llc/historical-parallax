@@ -6,6 +6,8 @@ death: "1899-08-16"
 nationality: "German"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/Robert_Wilhelm_Bunsen_%28HeidICON_53016%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_Wilhelm_Bunsen_(HeidICON_53016)_(cropped).jpg"
+imageCredit: "UnknownUnknown, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Bunsen"
 lastUpdated: "2026-02-21"

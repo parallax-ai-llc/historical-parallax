@@ -6,6 +6,8 @@ death: "0767-06-14"
 nationality: "Iraqi"
 occupation: ["Jurist", "Theologian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Grab_hanifa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGrab_hanifa.jpg"
+imageCredit: "Maruziyan 21:07, 18. Nov. 2006 (CET), CC BY-SA 2.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abu_Hanifa"
 lastUpdated: "2026-02-21"

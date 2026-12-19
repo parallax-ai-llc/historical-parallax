@@ -5,7 +5,9 @@ birth: "1954-06-17"
 death: "Unknown"
 nationality: "Egyptian"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Naguib.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Naguib.jpg"
+imageCredit: "upload user [1], CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Naguib_Sawiris"
 lastUpdated: "2026-02-21"

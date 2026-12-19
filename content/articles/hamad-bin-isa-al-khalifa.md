@@ -5,6 +5,8 @@ birth: "1950-01-28"
 nationality: "Bahrain"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Hamad_bin_Isa_Al_Khalifah_on_September_12%2C_2024_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHamad_bin_Isa_Al_Khalifah_on_September_12%2C_2024_(cropped).jpg"
+imageCredit: "European Union, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hamad_bin_Isa_Al_Khalifa"
 lastUpdated: "2026-12-19"

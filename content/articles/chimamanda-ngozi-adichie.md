@@ -4,6 +4,8 @@ birth: "1977-09-15"
 nationality: "Nigerian"
 occupation: ["Author", "Novelist", "Essayist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Chimamanda_Ngozi_Adichie_%282015%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chimamanda_Ngozi_Adichie_(2015).png"
+imageCredit: "librairie mollat, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chimamanda_Ngozi_Adichie"
 lastUpdated: "2026-03-12"

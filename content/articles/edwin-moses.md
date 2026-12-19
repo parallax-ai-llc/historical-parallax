@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Hurdler"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Edwin_Moses_2008_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEdwin_Moses_2008_(cropped).jpg"
+imageCredit: "Andy Miah from Liverpool, UK, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edwin_Moses"
 lastUpdated: "2026-02-26"

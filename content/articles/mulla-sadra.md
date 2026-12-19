@@ -5,7 +5,9 @@ birth: "1571-01-01"
 death: "1640-01-01"
 nationality: "Persian"
 occupation: ["Philosopher", "Theologian"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/%D9%85%D8%AC%D8%B3%D9%85%D9%87_%D9%85%D9%84%D8%A7%D8%B5%D8%AF%D8%B1%D8%A7.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AC%D8%B3%D9%85%D9%87_%D9%85%D9%84%D8%A7%D8%B5%D8%AF%D8%B1%D8%A7.jpg"
+imageCredit: "Hooman Mallahzadeh, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mulla_Sadra"
 lastUpdated: "2026-02-21"

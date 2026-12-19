@@ -6,6 +6,8 @@ death: "0720-01-01"
 nationality: "Greek"
 occupation: ["Athlete", "Ancient Olympic Champion"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Panathenaic_amphora_Kleophrades_Louvre_F277.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APanathenaic_amphora_Kleophrades_Louvre_F277.jpg"
+imageCredit: "Marie-Lan Nguyen, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Coroebus_of_Elis"
 lastUpdated: "2026-02-26"

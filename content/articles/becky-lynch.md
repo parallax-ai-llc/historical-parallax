@@ -6,6 +6,9 @@ occupation: ["Professional Wrestler"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Becky_Lynch"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1e/Becky_Lynch_at_Vulture_Festival_2024_03_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Becky_Lynch_at_Vulture_Festival_2024_03_(cropped).jpg"
+imageCredit: "PaulLim11, CC BY 4.0"
 ---
 
 ## Summary

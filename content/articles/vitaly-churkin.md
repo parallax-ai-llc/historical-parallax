@@ -5,7 +5,9 @@ birth: "1952-04-21"
 death: "2017-02-20"
 nationality: "Russia"
 occupation: ["Suspicious Death"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/07/Amb_Vitaly_I._Churkin_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Amb_Vitaly_I._Churkin_(cropped).jpg"
+imageCredit: "Luca Marfe, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vitaly_Churkin"
 lastUpdated: "2026-02-26"

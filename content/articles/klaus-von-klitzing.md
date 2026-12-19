@@ -5,7 +5,9 @@ birth: "1943-06-28"
 death: "Unknown"
 nationality: "German"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/Klaus_von_Klitzing_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Klaus_von_Klitzing_2015.jpg"
+imageCredit: "Pontifical Academy of Sciences, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Klaus_von_Klitzing"
 lastUpdated: "2026-02-26"

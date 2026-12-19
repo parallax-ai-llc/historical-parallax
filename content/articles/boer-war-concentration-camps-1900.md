@@ -8,6 +8,9 @@ outcome: "Creation of the term 'Concentration Camp', Devastating civilian death 
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Second_Boer_War_concentration_camps"
 lastUpdated: "2025-12-23"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Barberton_Camp%2C_c.1901._%2822473779343%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Barberton_Camp%2C_c.1901._(22473779343).jpg"
+imageCredit: "Unknown author, No restrictions"
 ---
 
 ## 1. Introduction: "Methods of Barbarism"

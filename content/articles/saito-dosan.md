@@ -6,6 +6,8 @@ death: "1556-05-28"
 nationality: "Japan"
 occupation: ["Daimyo", "Warlord", "Merchant"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Saito_Dosan.jpg/800px-Saito_Dosan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASaito_Dosan.jpg"
+imageCredit: "Gameposo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sait%C5%8D_D%C5%8Dsan"
 lastUpdated: "2026-01-07"

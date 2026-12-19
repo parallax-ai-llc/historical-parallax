@@ -5,7 +5,9 @@ birth: "1982-10-26"
 death: "Unknown"
 nationality: "British"
 occupation: ["Athlete", "Olympic Champion", "Boxer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/07/Nicola_Adams_-_Our_Greatest_Team_Parade.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nicola_Adams_-_Our_Greatest_Team_Parade.jpg"
+imageCredit: "Richard Gillin from St Albans, UK, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nicola_Adams"
 lastUpdated: "2026-02-26"

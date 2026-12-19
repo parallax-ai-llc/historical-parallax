@@ -5,7 +5,9 @@ birth: "1020-01-01"
 death: "1101-01-01"
 nationality: "Chinese"
 occupation: ["Astronomer", "Engineer", "Pharmacologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Clock_Tower_from_Su_Song%27s_Book_desmear.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Clock_Tower_from_Su_Song's_Book_desmear.JPG"
+imageCredit: "Su Song, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Su_Song"
 lastUpdated: "2026-02-21"

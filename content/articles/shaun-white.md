@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Snowboarder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/de/Shaun_White_in_2018_181222-D-PB383-014_%2846423162561%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShaun_White_in_2018_181222-D-PB383-014_(46423162561)_(cropped).jpg"
+imageCredit: "Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shaun_White"
 lastUpdated: "2026-02-26"

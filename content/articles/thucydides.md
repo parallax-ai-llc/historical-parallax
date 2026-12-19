@@ -5,6 +5,8 @@ death: "400 BC"
 nationality: "Greek"
 occupation: ["Historian", "General"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Thucydides_pushkin01.jpg/800px-Thucydides_pushkin01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThucydides_pushkin01.jpg"
+imageCredit: "user:shakko, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thucydides"
 lastUpdated: "2026-03-12"

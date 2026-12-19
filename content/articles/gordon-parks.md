@@ -7,6 +7,9 @@ occupation: ["Photographer", "Filmmaker", "Author"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gordon_Parks"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Gordon_Parks%2C_1984_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gordon_Parks%2C_1984_(cropped).jpg"
+imageCredit: "Iris Schneider, Los Angeles Times, CC BY 4.0"
 ---
 
 ## Summary

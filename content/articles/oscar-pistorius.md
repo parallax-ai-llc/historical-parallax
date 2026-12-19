@@ -6,6 +6,8 @@ death: "N/A (Paroled)"
 nationality: "South Africa"
 occupation: ["Convicted Murderer", "Athlete"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Oscar_Pistorius_in_Warsaw_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOscar_Pistorius_in_Warsaw_(cropped).jpg"
+imageCredit: "User:Kaston, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oscar_Pistorius"
 lastUpdated: "2026-02-21"

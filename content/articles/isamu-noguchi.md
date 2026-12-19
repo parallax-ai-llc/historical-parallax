@@ -5,7 +5,9 @@ birth: "1904-11-17"
 death: "1988-12-30"
 nationality: "American-Japanese"
 occupation: ["Sculptor", "Designer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/89/Isamu_Noguchi%2C_1983_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Isamu_Noguchi%2C_1983_(cropped).jpg"
+imageCredit: "Los Angeles Times, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Isamu_Noguchi"
 lastUpdated: "2026-02-21"

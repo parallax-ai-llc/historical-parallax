@@ -6,6 +6,8 @@ death: "2022-09-08"
 nationality: "Great Britain"
 occupation: ["Queen", "Monarch", "Head of State"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b6/Queen_Elizabeth_II_in_March_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AQueen_Elizabeth_II_in_March_2015.jpg"
+imageCredit: "Original: Joel Rouse/ Ministry of DefenceDerivative: nagualdesign, OGL 3"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elizabeth_II"
 lastUpdated: "2025-12-20"

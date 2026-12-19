@@ -5,7 +5,9 @@ birth: "1946-08-16"
 death: "Unknown"
 nationality: "Iraq"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/85/Masud_Barzani_20230913.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Masud_Barzani_20230913.jpg"
+imageCredit: "Bundesministerium für europäische und internationale Angelegenheiten, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Masoud_Barzani"
 lastUpdated: "2026-02-26"

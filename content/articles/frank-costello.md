@@ -5,7 +5,9 @@ birth: "1891-01-26"
 death: "1973-02-18"
 nationality: "Italy / United States"
 occupation: ["Crime Boss", "Mafioso"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Frank_Costello_-_Kefauver_Committee_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Frank_Costello_-_Kefauver_Committee_(cropped).jpg"
+imageCredit: "Al Aumuller, World Telegram staff photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frank_Costello"
 lastUpdated: "2026-02-21"

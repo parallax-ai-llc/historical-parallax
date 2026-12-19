@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Norway"
 occupation: ["Financial Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Flateyjarbok_Haraldr_Halfdan_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFlateyjarbok_Haraldr_Halfdan_2.jpg"
+imageCredit: "Jón Þórðarson and Magnús Þórhallsson, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hans_Eirik_Olav"
 lastUpdated: "2026-02-26"

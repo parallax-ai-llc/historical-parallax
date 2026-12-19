@@ -7,6 +7,9 @@ occupation: ["Conductor", "Cellist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nikolaus_Harnoncourt"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Nikolaus_Harnoncourt_%281980%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nikolaus_Harnoncourt_(1980).jpg"
+imageCredit: "Marcel Antonisse / Anefo, CC BY-SA 3.0"
 ---
 
 ## Summary

@@ -6,6 +6,9 @@ occupation: ["Rapper", "Singer", "Activist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stormzy"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/62/StormzyO2270322_%2834_of_77%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:StormzyO2270322_(34_of_77)_(cropped).jpg"
+imageCredit: "Raph_PH, CC BY 2.0"
 ---
 
 ## Summary

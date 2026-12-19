@@ -5,6 +5,8 @@ birth: "1957-11-20"
 nationality: "Nigeria"
 occupation: ["Politician", "Zoologist", "Former President of Nigeria"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/41/Goodluck_Jonathan_World_Economic_Forum_2013.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGoodluck_Jonathan_World_Economic_Forum_2013.jpg"
+imageCredit: "World Economic Forum, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Goodluck_Jonathan"
 lastUpdated: "2025-12-24"

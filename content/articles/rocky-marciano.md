@@ -6,6 +6,8 @@ death: "1969-08-31"
 nationality: "American"
 occupation: ["Athlete", "Boxer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e7/Rocky_Marciano_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARocky_Marciano_(cropped).jpg"
+imageCredit: "Associated Press, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rocky_Marciano"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1861-04-08"
 death: "1922-05-19"
 nationality: "Korean"
 occupation: ["Religious Leader", "Independence Activist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c4/SonByeongHui.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:SonByeongHui.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Son_Byong-hi"
 lastUpdated: "2026-02-21"

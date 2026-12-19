@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/79/Target_logo_%281968%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATarget_logo_(1968).png"
+imageCredit: "The original uploader was Hayfordoleary at English Wikipedia., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Target_Data_Breach"
 lastUpdated: "2026-02-26"

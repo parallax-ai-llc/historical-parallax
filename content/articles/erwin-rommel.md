@@ -6,6 +6,8 @@ death: "1944-10-14"
 nationality: "Germany"
 occupation: ["Field Marshal", "Military Commander", "Military Strategist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Bundesarchiv_Bild_146-1977-018-13A%2C_Erwin_Rommel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_146-1977-018-13A%2C_Erwin_Rommel.jpg"
+imageCredit: "Otto, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Erwin_Rommel"
 lastUpdated: "2025-12-27"

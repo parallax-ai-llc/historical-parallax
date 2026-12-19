@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Insurrectionist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/Proud_Boy_Joe_Biggs_-_Seminole_County_Jail.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AProud_Boy_Joe_Biggs_-_Seminole_County_Jail.png"
+imageCredit: "Seminole County Jail, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joe_Biggs"
 lastUpdated: "2026-02-26"

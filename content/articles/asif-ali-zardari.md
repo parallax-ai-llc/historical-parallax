@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Pakistan"
 occupation: ["Corrupt Politician", "President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/13/Asif_Ali_Zardari_-_2024_%283x4_cropped%29_%28b%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAsif_Ali_Zardari_-_2024_(3x4_cropped)_(b).jpg"
+imageCredit: "Press Service of the President of the Republic of Azerbaijan, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Asif_Ali_Zardari"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "0073-04-16"
 nationality: "Judea"
 occupation: ["Historical Event", "Siege", "Ancient War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Israel-2013-Aerial_21-Masada.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIsrael-2013-Aerial_21-Masada.jpg"
+imageCredit: "Godot13, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Siege_of_Masada"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "living"
 nationality: "American"
 occupation: ["Astronaut", "Test Pilot"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/88/Commander_Eileen_Collins_-_GPN-2000-001177.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACommander_Eileen_Collins_-_GPN-2000-001177.jpg"
+imageCredit: "Robert Markowitz, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eileen_Collins"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Venezuela"
 occupation: ["State Corruption"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Edificio_PDVSA_5_de_Julio.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEdificio_PDVSA_5_de_Julio.jpg"
+imageCredit: "Wilfredo Rodríguez (Wilfredor), CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/PDVSA_Corruption"
 lastUpdated: "2026-02-26"

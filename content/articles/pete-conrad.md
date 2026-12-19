@@ -7,6 +7,9 @@ occupation: ["Astronaut", "Naval Aviator"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pete_Conrad"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fb/Pete_Conrad_in_1964.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pete_Conrad_in_1964.jpg"
+imageCredit: "NASA, Public domain"
 ---
 
 ## Summary

@@ -5,7 +5,9 @@ birth: "1946-12-01"
 death: "Unknown"
 nationality: "Croatia"
 occupation: ["War Criminal", "Crime Boss"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/84/Mladen_Naletili%C4%87_Tuta.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mladen_Naletili%C4%87_Tuta.jpg"
+imageCredit: "ICTY, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mladen_Naletili%C4%87"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1962-09-26"
 death: "Unknown"
 nationality: "American"
 occupation: ["Photographer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/72/Gregory_Crewdson_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gregory_Crewdson_2.jpg"
+imageCredit: "Photograph by Christopher Peterson. christopherpeterson.com, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gregory_Crewdson"
 lastUpdated: "2026-02-21"

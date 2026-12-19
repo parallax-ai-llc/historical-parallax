@@ -5,7 +5,9 @@ birth: "1981-05-09"
 death: "Unknown"
 nationality: "Ukraine"
 occupation: ["Separatist Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Official_portrait_of_Denis_Pushilin_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Denis_Pushilin_(cropped).jpg"
+imageCredit: "Пресс-служба главы ДНР, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Denis_Pushilin"
 lastUpdated: "2026-02-26"

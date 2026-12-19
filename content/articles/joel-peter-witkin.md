@@ -4,6 +4,8 @@ birth: "1939-09-13"
 nationality: "American"
 occupation: ["Photographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Joel_Peter_Witikin_%2812%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJoel_Peter_Witikin_(12)_(cropped).jpg"
+imageCredit: "EduChaves55, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joel-Peter_Witkin"
 lastUpdated: "2026-03-12"

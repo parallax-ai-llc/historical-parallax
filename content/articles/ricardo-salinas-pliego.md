@@ -5,7 +5,9 @@ birth: "1955-10-19"
 death: "Unknown"
 nationality: "Mexican"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Ricardo_Salinas_Pliego_2020-1_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ricardo_Salinas_Pliego_2020-1_(cropped).jpg"
+imageCredit: "JGTorresH, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ricardo_Salinas_Pliego"
 lastUpdated: "2026-02-21"

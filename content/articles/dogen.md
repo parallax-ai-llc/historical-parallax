@@ -6,6 +6,8 @@ death: "1253-09-22"
 nationality: "Japan"
 occupation: ["Zen Buddhist Monk", "Writer", "Poet", "Philosopher", "Founder of Sōtō Zen"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Dogen.jpg/576px-Dogen.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADogen.jpg"
+imageCredit: "Shii, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dōgen"
 lastUpdated: "2025-12-31"

@@ -5,7 +5,9 @@ birth: "1903-02-27"
 death: "1993-04-09"
 nationality: "Belarusian-American Jewish"
 occupation: ["Rabbi", "Philosopher", "Talmudist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/91/Rav_Soloveitchik_Signature_from_Signed_Sefer.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rav_Soloveitchik_Signature_from_Signed_Sefer.png"
+imageCredit: "Techiya1925, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Soloveitchik"
 lastUpdated: "2026-02-21"

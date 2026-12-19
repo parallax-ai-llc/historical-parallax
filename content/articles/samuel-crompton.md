@@ -6,6 +6,8 @@ death: "1827-06-26"
 nationality: "English"
 occupation: ["Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/92/Samuel_Crompton_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASamuel_Crompton_portrait.jpg"
+imageCredit: "Charles Allingham, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Samuel_Crompton"
 lastUpdated: "2026-02-21"

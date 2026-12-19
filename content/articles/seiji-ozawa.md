@@ -6,6 +6,8 @@ death: "2024-02-06"
 nationality: "Japanese"
 occupation: ["Conductor", "Cultural Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Seiji_Ozawa_1963.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASeiji_Ozawa_1963.jpg"
+imageCredit: "Photo by Don Hunstein, New York, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Seiji_Ozawa"
 lastUpdated: "2026-02-26"

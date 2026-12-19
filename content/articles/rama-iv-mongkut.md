@@ -6,6 +6,8 @@ death: "1868-10-01"
 nationality: "Thailand (Siam)"
 occupation: ["King", "Buddhist Monk", "Scholar", "Astronomer", "Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/King_Mongkut.jpg/800px-King_Mongkut.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKing_Mongkut.jpg"
+imageCredit: "Xiengyod, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mongkut"
 lastUpdated: "2026-01-08"

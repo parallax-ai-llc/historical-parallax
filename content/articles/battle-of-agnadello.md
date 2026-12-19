@@ -5,7 +5,9 @@ birth: "1509-05-14"
 death: "1509-05-14"
 nationality: "Italy"
 occupation: ["Historical Event", "Battle", "Italian Wars"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Bataille_d%27Agnadel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bataille_d'Agnadel.jpg"
+imageCredit: "Pierre-Jules Jollivet, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Agnadello"
 lastUpdated: "2026-02-21"

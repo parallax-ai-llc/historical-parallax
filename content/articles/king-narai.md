@@ -6,6 +6,8 @@ death: "1688-07-11"
 nationality: "Thailand (Siam)"
 occupation: ["King of Ayutthaya", "Poet", "Military Commander", "Diplomat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Narai.JPG/399px-Narai.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Narai.JPG"
+imageCredit: "Clestur at English Wikipedia, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Narai"
 lastUpdated: "2026-01-08"

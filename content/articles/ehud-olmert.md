@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Israel"
 occupation: ["Corrupt Politician", "Prime Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/55/Clinton_and_Olmert_2009_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AClinton_and_Olmert_2009_(cropped).png"
+imageCredit: "State Department photo by Michael Gross, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ehud_Olmert"
 lastUpdated: "2026-02-21"

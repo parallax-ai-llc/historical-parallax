@@ -5,6 +5,8 @@ date: "2011-03-15"
 location: "Damascus, Daraa, and nationwide, Syria"
 category: ["Historical Event", "Civil War", "Arab Spring", "Humanitarian Crisis"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Destroyed_neighborhood_in_Raqqa.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADestroyed_neighborhood_in_Raqqa.png"
+imageCredit: "Mahmoud Bali (VOA), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Syrian_civil_war"
 lastUpdated: "2025-12-21"

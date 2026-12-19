@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Venezuelan"
 occupation: ["Entrepreneur", "Media Mogul"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/62/Gustavo_Cisneros_by_Timothy_Greenfield-Sanders.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gustavo_Cisneros_by_Timothy_Greenfield-Sanders.jpg"
+imageCredit: "Timothy Greenfield-Sanders, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gustavo_Cisneros"
 lastUpdated: "2026-02-21"

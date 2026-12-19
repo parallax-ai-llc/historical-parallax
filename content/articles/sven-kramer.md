@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Dutch"
 occupation: ["Athlete", "Olympic Champion", "Speed Skater"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/52/Sven_Kramer_%282009-01-11%29_crop-2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASven_Kramer_(2009-01-11)_crop-2.jpg"
+imageCredit: "McSmit, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sven_Kramer"
 lastUpdated: "2026-02-26"

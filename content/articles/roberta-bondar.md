@@ -6,6 +6,8 @@ death: "living"
 nationality: "Canadian"
 occupation: ["Astronaut", "Neurologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/02/Roberta_Bondar2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARoberta_Bondar2.jpg"
+imageCredit: "JSC/NASA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roberta_Bondar"
 lastUpdated: "2026-02-21"

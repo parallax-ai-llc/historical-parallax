@@ -6,6 +6,8 @@ death: "1975-10-30"
 nationality: "German"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/51/Gustav_Hertz.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gustav_Hertz.jpg"
+imageCredit: "The American Institute of Physics credits the photo [1] to AB Lagrelius &amp; Westphal, which is the Swedish printmaker, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gustav_Hertz"
 lastUpdated: "2026-02-21"

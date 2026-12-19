@@ -5,7 +5,9 @@ birth: "1898-06-05"
 death: "1936-08-19"
 nationality: "Spanish"
 occupation: ["Poet", "Playwright"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Lorca_%281914%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lorca_(1914).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Federico_Garcia_Lorca"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Turkey"
 occupation: ["Disaster Response Failure"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/de/Collage_of_2023_Turkey%E2%80%93Syria_earthquake.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACollage_of_2023_Turkey%E2%80%93Syria_earthquake.jpg"
+imageCredit: "Adem, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2023_Turkey-Syria_Earthquake"
 lastUpdated: "2026-02-26"

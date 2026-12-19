@@ -6,6 +6,9 @@ occupation: ["Queen Consort", "Royal", "Former Journalist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Letizia_of_Spain"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d0/Queen_Letizia_2026_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Queen_Letizia_2026_(cropped).jpg"
+imageCredit: "Esteban González // Emiliano García-Page, CC BY-SA 4.0"
 ---
 
 ## Summary

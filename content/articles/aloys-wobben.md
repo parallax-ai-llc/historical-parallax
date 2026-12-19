@@ -6,6 +6,8 @@ death: "2021-06-21"
 nationality: "German"
 occupation: ["Entrepreneur", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Wobben.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWobben.jpg"
+imageCredit: "Christian Walther (Christian.walther at German Wikipedia, CC BY-SA 2.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aloys_Wobben"
 lastUpdated: "2026-02-21"

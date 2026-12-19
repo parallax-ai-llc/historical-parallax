@@ -6,6 +6,8 @@ death: "1967-01-27"
 nationality: "Global"
 occupation: ["Historical Event", "Treaty", "International Law"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/98/Outer_Space_Treaty_parties.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOuter_Space_Treaty_parties.svg"
+imageCredit: "User:Happenstance, User:Danlaycock et al., CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Outer_Space_Treaty"
 lastUpdated: "2026-02-21"

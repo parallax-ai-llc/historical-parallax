@@ -6,6 +6,8 @@ death: "1772-03-29"
 nationality: "Swedish"
 occupation: ["Scientist", "Mystic", "Theologian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Emanuel_Swedenborg.PNG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmanuel_Swedenborg.PNG"
+imageCredit: "Carl Frederik von Breda, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emanuel_Swedenborg"
 lastUpdated: "2026-02-21"

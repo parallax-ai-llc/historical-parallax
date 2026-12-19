@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/2024_Korea_Grand_Sale_01_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2024_Korea_Grand_Sale_01_(cropped).jpg"
+imageCredit: "Republic of Korea, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Boo-jin"
 lastUpdated: "2026-02-21"

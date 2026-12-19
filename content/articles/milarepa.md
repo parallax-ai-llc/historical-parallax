@@ -6,6 +6,8 @@ death: "1135-01-01"
 nationality: "Tibet"
 occupation: ["Buddhist Saint", "Poet", "Yogi", "Spiritual Master"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Milarepa.jpg/800px-Milarepa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMilarepa.jpg"
+imageCredit: "Original uploader was Tonii at it.wikipedia, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Milarepa"
 lastUpdated: "2026-03-11"

@@ -6,6 +6,9 @@ occupation: ["Architect"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frank_Gehry"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Frank_Gehry%2C_Viljo_Revell_Centenary_reception%2C_2010_%28S2311_fl2969_it0089%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Frank_Gehry%2C_Viljo_Revell_Centenary_reception%2C_2010_(S2311_fl2969_it0089)_(cropped).jpg"
+imageCredit: "City of Toronto / Jose San Juan, Attribution"
 ---
 
 ## Summary

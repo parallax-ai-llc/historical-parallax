@@ -6,6 +6,8 @@ death: "1994-06-04"
 nationality: "United States"
 occupation: ["Mafioso", "FBI Informant"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/86/Scarpaa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AScarpaa.jpg"
+imageCredit: "Joyson Noel, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Greg_Scarpa"
 lastUpdated: "2026-02-21"

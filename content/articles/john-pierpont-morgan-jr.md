@@ -5,7 +5,9 @@ birth: "1867-09-07"
 death: "1943-03-13"
 nationality: "American"
 occupation: ["Financier", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/J.P._Morgan_-_Haldane_-_Sir_K._M._McKenzie_LCCN2014694257_%28cropped%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:J.P._Morgan_-_Haldane_-_Sir_K._M._McKenzie_LCCN2014694257_(cropped)_(cropped).jpg"
+imageCredit: "Bain News Service, publisher, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Pierpont_Morgan_Jr."
 lastUpdated: "2026-02-21"

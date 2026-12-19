@@ -6,6 +6,8 @@ death: "1975-04-10"
 nationality: "American"
 occupation: ["Photographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Walker_Evans_1937-02.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWalker_Evans_1937-02.jpg"
+imageCredit: "Edwin Locke, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Walker_Evans"
 lastUpdated: "2026-02-21"

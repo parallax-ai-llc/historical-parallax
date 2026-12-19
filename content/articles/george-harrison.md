@@ -6,6 +6,9 @@ occupation: ["Musician", "Guitarist", "Singer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Harrison"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/28/George-wa-portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:George-wa-portrait.jpg"
+imageCredit: "John Kelly, Public domain"
 ---
 
 ## Summary

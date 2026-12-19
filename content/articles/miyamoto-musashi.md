@@ -6,6 +6,8 @@ death: "1645-06-13"
 nationality: "Japanese"
 occupation: ["Swordsman", "Philosopher", "Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/42/Miyamoto_Musashi_Self-Portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMiyamoto_Musashi_Self-Portrait.jpg"
+imageCredit: "Miyamoto Musashi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Miyamoto_Musashi"
 lastUpdated: "2026-02-26"

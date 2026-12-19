@@ -5,7 +5,9 @@ birth: "1765-03-07"
 death: "1833-07-05"
 nationality: "French"
 occupation: ["Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e7/Posthumous_portrait_of_Nic%C3%A9phore_Ni%C3%A9pce.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Posthumous_portrait_of_Nic%C3%A9phore_Ni%C3%A9pce.jpg"
+imageCredit: "Léonard François Berger, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Nicephore_Niepce"
 lastUpdated: "2026-02-26"

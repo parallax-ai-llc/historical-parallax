@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "France"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a6/Nicolas_Sarkozy_in_2010.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANicolas_Sarkozy_in_2010.jpg"
+imageCredit: "European People's Party, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sarkozy"
 lastUpdated: "2026-02-26"

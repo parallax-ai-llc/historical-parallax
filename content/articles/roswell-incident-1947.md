@@ -4,7 +4,9 @@ name: "Roswell UFO Incident"
 date: "1947-07-08"
 location: "Roswell, New Mexico, USA"
 category: ["UFO Incident", "Conspiracy Theory", "Cold War History", "Pop Culture", "Mythology"]
-image: "https://upload.wikimedia.org/wikipedia/en/c/c5/Roswell_Daily_Record_July_8_1947.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Roswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Roswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg"
+imageCredit: "Roswell Daily Record., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roswell_incident"
 lastUpdated: "2025-12-21"

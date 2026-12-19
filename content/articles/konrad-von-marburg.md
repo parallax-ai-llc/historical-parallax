@@ -6,6 +6,8 @@ death: "1233-07-30"
 nationality: "Germany"
 occupation: ["Inquisitor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/17/Konrad_von_Marburg.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKonrad_von_Marburg.jpg"
+imageCredit: "McLeod, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Konrad_von_Marburg"
 lastUpdated: "2026-02-26"

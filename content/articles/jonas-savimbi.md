@@ -5,7 +5,9 @@ birth: "1934-08-03"
 death: "2002-02-22"
 nationality: "Angola"
 occupation: ["Warlord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/86/Johnas_Savimbi%2C_leader_of_Unita%2C_the_Angolan_Rebels_%28larger_picture%29_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Johnas_Savimbi%2C_leader_of_Unita%2C_the_Angolan_Rebels_(larger_picture)_(cropped).png"
+imageCredit: "Michael Geissinger, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jonas_Savimbi"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "2008-05-12"
 nationality: "Polish"
 occupation: ["Social Worker", "Humanitarian", "Nurse", "Resistance Member", "Educator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Irena_Sendlerowa_1942.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIrena_Sendlerowa_1942.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Irena_Sendler"
 lastUpdated: "2026-12-19"

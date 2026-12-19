@@ -6,6 +6,8 @@ death: "1680-04-17"
 nationality: "Mohawk (American)"
 occupation: ["Convert", "Mystic", "Saint"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/CatherinaeTekakwithaVirginis1690.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACatherinaeTekakwithaVirginis1690.jpg"
+imageCredit: "Father Claude Chauchetière, S.J., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kateri_Tekakwitha"
 lastUpdated: "2026-02-21"

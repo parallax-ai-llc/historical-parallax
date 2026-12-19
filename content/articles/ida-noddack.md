@@ -5,7 +5,9 @@ birth: "1896-02-25"
 death: "1978-09-24"
 nationality: "German"
 occupation: ["Chemist", "Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Ida_Noddack-Tacke.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ida_Noddack-Tacke.png"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ida_Noddack"
 lastUpdated: "2026-02-21"

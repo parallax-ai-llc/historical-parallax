@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Chinese"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Ren_Zhengfei_2014.jpg/800px-Ren_Zhengfei_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARen_Zhengfei_2014.jpg"
+imageCredit: "cellanr, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ren_Zhengfei"
 lastUpdated: "2026-12-19"

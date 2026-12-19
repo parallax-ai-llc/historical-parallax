@@ -5,7 +5,9 @@ birth: "600-03-17"
 death: "661-01-28"
 nationality: "Arabia"
 occupation: ["Caliph", "Military Commander", "Islamic Scholar", "Jurist"]
-image: "https://commons.wikimedia.org/wiki/File:Ali_ibn_Abi_Talib_in_a_depicton_painting.JPG"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/Istanbul_-_Santa_Sofia_-_Medall%C3%B3_%28cropped%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Istanbul_-_Santa_Sofia_-_Medall%C3%B3_(cropped).JPG"
+imageCredit: "Josep Renalias, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ali"
 lastUpdated: "2025-12-31"

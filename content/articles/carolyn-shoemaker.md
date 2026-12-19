@@ -5,7 +5,9 @@ birth: "1929-06-24"
 death: "2021-08-13"
 nationality: "American"
 occupation: ["Astronomer", "Planetary Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Carolyn_Shoemaker_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carolyn_Shoemaker_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carolyn_Shoemaker"
 lastUpdated: "2026-02-21"

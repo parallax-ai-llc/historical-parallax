@@ -6,6 +6,8 @@ death: "1166-02-21"
 nationality: "Persian"
 occupation: ["Sufi Master", "Preacher", "Jurist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Shaykh_%27Abd_al_Qadir_Jalani.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Shaykh_'Abd_al_Qadir_Jalani.jpg"
+imageCredit: "Christies.com, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdul_Qadir_Gilani"
 lastUpdated: "2026-02-21"

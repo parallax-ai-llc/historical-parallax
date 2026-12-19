@@ -5,7 +5,9 @@ birth: "1954-09-20"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Banker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/27/Lloyd_C._Blankfein.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lloyd_C._Blankfein.jpg"
+imageCredit: "Financial Times photos, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lloyd_Blankfein"
 lastUpdated: "2026-02-21"

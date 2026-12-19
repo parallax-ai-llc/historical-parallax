@@ -5,7 +5,9 @@ birth: "2000-06-13"
 death: "Unknown"
 nationality: "Canadian"
 occupation: ["Athlete", "Olympic Champion", "Swimmer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/11/Penny_Oleksiak_JUNE2023_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Penny_Oleksiak_JUNE2023_(cropped).jpg"
+imageCredit: "Collision Conf, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Penny_Oleksiak"
 lastUpdated: "2026-02-26"

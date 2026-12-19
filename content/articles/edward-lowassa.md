@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Tanzania"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Edward_Lowasa_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Edward_Lowasa_(cropped).jpg"
+imageCredit: "Gerald.linus, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edward_Lowassa"
 lastUpdated: "2026-02-26"

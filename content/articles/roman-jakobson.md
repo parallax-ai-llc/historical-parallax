@@ -6,6 +6,8 @@ death: "1982-07-18"
 nationality: "Russia / Czechoslovakia / United States"
 occupation: ["Linguist", "Literary theorist", "Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d1/Roman_Jakobson_Idoso.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARoman_Jakobson_Idoso.jpg"
+imageCredit: "Raulelgreco, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roman_Jakobson"
 lastUpdated: "2026-12-19"

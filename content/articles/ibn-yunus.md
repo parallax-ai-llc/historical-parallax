@@ -5,7 +5,9 @@ birth: "0950-01-01"
 death: "1009-01-01"
 nationality: "Egyptian"
 occupation: ["Astronomer", "Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Ibn_Yunus_eclipses_1004_CE_manuscript_records_Arabic.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ibn_Yunus_eclipses_1004_CE_manuscript_records_Arabic.jpg"
+imageCredit: "Ibn Yunus of Cairo (d. 1009), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ibn_Yunus"
 lastUpdated: "2026-02-21"

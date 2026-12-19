@@ -5,7 +5,9 @@ birth: "1867-01-01"
 death: "1935-05-02"
 nationality: "South African"
 occupation: ["Prophet", "Religious Founder"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Isaiah_Shembe_001.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Isaiah_Shembe_001.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Isaiah_Shembe"
 lastUpdated: "2026-02-21"

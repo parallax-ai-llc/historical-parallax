@@ -5,7 +5,9 @@ birth: "1971-07-03"
 death: "Unknown"
 nationality: "Australia"
 occupation: ["Spy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Julian_Assange_at_2025_Cannes_The_Six_Billion_Dollar_Man_Photocall_3_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Julian_Assange_at_2025_Cannes_The_Six_Billion_Dollar_Man_Photocall_3_(cropped).jpg"
+imageCredit: "Kacy Bao, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Julian_Assange"
 lastUpdated: "2026-02-21"

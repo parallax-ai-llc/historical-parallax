@@ -5,6 +5,8 @@ birth: "1975-12-30"
 nationality: "United States"
 occupation: ["Professional Golfer", "Athlete", "Entrepreneur", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/29/Tiger_Woods_in_May_2019.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATiger_Woods_in_May_2019.jpg"
+imageCredit: "The White House from Washington, DC, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tiger_Woods"
 lastUpdated: "2025-12-31"

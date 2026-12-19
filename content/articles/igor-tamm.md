@@ -5,7 +5,9 @@ birth: "1895-07-08"
 death: "1971-04-12"
 nationality: "Soviet"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Igor_Tamm.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Igor_Tamm.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Igor_Tamm"
 lastUpdated: "2026-02-21"

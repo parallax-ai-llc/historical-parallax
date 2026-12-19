@@ -6,6 +6,8 @@ death: "1850-12-03"
 nationality: "Japanese"
 occupation: ["Physician", "Scholar", "Rangaku scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Takano_Choei.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATakano_Choei.jpg"
+imageCredit: "Painting: Tsubaki Chinzan (1801-1854)Reproduction: User:Iwatebud, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Takano_Choei"
 lastUpdated: "2026-02-21"

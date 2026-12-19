@@ -5,7 +5,9 @@ birth: "1907-01-23"
 death: "1981-09-14"
 nationality: "Japanese"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Yukawa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yukawa.jpg"
+imageCredit: "Nobel Foundation archive, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hideki_Yukawa"
 lastUpdated: "2026-02-21"

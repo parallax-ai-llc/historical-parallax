@@ -6,6 +6,8 @@ death: "1441-07-09"
 nationality: "Netherlands"
 occupation: ["Painter", "Court Artist", "Diplomat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Portrait_of_a_Man_in_a_Turban_%28Jan_van_Eyck%29_with_frame.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_a_Man_in_a_Turban_(Jan_van_Eyck)_with_frame.jpg"
+imageCredit: "Jan van Eyck, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jan_van_Eyck"
 lastUpdated: "2025-12-29"

@@ -6,6 +6,8 @@ death: null
 nationality: "India"
 occupation: ["Cricketer", "Politician", "Sports Icon"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Sachin-Tendulkar_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASachin-Tendulkar_(cropped).jpg"
+imageCredit: "Bollywood Hungama, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
 lastUpdated: "2025-12-31"

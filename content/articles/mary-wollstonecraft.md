@@ -6,6 +6,8 @@ death: "1797-09-10"
 nationality: "England"
 occupation: ["Writer", "Philosopher", "Feminist Theorist", "Educator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Mary_Wollstonecraft_by_John_Opie_%28c._1797%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mary_Wollstonecraft_by_John_Opie_(c._1797).jpg"
+imageCredit: "John Opie, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mary_Wollstonecraft"
 lastUpdated: "2025-12-29"

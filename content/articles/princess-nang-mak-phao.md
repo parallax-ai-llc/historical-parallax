@@ -6,7 +6,9 @@ birth: "c. 1630"
 death: "1713-11-00"
 nationality: "Champasak (Laos)"
 occupation: ["Queen", "Tribal Leader", "Regent"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Flag_of_the_Kingdom_of_Champasak.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Flag_of_the_Kingdom_of_Champasak.svg"
+imageCredit: "User13126789, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kingdom_of_Champasak"
 lastUpdated: "2026-01-08"

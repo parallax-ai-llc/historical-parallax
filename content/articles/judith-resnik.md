@@ -5,7 +5,9 @@ birth: "1949-04-05"
 death: "1986-01-28"
 nationality: "American"
 occupation: ["Astronaut", "Electrical Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Judith_A._Resnik%2C_official_portrait_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Judith_A._Resnik%2C_official_portrait_(cropped).jpg"
+imageCredit: "NASA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Judith_Resnik"
 lastUpdated: "2026-02-21"

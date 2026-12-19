@@ -6,6 +6,9 @@ occupation: ["American Football Player", "Wide Receiver", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tyreek_Hill"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Tyreek_Hill_OCT2021_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tyreek_Hill_OCT2021_(cropped).jpg"
+imageCredit: "All-Pro Reels from District of Columbia, USA, CC BY-SA 2.0"
 ---
 
 ## Summary

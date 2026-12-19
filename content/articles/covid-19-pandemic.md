@@ -6,6 +6,8 @@ death: "2023-05-05"
 nationality: "Global"
 occupation: ["Historical Event", "Disaster", "Pandemic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Covid-19_SP_-_UTI_V._Nova_Cachoeirinha.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACovid-19_SP_-_UTI_V._Nova_Cachoeirinha.jpg"
+imageCredit: "Gustavo Basso, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/COVID-19_Pandemic"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1963-12-08"
 nationality: "Thailand (Siam)"
 occupation: ["Military Officer", "Field Marshal", "Prime Minister", "Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Sarit_Thanarat_portrait.jpg/606px-Sarit_Thanarat_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASarit_Thanarat_portrait.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sarit_Thanarat"
 lastUpdated: "2025-12-20"

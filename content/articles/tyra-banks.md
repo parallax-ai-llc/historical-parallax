@@ -6,6 +6,9 @@ occupation: ["Fashion Model", "Television Host", "Actress"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tyra_Banks"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5c/Tyra_Banks_2018_4.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tyra_Banks_2018_4.png"
+imageCredit: "Juice Group, CC BY 3.0"
 ---
 
 ## Summary

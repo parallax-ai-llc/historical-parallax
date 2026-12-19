@@ -6,6 +6,8 @@ death: "1809-06-08"
 nationality: "England"
 occupation: ["Political Philosopher", "Writer", "Revolutionary", "Political Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Thomas_Paine_rev1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThomas_Paine_rev1.jpg"
+imageCredit: "Auguste Millière / After George Romney / After William Sharp, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thomas_Paine"
 lastUpdated: "2025-12-29"

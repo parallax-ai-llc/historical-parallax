@@ -5,7 +5,9 @@ birth: "1457-01-01"
 death: "1504-04-18"
 nationality: "Italian"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Filippino_Lippi_007.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Filippino_Lippi_007.jpg"
+imageCredit: "Filippino Lippi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Filippino_Lippi"
 lastUpdated: "2026-02-21"

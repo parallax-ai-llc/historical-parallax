@@ -5,7 +5,9 @@ birth: "1958-01-01"
 death: "Unknown"
 nationality: "Palestine"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/86/Ramadan_Shalah.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ramadan_Shalah.jpg"
+imageCredit: "khamenei.ir, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ramadan_Shalah"
 lastUpdated: "2026-02-26"

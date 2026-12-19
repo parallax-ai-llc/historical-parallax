@@ -5,7 +5,9 @@ birth: "1928-06-10"
 death: "1976-06-13"
 nationality: "United States"
 occupation: ["Journalist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c9/Don_Bolles.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Don_Bolles.jpg"
+imageCredit: "Not credited, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Don_Bolles"
 lastUpdated: "2026-02-26"

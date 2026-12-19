@@ -5,7 +5,9 @@ birth: "1449-01-01"
 death: "1494-01-11"
 nationality: "Italian"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/de/Domenico_Ghirlandaio_Self_Portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Domenico_Ghirlandaio_Self_Portrait.jpg"
+imageCredit: "Domenico Ghirlandaio, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Domenico_Ghirlandaio"
 lastUpdated: "2026-02-21"

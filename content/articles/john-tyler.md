@@ -6,6 +6,8 @@ death: "1862-01-18"
 nationality: "United States"
 occupation: ["President", "Vice President", "Senator", "Governor", "Congressman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/John_Tyler%2C_Jr.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Tyler%2C_Jr.jpg"
+imageCredit: "Mathew Benjamin Brady, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Tyler"
 lastUpdated: "2025-12-21"

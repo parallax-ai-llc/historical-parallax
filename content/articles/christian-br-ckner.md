@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Germany"
 occupation: ["Kidnapper"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Christian_Brueckner_by_Matthias_Scheuer.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChristian_Brueckner_by_Matthias_Scheuer.jpg"
+imageCredit: "Matthias Scheuer, CC BY 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Christian_Br%C3%BCckner"
 lastUpdated: "2026-02-26"

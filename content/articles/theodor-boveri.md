@@ -6,6 +6,8 @@ death: "1915-10-15"
 nationality: "German"
 occupation: ["Biologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Theodor_Boveri_high_res-2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATheodor_Boveri_high_res-2.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theodor_Boveri"
 lastUpdated: "2026-02-21"

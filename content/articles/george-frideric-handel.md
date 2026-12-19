@@ -6,6 +6,8 @@ death: "1759-04-14"
 nationality: "Germany"
 occupation: ["Composer", "Musician", "Impresario"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/48/George_Frideric_Handel_by_Balthasar_Denner.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGeorge_Frideric_Handel_by_Balthasar_Denner.jpg"
+imageCredit: "Attributed to Balthasar Denner, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Frideric_Handel"
 lastUpdated: "2025-12-29"

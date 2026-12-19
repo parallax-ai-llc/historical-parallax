@@ -5,7 +5,9 @@ birth: "1968-07-01"
 death: "1968-07-01"
 nationality: "Global"
 occupation: ["Historical Event", "Treaty", "Arms Control"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/NPT_parties.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:NPT_parties.svg"
+imageCredit: "File:NPT Participation.svg: Allstar86, L.tak, Danlaycock derivative work: Danlaycock, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nuclear_Non-Proliferation_Treaty"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1772-04-04"
 death: "1810-10-16"
 nationality: "Ukrainian Jewish"
 occupation: ["Rabbi", "Mystic", "Storyteller"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/00/Rabbi_Nahman_Tomb_%28Uman%2C_Ukraine%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rabbi_Nahman_Tomb_(Uman%2C_Ukraine).JPG"
+imageCredit: "Lord Mountbatten, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nachman_of_Breslov"
 lastUpdated: "2026-02-21"

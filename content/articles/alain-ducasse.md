@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Monegasque-French"
 occupation: ["Entrepreneur", "Chef"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Alain_Ducasse.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlain_Ducasse.jpg"
+imageCredit: "Bruno Cordioli for CIBVS, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alain_Ducasse"
 lastUpdated: "2026-12-19"

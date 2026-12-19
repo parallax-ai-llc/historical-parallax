@@ -6,6 +6,8 @@ death: "1916-08-03"
 nationality: "Ireland"
 occupation: ["Whistleblower"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Celebrated_spies_and_famous_mysteries_of_the_great_war_%281919%29_%2814765772825%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACelebrated_spies_and_famous_mysteries_of_the_great_war_(1919)_(14765772825).jpg"
+imageCredit: "Internet Archive Book Images, No restrictions"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roger_Casement"
 lastUpdated: "2026-02-26"

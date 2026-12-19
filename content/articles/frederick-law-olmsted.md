@@ -6,6 +6,8 @@ death: "1903-08-28"
 nationality: "American"
 occupation: ["Landscape Architect", "Journalist", "Social Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/23/Portrait_of_Frederick_Law_Olmsted.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_Frederick_Law_Olmsted.jpg"
+imageCredit: "James Notman, Boston; engraving of image later published in Century Magazine (source), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frederick_Law_Olmsted"
 lastUpdated: "2026-02-21"

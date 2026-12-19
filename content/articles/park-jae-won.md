@@ -4,7 +4,9 @@ name: "Park Jie-won"
 birth: "1942-06-05"
 nationality: "South Korea"
 occupation: ["Politician", "Intelligence Director", "Government Minister", "Legislative Leader"]
-image: "https://commons.wikimedia.org/wiki/Category:Park_Jie-won"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Park_Ji-won_in_2017.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Park_Ji-won_in_2017.png"
+imageCredit: "koreanet; cropped by 밥풀떼기, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Park_Jie-won"
 lastUpdated: "2025-12-31"

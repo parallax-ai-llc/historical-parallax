@@ -6,6 +6,8 @@ death: "705-12-16"
 nationality: "China"
 occupation: ["Emperor", "Empress Consort", "Empress Dowager", "Political Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/A_Tang_Dynasty_Empress_Wu_Zetian.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AA_Tang_Dynasty_Empress_Wu_Zetian.JPG"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wu_Zetian"
 lastUpdated: "2025-12-20"

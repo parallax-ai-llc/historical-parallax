@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russian"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Mikhail_Prokhorov_IF_09-2013_%28cropped_2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMikhail_Prokhorov_IF_09-2013_(cropped_2).jpg"
+imageCredit: "A.Savin, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mikhail_Prokhorov"
 lastUpdated: "2026-02-21"

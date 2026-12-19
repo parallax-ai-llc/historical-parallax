@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "United States"
 occupation: ["Fraudster", "Cryptocurrency Executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Sam_Bankman-Fried_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASam_Bankman-Fried_(cropped).png"
+imageCredit: "Cointelegraph, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sam_Bankman-Fried"
 lastUpdated: "2026-12-19"

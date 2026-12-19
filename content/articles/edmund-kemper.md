@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "United States"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Kempermugshot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kempermugshot.jpg"
+imageCredit: "Santa Cruz County Sheriff's OfficeCropped by Zaostao, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edmund_Kemper"
 lastUpdated: "2026-02-21"

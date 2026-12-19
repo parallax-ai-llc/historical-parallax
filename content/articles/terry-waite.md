@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Kidnapping Victim"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Terry_Waite.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATerry_Waite.jpg"
+imageCredit: "James Gifford-Mead, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Terry_Waite"
 lastUpdated: "2026-02-26"

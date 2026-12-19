@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korea"
 occupation: ["Corporate Scandal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c9/Hanjin_container_ship.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHanjin_container_ship.jpeg"
+imageCredit: "Flickr user Ingrid Taylar, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hanjin_Shipping_Collapse"
 lastUpdated: "2026-02-26"

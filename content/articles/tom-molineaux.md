@@ -5,7 +5,9 @@ birth: "1784-03-23"
 death: "1818-08-04"
 nationality: "American"
 occupation: ["Athlete", "Boxer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Tom_Molineaux_%28%27Molineaux%27%29_by_and_published_by_Robert_Dighton.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tom_Molineaux_('Molineaux')_by_and_published_by_Robert_Dighton.jpg"
+imageCredit: "Robert Dighton, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tom_Molineaux"
 lastUpdated: "2026-02-26"

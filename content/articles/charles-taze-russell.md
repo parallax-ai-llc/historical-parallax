@@ -6,6 +6,8 @@ death: "1916-10-31"
 nationality: "American"
 occupation: ["Religious Leader", "Publisher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/C.T._Russell.gif"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AC.T._Russell.gif"
+imageCredit: "Mitchell, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Taze_Russell"
 lastUpdated: "2026-02-21"

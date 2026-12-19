@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Athlete", "Olympic Champion", "Swimmer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6f/Kitajima-2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKitajima-2.jpg"
+imageCredit: "Kitajima.jpg: Jmex60 derivative work: Philipmj24, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kosuke_Kitajima"
 lastUpdated: "2026-02-26"

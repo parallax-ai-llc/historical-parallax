@@ -6,6 +6,8 @@ death: "2004-11-30"
 nationality: "Korean"
 occupation: ["Zen Master", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2a/ZMSS.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AZMSS.jpg"
+imageCredit: "Toggletyler, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Seung_Sahn"
 lastUpdated: "2026-02-21"

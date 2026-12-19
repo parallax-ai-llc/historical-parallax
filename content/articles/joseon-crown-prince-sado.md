@@ -5,7 +5,9 @@ birth: "1735-02-13"
 death: "1762-07-12"
 nationality: "Korea"
 occupation: ["Crown Prince", "Regent", "Artist", "Calligrapher", "Martial Artist"]
-image: "https://artsandculture.google.com/asset/crown-prince-sado-unknown/agFlkfM0W18Usg"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/81/%EC%82%AC%EB%8F%84%EC%84%B8%EC%9E%90.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%EC%82%AC%EB%8F%84%EC%84%B8%EC%9E%90.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Crown_Prince_Sado"
 lastUpdated: "2025-12-31"

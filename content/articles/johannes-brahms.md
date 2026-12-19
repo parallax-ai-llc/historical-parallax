@@ -6,6 +6,8 @@ death: "1897-04-03"
 nationality: "Germany"
 occupation: ["Composer", "Pianist", "Conductor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/15/JohannesBrahms.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohannesBrahms.jpg"
+imageCredit: "C. Brasch, Berlin (biography), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Johannes_Brahms"
 lastUpdated: "2025-12-29"

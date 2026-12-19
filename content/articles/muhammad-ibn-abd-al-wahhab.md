@@ -6,6 +6,8 @@ death: "1792-06-01"
 nationality: "Arabia"
 occupation: ["Islamic Scholar", "Theologian", "Religious Reformer", "Jurist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Muhammad_ibn_Abd_al-Wahhab_Caligraphy.png/800px-Muhammad_ibn_Abd_al-Wahhab_Caligraphy.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMuhammad_ibn_Abd_al-Wahhab_Caligraphy.png"
+imageCredit: "Ibnrabi, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Muhammad_ibn_Abd_al-Wahhab"
 lastUpdated: "2025-12-31"

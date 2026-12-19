@@ -5,7 +5,9 @@ birth: "1501-12-31"
 death: "1570-12-08"
 nationality: "Korean"
 occupation: ["Philosopher", "Scholar", "Confucian"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Statue_of_Yi_Hwang.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Statue_of_Yi_Hwang.jpg"
+imageCredit: "Integral, CC BY-SA 2.0 kr"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yi_Hwang"
 lastUpdated: "2026-02-21"

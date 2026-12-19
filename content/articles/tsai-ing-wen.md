@@ -5,6 +5,8 @@ birth: "1956-08-31"
 nationality: "Taiwan"
 occupation: ["Politician", "Academic", "President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/44/蔡英文官方元首肖像照.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%E8%94%A1%E8%8B%B1%E6%96%87%E5%AE%98%E6%96%B9%E5%85%83%E9%A6%96%E8%82%96%E5%83%8F%E7%85%A7.png"
+imageCredit: "​中華民國總統府, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tsai_Ing-wen"
 lastUpdated: "2026-01-08"

@@ -5,6 +5,8 @@ birth: "1986-06-03"
 nationality: "Spain"
 occupation: ["Professional Tennis Player", "Businessman", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b9/Rafael_Nadal_10%2C_Aegon_Championships%2C_London%2C_UK_-_Diliff.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARafael_Nadal_10%2C_Aegon_Championships%2C_London%2C_UK_-_Diliff.jpg"
+imageCredit: "Diliff, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rafael_Nadal"
 lastUpdated: "2025-12-31"

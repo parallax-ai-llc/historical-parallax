@@ -5,7 +5,9 @@ birth: "1954-08-07"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Spy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/33/Jonathan_Pollard.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jonathan_Pollard.png"
+imageCredit: "U.S. Navy, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jonathan_Pollard"
 lastUpdated: "2026-02-21"

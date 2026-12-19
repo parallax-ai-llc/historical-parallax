@@ -5,7 +5,9 @@ birth: "1813-01-25"
 death: "1883-11-13"
 nationality: "American"
 occupation: ["Surgeon", "Gynecologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/James_Marion_Sims.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:James_Marion_Sims.jpg"
+imageCredit: "\"Photo by Kurtz, Engraved by R. O'Brien\" - \"Kurtz\" is presumably William Kurtz (1833 - December 5, 1904); \"R. O'Brien\" m, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Marion_Sims"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "2025-08-31"
 death: "2025-08-31"
 nationality: "Afghanistan"
 occupation: ["Natural Disaster", "Earthquake"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fb/2025-08-31_Asad%C4%81b%C4%81d%2C_Afghanistan_M6_earthquake_shakemap_%28USGS%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2025-08-31_Asad%C4%81b%C4%81d%2C_Afghanistan_M6_earthquake_shakemap_(USGS).jpg"
+imageCredit: "United States Geological Survey, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2025_Kunar_earthquake"
 lastUpdated: "2026-10-02"

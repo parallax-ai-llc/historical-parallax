@@ -7,6 +7,8 @@ coordinates: [-0.7430, 51.9977]
 category: ["Scientists", "Computer Science", "WWI", "Mathematics"]
 outcome: "Father of theoretical computer science and AI; Cracked the Enigma Code; Prosecuted for homosexuality"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Alan_Turing_Aged_16.jpg/800px-Alan_Turing_Aged_16.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlan_Turing_Aged_16.jpg"
+imageCredit: "Possibly Arthur Reginald Chaffin (1893-1954), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alan_Turing"
 lastUpdated: "2025-12-23"

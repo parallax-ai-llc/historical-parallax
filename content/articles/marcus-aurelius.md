@@ -6,6 +6,8 @@ death: "0180-03-17"
 nationality: "Roman Empire"
 occupation: ["Roman Emperor", "Stoic Philosopher", "Military Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/MSR-ra-61-b-1-DM.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMSR-ra-61-b-1-DM.jpg"
+imageCredit: "Daniel Martin, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marcus_Aurelius"
 lastUpdated: "2025-12-20"

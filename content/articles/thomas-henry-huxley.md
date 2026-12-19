@@ -5,7 +5,9 @@ birth: "1825-05-04"
 death: "1895-06-29"
 nationality: "British"
 occupation: ["Biologist", "Anthropologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Thomas_Henry_Huxley._Photograph_by_Lock_%26_Whitfield._Wellcome_V0026596.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Thomas_Henry_Huxley._Photograph_by_Lock_%26_Whitfield._Wellcome_V0026596.jpg"
+imageCredit: "Unknown author, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thomas_Henry_Huxley"
 lastUpdated: "2026-02-21"

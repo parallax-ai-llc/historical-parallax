@@ -5,7 +5,9 @@ birth: "1946-11-30"
 death: "Unknown"
 nationality: "Serbian"
 occupation: ["Performance Artist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/26/Marina_Abramovi%C4%87_-_The_Artist_Is_Present_-_Viennale_2012_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marina_Abramovi%C4%87_-_The_Artist_Is_Present_-_Viennale_2012_(cropped).jpg"
+imageCredit: "Manfred Werner / Tsui, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marina_Abramovic"
 lastUpdated: "2026-02-21"

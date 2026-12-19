@@ -5,7 +5,9 @@ birth: "1987-07-19"
 death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "MMA Fighter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/43/Jon_Jones_-_Supporting_Brain_Health_Study.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jon_Jones_-_Supporting_Brain_Health_Study.jpg"
+imageCredit: "Senate Democrats, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jon_Jones"
 lastUpdated: "2026-02-26"

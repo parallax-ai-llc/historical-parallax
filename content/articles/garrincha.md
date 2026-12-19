@@ -5,7 +5,9 @@ birth: "1933-10-28"
 death: "1983-01-20"
 nationality: "Brazilian"
 occupation: ["Athlete", "Football Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Manoel_Francisco_dos_Santos-Garrincha.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Manoel_Francisco_dos_Santos-Garrincha.jpg"
+imageCredit: "El Gráfico, n° 2233, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Garrincha"
 lastUpdated: "2026-02-26"

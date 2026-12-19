@@ -5,7 +5,9 @@ birth: "1971-11-25"
 death: "Unknown"
 nationality: "Bosnia and Herzegovina"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/73/Drazen_Erdemovic_at_trial_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Drazen_Erdemovic_at_trial_(cropped).jpg"
+imageCredit: "UN International Criminal Tribunal for the former Yugoslavia, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Drazen_Erdemovic"
 lastUpdated: "2026-02-26"

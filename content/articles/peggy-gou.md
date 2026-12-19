@@ -6,6 +6,9 @@ occupation: ["DJ", "Producer", "Fashion Designer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peggy_Gou"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Peggy_Gou_2019.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Peggy_Gou_2019.jpg"
+imageCredit: "DAVIDE GUIDONE, Public domain"
 ---
 
 ## Summary

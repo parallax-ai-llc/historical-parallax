@@ -4,6 +4,8 @@ birth: "1977-01-24"
 nationality: American
 occupation: ["Entrepreneur", "Co-founder of YouTube", "CEO"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Streamy_Awards_Photo_1214_%284513304983%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AStreamy_Awards_Photo_1214_(4513304983).jpg"
+imageCredit: "The Bui Brothers, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chad_Hurley"
 lastUpdated: "2025-12-22"

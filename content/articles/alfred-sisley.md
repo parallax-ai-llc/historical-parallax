@@ -5,7 +5,9 @@ birth: "1839-10-30"
 death: "1899-01-29"
 nationality: "British-French"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Alfred_Sisley_photo_full.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alfred_Sisley_photo_full.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alfred_Sisley"
 lastUpdated: "2026-02-21"

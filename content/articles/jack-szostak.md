@@ -5,7 +5,9 @@ birth: "1952-11-09"
 death: "Unknown"
 nationality: "Canadian-British-American"
 occupation: ["Biologist", "Geneticist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/92/Jack_Szostak_in_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jack_Szostak_in_2025.jpg"
+imageCredit: "Cmichel67, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jack_Szostak"
 lastUpdated: "2026-02-21"

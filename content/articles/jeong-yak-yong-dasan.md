@@ -6,6 +6,8 @@ death: "1836-02-22"
 nationality: "Korea"
 occupation: ["Scholar", "Philosopher", "Reformer", "Government Official"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Jeong_Yak-yong.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJeong_Yak-yong.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jeong_Yak-yong"
 lastUpdated: "2025-12-31"

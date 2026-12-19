@@ -7,6 +7,8 @@ death: "2015-11-28"
 nationality: "Taiwan"
 occupation: ["Publisher", "Businessman", "Politician", "Real Estate Developer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b0/%E6%9E%97%E6%A6%AE%E4%B8%89%E5%A7%94%E5%93%A1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E6%9E%97%E6%A6%AE%E4%B8%89%E5%A7%94%E5%93%A1.jpg"
+imageCredit: "監察院, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lin_Rong-San"
 lastUpdated: "2026-01-08"

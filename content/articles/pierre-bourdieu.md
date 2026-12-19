@@ -5,6 +5,8 @@ death: "2002-01-23"
 nationality: "French"
 occupation: ["Sociologist", "Anthropologist", "Philosopher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c0/Pierre_Bourdieu_%281%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APierre_Bourdieu_(1).jpg"
+imageCredit: "Bernard Lambert, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pierre_Bourdieu"
 lastUpdated: "2026-03-12"

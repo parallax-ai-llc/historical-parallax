@@ -5,7 +5,9 @@ birth: "1930-09-09"
 death: "2019-05-30"
 nationality: "United States"
 occupation: ["Drug Lord", "Heroin Trafficker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/69/FrankLucas.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:FrankLucas.jpg"
+imageCredit: "United States Government, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frank_Lucas"
 lastUpdated: "2026-02-21"

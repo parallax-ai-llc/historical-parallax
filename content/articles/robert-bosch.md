@@ -5,7 +5,9 @@ birth: "1861-09-23"
 death: "1942-03-12"
 nationality: "German"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9d/Robert_Bosch%2C_1925.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Robert_Bosch%2C_1925.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Bosch"
 lastUpdated: "2026-02-21"

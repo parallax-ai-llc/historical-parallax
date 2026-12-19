@@ -5,7 +5,9 @@ birth: "1936-09-04"
 death: "Unknown"
 nationality: "Israeli-American"
 occupation: ["Computer Scientist", "Philosopher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Judea_Pearl_at_NIPS_2013_%2811781981594%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Judea_Pearl_at_NIPS_2013_(11781981594).jpg"
+imageCredit: "Better Than Bacon, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Judea_Pearl"
 lastUpdated: "2026-02-21"

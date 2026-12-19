@@ -6,6 +6,8 @@ death: "1650-12-31"
 nationality: "China"
 occupation: ["Prince Regent", "Military Commander", "Qing Dynasty Political Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Dorgon.jpg/220px-Dorgon.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADorgon.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dorgon"
 lastUpdated: "2026-01-01"

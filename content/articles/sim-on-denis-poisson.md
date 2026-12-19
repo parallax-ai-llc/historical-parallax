@@ -6,6 +6,8 @@ death: "1840-04-25"
 nationality: "French"
 occupation: ["Mathematician", "Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Sim%C3%A9onDenisPoisson.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASim%C3%A9onDenisPoisson.jpg"
+imageCredit: "François-Séraphin Delpech / After Nicolas Eustache Maurin, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sim%C3%A9on_Denis_Poisson"
 lastUpdated: "2026-02-21"

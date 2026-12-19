@@ -5,7 +5,9 @@ birth: "1949-06-20"
 death: "Unknown"
 nationality: "Côte d'Ivoire"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/Simone_Gbagbo_usembassy_2006_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Simone_Gbagbo_usembassy_2006_crop.jpg"
+imageCredit: "United States Embassy, Abidjan, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Simone_Gbagbo"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1170-01-01"
 death: "1221-08-06"
 nationality: "Spanish"
 occupation: ["Priest", "Religious Founder"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/38/SaintDominic.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:SaintDominic.jpg"
+imageCredit: "Claudio Coello, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dominic_de_Guzm%C3%A1n"
 lastUpdated: "2026-02-21"

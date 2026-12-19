@@ -6,6 +6,8 @@ death: "2005-01-14"
 nationality: "Venezuelan"
 occupation: ["Sculptor", "Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Jesus_Rafael_Soto_by_Lothar_Wolleh.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJesus_Rafael_Soto_by_Lothar_Wolleh.jpg"
+imageCredit: "Lothar Wolleh, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jesus_Rafael_Soto"
 lastUpdated: "2026-02-21"

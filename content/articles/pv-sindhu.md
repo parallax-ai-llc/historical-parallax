@@ -5,7 +5,9 @@ birth: "1995-07-05"
 death: "Unknown"
 nationality: "Indian"
 occupation: ["Athlete", "Badminton Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/NAC_Jewellers_Honors_Olympic_Silver_Medalist_PV_Sindhu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:NAC_Jewellers_Honors_Olympic_Silver_Medalist_PV_Sindhu.jpg"
+imageCredit: "https://silverscreen.in, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/PV_Sindhu"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,9 @@ occupation: ["Chef", "Author", "TV Personality"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Julia_Child"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Julia_Child_portrait_by_%C2%A9Lynn_Gilbert%2C_1978.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Julia_Child_portrait_by_%C2%A9Lynn_Gilbert%2C_1978.jpg"
+imageCredit: "Lynn Gilbert, CC BY-SA 4.0"
 ---
 
 ## Summary

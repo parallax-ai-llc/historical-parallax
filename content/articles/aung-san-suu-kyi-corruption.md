@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "Myanmar"
 occupation: ["Political Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Aung_San_Suu_Kyi_at_the_Enthronement_of_Naruhito_%281%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAung_San_Suu_Kyi_at_the_Enthronement_of_Naruhito_(1).jpg"
+imageCredit: "Cabinet Public Relations Office of the Cabinet Secretariat, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aung_San_Suu_Kyi"
 lastUpdated: "2026-02-21"

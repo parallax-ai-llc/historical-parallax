@@ -6,6 +6,9 @@ occupation: ["Racing Driver", "F1 Driver", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jack_Doohan"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/42/Jack_Doohan_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jack_Doohan_2023.jpg"
+imageCredit: "Byxelized, CC0"
 ---
 
 ## Summary

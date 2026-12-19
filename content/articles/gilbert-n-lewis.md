@@ -5,7 +5,9 @@ birth: "1875-10-23"
 death: "1946-03-23"
 nationality: "American"
 occupation: ["Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Gilbert_Newton_Lewis_photo_by_Johan_Hagemeyer.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gilbert_Newton_Lewis_photo_by_Johan_Hagemeyer.jpg"
+imageCredit: "Johan Hagemeyer, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gilbert_N._Lewis"
 lastUpdated: "2026-02-21"

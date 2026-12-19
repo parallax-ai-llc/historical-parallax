@@ -6,6 +6,9 @@ occupation: ["Golfer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brooks_Koepka"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c0/Brooks_Koepka_Portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Brooks_Koepka_Portrait.jpg"
+imageCredit: "Idz93, CC BY-SA 4.0"
 ---
 
 ## Summary

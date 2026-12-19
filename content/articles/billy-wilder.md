@@ -6,6 +6,8 @@ death: "2002-03-27"
 nationality: "Austria"
 occupation: ["Film Director", "Screenwriter", "Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/68/Gloria_Swanson_%26_Billy_Wilder_-_ca._1950.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGloria_Swanson_%26_Billy_Wilder_-_ca._1950.JPG"
+imageCredit: "Studio, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Billy_Wilder"
 lastUpdated: "2025-12-31"

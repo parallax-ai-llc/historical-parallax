@@ -6,6 +6,8 @@ death: "1942-08-09"
 nationality: "German"
 occupation: ["Philosopher", "Nun", "Martyr"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/91/Edith_Stein_%28ca._1938-1939%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Edith_Stein_(ca._1938-1939).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edith_Stein"
 lastUpdated: "2026-02-21"

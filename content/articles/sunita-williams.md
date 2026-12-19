@@ -5,7 +5,9 @@ birth: "1965-09-19"
 death: "living"
 nationality: "American"
 occupation: ["Astronaut", "Naval Officer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Sunita_Williams_in_2018.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sunita_Williams_in_2018.jpg"
+imageCredit: "Robert Markowitz, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sunita_Williams"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1855-09-09"
 death: "1927-01-09"
 nationality: "United Kingdom"
 occupation: ["Racist Ideologue"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Bundesarchiv_Bild_119-1600-06%2C_Houston_Stewart_Chamberlain.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_119-1600-06%2C_Houston_Stewart_Chamberlain.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Houston_Stewart_Chamberlain"
 lastUpdated: "2026-02-26"

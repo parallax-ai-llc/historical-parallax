@@ -6,6 +6,8 @@ death: "1803-11-21"
 nationality: "Germany"
 occupation: ["Bandit"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Johannes_Bueckler.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohannes_Bueckler.jpg"
+imageCredit: "Karl Matthias Ernst, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Schinderhannes"
 lastUpdated: "2026-02-26"

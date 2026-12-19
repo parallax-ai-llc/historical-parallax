@@ -6,6 +6,9 @@ occupation: ["Fashion Designer", "Furniture Designer", "Entrepreneur"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rick_Owens"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Rick_Owens_Paris_Fashion_Week_RTW_Spring_Summer_2019.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rick_Owens_Paris_Fashion_Week_RTW_Spring_Summer_2019.jpg"
+imageCredit: "Myles Kalus Anak Jihem, CC BY-SA 4.0"
 ---
 
 ## Summary

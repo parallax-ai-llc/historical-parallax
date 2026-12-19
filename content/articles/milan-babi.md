@@ -6,6 +6,8 @@ death: "2006-03-06"
 nationality: "Croatia"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/51/Milan_Babi%C4%87_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMilan_Babi%C4%87_crop.jpg"
+imageCredit: "Roberta F., CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Milan_Babi%C4%87"
 lastUpdated: "2026-02-26"

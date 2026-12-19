@@ -5,7 +5,9 @@ birth: "1962-12-23"
 death: "Unknown"
 nationality: "Romanian-German"
 occupation: ["Physicist", "Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/af/Stefan_W_Hell.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stefan_W_Hell.jpg"
+imageCredit: "Bernd Schuller, Max-Planck-Institut für biophysikalische Chemie, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stefan_Hell"
 lastUpdated: "2026-02-26"

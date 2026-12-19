@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Entrepreneur", "Music Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Bang_Si-hyuk_on_24_June_2022.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABang_Si-hyuk_on_24_June_2022.jpg"
+imageCredit: "Metropolitan City of Busan, KOGL Type 1"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bang_Si-hyuk"
 lastUpdated: "2026-12-19"

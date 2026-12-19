@@ -5,7 +5,9 @@ birth: "1951-01-01"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Spy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Alexander_Yuk_Ching_Ma.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alexander_Yuk_Ching_Ma.png"
+imageCredit: "Department of Justice, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alexander_Yuk_Ching_Ma"
 lastUpdated: "2026-02-26"

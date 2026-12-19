@@ -6,6 +6,8 @@ death: "1990-09-09"
 nationality: "Liberia"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Samuel_Kanyon_Doe_-_Liberian.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASamuel_Kanyon_Doe_-_Liberian.jpg"
+imageCredit: "Photographer: Frank Hall, Treatment: Frank C. Müller, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Samuel_K._Doe"
 lastUpdated: "2026-02-26"

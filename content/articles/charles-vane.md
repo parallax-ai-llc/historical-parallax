@@ -6,6 +6,8 @@ death: "1721-03-29"
 nationality: "United Kingdom"
 occupation: ["Pirate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Early_18th_century_engraving_of_Charles_Vane.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEarly_18th_century_engraving_of_Charles_Vane.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Vane"
 lastUpdated: "2026-02-26"

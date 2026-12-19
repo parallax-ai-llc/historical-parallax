@@ -5,7 +5,9 @@ birth: "1960-11-27"
 death: "Unknown"
 nationality: "Ukraine"
 occupation: ["Political Prisoner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/EPP_Congress_2025_Valencia_Day_1_%2854485015623%29_%28cropped_1%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:EPP_Congress_2025_Valencia_Day_1_(54485015623)_(cropped_1).jpg"
+imageCredit: "European People's Party, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yulia_Tymoshenko"
 lastUpdated: "2026-02-26"

@@ -5,6 +5,8 @@ birth: "1954-08-16"
 nationality: "Canada"
 occupation: ["Film Director", "Screenwriter", "Producer", "Explorer", "Inventor", "Environmental Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/James_Cameron_by_Gage_Skidmore.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJames_Cameron_by_Gage_Skidmore.jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Cameron"
 lastUpdated: "2025-12-31"

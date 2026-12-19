@@ -5,7 +5,9 @@ birth: "1953-04-09"
 death: "2017-10-01"
 nationality: "United States"
 occupation: ["Mass Murderer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Las_Vegas%2C_Mandalay_Bay_%2810637310146%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Las_Vegas%2C_Mandalay_Bay_(10637310146).jpg"
+imageCredit: "cdschock, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2017_Las_Vegas_shooting"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "2015-10-05"
 nationality: "Belgian"
 occupation: ["Film Director"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/41/Chantal_Akerman_-_video_still_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChantal_Akerman_-_video_still_(cropped).jpg"
+imageCredit: "Mario De Munck, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chantal_Akerman"
 lastUpdated: "2026-02-26"

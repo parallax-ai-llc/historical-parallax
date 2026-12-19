@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "British"
 occupation: ["Athlete", "Olympic Champion", "Boxer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Anthony_Joshua_2017.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnthony_Joshua_2017.png"
+imageCredit: "Jumeirah, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anthony_Joshua"
 lastUpdated: "2026-02-26"

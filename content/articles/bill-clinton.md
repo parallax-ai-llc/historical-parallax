@@ -5,6 +5,8 @@ birth: "1946-08-19"
 nationality: "United States"
 occupation: ["Lawyer", "Politician", "42nd President of the United States", "Governor of Arkansas"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Bill_Clinton.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABill_Clinton.jpg"
+imageCredit: "Bob McNeely, The White House[1], Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bill_Clinton"
 lastUpdated: "2025-12-20"

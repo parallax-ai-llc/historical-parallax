@@ -5,7 +5,9 @@ birth: "1920-01-01"
 death: "2010-01-01"
 nationality: "Japanese"
 occupation: ["Seismologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Shusei_Tokuda_1938.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Shusei_Tokuda_1938.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tokuda_Shusei"
 lastUpdated: "2026-02-21"

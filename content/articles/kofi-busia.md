@@ -5,7 +5,9 @@ birth: "1913-07-11"
 death: "1978-08-28"
 nationality: "Ghana"
 occupation: ["Corrupt Politician"]
-image: "https://upload.wikimedia.org/wikipedia/en/c/c4/KofiBusia.png"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Kofi_Busia_-_John_Agyekum_Kufuor_and_photo_of_Kofi_Busia_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kofi_Busia_-_John_Agyekum_Kufuor_and_photo_of_Kofi_Busia_(cropped).jpg"
+imageCredit: "MWteL, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kofi_Busia"
 lastUpdated: "2026-02-26"

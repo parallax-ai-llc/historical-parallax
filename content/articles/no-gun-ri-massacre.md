@@ -5,7 +5,9 @@ birth: "1950-07-26"
 death: "Unknown"
 nationality: "South Korea"
 occupation: ["War Crime"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/17/No_Gun_Ri_bridge-1960.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:No_Gun_Ri_bridge-1960.jpg"
+imageCredit: "No Gun Ri International Peace Foundation, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/No_Gun_Ri_Massacre"
 lastUpdated: "2026-02-26"

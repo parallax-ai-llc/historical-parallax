@@ -6,6 +6,8 @@ death: "1961-09-18"
 nationality: "Sweden"
 occupation: ["Diplomat", "Economist", "Civil Servant", "UN Secretary-General"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Dag_Hammarskj%C3%B6ld.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADag_Hammarskj%C3%B6ld.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dag_Hammarskj%C3%B6ld"
 lastUpdated: "2026-12-19"

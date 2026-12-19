@@ -6,6 +6,8 @@ death: "1770-06-15"
 nationality: "Japanese"
 occupation: ["Printmaker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Harunobu_2_Pers.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHarunobu_2_Pers.jpg"
+imageCredit: "Suzuki Harunobu, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Suzuki_Harunobu"
 lastUpdated: "2026-02-21"

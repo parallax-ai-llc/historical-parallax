@@ -5,7 +5,9 @@ birth: "1745-02-11"
 death: "1818-05-17"
 nationality: "Japanese"
 occupation: ["Cartographer", "Surveyor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Ino_Tadataka_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ino_Tadataka_(cropped).jpg"
+imageCredit: "Aoki Katsujirō, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ino_Tadataka"
 lastUpdated: "2026-02-21"

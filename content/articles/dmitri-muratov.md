@@ -5,6 +5,8 @@ birth: "1961-10-29"
 nationality: "Russian"
 occupation: ["Journalist", "Newspaper Editor", "Television Presenter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/99/2018-06-20_Boris_Nemzow_Preis_2018-9831_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2018-06-20_Boris_Nemzow_Preis_2018-9831_(cropped).jpg"
+imageCredit: "Olaf Kosinsky, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dmitry_Muratov"
 lastUpdated: "2026-12-19"

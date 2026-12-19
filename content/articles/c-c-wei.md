@@ -5,6 +5,8 @@ birth: "1953-01-20"
 nationality: "Taiwan"
 occupation: ["Business Executive", "Electrical Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d8/2026_C._C._Wei_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2026_C._C._Wei_(cropped).jpg"
+imageCredit: "The White House, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Che-Chia_Wei"
 lastUpdated: "2026-12-19"

@@ -6,6 +6,8 @@ death: "2002-12-20"
 nationality: "American"
 occupation: ["Astronomer", "Radio Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/80/GroteReber1975.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGroteReber1975.jpg"
+imageCredit: "NRAO/AUI/NSF, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Grote_Reber"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Politician", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Michael_R_Bloomberg.jpg/800px-Michael_R_Bloomberg.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMichael_R_Bloomberg.jpg"
+imageCredit: "Rubenstein, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michael_Bloomberg"
 lastUpdated: "2026-12-19"

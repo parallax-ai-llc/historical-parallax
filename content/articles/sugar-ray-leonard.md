@@ -5,7 +5,9 @@ birth: "1956-05-17"
 death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Boxer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Sugar_Ray_Leonard.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sugar_Ray_Leonard.jpg"
+imageCredit: "Kingkongphoto &amp; www.celebrity-photos.com from Laurel Maryland, USA, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sugar_Ray_Leonard"
 lastUpdated: "2026-02-26"

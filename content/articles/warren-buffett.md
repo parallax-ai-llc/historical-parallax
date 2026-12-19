@@ -7,6 +7,8 @@ death: "2026-12-01"
 nationality: "American"
 occupation: ["Investor", "Business Magnate", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Warren_Buffett_KU_Visit.jpg/800px-Warren_Buffett_KU_Visit.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Warren_Buffett_KU_Visit.jpg"
+imageCredit: "Mark Hirschey, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Warren_Buffett"
 lastUpdated: "2026-12-19"

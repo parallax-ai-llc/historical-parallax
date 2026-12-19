@@ -5,7 +5,9 @@ birth: "1924-08-19"
 death: "1994-10-05"
 nationality: "France"
 occupation: ["Cult Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d1/Joseph_di_Mambro_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joseph_di_Mambro_(cropped).png"
+imageCredit: "Brisbane airport surveillance camera, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Di_Mambro"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1954-04-01"
 death: "Unknown"
 nationality: "Japanese"
 occupation: ["Musician", "Composer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/01/Susumu_Hirasawa_photo_2555_%282014%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Susumu_Hirasawa_photo_2555_(2014).jpg"
+imageCredit: "Uploaded on YouTube by Susumu Hirasawa on 13 September 2018.Uploaded on Wikimedia by 0413Robert on 9 December 2026., CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Susumu_Hirasawa"
 lastUpdated: "2026-02-21"

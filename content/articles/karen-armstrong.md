@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "British"
 occupation: ["Author", "Scholar of Religion"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Karen_Armstrong.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKaren_Armstrong.jpg"
+imageCredit: "Vogler, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Karen_Armstrong"
 lastUpdated: "2026-02-21"

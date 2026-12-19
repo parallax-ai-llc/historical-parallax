@@ -5,7 +5,9 @@ birth: "1755-04-11"
 death: "1824-12-21"
 nationality: "English"
 occupation: ["Physician", "Paleontologist", "Political Activist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e7/James_Parkinson_signature_1809.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:James_Parkinson_signature_1809.png"
+imageCredit: "James Parkinson (1755–1824), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Parkinson"
 lastUpdated: "2026-02-21"

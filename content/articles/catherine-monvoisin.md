@@ -5,7 +5,9 @@ birth: "1640-01-01"
 death: "1680-02-22"
 nationality: "France"
 occupation: ["Poisoner", "Witch"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/59/Catherine_Deshayes_%28Monvoisin%2C_dite_%C2%ABLa_Voisin%C2%BB%29_1680.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Catherine_Deshayes_(Monvoisin%2C_dite_%C2%ABLa_Voisin%C2%BB)_1680.jpg"
+imageCredit: "Antoine Coypel, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Catherine_Monvoisin"
 lastUpdated: "2026-02-26"

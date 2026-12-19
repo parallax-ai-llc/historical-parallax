@@ -6,6 +6,8 @@ death: "1337"
 nationality: "Mali"
 occupation: ["Emperor", "Religious Leader", "Patron of the Arts"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Catalan_Atlas_BNF_Sheet_6_Mansa_Musa.jpg/800px-Catalan_Atlas_BNF_Sheet_6_Mansa_Musa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACatalan_Atlas_BNF_Sheet_6_Mansa_Musa.jpg"
+imageCredit: "attributed to Abraham Cresques, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mansa_Musa"
 lastUpdated: "2025-12-23"

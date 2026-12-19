@@ -4,6 +4,8 @@ birth: "1984-06-27"
 nationality: "American"
 occupation: ["Reality TV Star", "Entrepreneur", "Media Personality"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/01/Khloe_Kardashian_Glamour_2.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKhloe_Kardashian_Glamour_2.png"
+imageCredit: "Eric Longden, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Khlo%C3%A9_Kardashian"
 lastUpdated: "2026-03-12"

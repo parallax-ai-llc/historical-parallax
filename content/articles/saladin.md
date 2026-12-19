@@ -5,6 +5,8 @@ death: "1193-03-04"
 nationality: "Kurdish/Ayyubid"
 occupation: ["Sultan", "Military Commander", "Founder of Ayyubid Dynasty"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Saladin2.jpg/800px-Saladin2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASaladin2.jpg"
+imageCredit: "Jklamo, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Saladin"
 lastUpdated: "2025-12-22"

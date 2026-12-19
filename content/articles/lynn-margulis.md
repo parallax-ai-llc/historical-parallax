@@ -5,7 +5,9 @@ birth: "1938-03-05"
 death: "2011-11-22"
 nationality: "American"
 occupation: ["Biologist", "Evolutionary Theorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/08/Lynn_Margulis.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lynn_Margulis.jpg"
+imageCredit: "Jpedreira, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lynn_Margulis"
 lastUpdated: "2026-02-21"

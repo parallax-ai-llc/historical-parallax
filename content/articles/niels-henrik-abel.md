@@ -5,7 +5,9 @@ birth: "1802-08-05"
 death: "1829-04-06"
 nationality: "Norwegian"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Niels_Henrik_Abel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Niels_Henrik_Abel.jpg"
+imageCredit: "Johan Gørbitz, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Niels_Henrik_Abel"
 lastUpdated: "2026-02-21"

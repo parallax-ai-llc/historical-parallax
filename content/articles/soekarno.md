@@ -6,6 +6,8 @@ death: "1970-06-21"
 nationality: "Indonesia"
 occupation: ["President", "Nationalist Leader", "Orator", "Engineer", "Revolutionary"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Soekarno.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Soekarno.jpg"
+imageCredit: "Government of Indonesia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sukarno"
 lastUpdated: "2025-12-20"

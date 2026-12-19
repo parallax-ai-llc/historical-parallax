@@ -6,6 +6,8 @@ death: "223-06-10"
 nationality: "China"
 occupation: ["Emperor", "Warlord", "Military Commander", "Founding Emperor of Shu Han"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Liu_Bei_Tang.jpg/800px-Liu_Bei_Tang.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALiu_Bei_Tang.jpg"
+imageCredit: "Yan Liben (閻立本), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Liu_Bei"
 lastUpdated: "2025-12-21"

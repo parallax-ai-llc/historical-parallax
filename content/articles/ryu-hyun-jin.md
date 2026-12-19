@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Baseball Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Ryu_Hyun-jin_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARyu_Hyun-jin_2025.jpg"
+imageCredit: "Trainholic, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ryu_Hyun-jin"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "2004-01-12"
 nationality: "Russian"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Ladyshenskaya.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALadyshenskaya.jpg"
+imageCredit: "Konrad Jacobs, Erlangen, Copyright is MFO, CC BY-SA 2.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Olga_Ladyzhenskaya"
 lastUpdated: "2026-02-21"

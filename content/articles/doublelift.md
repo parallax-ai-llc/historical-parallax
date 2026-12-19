@@ -6,6 +6,9 @@ occupation: ["Esports Player", "League of Legends Pro", "Streamer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Doublelift"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Doublelift_in_2019.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Doublelift_in_2019.jpg"
+imageCredit: "G2 Esports, CC BY 3.0"
 ---
 
 ## Summary

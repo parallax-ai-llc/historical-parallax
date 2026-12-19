@@ -6,6 +6,9 @@ occupation: ["Conductor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Riccardo_Muti"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/41/Riccardo_Muti.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Riccardo_Muti.jpg"
+imageCredit: "Photo: Andreas Praefcke, CC BY 3.0"
 ---
 
 ## Summary

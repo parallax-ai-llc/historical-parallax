@@ -6,6 +6,8 @@ death: "1967-09-14"
 nationality: "Egypt"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/45/Abdel_Hakim_Amer%2C_1955.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAbdel_Hakim_Amer%2C_1955.jpg"
+imageCredit: "Not credited, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdel_Hakim_Amer"
 lastUpdated: "2026-02-26"

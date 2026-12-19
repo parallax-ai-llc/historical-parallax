@@ -5,7 +5,9 @@ birth: "1971-10-31"
 death: "Unknown"
 nationality: "Argentine"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/GalperinandMilei_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:GalperinandMilei_(cropped).jpg"
+imageCredit: "[argentina.gob.ar Gobierno argentino], CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marcos_Galperin"
 lastUpdated: "2026-02-21"

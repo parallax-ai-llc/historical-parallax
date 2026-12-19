@@ -6,7 +6,9 @@ location: "Peshawar, Pakistan"
 coordinates: [71.58, 34.01]
 category: ["Terrorism", "Pakistan"]
 outcome: "149 killed including 132 children"
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Army_Public_School_Auditorium.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Army_Public_School_Auditorium.jpg"
+imageCredit: "Obaid Raza, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2014_Peshawar_school_massacre"
 lastUpdated: "2026-02-26"

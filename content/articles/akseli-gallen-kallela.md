@@ -6,6 +6,8 @@ death: "1931-03-07"
 nationality: "Finnish"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/Akseli_Gallen-Kallela.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAkseli_Gallen-Kallela.jpg"
+imageCredit: "K. O. Lindeqvist (1858–1927), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Akseli_Gallen-Kallela"
 lastUpdated: "2026-02-21"

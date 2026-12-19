@@ -6,6 +6,8 @@ death: "741-10-22"
 nationality: "France"
 occupation: ["Military Leader", "Mayor of the Palace", "Duke of the Franks"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Charles_Martel_01.jpg/676px-Charles_Martel_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_Martel_01.jpg"
+imageCredit: "Arnaud 25, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Martel"
 lastUpdated: "2025-12-21"

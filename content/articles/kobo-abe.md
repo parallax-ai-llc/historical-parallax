@@ -6,6 +6,8 @@ death: "1993-01-22"
 nationality: "Japanese"
 occupation: ["Novelist", "Playwright"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d8/Kinema-Junpo-1967-January-Special-3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKinema-Junpo-1967-January-Special-3.jpg"
+imageCredit: "キネマ旬報社, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kobo_Abe"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1993-02-20"
 nationality: "Italian"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/13/Ferruccio_Lamborghini.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFerruccio_Lamborghini.jpg"
+imageCredit: "Unknown author, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ferruccio_Lamborghini"
 lastUpdated: "2026-02-21"

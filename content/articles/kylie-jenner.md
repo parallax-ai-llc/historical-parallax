@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Media Personality"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Kylie_Jenner1_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKylie_Jenner1_(cropped).png"
+imageCredit: "Hayu, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kylie_Jenner"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1938-01-02"
 death: "Unknown"
 nationality: "Korean"
 occupation: ["Public administrator", "Technocrat"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/af/Goh_Kun_at_SDPC.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Goh_Kun_at_SDPC.JPG"
+imageCredit: "서울특별시 소방재난본부, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Goh_Kun"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "2014-04-01"
 nationality: "Mexico"
 occupation: ["Drug Lord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Enrique_PLANCARTE_SOLIS.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEnrique_PLANCARTE_SOLIS.jpg"
+imageCredit: "U.S. Federal Government (Department of the Treasury), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Enrique_Plancarte_Sol%C3%ADs"
 lastUpdated: "2026-02-26"

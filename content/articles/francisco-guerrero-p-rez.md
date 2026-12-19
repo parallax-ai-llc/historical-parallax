@@ -5,7 +5,9 @@ birth: "1840-01-01"
 death: "1910-06-17"
 nationality: "Mexico"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/12/Francisco_Guerrero_%28002%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Francisco_Guerrero_(002).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Francisco_Guerrero_P%C3%A9rez"
 lastUpdated: "2026-02-26"

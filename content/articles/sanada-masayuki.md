@@ -6,6 +6,8 @@ death: "1611-07-13"
 nationality: "Japan"
 occupation: ["Daimyo", "Military Commander", "Strategist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Sanada_Masayuki.jpg/800px-Sanada_Masayuki.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASanada_Masayuki.jpg"
+imageCredit: "Utagawa Kuniyoshi (Japan, 1797-1861), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sanada_Masayuki"
 lastUpdated: "2026-01-07"

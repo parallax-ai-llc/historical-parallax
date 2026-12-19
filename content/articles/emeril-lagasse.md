@@ -6,6 +6,9 @@ occupation: ["Chef", "Restaurateur", "TV Personality"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emeril_Lagasse"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Emeril_Lagasse_book_signing.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Emeril_Lagasse_book_signing.jpg"
+imageCredit: "Spc. Leah R. Burton, Public domain"
 ---
 
 ## Summary

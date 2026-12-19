@@ -5,7 +5,9 @@ birth: "1968-08-05"
 death: "Unknown"
 nationality: "Vietnamese"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/Phamnhatvuong2024.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Phamnhatvuong2024.jpg"
+imageCredit: "Office of the President of the Philippines, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pham_Nhat_Vuong"
 lastUpdated: "2026-12-19"

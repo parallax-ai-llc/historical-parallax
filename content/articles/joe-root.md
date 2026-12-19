@@ -4,6 +4,8 @@ birth: "1990-12-30"
 nationality: "English"
 occupation: ["Cricketer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f7/Joe_Root_HIP1487_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJoe_Root_HIP1487_(cropped).jpg"
+imageCredit: "University of Wolverhampton, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joe_Root"
 lastUpdated: "2026-03-12"

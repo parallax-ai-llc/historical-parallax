@@ -5,7 +5,9 @@ birth: "1979-01-01"
 death: "Unknown"
 nationality: "Afghanistan"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Sirajuddin_Haqqani_2026.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sirajuddin_Haqqani_2026.jpg"
+imageCredit: "Қазақстан премьер-министрі, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sirajuddin_Haqqani"
 lastUpdated: "2026-02-26"

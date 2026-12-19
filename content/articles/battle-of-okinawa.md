@@ -6,6 +6,8 @@ death: "1945-06-22"
 nationality: "Japan"
 occupation: ["Historical Event", "Battle", "World War II"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Ww2_158.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWw2_158.jpg"
+imageCredit: "Staff Sergent Walter F. Kleine, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Okinawa"
 lastUpdated: "2026-02-21"

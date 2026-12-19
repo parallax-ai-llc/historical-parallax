@@ -6,6 +6,8 @@ death: "1914-09-26"
 nationality: "German"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b2/August_Macke_042.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAugust_Macke_042.jpg"
+imageCredit: "August Macke, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/August_Macke"
 lastUpdated: "2026-02-21"

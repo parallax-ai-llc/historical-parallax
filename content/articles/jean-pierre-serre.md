@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "French"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/db/Jean-Pierre_Serre_2003.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jean-Pierre_Serre_2003.jpg"
+imageCredit: "Mediterranean Institute for the Mathematical Sciences, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean-Pierre_Serre"
 lastUpdated: "2026-02-21"

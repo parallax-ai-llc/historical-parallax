@@ -5,7 +5,9 @@ birth: "1894-05-09"
 death: "1976-09-21"
 nationality: "British-American"
 occupation: ["Investor", "Academic"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2a/Benjamin_Graham_%281894-1976%29_portrait_on_23_March_1950.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Benjamin_Graham_(1894-1976)_portrait_on_23_March_1950.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Benjamin_Graham"
 lastUpdated: "2026-02-21"

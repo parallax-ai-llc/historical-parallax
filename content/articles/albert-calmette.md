@@ -6,6 +6,8 @@ death: "1933-10-29"
 nationality: "French"
 occupation: ["Physician", "Bacteriologist", "Immunologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a3/Albert_Calmette_1930.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlbert_Calmette_1930.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Albert_Calmette"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1944-01-01"
 death: "N/A"
 nationality: "Sudan"
 occupation: ["War Criminal", "Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/49/Omar_al-Bashir%2C_12th_AU_Summit%2C_090202-N-0506A-137_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Omar_al-Bashir%2C_12th_AU_Summit%2C_090202-N-0506A-137_cropped.jpg"
+imageCredit: "U.S. Navy photo by Mass Communication Specialist 2nd Class Jesse B. Awalt, Public domain"
 socialLinks:
   wikipedia: ""
 lastUpdated: "2026-02-21"

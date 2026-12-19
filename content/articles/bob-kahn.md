@@ -5,7 +5,9 @@ birth: "1938-12-23"
 death: "Unknown"
 nationality: "American"
 occupation: ["Computer Scientist", "Electrical Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Bob_Kahn.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bob_Kahn.jpg"
+imageCredit: "Вени Марковски | Veni Markovski, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bob_Kahn"
 lastUpdated: "2026-02-21"

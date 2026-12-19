@@ -6,6 +6,8 @@ death: "1799-11-09"
 nationality: "France"
 occupation: ["Historical Event", "Revolution", "Political"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Anonymous_-_Prise_de_la_Bastille.jpg/3840px-Anonymous_-_Prise_de_la_Bastille.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnonymous_-_Prise_de_la_Bastille.jpg"
+imageCredit: "Unidentified painter, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/French_Revolution"
 lastUpdated: "2026-02-21"

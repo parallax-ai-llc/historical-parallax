@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "British"
 occupation: ["Explorer", "Television Presenter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f7/Coventry_Scouts_groups_have_a_visit_from_Bear_Grylls.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACoventry_Scouts_groups_have_a_visit_from_Bear_Grylls.jpg"
+imageCredit: "Jamie Gray from England www.jamiegrayphotography.co.uk, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bear_Grylls"
 lastUpdated: "2026-02-26"

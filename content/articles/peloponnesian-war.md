@@ -5,7 +5,9 @@ birth: "0431-01-01"
 death: "0404-01-01"
 nationality: "Greece"
 occupation: ["Historical Event", "War", "Ancient War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Pelop_war_en.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pelop_war_en.png"
+imageCredit: "Translator was Kenmayer, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peloponnesian_War"
 lastUpdated: "2026-02-21"

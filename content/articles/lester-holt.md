@@ -4,6 +4,8 @@ birth: "1959-03-08"
 nationality: "American"
 occupation: ["Journalist", "Television Anchor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/02/Lester_Holt_2022.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALester_Holt_2022.jpg"
+imageCredit: "CPJ Photos, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lester_Holt"
 lastUpdated: "2026-03-12"

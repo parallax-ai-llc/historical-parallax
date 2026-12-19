@@ -6,6 +6,8 @@ death: "1669-10-04"
 nationality: "Netherlands"
 occupation: ["Painter", "Printmaker", "Draughtsman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg"
+imageCredit: "Rembrandt, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rembrandt"
 lastUpdated: "2025-12-29"

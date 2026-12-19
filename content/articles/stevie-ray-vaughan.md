@@ -6,6 +6,9 @@ occupation: ["Musician", "Guitarist", "Singer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stevie_Ray_Vaughan"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/43/Stevie_Ray_Vaughan_Live_1983.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stevie_Ray_Vaughan_Live_1983.jpg"
+imageCredit: "Bbadventure, CC BY-SA 4.0"
 ---
 
 ## Summary

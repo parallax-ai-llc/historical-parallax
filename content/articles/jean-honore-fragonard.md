@@ -6,6 +6,8 @@ death: "1806-08-22"
 nationality: "French"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9e/Jean-Honor%C3%A9_Fragonard_-_Self-portrait_with_smiling_face.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJean-Honor%C3%A9_Fragonard_-_Self-portrait_with_smiling_face.jpg"
+imageCredit: "Jean-Honoré Fragonard, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean-Honore_Fragonard"
 lastUpdated: "2026-02-21"

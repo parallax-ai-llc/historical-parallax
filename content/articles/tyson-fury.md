@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "British"
 occupation: ["Athlete", "Boxer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Tyson_Fury_at_Place_Bell%2C_Laval_Quebec%2C_Canada_-_Dec_16_2017_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATyson_Fury_at_Place_Bell%2C_Laval_Quebec%2C_Canada_-_Dec_16_2017_(cropped).jpg"
+imageCredit: "Mike DiDomizio, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tyson_Fury"
 lastUpdated: "2026-02-26"

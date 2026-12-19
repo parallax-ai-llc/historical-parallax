@@ -6,6 +6,8 @@ death: "1950-06-29"
 nationality: "German"
 occupation: ["Inventor", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Melitta_Bentz.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMelitta_Bentz.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Melitta_Bentz"
 lastUpdated: "2026-02-21"

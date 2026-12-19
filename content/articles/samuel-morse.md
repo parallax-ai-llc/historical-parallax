@@ -6,6 +6,8 @@ death: "1872-04-02"
 nationality: "American"
 occupation: ["Inventor", "Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/60/Samuel_Morse_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASamuel_Morse_portrait.jpg"
+imageCredit: "Mathew Benjamin Brady, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Samuel_Morse"
 lastUpdated: "2026-02-21"

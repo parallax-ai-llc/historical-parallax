@@ -5,7 +5,9 @@ birth: "1961-04-15"
 death: "Unknown"
 nationality: "American"
 occupation: ["Molecular Biologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/39/Carol_Greider_by_Chris_Michel_1s946948-11-23.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carol_Greider_by_Chris_Michel_1s946948-11-23.jpg"
+imageCredit: "Christopher Michel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carol_Greider"
 lastUpdated: "2026-02-21"

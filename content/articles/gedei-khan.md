@@ -7,6 +7,8 @@ death: "1241-12-11"
 nationality: "Mongolia"
 occupation: ["Great Khan", "Emperor", "Military Commander", "Political Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/YuanEmperorAlbumOgedeiPortrait.jpg/800px-YuanEmperorAlbumOgedeiPortrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYuanEmperorAlbumOgedeiPortrait.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/%C3%96gedei_Khan"
 lastUpdated: "2025-01-08"

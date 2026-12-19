@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ethiopian"
 occupation: ["Photographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Aida_Mulune.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAida_Mulune.jpg"
+imageCredit: "Africultures, auteur non mentionné, contenu sous licence CC-BY-SA sauf mention spécifique (ce qui n'est pas le cas), CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aida_Muluneh"
 lastUpdated: "2026-02-21"

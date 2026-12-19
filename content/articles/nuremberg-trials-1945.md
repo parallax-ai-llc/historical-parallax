@@ -8,6 +8,8 @@ category: ["Trial", "WWII", "War Crimes", "International Law"]
 duration: "1945-1946 (International Military Tribunal); 1946-1949 (Subsequent trials)"
 outcome: "12 death sentences; established precedent for war crimes prosecution"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Nuremberg_Trials_retouched.jpg/800px-Nuremberg_Trials_retouched.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANuremberg_Trials_retouched.jpg"
+imageCredit: "Work of the United States Government, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nuremberg_trials"
 lastUpdated: "2025-12-22"

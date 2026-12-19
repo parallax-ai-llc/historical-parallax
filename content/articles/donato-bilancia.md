@@ -5,7 +5,9 @@ birth: "1951-07-10"
 death: "Unknown"
 nationality: "Italy"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Donato_Bilancia.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Donato_Bilancia.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Donato_Bilancia"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/80/NYS_Assembly_Speaker_Sheldon_Silver_%286162420311%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANYS_Assembly_Speaker_Sheldon_Silver_(6162420311).jpg"
+imageCredit: "MTA Capital Construction Mega Projects, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sheldon_Silver"
 lastUpdated: "2026-02-26"

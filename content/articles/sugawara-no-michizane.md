@@ -5,7 +5,9 @@ birth: "0845-08-01"
 death: "0903-03-26"
 nationality: "Japan"
 occupation: ["Scholar", "Poet", "Politician", "Government Official"]
-image: "https://harvardartmuseums.org/art/201966"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1e/%E6%9D%9F%E5%B8%AF%E5%A4%A9%E7%A5%9E%E5%83%8F.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E6%9D%9F%E5%B8%AF%E5%A4%A9%E7%A5%9E%E5%83%8F.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sugawara_no_Michizane"
 lastUpdated: "2026-01-07"

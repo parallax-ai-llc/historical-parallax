@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Equatorial Guinea"
 occupation: ["Corruption Case"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Coat_of_arms_of_Equatorial_Guinea.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACoat_of_arms_of_Equatorial_Guinea.svg"
+imageCredit: "Szczepan dyskusja Mail 08:10, 2 April 2007 (UTC), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Equatorial_Guinea_Oil_Corruption"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Peru"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/00/Flag_of_the_MRTA.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFlag_of_the_MRTA.svg"
+imageCredit: "Unknown author, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/T%C3%BApac_Amaru_Revolutionary_Movement"
 lastUpdated: "2026-02-26"

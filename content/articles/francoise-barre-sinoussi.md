@@ -6,7 +6,9 @@ birth: "1947-07-30"
 death: "living"
 nationality: "French"
 occupation: ["Virologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/01/Fran%C3%A7oise_Barr%C3%A9-Sinoussi-press_conference_Dec_06th%2C_2008-1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fran%C3%A7oise_Barr%C3%A9-Sinoussi-press_conference_Dec_06th%2C_2008-1.jpg"
+imageCredit: "Prolineserver, GFDL 1.2"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fran%C3%A7oise_Barr%C3%A9-Sinoussi"
 lastUpdated: "2026-12-19"

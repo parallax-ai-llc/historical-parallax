@@ -5,7 +5,9 @@ birth: "1987-12-08"
 death: "1987-12-08"
 nationality: "United States"
 occupation: ["Historical Event", "Treaty", "Arms Control"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Reagan_and_Gorbachev_signing.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Reagan_and_Gorbachev_signing.jpg"
+imageCredit: "White House Photographic Office, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/INF_Treaty"
 lastUpdated: "2026-02-21"

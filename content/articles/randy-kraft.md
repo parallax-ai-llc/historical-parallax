@@ -5,7 +5,9 @@ birth: "1945-03-19"
 death: "N/A (Imprisoned)"
 nationality: "United States"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Randy_Kraft.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Randy_Kraft.png"
+imageCredit: "Orange County Sheriff Office, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Randy_Kraft"
 lastUpdated: "2026-02-21"

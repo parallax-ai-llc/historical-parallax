@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Chinese"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Wang_Chuanfu_IAA_2023_1X7A0154_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wang_Chuanfu_IAA_2023_1X7A0154_(cropped).jpg"
+imageCredit: "Alexander-93, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wang_Chuanfu"
 lastUpdated: "2026-12-19"

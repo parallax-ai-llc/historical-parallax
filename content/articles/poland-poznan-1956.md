@@ -5,6 +5,8 @@ date: "1956-06-28"
 location: "Poznań, Poland"
 category: ["Historical Event", "Workers Uprising", "Anti-Communist", "State Violence"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Poznan_1956.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APoznan_1956.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Poznań_1956_protests"
 lastUpdated: "2025-12-21"

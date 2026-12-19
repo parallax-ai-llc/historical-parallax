@@ -6,6 +6,9 @@ occupation: ["Economist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Esther_Duflo"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Esther_Duflo_en_Abhijit_Banerjee_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Esther_Duflo_en_Abhijit_Banerjee_(cropped).jpg"
+imageCredit: "M.s.klop, CC BY-SA 4.0"
 ---
 
 ## Summary

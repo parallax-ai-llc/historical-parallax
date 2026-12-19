@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Scottish"
 occupation: ["Athlete", "Football Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Denis_Law_%284x5_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADenis_Law_(4x5_cropped).jpg"
+imageCredit: "Danny Molyneux, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Denis_Law"
 lastUpdated: "2026-02-26"

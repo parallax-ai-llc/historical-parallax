@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Senegal"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Abdoulaye_Wade_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Abdoulaye_Wade_2011.jpg"
+imageCredit: "Prime Minister's Office, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdoulaye_Wade"
 lastUpdated: "2026-02-26"

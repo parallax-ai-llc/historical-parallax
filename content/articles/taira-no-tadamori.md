@@ -6,6 +6,8 @@ death: "1153-02-10"
 nationality: "Japan"
 occupation: ["Samurai", "Military Commander", "Provincial Governor", "Court Noble"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Taira_no_Tadamori.jpg/800px-Taira_no_Tadamori.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATaira_no_Tadamori.jpg"
+imageCredit: "Hannah, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Taira_no_Tadamori"
 lastUpdated: "2026-01-07"

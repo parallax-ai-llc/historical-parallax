@@ -4,6 +4,8 @@ birth: "1971-01-11"
 nationality: "American"
 occupation: ["Musician", "Singer", "Songwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Mary_J_Blige_in_2022.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mary_J_Blige_in_2022.png"
+imageCredit: "WBLS, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mary_J._Blige"
 lastUpdated: "2026-03-12"

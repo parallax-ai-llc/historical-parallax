@@ -6,6 +6,8 @@ death: "1210-04-22"
 nationality: "Korean (Goryeo)"
 occupation: ["Monk", "Reformer", "Philosopher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/93/Jinul.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jinul.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chinul"
 lastUpdated: "2026-02-21"

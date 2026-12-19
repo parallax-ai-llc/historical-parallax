@@ -5,7 +5,9 @@ birth: "1928-05-08"
 death: "1994-06-04"
 nationality: "United States"
 occupation: ["Mafia", "Spy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/86/Scarpaa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Scarpaa.jpg"
+imageCredit: "Joyson Noel, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Greg_Scarpa"
 lastUpdated: "2026-12-19"

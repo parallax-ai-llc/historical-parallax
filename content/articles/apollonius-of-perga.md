@@ -6,6 +6,8 @@ death: "0190-01-01"
 nationality: "Greek"
 occupation: ["Mathematician", "Astronomer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/63/Apollonii_Pergei_Opera_1537_detail.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AApollonii_Pergei_Opera_1537_detail.jpg"
+imageCredit: "Giovanni Battista Memo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Apollonius_of_Perga"
 lastUpdated: "2026-02-26"

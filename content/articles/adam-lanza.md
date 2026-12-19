@@ -6,6 +6,8 @@ death: "2012-12-14"
 nationality: "United States"
 occupation: ["Mass Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Police_at_Sandy_Hook.PNG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APolice_at_Sandy_Hook.PNG"
+imageCredit: "VOA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sandy_Hook_Elementary_School_shooting"
 lastUpdated: "2026-02-26"

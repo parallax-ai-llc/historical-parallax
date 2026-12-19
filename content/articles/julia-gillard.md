@@ -5,6 +5,8 @@ birth: "1961-09-29"
 nationality: "Australia"
 occupation: ["Politician", "Lawyer", "Prime Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Julia_Gillard_at_Faulconbridge_%2836190455175%29_%28cropped%29.jpg/1200px-Julia_Gillard_at_Faulconbridge_%2836190455175%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJulia_Gillard_at_Faulconbridge_(36190455175)_(cropped).jpg"
+imageCredit: "Blue Mountains Library from Blue Mountains, Australia, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Julia_Gillard"
 lastUpdated: "2025-12-20"

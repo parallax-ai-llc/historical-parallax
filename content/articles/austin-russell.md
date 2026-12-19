@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/36/ChumLee_of_%22Pawn_Stars%22_Infamy_%288139999431%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChumLee_of_%22Pawn_Stars%22_Infamy_(8139999431)_(cropped).jpg"
+imageCredit: "gsloan from NW Houston, TX, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Austin_Russell"
 lastUpdated: "2026-02-21"

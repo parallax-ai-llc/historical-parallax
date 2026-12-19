@@ -6,6 +6,8 @@ death: "1822-08-19"
 nationality: "French"
 occupation: ["Astronomer", "Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b0/Delambre_Boilly_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADelambre_Boilly_crop.jpg"
+imageCredit: "Julien-Léopold Boilly / Benjamin Holl, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean-Baptiste_Joseph_Delambre"
 lastUpdated: "2026-02-21"

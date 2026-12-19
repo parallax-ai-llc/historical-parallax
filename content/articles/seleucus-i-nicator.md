@@ -6,6 +6,8 @@ death: "281-09-01"
 nationality: "Seleucid Empire"
 occupation: ["Military Commander", "King", "Empire Founder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Seleuco_I_Nicatore.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASeleuco_I_Nicatore.JPG"
+imageCredit: "Unknown author, CC BY-SA 2.0 it"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Seleucus_I_Nicator"
 lastUpdated: "2025-12-20"

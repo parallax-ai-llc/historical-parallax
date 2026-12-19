@@ -6,6 +6,8 @@ death: "2004-10-18"
 nationality: "India"
 occupation: ["Bandit", "Smuggler", "Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/55/Veerappan%2C_Chasing_the_Brigand_%28Book%2C_2017%29_01_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVeerappan%2C_Chasing_the_Brigand_(Book%2C_2017)_01_(cropped).jpg"
+imageCredit: "Ministry of Home Affairs, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Koose_Muniswamy_Veerappan"
 lastUpdated: "2026-02-26"

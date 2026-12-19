@@ -5,7 +5,9 @@ birth: "1960-06-01"
 death: "Unknown"
 nationality: "Indonesia"
 occupation: ["Corrupt Official"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b9/M._Akil_Mochtar%2C_Hakim_Mahkamah_Konstitusi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:M._Akil_Mochtar%2C_Hakim_Mahkamah_Konstitusi.jpg"
+imageCredit: "Constitutional Court of Indonesia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Akil_Mochtar"
 lastUpdated: "2026-02-26"

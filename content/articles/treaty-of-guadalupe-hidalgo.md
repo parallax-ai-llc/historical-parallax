@@ -6,6 +6,8 @@ death: "1848-02-02"
 nationality: "Mexico"
 occupation: ["Historical Event", "Treaty", "Diplomacy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/14/TreatyOfGuadalupeHidalgoCover.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATreatyOfGuadalupeHidalgoCover.jpg"
+imageCredit: "Governments of USA and Mexico, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treaty_of_Guadalupe_Hidalgo"
 lastUpdated: "2026-02-21"

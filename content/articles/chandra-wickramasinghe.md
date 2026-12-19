@@ -6,6 +6,8 @@ death: "living"
 nationality: "Sri Lankan-British"
 occupation: ["Astronomer", "Astrobiologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/15/Chandra-Wickramasinghe.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChandra-Wickramasinghe.jpg"
+imageCredit: "Davidnoy, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chandra_Wickramasinghe"
 lastUpdated: "2026-02-21"

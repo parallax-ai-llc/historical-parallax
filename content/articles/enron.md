@@ -6,6 +6,8 @@ death: "2001-12-02"
 nationality: "United States"
 occupation: ["Fraudster"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Logo_de_Enron.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALogo_de_Enron.svg"
+imageCredit: "Paul Rand, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Enron"
 lastUpdated: "2026-02-26"

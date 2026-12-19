@@ -6,6 +6,8 @@ death: "1957-11-24"
 nationality: "Mexico"
 occupation: ["Painter", "Muralist", "Political Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/db/Portrait_of_Diego_Rivera_LCCN2004663507.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_Diego_Rivera_LCCN2004663507.jpg"
+imageCredit: "Carl Van Vechten, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diego_Rivera"
 lastUpdated: "2025-12-29"

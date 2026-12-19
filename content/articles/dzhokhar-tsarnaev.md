@@ -6,6 +6,8 @@ death: "N/A (Death Row)"
 nationality: "Russia / United States"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/94/DzhokharATsarnaev.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADzhokharATsarnaev.jpg"
+imageCredit: "Massachusetts Registry of Motor Vehicles (Official ID photo released during manhunt), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dzhokhar_Tsarnaev"
 lastUpdated: "2026-02-21"

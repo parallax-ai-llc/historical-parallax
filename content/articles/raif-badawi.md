@@ -5,7 +5,9 @@ birth: "1984-01-13"
 death: "Unknown"
 nationality: "Saudi Arabia"
 occupation: ["Political Prisoner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Raif_Badawi_cropped_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Raif_Badawi_cropped_(3x4_cropped).jpg"
+imageCredit: "Ensaf Haidar, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Raif_Badawi"
 lastUpdated: "2026-02-26"

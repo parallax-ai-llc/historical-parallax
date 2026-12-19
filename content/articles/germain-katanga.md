@@ -5,6 +5,8 @@ birth: "1978-04-28"
 nationality: "Democratic Republic of the Congo"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/12/German_Katanga_during_his_trial_in_Kinshasa%2C_2016.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:German_Katanga_during_his_trial_in_Kinshasa%2C_2016.png"
+imageCredit: "VOA Afrique, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Germain_Katanga"
 lastUpdated: "2026-12-19"

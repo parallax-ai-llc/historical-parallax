@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Welsh"
 occupation: ["Archbishop", "Theologian", "Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/60/Rowan_Williams_-001b.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rowan_Williams_-001b.jpg"
+imageCredit: "Brian from Toronto, Canada, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rowan_Williams"
 lastUpdated: "2026-02-21"

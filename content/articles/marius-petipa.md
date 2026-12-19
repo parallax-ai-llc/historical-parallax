@@ -7,6 +7,9 @@ occupation: ["Ballet Dancer", "Choreographer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marius_Petipa"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/Marius_Ivanovich_Petipa_-Feb._14_1898.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marius_Ivanovich_Petipa_-Feb._14_1898.JPG"
+imageCredit: "Unidentified photographer, Public domain"
 ---
 
 ## Summary

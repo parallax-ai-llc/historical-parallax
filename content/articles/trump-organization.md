@@ -5,7 +5,9 @@ birth: "2022-12-06"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Corporate Crime"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/90/Trump-Tower-2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Trump-Tower-2.jpg"
+imageCredit: "Martin Dürrschnabel, de:Benutzer:Martin-D1, user:Martin-D, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trump_Organization"
 lastUpdated: "2026-02-26"

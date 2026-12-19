@@ -5,7 +5,9 @@ birth: "1637-02-12"
 death: "1680-02-17"
 nationality: "Dutch"
 occupation: ["Biologist", "Entomologist", "Anatomist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/58/Jan_Swammerdam_in_zijn_werkkamer%2C_RP-P-1920-815_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jan_Swammerdam_in_zijn_werkkamer%2C_RP-P-1920-815_(cropped).jpg"
+imageCredit: "Rijksmuseum, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jan_Swammerdam"
 lastUpdated: "2026-02-21"

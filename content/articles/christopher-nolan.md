@@ -5,6 +5,8 @@ birth: "1970-07-30"
 nationality: "England"
 occupation: ["Film Director", "Screenwriter", "Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/95/Christopher_Nolan_Cannes_2018.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChristopher_Nolan_Cannes_2018.jpg"
+imageCredit: "Georges Biard, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Christopher_Nolan"
 lastUpdated: "2025-12-31"

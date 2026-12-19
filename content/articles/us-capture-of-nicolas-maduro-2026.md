@@ -6,6 +6,8 @@ death: "2026-01-03"
 nationality: "Venezuela"
 occupation: ["Military Operation", "Regime Change"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/P20260103MR-0139_President_Donald_Trump%2C_CIA_Director_John_Ratcliffe_and_Secretary_of_State_Marco_Rubio_monitor_U.S._military_operations_in_Venezuela.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AP20260103MR-0139_President_Donald_Trump%2C_CIA_Director_John_Ratcliffe_and_Secretary_of_State_Marco_Rubio_monitor_U.S._military_operations_in_Venezuela.jpg"
+imageCredit: "Official White House Photo by Molly Riley., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2026_United_States_intervention_in_Venezuela"
 lastUpdated: "2026-10-02"

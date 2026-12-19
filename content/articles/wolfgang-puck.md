@@ -6,6 +6,9 @@ occupation: ["Chef", "Restaurateur", "Entrepreneur"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wolfgang_Puck"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Wolfgang_Puck_2012.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wolfgang_Puck_2012.jpg"
+imageCredit: "Toglenn, CC BY-SA 3.0"
 ---
 
 ## Summary

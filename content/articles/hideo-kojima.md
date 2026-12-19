@@ -5,7 +5,9 @@ birth: "1963-08-24"
 death: "Unknown"
 nationality: "Japanese"
 occupation: ["Game Designer", "Entrepreneur"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/40/Hideo_Kojima_2025_SXSW_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hideo_Kojima_2025_SXSW_(cropped).jpg"
+imageCredit: "Kolby Ari, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hideo_Kojima"
 lastUpdated: "2026-02-21"

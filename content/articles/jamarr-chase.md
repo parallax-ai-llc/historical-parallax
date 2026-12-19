@@ -6,6 +6,9 @@ occupation: ["American Football Player", "Wide Receiver", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ja%27Marr_Chase"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Ja%27Marr_Chase.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ja'Marr_Chase.jpg"
+imageCredit: "All-Pro Reels, CC BY-SA 2.0"
 ---
 
 ## Summary

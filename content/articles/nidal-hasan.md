@@ -6,6 +6,8 @@ death: "N/A (Death Row)"
 nationality: "United States"
 occupation: ["Terrorist", "Mass Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Hasan_nidal.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHasan_nidal.jpg"
+imageCredit: "United States Army, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nidal_Hasan"
 lastUpdated: "2026-02-21"

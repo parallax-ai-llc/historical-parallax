@@ -6,6 +6,8 @@ death: "1825-01-08"
 nationality: "American"
 occupation: ["Inventor", "Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Eli_Whitney_by_Samuel_Finley_Breese_Morse_1822.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEli_Whitney_by_Samuel_Finley_Breese_Morse_1822.jpeg"
+imageCredit: "Samuel Finley Breese Morse, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eli_Whitney"
 lastUpdated: "2026-02-21"

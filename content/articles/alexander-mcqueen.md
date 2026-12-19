@@ -6,6 +6,9 @@ occupation: ["Fashion Designer", "Couturier", "Artist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alexander_McQueen"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Alexander_McQueen_by_FashionWirePress_%28cropped_2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alexander_McQueen_by_FashionWirePress_(cropped_2).jpg"
+imageCredit: "Ed Kavishe / fashionwirepress.com, CC BY 3.0"
 ---
 
 ## Summary

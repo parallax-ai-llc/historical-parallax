@@ -6,6 +6,8 @@ death: "1894-03-20"
 nationality: "Hungary"
 occupation: ["Lawyer", "Journalist", "Politician", "Statesman", "Revolutionary Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b6/Kossuth_Lajos.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKossuth_Lajos.jpg"
+imageCredit: "József Tyroler, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lajos_Kossuth"
 lastUpdated: "2025-12-25"

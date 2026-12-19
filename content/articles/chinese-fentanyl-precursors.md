@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "China"
 occupation: ["Criminal Trade"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Fentanyl.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fentanyl.svg"
+imageCredit: "Harbin, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chinese_Fentanyl_Precursors"
 lastUpdated: "2026-02-26"

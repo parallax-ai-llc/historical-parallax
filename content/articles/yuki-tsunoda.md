@@ -4,6 +4,8 @@ birth: "2000-05-11"
 nationality: "Japanese"
 occupation: ["Racing Driver", "F1 Driver", "Athlete"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a0/Yuki_Tsunoda_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8096%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYuki_Tsunoda_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8096).jpg"
+imageCredit: "Yu Chu Chin, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yuki_Tsunoda"
 lastUpdated: "2026-03-12"

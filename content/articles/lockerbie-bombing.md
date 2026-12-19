@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/Pan_Am_Flight_103._Crashed_Lockerbie%2C_Scotland%2C_21_December_1988.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pan_Am_Flight_103._Crashed_Lockerbie%2C_Scotland%2C_21_December_1988.jpg"
+imageCredit: "Air Accident Investigation Branch, OGL 2"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lockerbie_Bombing"
 lastUpdated: "2026-02-26"

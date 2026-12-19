@@ -5,7 +5,9 @@ birth: "1713-04-11"
 death: "1713-04-11"
 nationality: "Netherlands"
 occupation: ["Historical Event", "Treaty", "Diplomacy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1a/The_Treaty_of_Utrecht_%28clean%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:The_Treaty_of_Utrecht_(clean).jpg"
+imageCredit: "The_Treaty_of_Utrecht.jpg: Original uploader was RedCoat10 at en.wikipedia derivative work: Angel paez, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treaty_of_Utrecht"
 lastUpdated: "2026-02-21"

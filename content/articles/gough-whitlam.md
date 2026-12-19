@@ -6,6 +6,8 @@ death: "2014-10-21"
 nationality: "Australia"
 occupation: ["Prime Minister", "Lawyer", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/93/Gough_Whitlam_1972.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGough_Whitlam_1972.jpg"
+imageCredit: "National Archives of Australia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gough_Whitlam"
 lastUpdated: "2025-12-24"

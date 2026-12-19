@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Swiss"
 occupation: ["Microbiologist", "Geneticist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/64/Werber_Arber_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWerber_Arber_(3x4_cropped).jpg"
+imageCredit: "Gabriella Clare Marino, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Werner_Arber"
 lastUpdated: "2026-02-21"

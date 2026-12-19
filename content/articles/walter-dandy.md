@@ -6,6 +6,8 @@ death: "1946-04-19"
 nationality: "American"
 occupation: ["Neurosurgeon"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Walter_Dandy%2C_ca._1915.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Walter_Dandy%2C_ca._1915.jpg"
+imageCredit: "photograph of Johns Hopkins Hospital, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Walter_Dandy"
 lastUpdated: "2026-02-21"

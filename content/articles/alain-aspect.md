@@ -5,7 +5,9 @@ birth: "1947-06-15"
 death: "Unknown"
 nationality: "French"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Alain_Aspect_%2826341660894%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alain_Aspect_(26341660894)_(cropped).jpg"
+imageCredit: "Ecole polytechnique Université Paris-Saclay, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alain_Aspect"
 lastUpdated: "2026-02-21"

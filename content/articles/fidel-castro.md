@@ -6,6 +6,8 @@ death: "2016-11-25"
 nationality: "Cuba"
 occupation: ["Revolutionary Leader", "Prime Minister", "President", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/23/Fidel_Castro_-_MATS_Terminal_Washington_1959.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFidel_Castro_-_MATS_Terminal_Washington_1959.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fidel_Castro"
 lastUpdated: "2026-12-19"

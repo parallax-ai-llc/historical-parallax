@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Brazil"
 occupation: ["Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Sergiocabral2006.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASergiocabral2006.jpg"
+imageCredit: "Wilson Dias/ABr, CC BY 3.0 br"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sergio_Cabral"
 lastUpdated: "2026-12-19"

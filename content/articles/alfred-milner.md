@@ -6,6 +6,8 @@ death: "1925-05-13"
 nationality: "United Kingdom"
 occupation: ["Colonial Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Lord_Milner.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALord_Milner.jpg"
+imageCredit: "Elliott &amp; Fry, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alfred_Milner"
 lastUpdated: "2026-02-26"

@@ -5,6 +5,8 @@ birth: "1986-03-28"
 nationality: "United States"
 occupation: ["Singer", "Songwriter", "Actress", "Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/73/Lady_Gaga_at_Joe_Biden%27s_inauguration_%28cropped_3%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALady_Gaga_at_Joe_Biden's_inauguration_(cropped_3).jpg"
+imageCredit: "Carlos M. Vazquez II, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lady_Gaga"
 lastUpdated: "2026-01-03"

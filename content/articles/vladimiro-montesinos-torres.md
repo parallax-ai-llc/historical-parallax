@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Peru"
 occupation: ["Spy Chief"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/33/Militar_Vladimiro_Montesinos.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMilitar_Vladimiro_Montesinos.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vladimiro_Montesinos_Torres"
 lastUpdated: "2026-02-26"

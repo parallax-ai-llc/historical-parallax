@@ -5,7 +5,9 @@ birth: "1961-06-16"
 death: "Unknown"
 nationality: "Turkey"
 occupation: ["Exiled Journalist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d0/2017-06-25_Can_D%C3%BCndar_by_Olaf_Kosinsky-3_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2017-06-25_Can_D%C3%BCndar_by_Olaf_Kosinsky-3_(cropped).jpg"
+imageCredit: "Olaf Kosinsky, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Can_D%C3%BCndar"
 lastUpdated: "2026-02-26"

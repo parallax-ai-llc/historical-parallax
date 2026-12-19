@@ -6,6 +6,8 @@ death: "-0222"
 nationality: "Greek (Ptolemaic Egypt)"
 occupation: ["Inventor", "Engineer", "Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fa/ARAGO_Francois_Astronomie_Populaire_T1_page_0067_Fig16-17.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AARAGO_Francois_Astronomie_Populaire_T1_page_0067_Fig16-17.jpg"
+imageCredit: "François Arago, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ctesibius"
 lastUpdated: "2026-03-18"

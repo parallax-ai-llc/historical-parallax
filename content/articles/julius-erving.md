@@ -5,7 +5,9 @@ birth: "1950-02-22"
 death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Basketball Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Julius_Erving_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Julius_Erving_2016.jpg"
+imageCredit: "Ash Carter, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Julius_Erving"
 lastUpdated: "2026-02-26"

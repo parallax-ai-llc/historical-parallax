@@ -6,6 +6,8 @@ death: "1077-04-11"
 nationality: "Myanmar"
 occupation: ["King", "Military Commander", "Religious Reformer", "Empire Builder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Anawrahta.jpg/300px-Anawrahta.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnawrahta.jpg"
+imageCredit: "O.Mustafin, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anawrahta"
 lastUpdated: "2026-01-08"

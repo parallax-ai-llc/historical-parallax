@@ -5,7 +5,9 @@ birth: "1968-06-21"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Drug Lord", "Gang Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/57/MeechAndJBO.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:MeechAndJBO.jpg"
+imageCredit: "JoaoSPinto18, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Big_Meech"
 lastUpdated: "2026-02-26"

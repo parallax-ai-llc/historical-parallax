@@ -6,6 +6,8 @@ death: "0117-01-01"
 nationality: "China"
 occupation: ["Scholar", "Historian", "Poet", "Philosopher", "Court Instructor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Ban_Zhao.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABan_Zhao.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ban_Zhao"
 lastUpdated: "2026-01-01"

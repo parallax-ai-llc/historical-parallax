@@ -6,6 +6,8 @@ death: "1868-01-03"
 nationality: "Japan"
 occupation: ["Historical Event", "Revolution", "Political"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/de/Emperor_Meiji_by_Takahashi_Yuichi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmperor_Meiji_by_Takahashi_Yuichi.jpg"
+imageCredit: "Takahashi Yuichi (1828-1894), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Meiji_Restoration"
 lastUpdated: "2026-02-21"

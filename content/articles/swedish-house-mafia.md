@@ -6,6 +6,9 @@ occupation: ["DJ Group", "Music Producers"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Swedish_House_Mafia"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Swedish_House_Mafia_2012-06-16_001.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Swedish_House_Mafia_2012-06-16_001.jpg"
+imageCredit: "Parlophone Music Sweden, CC BY 3.0"
 ---
 
 ## Summary

@@ -5,7 +5,9 @@ birth: "1913-08-22"
 death: "1993-09-24"
 nationality: "Italian-Soviet"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Bruno_Pontecorvo_1955.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bruno_Pontecorvo_1955.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bruno_Pontecorvo"
 lastUpdated: "2026-02-21"

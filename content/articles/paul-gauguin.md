@@ -6,6 +6,8 @@ death: "1903-05-08"
 nationality: "France"
 occupation: ["Painter", "Sculptor", "Printmaker", "Ceramicist", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Paul_Gauguin_111.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaul_Gauguin_111.jpg"
+imageCredit: "Paul Gauguin, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Gauguin"
 lastUpdated: "2025-12-29"

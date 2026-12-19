@@ -6,6 +6,8 @@ death: "822-06-04"
 nationality: "Japan"
 occupation: ["Buddhist monk", "Religious reformer", "Founder of Tendai Buddhism"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Saicho.jpg/800px-Saicho.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASaicho.jpg"
+imageCredit: "wiki mediacommons, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Saich%C5%8D"
 lastUpdated: "2026-01-07"

@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Uganda"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Dungu%2C_Haut-Uele_Province%2C_DR_Congo-_Guatemalan_Special_Forces_conducting_reconnaissance_to_collect_information_on_armed_group_activities_during_Red_Kite_operation.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dungu%2C_Haut-Uele_Province%2C_DR_Congo-_Guatemalan_Special_Forces_conducting_reconnaissance_to_collect_information_on_armed_group_activities_during_Red_Kite_operation.jpg"
+imageCredit: "MONUSCO Photos, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/LRA_Insurgency"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "2012-10-15"
 nationality: "Cambodia"
 occupation: ["King", "Prime Minister", "Head of State", "Filmmaker", "Composer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/89/Norodom_Sihanouk_%281983%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANorodom_Sihanouk_(1983).jpg"
+imageCredit: "Rob Croes for Anefo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Norodom_Sihanouk"
 lastUpdated: "2025-12-23"

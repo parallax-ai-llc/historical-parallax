@@ -5,7 +5,9 @@ birth: "1983-01-01"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Sanctions Violator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/VirgilGriffith.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:VirgilGriffith.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Virgil_Griffith"
 lastUpdated: "2026-02-26"

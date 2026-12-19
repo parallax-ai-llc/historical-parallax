@@ -5,7 +5,9 @@ birth: "1832-01-25"
 death: "1898-03-20"
 nationality: "Russian"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Ivan_Shishkin_restoration.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ivan_Shishkin_restoration.jpg"
+imageCredit: "Maxim Petrovich Dmitriev, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ivan_Shishkin"
 lastUpdated: "2026-02-21"

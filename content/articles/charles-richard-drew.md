@@ -5,7 +5,9 @@ birth: "1904-06-03"
 death: "1950-04-01"
 nationality: "American"
 occupation: ["Surgeon"]
-image: "https://upload.wikimedia.org/wikipedia/en/9/99/Portrait_of_Charles_Drew.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/99/Portrait_of_Charles_Drew.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_Drew.jpg"
+imageCredit: "Associated Photographic Services, Inc, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Richard_Drew"
 lastUpdated: "2026-02-26"

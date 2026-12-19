@@ -6,6 +6,9 @@ occupation: ["Musician", "Guitarist", "Songwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pete_Townshend"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/Pete_Townshend_%282012%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pete_Townshend_(2012).jpg"
+imageCredit: "Ross Belot, CC BY 2.0"
 ---
 
 ## Summary

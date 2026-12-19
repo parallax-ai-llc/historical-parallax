@@ -5,7 +5,9 @@ birth: "1968-10-03"
 death: "Unknown"
 nationality: "Rwanda"
 occupation: ["Political Prisoner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/69/Victoire_Ingabire_Umuhoza.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Victoire_Ingabire_Umuhoza.jpg"
+imageCredit: "Victoire Ingabire Umuhoza campaign, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Victoire_Ingabire"
 lastUpdated: "2026-02-26"

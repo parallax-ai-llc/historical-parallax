@@ -5,7 +5,9 @@ birth: "1856-01-01"
 death: "1914-09-30"
 nationality: "Korean"
 occupation: ["Writer", "Modernizer", "Educator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/98/Yu_Kil-chun.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yu_Kil-chun.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yu_Gil-jun"
 lastUpdated: "2026-02-21"

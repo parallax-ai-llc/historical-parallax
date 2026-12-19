@@ -6,6 +6,8 @@ death: "2016-03-21"
 nationality: "Hungarian-American"
 occupation: ["Engineer", "Businessman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Intel_Inside_%283607903903%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIntel_Inside_(3607903903)_(cropped).jpg"
+imageCredit: "Steve Jurvetson from Los Altos, USA, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andy_Grove"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1937-07-20"
 nationality: "Italy"
 occupation: ["Inventor", "Electrical Engineer", "Physicist", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/72/Guglielmo_Marconi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGuglielmo_Marconi.jpg"
+imageCredit: "Pach Brothers, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guglielmo_Marconi"
 lastUpdated: "2025-12-28"

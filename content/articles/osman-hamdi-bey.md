@@ -6,6 +6,8 @@ death: "1910-02-24"
 nationality: "Turkish"
 occupation: ["Painter", "Museum Director", "Archaeologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c2/Osman_Hamdi_Bey.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOsman_Hamdi_Bey.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Osman_Hamdi_Bey"
 lastUpdated: "2026-02-21"

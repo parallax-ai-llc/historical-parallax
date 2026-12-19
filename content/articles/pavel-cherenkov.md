@@ -6,6 +6,8 @@ death: "1990-01-06"
 nationality: "Soviet"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Cerenkov.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACerenkov.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pavel_Cherenkov"
 lastUpdated: "2026-02-21"

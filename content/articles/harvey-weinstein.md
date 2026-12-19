@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "United States"
 occupation: ["Sex Offender", "Film Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Harvey_Weinstein_2011_Shankbone.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHarvey_Weinstein_2011_Shankbone.JPG"
+imageCredit: "David Shankbone, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Harvey_Weinstein"
 lastUpdated: "2026-02-21"

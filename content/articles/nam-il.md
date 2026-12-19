@@ -6,6 +6,8 @@ death: "1976-03-07"
 nationality: "Korea"
 occupation: ["Military Officer", "Diplomat", "Educator", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Korean_War_armistice_agreement_1953.jpg/1280px-Korean_War_armistice_agreement_1953.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKorean_War_armistice_agreement_1953.jpg"
+imageCredit: "U.S. Department of Defense (F. Kazukaitis. U.S. Navy), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nam_Il"
 lastUpdated: "2025-12-31"

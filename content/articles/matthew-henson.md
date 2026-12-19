@@ -5,7 +5,9 @@ birth: "1866-08-08"
 death: "1955-03-09"
 nationality: "American"
 occupation: ["Explorer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/81/Matthew_Henson_1910.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Matthew_Henson_1910.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Matthew_Henson"
 lastUpdated: "2026-02-26"

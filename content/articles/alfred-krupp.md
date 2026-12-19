@@ -6,6 +6,8 @@ death: "1887-07-14"
 nationality: "Germany"
 occupation: ["Industrialist", "Steel Manufacturer", "Arms Manufacturer", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Alfred_Krupp.jpg/800px-Alfred_Krupp.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlfred_Krupp.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alfred_Krupp"
 lastUpdated: "2025-12-31"

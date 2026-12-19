@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Mexico"
 occupation: ["Sacred Site", "Maya Temple Complex", "UNESCO World Heritage Site"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Chichen_Itza_3.jpg/1280px-Chichen_Itza_3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg"
+imageCredit: "Daniel Schwen, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chichen_Itza"
 lastUpdated: "2026-03-11"

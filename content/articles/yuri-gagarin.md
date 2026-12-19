@@ -6,6 +6,8 @@ death: "1968-03-27"
 nationality: "Soviet Union"
 occupation: ["Cosmonaut", "Pilot", "Military Officer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/87/Yuri_Gagarin_%281961%29_-_Restoration.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYuri_Gagarin_(1961)_-_Restoration.jpg"
+imageCredit: "Arto Jousi / /Suomen valokuvataiteen museo / Alma Media / Uuden Suomen kokoelma; Restored by Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yuri_Gagarin"
 lastUpdated: "2025-12-31"

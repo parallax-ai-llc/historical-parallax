@@ -6,7 +6,9 @@ location: "Srebrenica, Bosnia and Herzegovina"
 coordinates: [19.3, 44.1]
 category: ["War Crime", "Bosnia"]
 outcome: "8,372 Bosniak men and boys killed"
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/07/Srebrenica_massacre_memorial_gravestones_2009_1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Srebrenica_massacre_memorial_gravestones_2009_1.jpg"
+imageCredit: "Michael Büker, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Srebrenica_massacre"
 lastUpdated: "2026-02-26"

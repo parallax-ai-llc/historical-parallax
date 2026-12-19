@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Emirati"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/H_E_Abdul_Aziz_Al_Ghurair_pic.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:H_E_Abdul_Aziz_Al_Ghurair_pic.jpg"
+imageCredit: "Tasneem Kanchwala, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdul_Aziz_Al_Ghurair"
 lastUpdated: "2026-02-21"

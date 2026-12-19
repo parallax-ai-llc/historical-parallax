@@ -5,6 +5,8 @@ birth: "1946-03-29"
 nationality: "United States"
 occupation: ["Economist", "Professor", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/55/Robert_J._Shiller_2017.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_J._Shiller_2017.jpg"
+imageCredit: "w:en:Presidential Office Building, Taiwan, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_J._Shiller"
 lastUpdated: "2026-12-19"

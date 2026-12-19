@@ -7,6 +7,8 @@ coordinates: [-105.07, 39.6]
 category: ["Mass Shooting", "United States"]
 outcome: "13 killed, 24 injured; both shooters dead"
 image: "https://upload.wikimedia.org/wikipedia/commons/d/de/Columbine_Shooting_Security_Camera.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AColumbine_Shooting_Security_Camera.jpg"
+imageCredit: "Columbine High School, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Columbine_High_School_massacre"
 lastUpdated: "2026-02-26"

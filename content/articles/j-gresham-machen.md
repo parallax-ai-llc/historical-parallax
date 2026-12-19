@@ -5,7 +5,9 @@ birth: "1881-07-28"
 death: "1937-01-01"
 nationality: "American"
 occupation: ["Theologian", "Scholar"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f1/J.G.Machen.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:J.G.Machen.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/J._Gresham_Machen"
 lastUpdated: "2026-02-21"

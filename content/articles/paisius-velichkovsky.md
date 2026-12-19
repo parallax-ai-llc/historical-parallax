@@ -6,6 +6,8 @@ death: "1794-11-15"
 nationality: "Ukrainian-Moldavian"
 occupation: ["Monk", "Translator", "Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/87/Paisius.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Paisius.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paisius_Velichkovsky"
 lastUpdated: "2026-02-21"

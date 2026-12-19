@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Athlete", "Olympic Champion", "Wrestler"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Saori_Yoshida_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASaori_Yoshida_(cropped).jpg"
+imageCredit: "Marcello Farina, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Saori_Yoshida"
 lastUpdated: "2026-02-26"

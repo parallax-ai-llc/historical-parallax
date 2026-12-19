@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Novelist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Hwangsokyoung2014.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHwangsokyoung2014.png"
+imageCredit: "MediaChangbi미디어창비, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hwang_Sok-yong"
 lastUpdated: "2026-02-21"

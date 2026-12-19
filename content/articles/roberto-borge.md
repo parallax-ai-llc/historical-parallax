@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mexico"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/99/Gobernador_Roberto_Borge_Angulo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGobernador_Roberto_Borge_Angulo.jpg"
+imageCredit: "Fabian.hoy4, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roberto_Borge"
 lastUpdated: "2026-02-26"

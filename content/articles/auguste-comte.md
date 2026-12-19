@@ -6,6 +6,8 @@ death: "1857-09-05"
 nationality: "France"
 occupation: ["Philosopher", "Sociologist", "Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Auguste_Comte.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAuguste_Comte.jpg"
+imageCredit: "Johan Hendrik Hoffmeister, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Auguste_Comte"
 lastUpdated: "2025-12-29"

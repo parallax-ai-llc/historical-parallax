@@ -6,6 +6,8 @@ death: "1914-06-28"
 nationality: "Austria-Hungary"
 occupation: ["Historical Event", "Political", "World War I"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/DC-1914-27-d-Sarajevo-cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADC-1914-27-d-Sarajevo-cropped.jpg"
+imageCredit: "Achille Beltrame, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1308-01-01"
 death: "1364-01-01"
 nationality: "Tibetan"
 occupation: ["Philosopher", "Monk", "Writer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Longchenpa.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Longchenpa.JPG"
+imageCredit: "Nobody60, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Longchenpa"
 lastUpdated: "2026-02-21"

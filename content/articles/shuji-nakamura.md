@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese-American"
 occupation: ["Engineer", "Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Shuji_Nakamura_Nobel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShuji_Nakamura_Nobel.jpg"
+imageCredit: "文部科学省, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shuji_Nakamura"
 lastUpdated: "2026-02-21"

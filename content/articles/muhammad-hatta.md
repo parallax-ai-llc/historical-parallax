@@ -6,6 +6,8 @@ death: "1980-03-14"
 nationality: "Indonesia"
 occupation: ["Vice President", "Prime Minister", "Economist", "Independence Leader", "Statesman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/35/VP_Hatta.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVP_Hatta.jpg"
+imageCredit: "Republic of Indonesia Government, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mohammad_Hatta"
 lastUpdated: "2026-01-08"

@@ -6,6 +6,8 @@ death: "1822-07-08"
 nationality: "England"
 occupation: ["Poet", "Writer", "Political Philosopher", "Essayist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Percy_Bysshe_Shelley_by_Alfred_Clint.jpg/800px-Percy_Bysshe_Shelley_by_Alfred_Clint.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APercy_Bysshe_Shelley_by_Alfred_Clint.jpg"
+imageCredit: "After Amelia Curran, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Percy_Bysshe_Shelley"
 lastUpdated: "2025-12-30"

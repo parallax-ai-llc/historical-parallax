@@ -6,6 +6,8 @@ death: "1969-08-17"
 nationality: "German-American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/88/Otto_Stern.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOtto_Stern.jpg"
+imageCredit: "Nobelprize.org, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Otto_Stern"
 lastUpdated: "2026-02-21"

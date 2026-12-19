@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Algerian"
 occupation: ["Athlete", "Olympic Champion", "Middle-Distance Runner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/21/Morceli_athene_1997.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMorceli_athene_1997.jpg"
+imageCredit: "Amine3193, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Noureddine_Morceli"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Norwegian"
 occupation: ["Neuroscientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/Edvard_Moser_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Edvard_Moser_2015.jpg"
+imageCredit: "Bengt Oberger, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edvard_Moser"
 lastUpdated: "2026-02-26"

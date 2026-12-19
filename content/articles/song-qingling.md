@@ -6,6 +6,8 @@ death: "1981-05-29"
 nationality: "China"
 occupation: ["Political Leader", "Revolutionary", "Women's Rights Activist", "Humanitarian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Soong_Ching-ling_1937.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Soong_Ching-ling_1937.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Soong_Ching-ling"
 lastUpdated: "2026-01-07"

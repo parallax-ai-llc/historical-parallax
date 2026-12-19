@@ -5,7 +5,9 @@ birth: "1962-01-01"
 death: "2024-07-30"
 nationality: "Lebanon"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/95/Fuad_Shukr_in_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fuad_Shukr_in_2014.jpg"
+imageCredit: "khamenei.ir, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fuad_Shukr"
 lastUpdated: "2026-02-26"

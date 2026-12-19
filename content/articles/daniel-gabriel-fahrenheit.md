@@ -6,6 +6,8 @@ death: "1736-09-16"
 nationality: "Polish-Dutch-German"
 occupation: ["Physicist", "Inventor", "Instrument Maker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Fahrenheit_small.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFahrenheit_small.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daniel_Gabriel_Fahrenheit"
 lastUpdated: "2026-02-21"

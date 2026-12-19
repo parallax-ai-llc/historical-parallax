@@ -5,7 +5,9 @@ birth: "1818-07-01"
 death: "1865-08-13"
 nationality: "Hungarian"
 occupation: ["Physician", "Obstetrician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/Borsos_%26_Doctor_Semmelweis_Ign%C3%A1c_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Borsos_%26_Doctor_Semmelweis_Ign%C3%A1c_cropped.jpg"
+imageCredit: "József Borsos / Albert Doctor, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: null
 nationality: "Palestine"
 occupation: ["Politician", "Diplomat", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2d/Mahmoud_Abbas_May_2017.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMahmoud_Abbas_May_2017.jpg"
+imageCredit: "Kremlin.ru, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mahmoud_Abbas"
 lastUpdated: "2025-12-23"

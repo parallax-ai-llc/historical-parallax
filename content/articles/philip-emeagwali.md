@@ -5,7 +5,9 @@ birth: "1954-08-23"
 death: "Unknown"
 nationality: "Nigerian"
 occupation: ["Computer Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Philip_Emeagwali_with_scribbled_Exxon-Mobil_equations.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Philip_Emeagwali_with_scribbled_Exxon-Mobil_equations.jpg"
+imageCredit: "InfoATemeagwaliDOTcom, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Philip_Emeagwali"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,9 @@ occupation: ["Racing Driver", "F1 Driver", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Esteban_Ocon"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Esteban_Ocon_2024_Suzuka_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Esteban_Ocon_2024_Suzuka_(cropped).jpg"
+imageCredit: "Rrtb505050, CC0"
 ---
 
 ## Summary

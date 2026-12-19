@@ -4,6 +4,8 @@ birth: "1996-02-02"
 nationality: "Irish"
 occupation: ["Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Paul_Mescal_at_the_Toronto_International_Film_Festival_in_2025_2_%28cropped_2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaul_Mescal_at_the_Toronto_International_Film_Festival_in_2025_2_(cropped_2).jpg"
+imageCredit: "Jay Dixit, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Mescal"
 lastUpdated: "2026-03-12"

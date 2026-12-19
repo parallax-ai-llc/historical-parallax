@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "North Korea"
 occupation: ["Kidnap Victim Agent"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Kim_Yong-nam_in_Moscow_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKim_Yong-nam_in_Moscow_(cropped).jpg"
+imageCredit: "Совет Федерации, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Yong-nam"
 lastUpdated: "2026-02-26"

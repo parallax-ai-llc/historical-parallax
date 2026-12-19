@@ -5,7 +5,9 @@ birth: "1946-08-13"
 death: "Unknown"
 nationality: "American"
 occupation: ["Economist", "Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Secretary_Janet_Yellen_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Secretary_Janet_Yellen_portrait.jpg"
+imageCredit: "US Department of the Treasury, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Janet_Yellen"
 lastUpdated: "2026-02-21"

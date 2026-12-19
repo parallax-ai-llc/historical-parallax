@@ -7,6 +7,8 @@ death: "Unknown"
 nationality: "Mexico"
 occupation: ["Controversial Businessman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Carlos_Slim_Hel%C3%BA.jpg/800px-Carlos_Slim_Hel%C3%BA.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACarlos_Slim_Hel%C3%BA.jpg"
+imageCredit: "José Cruz/ABr, CC BY 3.0 br"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carlos_Slim"
 lastUpdated: "2026-12-19"

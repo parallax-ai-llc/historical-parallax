@@ -5,7 +5,9 @@ birth: "1974-03-14"
 death: "Unknown"
 nationality: "Tanzania"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Ghailani.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ghailani.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ahmed_Khalfan_Ghailani"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1933-12-05"
 death: "living"
 nationality: "German-Swiss"
 occupation: ["Plant Scientist", "Genetic Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a3/Team_Biofuels_with_Ingo_Potrykus_%283668815442%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Team_Biofuels_with_Ingo_Potrykus_(3668815442).jpg"
+imageCredit: "Slam Szapucki, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ingo_Potrykus"
 lastUpdated: "2026-02-21"

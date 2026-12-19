@@ -5,7 +5,9 @@ birth: "1929-03-17"
 death: "2014-07-30"
 nationality: "Germany"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5a/Manfred_Roeder.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Manfred_Roeder.JPG"
+imageCredit: "Kolchak1923, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Manfred_Roeder"
 lastUpdated: "2026-02-26"

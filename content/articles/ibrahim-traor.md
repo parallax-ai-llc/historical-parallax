@@ -5,7 +5,9 @@ birth: "1988-01-01"
 death: "Unknown"
 nationality: "Burkina Faso"
 occupation: ["Coup Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/88/Ibrahim_Traor%C3%A9_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ibrahim_Traor%C3%A9_portrait.jpg"
+imageCredit: "Bamjo226, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ibrahim_Traor%C3%A9"
 lastUpdated: "2026-02-26"

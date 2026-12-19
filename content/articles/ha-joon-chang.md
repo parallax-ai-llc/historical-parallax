@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean-British"
 occupation: ["Economist", "Development scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Ha-Joon_Chang_profile_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHa-Joon_Chang_profile_cropped.jpg"
+imageCredit: "Discott, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ha_Joon-Chang"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1950-12-05"
 nationality: "Indian"
 occupation: ["Philosopher", "Yogi", "Poet", "Revolutionary"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Sri_aurobindo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASri_aurobindo.jpg"
+imageCredit: "Rudolf 1922, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aurobindo_Ghose"
 lastUpdated: "2026-02-21"

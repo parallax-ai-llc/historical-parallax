@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Israel"
 occupation: ["Corrupt Businessman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/%D7%93%D7%9F_%D7%92%D7%A8%D7%98%D7%9C%D7%A8.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%D7%93%D7%9F_%D7%92%D7%A8%D7%98%D7%9C%D7%A8.jpg"
+imageCredit: "צילום:DGI, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dan_Gertler"
 lastUpdated: "2026-02-26"

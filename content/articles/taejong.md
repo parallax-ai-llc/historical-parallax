@@ -5,6 +5,8 @@ birth: "1367-06-13"
 nationality: "Joseon Dynasty"
 occupation: ["King of Joseon"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/King_Taejong_of_Joseon.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKing_Taejong_of_Joseon.jpg"
+imageCredit: "Ben Griffis, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Taejong_of_Joseon"
 lastUpdated: "2025-12-21"

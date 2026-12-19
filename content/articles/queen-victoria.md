@@ -6,6 +6,8 @@ death: "1901-01-22"
 nationality: "Great Britain"
 occupation: ["Monarch", "Empress of India"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Queen_Victoria_by_Bassano.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AQueen_Victoria_by_Bassano.jpg"
+imageCredit: "Alexander Bassano, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Queen_Victoria"
 lastUpdated: "2025-12-21"

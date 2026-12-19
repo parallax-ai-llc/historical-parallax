@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "French"
 occupation: ["Novelist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d1/Patrick_Modiano_6_dec_2014_-_22.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APatrick_Modiano_6_dec_2014_-_22.jpg"
+imageCredit: "Frankie Fouganthin, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Patrick_Modiano"
 lastUpdated: "2026-02-21"

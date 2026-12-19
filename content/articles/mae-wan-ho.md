@@ -5,7 +5,9 @@ birth: "1941-10-12"
 death: "2016-03-24"
 nationality: "Hong Kong-British"
 occupation: ["Geneticist", "Biophysicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Mae-wan_ho_interference_%28720p%29-00.00.13.030-00.02.10.820.webm"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mae-wan_ho_interference_(720p)-00.00.13.030-00.02.10.820.webm"
+imageCredit: "ALICE in Futureland, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mae_Wan_Ho"
 lastUpdated: "2026-02-21"

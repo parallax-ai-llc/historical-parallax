@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Greek-American"
 occupation: ["Entrepreneur", "Media Mogul"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Arianna_Huffington_2011_Shankbone_2.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AArianna_Huffington_2011_Shankbone_2.JPG"
+imageCredit: "David Shankbone, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arianna_Huffington"
 lastUpdated: "2026-02-21"

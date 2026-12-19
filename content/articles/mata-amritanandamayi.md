@@ -5,7 +5,9 @@ birth: "1953-09-27"
 death: "N/A"
 nationality: "Indian"
 occupation: ["Guru", "Humanitarian"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9b/M%C4%81t%C4%81_Amrit%C4%81nandamay%C4%AB_Dev%C4%AB.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:M%C4%81t%C4%81_Amrit%C4%81nandamay%C4%AB_Dev%C4%AB.jpg"
+imageCredit: "Unknown author, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mata_Amritanandamayi"
 lastUpdated: "2026-02-21"

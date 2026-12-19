@@ -6,6 +6,8 @@ death: "1619-08-30"
 nationality: "Japan"
 occupation: ["Daimyo", "Military Commander", "Samurai"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Shimazu_Yoshihiro.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShimazu_Yoshihiro.jpg"
+imageCredit: "不明。, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shimazu_Yoshihiro"
 lastUpdated: "2026-01-08"

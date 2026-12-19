@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indian"
 occupation: ["Athlete", "Badminton Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/70/Saina_Nehwal_in_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASaina_Nehwal_in_2011.jpg"
+imageCredit: "Bollywood Hungama, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Saina_Nehwal"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1913-09-04"
 nationality: "Japanese"
 occupation: ["Politician", "Environmental Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Tanaka_Shozo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATanaka_Shozo.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tanaka_Shozo"
 lastUpdated: "2026-02-26"

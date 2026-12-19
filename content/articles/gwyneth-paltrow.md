@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Celebrity"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Gwyneth_Paltrow_-_Marty_Supreme.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGwyneth_Paltrow_-_Marty_Supreme.jpg"
+imageCredit: "Kevin Paul, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gwyneth_Paltrow"
 lastUpdated: "2026-02-26"

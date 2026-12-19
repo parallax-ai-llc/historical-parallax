@@ -5,7 +5,9 @@ birth: "1943-11-23"
 death: "Unknown"
 nationality: "Republic of the Congo"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Denis_Sassou_Nguesso_on_April_29%2C_2026_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Denis_Sassou_Nguesso_on_April_29%2C_2026_(cropped).jpg"
+imageCredit: "Presidential Executive Office, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Denis_Sassou_Nguesso"
 lastUpdated: "2026-02-26"

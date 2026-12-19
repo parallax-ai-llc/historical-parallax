@@ -5,7 +5,9 @@ birth: "1963-09-01"
 death: "Unknown"
 nationality: "China"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Sun_Zhengcai%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sun_Zhengcai(cropped).jpg"
+imageCredit: "Partidul Social Democrat from Romania, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sun_Zhengcai"
 lastUpdated: "2026-02-26"

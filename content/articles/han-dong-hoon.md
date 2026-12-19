@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korea"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/Han_Dong-hoon_20240901.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHan_Dong-hoon_20240901.jpg"
+imageCredit: "국민의힘TV, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Han_Dong-hoon"
 lastUpdated: "2026-02-26"

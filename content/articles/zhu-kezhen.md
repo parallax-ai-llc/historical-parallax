@@ -6,6 +6,8 @@ death: "1974-02-07"
 nationality: "Chinese"
 occupation: ["Meteorologist", "Geographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Zhu_Kezhen_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AZhu_Kezhen_01.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhu_Kezhen"
 lastUpdated: "2026-02-21"

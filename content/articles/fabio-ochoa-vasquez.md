@@ -6,7 +6,9 @@ birth: "1957-10-30"
 death: "Unknown"
 nationality: "Colombia"
 occupation: ["Drug Lord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/42/Fabioochoav.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fabioochoav.png"
+imageCredit: "http://www.dea.gov/pubs/pressrel/pr053003.html, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fabio_Ochoa_Vasquez"
 lastUpdated: "2026-12-19"

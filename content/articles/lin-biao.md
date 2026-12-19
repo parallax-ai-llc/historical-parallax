@@ -6,6 +6,8 @@ death: "1971-09-13"
 nationality: "China"
 occupation: ["Military Commander", "Politician", "Marshal of the People's Liberation Army"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Lin_Biao.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALin_Biao.jpg"
+imageCredit: "​《解放军画报》记者 柳成行, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lin_Biao"
 lastUpdated: "2026-01-07"

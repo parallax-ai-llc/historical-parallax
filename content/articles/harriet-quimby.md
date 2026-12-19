@@ -5,6 +5,8 @@ death: "1912-07-01"
 nationality: "American"
 occupation: ["Aviator", "Journalist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/19/Harriet_Quimby_1911.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHarriet_Quimby_1911.jpg"
+imageCredit: "Bain, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Harriet_Quimby"
 lastUpdated: "2026-03-12"

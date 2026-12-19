@@ -6,6 +6,8 @@ death: "1973-02-05"
 nationality: "American"
 occupation: ["Surgeon", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fb/John_Gibbon.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Gibbon.jpg"
+imageCredit: "Civil War photographs, 1861-1865 / compiled by Hirst D. Milhollen and Donald H. Mugridge, Washington, D.C. : Library of, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Gibbon"
 lastUpdated: "2026-02-21"

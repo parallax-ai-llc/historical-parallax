@@ -4,6 +4,8 @@ birth: "1979-01-29"
 nationality: "American"
 occupation: ["Astronaut", "Electrical Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Jsc2023e0016435_alt.jpg/3840px-Jsc2023e0016435_alt.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJsc2023e0016435_alt.jpg"
+imageCredit: "Josh Valcarcel, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Christina_Koch"
 lastUpdated: "2026-03-12"

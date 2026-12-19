@@ -5,7 +5,9 @@ birth: "1986-01-20"
 death: "Unknown"
 nationality: "Russia"
 occupation: ["Celebrity"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/84/Olga_Buzova_%28Feb_2024%3B_2%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Olga_Buzova_(Feb_2024%3B_2).png"
+imageCredit: "Передача До 17 и старше, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Olga_Buzova"
 lastUpdated: "2026-02-26"

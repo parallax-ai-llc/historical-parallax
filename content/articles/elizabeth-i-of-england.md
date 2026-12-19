@@ -6,6 +6,8 @@ death: "1603-03-24"
 nationality: "England"
 occupation: ["Queen", "Monarch", "Head of State"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/af/Darnley_stage_3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADarnley_stage_3.jpg"
+imageCredit: "Unidentified painter, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elizabeth_I"
 lastUpdated: "2025-12-20"

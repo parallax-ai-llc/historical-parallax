@@ -6,6 +6,8 @@ death: "1717-04-26"
 nationality: "England"
 occupation: ["Pirate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/72/Samuel_Bellamy%2C_Wreck_of_the_Whydah%2C_from_the_Pirates_of_the_Spanish_Main_series_%28N19%29_for_Allen_%26_Ginter_Cigarettes_MET_DP835027.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASamuel_Bellamy%2C_Wreck_of_the_Whydah%2C_from_the_Pirates_of_the_Spanish_Main_series_(N19)_for_Allen_%26_Ginter_Cigarettes_MET_DP835027.jpg"
+imageCredit: "Geo. S. Harris and Sons / Allen &amp; Ginter, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Samuel_Bellamy"
 lastUpdated: "2026-02-21"

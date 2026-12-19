@@ -6,6 +6,8 @@ death: "2022-05-24"
 nationality: "United States"
 occupation: ["Mass Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Ramos_entering_Robb_Elementary.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARamos_entering_Robb_Elementary.png"
+imageCredit: "CCTV, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robb_Elementary_School_shooting"
 lastUpdated: "2026-02-26"

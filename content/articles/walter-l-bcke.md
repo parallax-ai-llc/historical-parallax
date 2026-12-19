@@ -6,6 +6,8 @@ death: "2019-06-02"
 nationality: "Germany"
 occupation: ["Assassination Victim"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Bild_Dr._Walter_L%C3%BCbcke.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bild_Dr._Walter_L%C3%BCbcke.jpg"
+imageCredit: "Regierungspräsidium Kassel, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Walter_L%C3%BCbcke"
 lastUpdated: "2026-02-26"

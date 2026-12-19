@@ -5,7 +5,9 @@ birth: "1472-10-04"
 death: "1553-10-16"
 nationality: "German"
 occupation: ["Painter", "Printmaker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Lucas_Cranach_d._%C3%84._063.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d._%C3%84._063.jpg"
+imageCredit: "Lucas Cranach the Younger, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lucas_Cranach_the_Elder"
 lastUpdated: "2026-02-21"

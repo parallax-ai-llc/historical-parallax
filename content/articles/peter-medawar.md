@@ -5,7 +5,9 @@ birth: "1915-02-28"
 death: "1987-10-02"
 nationality: "Brazilian-British"
 occupation: ["Biologist", "Immunologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Peter_Medawar_c1969.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Peter_Medawar_c1969.jpg"
+imageCredit: "Digitised for CODEBREAKERS, MAKERS OF MODERN GENETICS, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_Medawar"
 lastUpdated: "2026-02-21"

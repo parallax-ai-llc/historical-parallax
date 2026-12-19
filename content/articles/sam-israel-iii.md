@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Fraudster"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Samuel_Israel_III.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASamuel_Israel_III.jpg"
+imageCredit: "FBI, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sam_Israel_III"
 lastUpdated: "2026-02-26"

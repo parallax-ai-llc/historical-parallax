@@ -5,7 +5,9 @@ birth: "1598-12-16"
 death: "1598-12-16"
 nationality: "Korea"
 occupation: ["Historical Event", "Battle", "Naval Battle"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/%E3%80%8E%E5%BE%81%E5%80%AD%E7%B4%80%E5%8A%9F%E5%9B%B3%E5%B7%BB%E3%80%8F%E3%81%AB%E6%8F%8F%E3%81%8B%E3%82%8C%E3%81%9F%E9%9C%B2%E6%A2%81%E6%B5%B7%E6%88%A6.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E3%80%8E%E5%BE%81%E5%80%AD%E7%B4%80%E5%8A%9F%E5%9B%B3%E5%B7%BB%E3%80%8F%E3%81%AB%E6%8F%8F%E3%81%8B%E3%82%8C%E3%81%9F%E9%9C%B2%E6%A2%81%E6%B5%B7%E6%88%A6.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Noryang"
 lastUpdated: "2026-02-21"

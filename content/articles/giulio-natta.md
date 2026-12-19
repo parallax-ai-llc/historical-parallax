@@ -6,6 +6,8 @@ death: "1979-05-02"
 nationality: "Italian"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a6/Giulio_Natta_1960s.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGiulio_Natta_1960s.jpg"
+imageCredit: "Unknown (Mondadori Publishers), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giulio_Natta"
 lastUpdated: "2026-02-21"

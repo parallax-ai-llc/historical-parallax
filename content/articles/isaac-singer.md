@@ -5,7 +5,9 @@ birth: "1811-10-27"
 death: "1875-07-23"
 nationality: "American"
 occupation: ["Entrepreneur", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/28/Edward_Harrison_May_-_Isaac_Merrit_Singer_-_Google_Art_Project.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Edward_Harrison_May_-_Isaac_Merrit_Singer_-_Google_Art_Project.jpg"
+imageCredit: "Edward Harrison May, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Isaac_Singer"
 lastUpdated: "2026-02-21"

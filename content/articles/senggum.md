@@ -6,6 +6,8 @@ death: "1203"
 nationality: "Mongolia"
 occupation: ["Mongol Prince", "Military Commander", "Rival to Genghis Khan"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Mongol_Empire_map.gif/1200px-Mongol_Empire_map.gif"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMongol_Empire_map.gif"
+imageCredit: "User:Astrokey44, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Senggum"
 lastUpdated: "2026-01-08"

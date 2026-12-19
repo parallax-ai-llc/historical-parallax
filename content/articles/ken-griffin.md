@@ -5,7 +5,9 @@ birth: "1968-10-15"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Financier"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Kenneth_C._Griffin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kenneth_C._Griffin.jpg"
+imageCredit: "Paul Elledge, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ken_Griffin"
 lastUpdated: "2026-02-21"

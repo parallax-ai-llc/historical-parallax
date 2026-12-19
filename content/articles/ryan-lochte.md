@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Swimmer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Ryan_Lochte_before_race_%2842052324064%29_%28cropped%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARyan_Lochte_before_race_(42052324064)_(cropped)_(cropped).jpg"
+imageCredit: "JD Lasica from Pleasanton, CA, US, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ryan_Lochte"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,9 @@ occupation: ["Basketball Player", "Athlete", "Small Forward"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kawhi_Leonard"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/Kawhi_Leonard_%287440607%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kawhi_Leonard_(7440607)_(cropped).jpg"
+imageCredit: "U.S. Marine Corps photo by Lance Cpl. Mhecaela J. Watts, Public domain"
 ---
 
 ## Summary

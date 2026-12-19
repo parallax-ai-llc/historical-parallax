@@ -6,6 +6,9 @@ occupation: ["Chef", "Restaurateur", "Culinary Innovator"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Grant_Achatz"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/54/JOH_0416_%286079731832%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:JOH_0416_(6079731832).jpg"
+imageCredit: "star5112, CC BY-SA 2.0"
 ---
 
 ## Summary

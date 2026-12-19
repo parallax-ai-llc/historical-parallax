@@ -6,6 +6,8 @@ death: "2006-03-11"
 nationality: "Serbia"
 occupation: ["Politician", "Banker", "Lawyer", "President", "Dictator", "War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Stevan_Kragujevic%2C_Slobodan_Milosevic%2C_portret.jpg/800px-Stevan_Kragujevic%2C_Slobodan_Milosevic%2C_portret.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AStevan_Kragujevic%2C_Slobodan_Milosevic%2C_portret.jpg"
+imageCredit: "Stevan Kragujević, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Slobodan_Milošević"
 lastUpdated: "2026-12-19"

@@ -6,6 +6,8 @@ death: "1915-08-20"
 nationality: "German"
 occupation: ["Physician", "Immunologist", "Bacteriologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Paul_Ehrlich_1915.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaul_Ehrlich_1915.jpg"
+imageCredit: "Harris &amp; Ewing, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Ehrlich"
 lastUpdated: "2026-02-21"

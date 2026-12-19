@@ -7,6 +7,9 @@ occupation: ["Singer", "Songwriter", "Dancer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tyla_(singer)"
 lastUpdated: "2026-12-19"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Tyla_at_2026_Montreux_Jazz_Festival_2_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tyla_at_2026_Montreux_Jazz_Festival_2_(cropped).jpg"
+imageCredit: "Janeirohy, CC BY-SA 4.0"
 ---
 
 ## Summary

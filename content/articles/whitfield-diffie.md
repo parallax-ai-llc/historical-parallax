@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Computer Scientist", "Cryptographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Whitfield_Diffie_Royal_Society.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWhitfield_Diffie_Royal_Society.jpg"
+imageCredit: "Duncan.Hull, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Whitfield_Diffie"
 lastUpdated: "2026-02-26"

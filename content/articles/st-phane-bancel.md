@@ -5,7 +5,9 @@ birth: "1972-07-20"
 death: "living"
 nationality: "French"
 occupation: ["Business Executive", "Biotech Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9b/NYCW_2026_-_St%C3%A9phane_Bancel_08_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:NYCW_2026_-_St%C3%A9phane_Bancel_08_(cropped).jpg"
+imageCredit: "Xuthoria, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/St%C3%A9phane_Bancel"
 lastUpdated: "2026-02-21"

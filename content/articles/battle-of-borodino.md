@@ -5,7 +5,9 @@ birth: "1812-09-07"
 death: "1812-09-07"
 nationality: "Russia"
 occupation: ["Historical Event", "Battle", "Napoleonic War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/43/Battle_of_Borodino.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Battle_of_Borodino.jpg"
+imageCredit: "Louis Lejeune, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Borodino"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,9 @@ occupation: ["Professional Wrestler", "MMA Fighter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brock_Lesnar"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Brock_Lesnar_At_SummerSlam_2023_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Brock_Lesnar_At_SummerSlam_2023_(cropped).jpg"
+imageCredit: "Diego Serrano, CC BY 2.0"
 ---
 
 ## Summary

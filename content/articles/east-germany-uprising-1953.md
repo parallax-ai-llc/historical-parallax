@@ -5,6 +5,8 @@ date: "1953-06-17"
 location: "East Berlin and nationwide, German Democratic Republic"
 category: ["Historical Event", "Workers Uprising", "Anti-Communist", "Soviet Suppression"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/Bundesarchiv_B_145_Bild-F005191-0040%2C_Berlin%2C_Aufstand%2C_sowjetischer_Panzer.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_B_145_Bild-F005191-0040%2C_Berlin%2C_Aufstand%2C_sowjetischer_Panzer.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/East_German_uprising_of_1953"
 lastUpdated: "2025-12-21"

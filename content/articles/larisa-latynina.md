@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Soviet/Ukrainian"
 occupation: ["Athlete", "Olympic Champion", "Gymnast"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d8/Larisa_Latynina%2C_2010.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALarisa_Latynina%2C_2010.jpg"
+imageCredit: "Пресс-служба Президента России, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Larisa_Latynina"
 lastUpdated: "2026-02-26"

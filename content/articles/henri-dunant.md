@@ -6,6 +6,8 @@ death: "1910-10-30"
 nationality: "Swiss"
 occupation: ["Businessman", "Humanitarian", "Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Henry_Dunant-young.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHenry_Dunant-young.jpg"
+imageCredit: "Frédéric Boissonnas, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_Dunant"
 lastUpdated: "2026-04-22"

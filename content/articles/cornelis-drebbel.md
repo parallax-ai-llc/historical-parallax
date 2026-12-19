@@ -6,6 +6,8 @@ death: "1633-11-07"
 nationality: "Dutch"
 occupation: ["Inventor", "Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a0/Drebbel_Van_Sichem_ca_1631_groot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADrebbel_Van_Sichem_ca_1631_groot.jpg"
+imageCredit: "Christoffel van Sichem I‎I‎, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cornelis_Drebbel"
 lastUpdated: "2026-02-21"

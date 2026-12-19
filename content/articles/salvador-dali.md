@@ -6,6 +6,8 @@ death: "1989-01-23"
 nationality: "Spain"
 occupation: ["Painter", "Sculptor", "Filmmaker", "Writer", "Surrealist Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Salvador_Dal%C3%AD_1939.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASalvador_Dal%C3%AD_1939.jpg"
+imageCredit: "Van Vechten, Carl, 1880-1964., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Salvador_Dalí"
 lastUpdated: "2025-12-29"

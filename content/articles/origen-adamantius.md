@@ -6,6 +6,8 @@ death: "0253-01-01"
 nationality: "Egyptian"
 occupation: ["Theologian", "Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/20/Origen.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOrigen.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Origen_Adamantius"
 lastUpdated: "2026-02-21"

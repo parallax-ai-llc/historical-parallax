@@ -6,6 +6,9 @@ occupation: ["Voice Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yuki_Kaji"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/27th_Tokyo_International_Film_Festival_Y%C5%ABki_Kaji.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:27th_Tokyo_International_Film_Festival_Y%C5%ABki_Kaji.jpg"
+imageCredit: "Dick Thomas Johnson, CC BY 2.0"
 ---
 
 ## Summary

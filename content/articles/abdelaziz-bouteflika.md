@@ -6,6 +6,8 @@ death: "2021-09-17"
 nationality: "Algeria"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Abdelaziz_Bouteflika_-_cropped_from_Secretary_Clinton_Addresses_Reporters_in_Algiers_%288141547674%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAbdelaziz_Bouteflika_-_cropped_from_Secretary_Clinton_Addresses_Reporters_in_Algiers_(8141547674).jpg"
+imageCredit: "U.S. Department of State from United States, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdelaziz_Bouteflika"
 lastUpdated: "2026-02-26"

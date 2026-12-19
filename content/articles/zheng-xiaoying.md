@@ -5,7 +5,9 @@ birth: "1929-09-29"
 death: "2022-09-03"
 nationality: "Chinese"
 occupation: ["Conductor", "Musician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Zhengxy.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zhengxy.jpg"
+imageCredit: "Clestur, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zheng_Xiaoying"
 lastUpdated: "2026-02-21"

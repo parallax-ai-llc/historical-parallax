@@ -6,6 +6,8 @@ death: "585-03-11 BCE"
 nationality: "Japan"
 occupation: ["Emperor", "Legendary Founder", "Military Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Emperor_Jimmu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmperor_Jimmu.jpg"
+imageCredit: "Tsukioka Yoshitoshi (月岡芳年): 1839-1892, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emperor_Jimmu"
 lastUpdated: "2025-12-21"

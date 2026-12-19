@@ -6,6 +6,8 @@ death: "living"
 nationality: "American"
 occupation: ["Surgeon", "Public Health Researcher", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Atul_Gawande%2C_USAID_Assistant_Administrator.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAtul_Gawande%2C_USAID_Assistant_Administrator.jpg"
+imageCredit: "United States Agency for International Development, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Atul_Gawande"
 lastUpdated: "2026-02-21"

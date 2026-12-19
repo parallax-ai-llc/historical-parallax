@@ -6,6 +6,9 @@ occupation: ["Author", "Researcher", "Podcaster"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bren%C3%A9_Brown"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Bren%C3%A9_Brown_and_Malcolm_Gladwell_at_SXSW_2025_06_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bren%C3%A9_Brown_and_Malcolm_Gladwell_at_SXSW_2025_06_(cropped).jpg"
+imageCredit: "Bea Phi, CC BY-SA 4.0"
 ---
 
 ## Summary

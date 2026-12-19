@@ -6,6 +6,8 @@ death: "1959-11-17"
 nationality: "Brazilian"
 occupation: ["Composer", "Conductor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Heitor_Vila-Lobos_%28c._1922%29part.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHeitor_Vila-Lobos_(c._1922)part.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Heitor_Villa-Lobos"
 lastUpdated: "2026-02-21"

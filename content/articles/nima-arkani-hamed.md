@@ -5,7 +5,9 @@ birth: "1972-04-05"
 death: "Unknown"
 nationality: "Canadian-American-Iranian"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Nima_Arkani-Hamed_at_Harvard.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nima_Arkani-Hamed_at_Harvard.jpg"
+imageCredit: "Lumidek at English Wikipedia, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nima_Arkani-Hamed"
 lastUpdated: "2026-02-21"

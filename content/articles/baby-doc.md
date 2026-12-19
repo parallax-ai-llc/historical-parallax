@@ -6,6 +6,8 @@ death: "2014-10-04"
 nationality: "Haiti"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/Baby_Doc_%28centr%C3%A9e%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABaby_Doc_(centr%C3%A9e).jpg"
+imageCredit: "Marcello Casal Jr/ABr, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Baby_Doc"
 lastUpdated: "2026-02-26"

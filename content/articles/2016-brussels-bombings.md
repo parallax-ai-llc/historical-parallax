@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Belgium"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2f/2016-Brussels-Bombings-OpenStreetMap.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2016-Brussels-Bombings-OpenStreetMap.png"
+imageCredit: "Veggies, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2016_Brussels_Bombings"
 lastUpdated: "2026-02-26"

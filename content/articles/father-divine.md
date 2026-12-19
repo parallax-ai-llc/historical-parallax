@@ -6,6 +6,8 @@ death: "1965-09-10"
 nationality: "United States"
 occupation: ["Religious Leader", "Preacher", "Civil Rights Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Father_Divine%2C_1938_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFather_Divine%2C_1938_(cropped).jpg"
+imageCredit: "Los Angeles Times, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Father_Divine"
 lastUpdated: "2026-12-19"

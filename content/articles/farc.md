@@ -5,7 +5,9 @@ birth: "1964-01-01"
 death: "Unknown"
 nationality: "Colombia"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Flag_of_the_FARC-EP.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Flag_of_the_FARC-EP.svg"
+imageCredit: "MrPenguin20, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/FARC"
 lastUpdated: "2026-02-26"

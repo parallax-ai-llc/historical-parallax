@@ -4,6 +4,8 @@ birth: "1978-01-25"
 nationality: "Ukrainian"
 occupation: ["Politician", "President", "Former Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Volodymyr_Zelensky_Official_portrait.jpg/800px-Volodymyr_Zelensky_Official_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVolodymyr_Zelensky_Official_portrait.jpg"
+imageCredit: "http://www.president.gov.ua/, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Volodymyr_Zelensky"
 lastUpdated: "2026-12-19"

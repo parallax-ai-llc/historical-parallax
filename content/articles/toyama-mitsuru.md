@@ -5,7 +5,9 @@ birth: "1855-06-13"
 death: "1944-10-05"
 nationality: "Japan"
 occupation: ["Ultranationalist", "Criminal Organization Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a6/Toyama_Mitsuru_1938.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Toyama_Mitsuru_1938.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Toyama_Mitsuru"
 lastUpdated: "2026-02-26"

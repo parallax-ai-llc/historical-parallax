@@ -5,7 +5,9 @@ birth: "1955-05-30"
 death: "Unknown"
 nationality: "American"
 occupation: ["Physician", "Molecular Biologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/99/Brian_Kobilka_361726_by_Christopher_Michel_6-20-24.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Brian_Kobilka_361726_by_Christopher_Michel_6-20-24.jpg"
+imageCredit: "Christopher Michel, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brian_Kobilka"
 lastUpdated: "2026-02-21"

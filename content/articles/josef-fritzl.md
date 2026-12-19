@@ -5,7 +5,9 @@ birth: "1978-01-01"
 death: "N/A (Imprisoned)"
 nationality: "Austria"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Haus_familie_f.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Haus_familie_f.jpg"
+imageCredit: "wisdom, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fritzl_case"
 lastUpdated: "2026-02-26"

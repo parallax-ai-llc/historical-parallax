@@ -5,7 +5,9 @@ birth: "1908-04-05"
 death: "1989-07-16"
 nationality: "Austrian"
 occupation: ["Conductor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Herbert_Von_Karajan%2C_Fundo_Correio_da_Manh%C3%A3_-_2_%28cropped%29.tif"
+imageSource: "https://commons.wikimedia.org/wiki/File:Herbert_Von_Karajan%2C_Fundo_Correio_da_Manh%C3%A3_-_2_(cropped).tif"
+imageCredit: "UnknownUnknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Herbert_von_Karajan"
 lastUpdated: "2026-02-21"

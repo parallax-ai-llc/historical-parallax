@@ -5,7 +5,9 @@ birth: "1821-03-19"
 death: "1890-10-20"
 nationality: "British"
 occupation: ["Explorer", "Writer", "Linguist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/93/Richard_Francis_Burton_by_Rischgitz%2C_1864.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Richard_Francis_Burton_by_Rischgitz%2C_1864.jpg"
+imageCredit: "Rischgitz/Stringer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sir_Richard_Francis_Burton"
 lastUpdated: "2026-02-26"

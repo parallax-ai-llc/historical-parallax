@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Football Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/Megan_Rapinoe_%2848675274817%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMegan_Rapinoe_(48675274817)_(cropped).jpg"
+imageCredit: "Lorie Shaull from St Paul, United States, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Megan_Rapinoe"
 lastUpdated: "2026-02-26"

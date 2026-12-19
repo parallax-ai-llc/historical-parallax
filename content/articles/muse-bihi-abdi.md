@@ -5,7 +5,9 @@ birth: "1948-01-01"
 death: "Unknown"
 nationality: "Somaliland"
 occupation: ["Military Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/63/Biixi_%281%29_Cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Biixi_(1)_Cropped.jpg"
+imageCredit: "SLNTV, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Muse_Bihi_Abdi"
 lastUpdated: "2026-02-26"

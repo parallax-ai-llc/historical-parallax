@@ -6,6 +6,8 @@ death: "1670-01-21"
 nationality: "France"
 occupation: ["Highwayman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Claude_Duval_%28painting%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AClaude_Duval_(painting).png"
+imageCredit: "William Powell Frith (Life time: 1819-1909), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Claude_Duval"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1834-08-18"
 death: "1906-01-16"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/98/Marshall_Field_circa_1915_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marshall_Field_circa_1915_(cropped).jpg"
+imageCredit: "Bain, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marshall_Field"
 lastUpdated: "2026-02-21"

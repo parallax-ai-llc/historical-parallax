@@ -5,7 +5,9 @@ birth: "1917-09-10"
 death: "1993-04-18"
 nationality: "Japanese"
 occupation: ["Athlete", "Judoka", "Martial Artist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Masahiko_Kimura_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Masahiko_Kimura_2.jpg"
+imageCredit: "published by 学習研究社, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Masahiko_Kimura"
 lastUpdated: "2026-02-26"

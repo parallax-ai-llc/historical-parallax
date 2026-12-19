@@ -7,6 +7,9 @@ occupation: ["Economist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alfred_Marshall"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Alfred_Marshall_1891.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alfred_Marshall_1891.jpg"
+imageCredit: "Elliott and Fry (London W., 55 Baker Street), Public domain"
 ---
 
 ## Summary

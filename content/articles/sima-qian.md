@@ -6,6 +6,8 @@ death: "86 BC"
 nationality: "China"
 occupation: ["Historian", "Court Astrologer", "Calendar Reformer", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/47/Sima_Qian_%28painted_portrait%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASima_Qian_(painted_portrait).jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sima_Qian"
 lastUpdated: "2026-01-01"

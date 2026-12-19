@@ -5,7 +5,9 @@ birth: "1201-02-18"
 death: "1274-06-26"
 nationality: "Persian"
 occupation: ["Mathematician", "Astronomer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Nasir_al-Din_Tusi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nasir_al-Din_Tusi.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nasiruddin_Tusi"
 lastUpdated: "2026-02-26"

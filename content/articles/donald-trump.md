@@ -12,6 +12,8 @@ occupation:
     "45th and 47th President of the United States",
   ]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/56/Donald_Trump_official_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADonald_Trump_official_portrait.jpg"
+imageCredit: "Shealeah Craighead, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Donald_Trump"
 lastUpdated: "2026-12-19"

@@ -6,6 +6,8 @@ death: "1988-09-30"
 nationality: "Vietnam"
 occupation: ["Communist Revolutionary", "Political Leader", "Military Theorist", "Writer", "Statesman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Truong_Chinh_Memorial_Park_%40NamDinh-2005.jpg/800px-Truong_Chinh_Memorial_Park_%40NamDinh-2005.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATruong_Chinh_Memorial_Park_%40NamDinh-2005.jpg"
+imageCredit: "BacLuong, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trường_Chinh"
 lastUpdated: "2026-01-08"

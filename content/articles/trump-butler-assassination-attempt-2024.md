@@ -6,6 +6,8 @@ death: "2024-07-13"
 nationality: "United States"
 occupation: ["Assassination Attempt", "Political Violence"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5c/Butler_Farm_Show_Airport_Trump_Rally_2024_02_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AButler_Farm_Show_Airport_Trump_Rally_2024_02_(cropped).jpg"
+imageCredit: "Designism, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Attempted_assassination_of_Donald_Trump_in_Pennsylvania"
 lastUpdated: "2026-10-02"

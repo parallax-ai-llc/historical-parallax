@@ -5,7 +5,9 @@ birth: "1494-06-07"
 death: "1494-06-07"
 nationality: "Europe"
 occupation: ["Historical Event", "Treaty", "Colonial Era"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/Treaty_of_Tordesillas.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Treaty_of_Tordesillas.jpg"
+imageCredit: "Original: Biblioteca Nacional de Lisboa Photo: User:Joserebelo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treaty_of_Tordesillas"
 lastUpdated: "2026-02-21"

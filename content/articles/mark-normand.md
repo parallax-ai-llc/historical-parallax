@@ -6,6 +6,9 @@ occupation: ["Stand-up Comedian", "Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mark_Normand"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/89/Mark_Normand_on_Neal_Breannan%27s_podcast.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mark_Normand_on_Neal_Breannan's_podcast.png"
+imageCredit: "Neal Brennan podcast on YouTube, CC BY 4.0"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Israeli"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Saharon_Shelah.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASaharon_Shelah.jpg"
+imageCredit: "Andrzej Roslanowski, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Saharon_Shelah"
 lastUpdated: "2026-02-21"

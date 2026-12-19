@@ -5,7 +5,9 @@ birth: "1925-01-30"
 death: "2013-07-02"
 nationality: "American"
 occupation: ["Computer Scientist", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/00/SRI_Douglas_Engelbart_1968_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:SRI_Douglas_Engelbart_1968_(cropped).jpg"
+imageCredit: "SRI International, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Douglas_Engelbart"
 lastUpdated: "2026-02-21"

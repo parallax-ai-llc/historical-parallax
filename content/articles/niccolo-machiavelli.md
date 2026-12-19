@@ -6,6 +6,8 @@ death: "1527-06-21"
 nationality: "Italy"
 occupation: ["Political Philosopher", "Diplomat", "Historian", "Playwright"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Portrait_of_Niccolò_Machiavelli_by_Santi_di_Tito.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg"
+imageCredit: "Santi di Tito, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Niccolò_Machiavelli"
 lastUpdated: "2025-12-29"

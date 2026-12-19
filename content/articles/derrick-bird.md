@@ -5,7 +5,9 @@ birth: "1957-08-08"
 death: "2010-06-02"
 nationality: "United Kingdom"
 occupation: ["Mass Murderer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Boot%2C_Eskdale_-_geograph.org.uk_-_4168793.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Boot%2C_Eskdale_-_geograph.org.uk_-_4168793.jpg"
+imageCredit: "Peter Trimming, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cumbria_shootings"
 lastUpdated: "2026-02-26"

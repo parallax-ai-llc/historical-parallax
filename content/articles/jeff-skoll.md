@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Canadian"
 occupation: ["Entrepreneur", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Jeff_Skoll_2013_%285576999744%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jeff_Skoll_2013_(5576999744).jpg"
+imageCredit: "Skoll World Forum, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jeff_Skoll"
 lastUpdated: "2026-02-21"

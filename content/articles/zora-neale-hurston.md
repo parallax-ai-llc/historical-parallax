@@ -7,6 +7,9 @@ occupation: ["Anthropologist", "Writer", "Filmmaker"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zora_Neale_Hurston"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Hurston-Zora-Neale-LOC.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hurston-Zora-Neale-LOC.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 ---
 
 ## Summary

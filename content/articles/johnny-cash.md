@@ -6,6 +6,9 @@ occupation: ["Musician", "Singer", "Songwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Johnny_Cash"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c2/Johnny_Cash_1977.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Johnny_Cash_1977.jpg"
+imageCredit: "CBS Television, Public domain"
 ---
 
 ## Summary

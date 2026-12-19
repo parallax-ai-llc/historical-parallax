@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Chinese"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Wang_Xing_in_2009.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wang_Xing_in_2009.jpg"
+imageCredit: "X|Media|Lab, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wang_Xing"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1879-01-22"
 death: "1879-01-22"
 nationality: "South Africa"
 occupation: ["Historical Event", "Battle", "Colonial War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Isandhlwana.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Isandhlwana.jpg"
+imageCredit: "Charles Edwin Fripp, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Isandlwana"
 lastUpdated: "2026-02-21"

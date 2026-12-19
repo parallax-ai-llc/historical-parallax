@@ -5,7 +5,9 @@ birth: "1961-04-06"
 death: "2016-05-12"
 nationality: "Lebanon"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Mustafa_Badreddine_%28profile_portrait%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mustafa_Badreddine_(profile_portrait).jpg"
+imageCredit: "Khamenei.ir, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mustafa_Badreddine"
 lastUpdated: "2026-02-26"

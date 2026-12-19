@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "French-German"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/12/Wendelin_Werner.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWendelin_Werner.jpg"
+imageCredit: "Antoine Taveneaux, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wendelin_Werner"
 lastUpdated: "2026-02-21"

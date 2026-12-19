@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Spanish"
 occupation: ["Film Director", "Screenwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Pedro_Almod%C3%B3var-69720_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APedro_Almod%C3%B3var-69720_(cropped).jpg"
+imageCredit: "Harald Krichel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pedro_Almodovar"
 lastUpdated: "2026-02-21"

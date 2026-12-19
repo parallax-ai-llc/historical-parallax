@@ -6,6 +6,8 @@ death: "1941-12-29"
 nationality: "Japanese"
 occupation: ["Naturalist", "Ethnologist", "Mycologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/12/Minakata_Kumagusu.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMinakata_Kumagusu.JPG"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Minakata_Kumagusu"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1971-08-04"
 death: "Unknown"
 nationality: "Japanese"
 occupation: ["Architect"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/Sou_Fujimoto_2009.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sou_Fujimoto_2009.jpg"
+imageCredit: "photo by j.tobias, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sou_Fujimoto"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1966-08-01"
 nationality: "United States"
 occupation: ["Assassin"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/73/Charles_Whitman_%281963%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_Whitman_(1963).jpg"
+imageCredit: "University of Texas, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Whitman"
 lastUpdated: "2026-02-26"

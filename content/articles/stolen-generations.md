@@ -5,7 +5,9 @@ birth: "1869-01-01"
 death: "1969-01-01"
 nationality: "Australia"
 occupation: ["Government Crime"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e5/QVB135lg.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:QVB135lg.jpg"
+imageCredit: "The original uploader was Bjenks at English Wikipedia., Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stolen_Generations"
 lastUpdated: "2026-02-26"

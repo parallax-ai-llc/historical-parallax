@@ -5,7 +5,9 @@ birth: "1806-10-14"
 death: "1806-10-14"
 nationality: "Prussia"
 occupation: ["Historical Event", "Battle", "Napoleonic War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Iena.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Iena.jpg"
+imageCredit: "Horace Vernet, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Jena-Auerstedt"
 lastUpdated: "2026-02-21"

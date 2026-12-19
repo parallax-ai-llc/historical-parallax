@@ -6,6 +6,8 @@ death: "1973-01-17"
 nationality: "Brazilian"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Tarsila_do_Amaral%2C_ca._1925.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATarsila_do_Amaral%2C_ca._1925.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tarsila_do_Amaral"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1973-11-11"
 nationality: "Finnish"
 occupation: ["Chemist", "Agricultural Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Virtanen.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Virtanen.jpg"
+imageCredit: "AnonymousUnknown author, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Artturi_Ilmari_Virtanen"
 lastUpdated: "2026-02-21"

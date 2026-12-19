@@ -5,7 +5,9 @@ birth: "1467-01-18"
 death: "1477-01-01"
 nationality: "Japan"
 occupation: ["Historical Event", "War", "Japanese History"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Onin-War-1467-1477-The-Battle-of-Onin-by-Utagawa-Yoshitora.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Onin-War-1467-1477-The-Battle-of-Onin-by-Utagawa-Yoshitora.png"
+imageCredit: "Utagawa Yoshitora, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Onin_War"
 lastUpdated: "2026-02-21"

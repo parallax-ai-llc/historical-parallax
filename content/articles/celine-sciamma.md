@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "French"
 occupation: ["Film Director", "Screenwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/C%C3%A9line_Sciamma_2017.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AC%C3%A9line_Sciamma_2017.jpg"
+imageCredit: "Georges Biard, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Celine_Sciamma"
 lastUpdated: "2026-02-21"

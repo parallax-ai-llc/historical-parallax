@@ -5,7 +5,9 @@ birth: "1999-01-01"
 death: "Unknown"
 nationality: "DR Congo"
 occupation: ["Criminal Conflict"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/703A9134_RFPI_waiting%2C_Kamatsi_%2847101087704%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:703A9134_RFPI_waiting%2C_Kamatsi_(47101087704).jpg"
+imageCredit: "MONUSCO Photos, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ituri_Conflict"
 lastUpdated: "2026-02-26"

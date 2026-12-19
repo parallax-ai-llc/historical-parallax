@@ -5,7 +5,9 @@ birth: "1867-11-07"
 death: "1934-07-04"
 nationality: "Polish-French"
 occupation: ["Physicist", "Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/Marie_Curie_c._1920s.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg"
+imageCredit: "Henri Manuel, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marie_Sklodowska_Curie"
 lastUpdated: "2026-02-21"

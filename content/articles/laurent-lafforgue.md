@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "French"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/47/Laurent_Lafforgue.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALaurent_Lafforgue.png"
+imageCredit: "Institut des Hautes Études Scientifiques (IHÉS), CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Laurent_Lafforgue"
 lastUpdated: "2026-02-21"

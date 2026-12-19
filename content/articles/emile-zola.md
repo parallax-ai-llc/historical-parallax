@@ -6,6 +6,8 @@ death: "1902-09-29"
 nationality: "France"
 occupation: ["Novelist", "Journalist", "Playwright", "Political Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Emile_Zola_1902.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmile_Zola_1902.jpg"
+imageCredit: "Émile Zola, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/%C3%89mile_Zola"
 lastUpdated: "2025-12-30"

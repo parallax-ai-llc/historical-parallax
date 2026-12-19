@@ -5,7 +5,9 @@ birth: "1826-09-17"
 death: "1866-07-20"
 nationality: "German"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Georg_Friedrich_Bernhard_Riemann.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Georg_Friedrich_Bernhard_Riemann.jpeg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bernhard_Riemann"
 lastUpdated: "2026-02-21"

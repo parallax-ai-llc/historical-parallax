@@ -5,7 +5,9 @@ birth: "1953-10-14"
 death: "2019-05-23"
 nationality: "United States"
 occupation: ["Serial Killer", "Rapist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Bobby_Joe_Long.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bobby_Joe_Long.jpg"
+imageCredit: "Hillsborough County Sheriffs Office, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bobby_Joe_Long"
 lastUpdated: "2026-02-26"

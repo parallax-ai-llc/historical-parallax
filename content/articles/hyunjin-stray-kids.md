@@ -8,6 +8,9 @@ occupation: ["Singer", "Rapper", "Dancer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hyunjin_(rapper)"
 lastUpdated: "2026-12-19"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Hyunjin_of_Stray_Kids%2C_September_24%2C_2025.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hyunjin_of_Stray_Kids%2C_September_24%2C_2025.png"
+imageCredit: "K-POPIT 케이팝잇, CC BY 4.0"
 ---
 
 ## Summary

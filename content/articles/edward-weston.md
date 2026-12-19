@@ -5,6 +5,8 @@ death: "1958-01-01"
 nationality: "American"
 occupation: ["Photographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Young_Edward_Weston_with_a_camera.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Young_Edward_Weston_with_a_camera.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edward_Weston"
 lastUpdated: "2026-03-12"

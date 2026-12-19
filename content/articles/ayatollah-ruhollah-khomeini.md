@@ -6,6 +6,8 @@ death: "1989-06-03"
 nationality: "Iranian"
 occupation: ["Grand Ayatollah", "Political Leader", "Theologian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/37/Ruhollah_Khomeini_portrait_2_%28cropped_2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARuhollah_Khomeini_portrait_2_(cropped_2).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ayatollah_Ruhollah_Khomeini"
 lastUpdated: "2026-02-21"

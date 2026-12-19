@@ -5,7 +5,9 @@ birth: "1948-12-10"
 death: "1948-12-10"
 nationality: "Global"
 occupation: ["Historical Event", "Social Movement", "International Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Eleanor_Roosevelt_UDHR.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt_UDHR.jpg"
+imageCredit: "FDR Presidential Library &amp; Museum, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights"
 lastUpdated: "2026-02-21"

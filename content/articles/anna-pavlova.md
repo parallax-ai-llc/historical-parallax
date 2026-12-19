@@ -5,6 +5,8 @@ death: "1931-01-23"
 nationality: "Russian"
 occupation: ["Ballet Dancer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Anna_Pavlova_as_the_Dying_Swan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnna_Pavlova_as_the_Dying_Swan.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anna_Pavlova"
 lastUpdated: "2026-03-12"

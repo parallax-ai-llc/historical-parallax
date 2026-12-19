@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Sudan"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/00/Omar_al-Bashir%2C_12th_AU_Summit_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOmar_al-Bashir%2C_12th_AU_Summit_(3x4_cropped).jpg"
+imageCredit: "U.S. Navy photo by Mass Communication Specialist 2nd Class Jesse B. Awalt/Released), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Al-Bashir"
 lastUpdated: "2026-02-26"

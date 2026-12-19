@@ -5,7 +5,9 @@ birth: "1938-05-01"
 death: "2017-03-14"
 nationality: "Indian"
 occupation: ["Entrepreneur", "Pharmacist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Dr._Desh_Bandhu_Gupta.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dr._Desh_Bandhu_Gupta.jpg"
+imageCredit: "Earthbillion, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Desh_Bandhu_Gupta"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1915-06-04"
 death: "1977-05-16"
 nationality: "Mali"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Keita%2C_1966_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Keita%2C_1966_(cropped).jpg"
+imageCredit: "Not credited, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Modibo_Ke%C3%AFta"
 lastUpdated: "2026-02-26"

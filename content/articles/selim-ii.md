@@ -6,6 +6,8 @@ death: "1574-12-15"
 nationality: "Ottoman Empire"
 occupation: ["Sultan", "Poet", "Monarch"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Selim_II.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASelim_II.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Selim_II"
 lastUpdated: "2025-12-20"

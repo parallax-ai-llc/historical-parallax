@@ -5,7 +5,9 @@ birth: "1968-09-01"
 death: "2001-09-11"
 nationality: "Egypt"
 occupation: ["Terrorist", "Hijacker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Mohamed_Atta_5-2-01_HQ.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mohamed_Atta_5-2-01_HQ.jpg"
+imageCredit: "State of Florida Department of Highway Safety and Motor Vehicles, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mohamed_Atta"
 lastUpdated: "2026-02-21"

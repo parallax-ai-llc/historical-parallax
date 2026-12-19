@@ -5,7 +5,9 @@ birth: "1956-07-25"
 death: "Unknown"
 nationality: "American"
 occupation: ["Chemical Engineer", "Biochemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/28/Frances_Arnold_in_2021_at_Caltech_01_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Frances_Arnold_in_2021_at_Caltech_01_(cropped).jpg"
+imageCredit: "Christopher Michel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frances_Arnold"
 lastUpdated: "2026-02-21"

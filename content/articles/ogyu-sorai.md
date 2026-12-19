@@ -5,7 +5,9 @@ birth: "1666-03-21"
 death: "1728-02-28"
 nationality: "Japanese"
 occupation: ["Philosopher", "Confucian", "Political Advisor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Ogyuh_Sorai.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ogyuh_Sorai.jpg"
+imageCredit: "有朋堂書店, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ogyu_Sorai"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1819-07-01"
 nationality: "United States"
 occupation: ["Preacher", "Religious Leader", "Founder of the Society of Universal Friends"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Portrait_of_the_Public_Universal_Friend.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portrait_of_the_Public_Universal_Friend.jpg"
+imageCredit: "John Lee Douglas “J.L.D.” Mathies, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Public_Universal_Friend"
 lastUpdated: "2026-12-19"

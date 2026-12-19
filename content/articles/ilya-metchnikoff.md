@@ -5,7 +5,9 @@ birth: "1845-05-15"
 death: "1916-07-15"
 nationality: "Russian"
 occupation: ["Zoologist", "Immunologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Elie_Metchnikoff_-_Between_ca._1910_and_ca._1915_-_LOC.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Elie_Metchnikoff_-_Between_ca._1910_and_ca._1915_-_LOC.jpg"
+imageCredit: "The Library of Congress, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ilya_Metchnikoff"
 lastUpdated: "2026-02-21"

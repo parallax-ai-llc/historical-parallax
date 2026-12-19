@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Colombia"
 occupation: ["Hitman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/65/La_Quica.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALa_Quica.jpg"
+imageCredit: "Drug Enforcement Administration, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/La_Quica"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1986-11-16"
 death: "2016-06-12"
 nationality: "United States"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c4/Omar_Mateen.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Omar_Mateen.jpg"
+imageCredit: "Florida Department of Highway Safety and Motor Vehicles, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pulse_nightclub_shooter"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1586-06-20"
 nationality: "Japan"
 occupation: ["Samurai", "Daimyo", "Tea Master"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Araki_Murashige.jpg/440px-Araki_Murashige.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAraki_Murashige.jpg"
+imageCredit: "Utagawa Kuniyoshi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Araki_Murashige"
 lastUpdated: "2026-01-08"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Malaysia"
 occupation: ["Wildlife Trafficker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f7/Teo_Nie_Ching_%282019%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATeo_Nie_Ching_(2019).jpg"
+imageCredit: "https://www.flickr.com/people/usembassykl/, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Teo_Boon_Ching"
 lastUpdated: "2026-02-26"

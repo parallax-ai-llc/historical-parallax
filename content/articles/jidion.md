@@ -6,6 +6,9 @@ occupation: ["YouTuber", "Streamer", "Content Creator"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/JiDion"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/JiDion_2026_Documentary_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:JiDion_2026_Documentary_(cropped).png"
+imageCredit: "Mike Clum, CC BY-SA 4.0"
 ---
 
 ## Summary

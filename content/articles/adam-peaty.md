@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "British"
 occupation: ["Athlete", "Olympic Champion", "Swimmer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Adam_Peaty_Olympics_2016_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAdam_Peaty_Olympics_2016_(cropped).jpg"
+imageCredit: "Fernando Frazão/Agência Brasil, CC BY 3.0 br"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adam_Peaty"
 lastUpdated: "2026-02-26"

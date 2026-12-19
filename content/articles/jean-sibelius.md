@@ -6,6 +6,8 @@ death: "1957-09-20"
 nationality: "Finnish"
 occupation: ["Composer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/41/Jean_Sibelius_circa_1898-1900_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jean_Sibelius_circa_1898-1900_(3x4_cropped).jpg"
+imageCredit: "Photographerː Daniel Nyblin, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean_Sibelius"
 lastUpdated: "2026-02-21"

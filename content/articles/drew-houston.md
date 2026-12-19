@@ -5,7 +5,9 @@ birth: "1983-03-04"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Drew_Houston_at_Web_Summit_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Drew_Houston_at_Web_Summit_(cropped).jpg"
+imageCredit: "Web Summit, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Drew_Houston"
 lastUpdated: "2026-02-21"

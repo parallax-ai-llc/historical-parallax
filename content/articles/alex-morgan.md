@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Football Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/10/Alex_Morgan_May19.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlex_Morgan_May19.jpg"
+imageCredit: "Jamie Smed, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alex_Morgan"
 lastUpdated: "2026-02-26"

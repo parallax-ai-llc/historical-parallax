@@ -5,6 +5,8 @@ birth: "1951-10-05"
 nationality: "Ireland"
 occupation: ["Singer-songwriter", "Activist", "Television Producer", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Geldof%2C_Bob_%28IMF_2009%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGeldof%2C_Bob_(IMF_2009).jpg"
+imageCredit: "International Monetary Fund Photograph/Stephen Jaffe, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bob_Geldof"
 lastUpdated: "2026-12-19"

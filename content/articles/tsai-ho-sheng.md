@@ -7,6 +7,8 @@ death: "1931-08-04"
 nationality: "China"
 occupation: ["Revolutionary", "Political Theorist", "Editor", "Propagandist", "Communist Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Cai_Hesen.jpg/500px-Cai_Hesen.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACai_Hesen.jpg"
+imageCredit: "不详, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cai_Hesen"
 lastUpdated: "2026-01-08"

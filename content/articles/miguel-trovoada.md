@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "São Tomé and Príncipe"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Miguel_Trovoada_in_1995.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMiguel_Trovoada_in_1995.jpg"
+imageCredit: "European Commission, European Communities, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Miguel_Trovoada"
 lastUpdated: "2026-02-26"

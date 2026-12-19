@@ -5,6 +5,8 @@ death: "1616-04-23"
 nationality: "English"
 occupation: ["Playwright", "Poet", "Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Shakespeare.jpg/800px-Shakespeare.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShakespeare.jpg"
+imageCredit: "Attributed to John Taylor, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_Shakespeare"
 lastUpdated: "2025-12-22"

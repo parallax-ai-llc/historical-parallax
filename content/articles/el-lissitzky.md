@@ -6,6 +6,8 @@ death: "1941-12-30"
 nationality: "Russian"
 occupation: ["Painter", "Designer", "Architect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/El_lissitzky_self_portrait_1924.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEl_lissitzky_self_portrait_1924.jpg"
+imageCredit: "El Lissitzky, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/El_Lissitzky"
 lastUpdated: "2026-02-21"

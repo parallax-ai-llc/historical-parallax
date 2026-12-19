@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Albania"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/27/Sali_Berisha_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASali_Berisha_2025.jpg"
+imageCredit: "European People's Party, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sali_Berisha"
 lastUpdated: "2026-02-26"

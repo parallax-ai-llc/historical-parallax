@@ -5,6 +5,8 @@ birth: "1942-07-13"
 nationality: "United States"
 occupation: ["Actor", "Producer", "Environmental Activist", "Pilot"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Harrison_Ford_by_Gage_Skidmore_3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHarrison_Ford_by_Gage_Skidmore_3.jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Harrison_Ford"
 lastUpdated: "2025-12-31"

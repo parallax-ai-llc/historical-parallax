@@ -6,6 +6,9 @@ occupation: ["Actor", "Model"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nam_Joo-hyuk"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Nam_Joo-hyuk_in_July_2026.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nam_Joo-hyuk_in_July_2026.png"
+imageCredit: "K-POPIT 케이팝잇, CC BY 4.0"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "1963-06-03"
 nationality: "Italy"
 occupation: ["Pope", "Catholic Bishop", "Diplomat", "Religious Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Pope_John_XXIII_-_1959.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APope_John_XXIII_-_1959.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pope_John_XXIII"
 lastUpdated: "2025-12-31"

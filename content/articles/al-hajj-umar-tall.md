@@ -6,6 +6,8 @@ death: "1864-02-12"
 nationality: "Senegalese-Malian"
 occupation: ["Sufi Leader", "Military Commander", "Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Hadji_Oumar%C3%BBl_Foutiyou_Tall.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHadji_Oumar%C3%BBl_Foutiyou_Tall.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Al-Hajj_Umar_Tall"
 lastUpdated: "2026-02-21"

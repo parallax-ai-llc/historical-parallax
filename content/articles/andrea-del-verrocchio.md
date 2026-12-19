@@ -6,6 +6,8 @@ death: "1488-10-10"
 nationality: "Italian"
 occupation: ["Sculptor", "Painter", "Goldsmith"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Andrea_del_Castagno%2C_portrait_de_Verrocchio%2C_vers_1470.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndrea_del_Castagno%2C_portrait_de_Verrocchio%2C_vers_1470.jpg"
+imageCredit: "Crijam, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andrea_del_Verrocchio"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: ""
 nationality: "Canadian"
 occupation: ["Electronic Music Producer", "DJ"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Deadmau5_Belknap_Park_2023_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADeadmau5_Belknap_Park_2023_(cropped).jpg"
+imageCredit: "GoatLordServant, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deadmau5"
 lastUpdated: "2026-03-18"

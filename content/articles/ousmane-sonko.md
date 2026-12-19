@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Senegal"
 occupation: ["Controversial Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Ousmane_Sonko_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOusmane_Sonko_2023.jpg"
+imageCredit: "VOA Brightened by User:Bremps, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ousmane_Sonko"
 lastUpdated: "2026-02-26"

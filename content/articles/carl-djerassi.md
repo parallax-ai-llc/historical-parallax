@@ -5,7 +5,9 @@ birth: "1923-10-29"
 death: "2015-01-30"
 nationality: "Austrian-American"
 occupation: ["Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/62/Carl_Djerassi_HD2004_AIC_Gold_Medal_crop.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carl_Djerassi_HD2004_AIC_Gold_Medal_crop.JPG"
+imageCredit: "Douglas A. Lockard, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carl_Djerassi"
 lastUpdated: "2026-02-21"

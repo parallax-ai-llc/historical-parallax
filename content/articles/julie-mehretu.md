@@ -5,7 +5,9 @@ birth: "1970-11-28"
 death: "Unknown"
 nationality: "Ethiopian-American"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Inside_the_Studio_with_Julie_Mehretu_00.01_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Inside_the_Studio_with_Julie_Mehretu_00.01_(cropped).jpg"
+imageCredit: "Galerie Magazine, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Julie_Mehretu"
 lastUpdated: "2026-02-21"

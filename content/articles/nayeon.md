@@ -6,6 +6,9 @@ occupation: ["Singer", "Dancer", "Actress"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nayeon"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/72/Nayeon_251120_1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nayeon_251120_1.jpg"
+imageCredit: "티비텐 TV10, CC BY 4.0"
 ---
 
 ## Summary

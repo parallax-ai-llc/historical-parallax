@@ -7,6 +7,8 @@ death: "1923-02-20"
 nationality: "Mongolia"
 occupation: ["Revolutionary Leader", "Military Commander", "Politician", "Founding Father"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Sukhbaatar.jpg/800px-Sukhbaatar.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASukhbaatar.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Damdin_S%C3%BCkhbaatar"
 lastUpdated: "2026-01-08"

@@ -5,7 +5,9 @@ birth: "1895-09-11"
 death: "1982-11-15"
 nationality: "Indian"
 occupation: ["Social Reformer", "Spiritual Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/51/Vinobabhaveji.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vinobabhaveji.jpg"
+imageCredit: "लाल सिंह राठौड़, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vinoba_Bhave"
 lastUpdated: "2026-02-21"

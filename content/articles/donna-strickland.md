@@ -5,7 +5,9 @@ birth: "1959-05-27"
 death: "Unknown"
 nationality: "Canadian"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Donna_Strickland_EM1B5760_%2846183560632%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Donna_Strickland_EM1B5760_(46183560632)_(cropped).jpg"
+imageCredit: "Bengt Nyman from Vaxholm, Sweden, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Donna_Strickland"
 lastUpdated: "2026-02-21"

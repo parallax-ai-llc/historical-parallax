@@ -5,7 +5,9 @@ birth: "1967-08-25"
 death: "Unknown"
 nationality: "French"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Xavier_Niel004.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Xavier_Niel004.jpg"
+imageCredit: "cmichel67, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Xavier_Niel"
 lastUpdated: "2026-12-19"

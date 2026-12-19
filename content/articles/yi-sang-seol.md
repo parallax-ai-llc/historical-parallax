@@ -5,7 +5,9 @@ birth: "1870-12-18"
 death: "1917-03-02"
 nationality: "Korean"
 occupation: ["Mathematician", "Independence activist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Hague_Secret_Emissary_Affair.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hague_Secret_Emissary_Affair.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yi_Sang-seol"
 lastUpdated: "2026-02-21"

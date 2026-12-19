@@ -6,6 +6,8 @@ death: "1923-03-08"
 nationality: "Dutch"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Johannes_Diderik_van_der_Waals.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohannes_Diderik_van_der_Waals.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Johannes_Diderik_van_der_Waals"
 lastUpdated: "2026-02-21"

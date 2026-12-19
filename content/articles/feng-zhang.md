@@ -5,7 +5,9 @@ birth: "1982-10-22"
 death: "living"
 nationality: "Chinese-American"
 occupation: ["Bioengineer", "Biochemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/27/Fzhang_at_summit.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fzhang_at_summit.jpg"
+imageCredit: "PuppyEggs, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Feng_Zhang"
 lastUpdated: "2026-02-21"

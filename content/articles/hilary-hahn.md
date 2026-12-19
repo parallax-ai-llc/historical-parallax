@@ -6,6 +6,9 @@ occupation: ["Violinist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hilary_Hahn"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Bremen-_Hahn17_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bremen-_Hahn17_(cropped).jpg"
+imageCredit: "Quincena Musical, CC BY 2.0"
 ---
 
 ## Summary

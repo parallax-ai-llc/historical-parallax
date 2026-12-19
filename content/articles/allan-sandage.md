@@ -6,6 +6,8 @@ death: "2010-11-13"
 nationality: "American"
 occupation: ["Astronomer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Allan_Sandage.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAllan_Sandage.jpg"
+imageCredit: "Rights NRAO/AUI/NSF Photographer Woodruff T. Sullivan III Photo Credit NRAO/AUI Archives, Sullivan Collection., CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Allan_Sandage"
 lastUpdated: "2026-02-21"

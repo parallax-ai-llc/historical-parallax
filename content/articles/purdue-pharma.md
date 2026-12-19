@@ -5,7 +5,9 @@ birth: "1996-01-01"
 death: "2021-01-01"
 nationality: "United States"
 occupation: ["Corporate Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b0/2024.04_Stamford-099.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2024.04_Stamford-099.jpg"
+imageCredit: "WikileaksIntern, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Purdue_Pharma"
 lastUpdated: "2026-02-26"

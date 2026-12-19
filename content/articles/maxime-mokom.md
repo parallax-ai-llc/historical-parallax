@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Central African Republic"
 occupation: ["Militia Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Maxime_Mokom.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMaxime_Mokom.jpg"
+imageCredit: "CorbeauNews, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maxime_Mokom"
 lastUpdated: "2026-02-26"

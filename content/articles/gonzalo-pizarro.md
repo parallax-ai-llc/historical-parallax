@@ -5,7 +5,9 @@ birth: "1510-01-01"
 death: "1548-04-10"
 nationality: "Spain"
 occupation: ["Conquistador", "Rebel"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Gonzalo_Pizarro.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gonzalo_Pizarro.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gonzalo_Pizarro"
 lastUpdated: "2026-02-26"

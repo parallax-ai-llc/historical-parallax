@@ -5,7 +5,9 @@ birth: "1948-01-01"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Prison Gang Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Aryan_Brotherhood_hate_symbol.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Aryan_Brotherhood_hate_symbol.svg"
+imageCredit: "Williamcasey, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tyler_Bingham"
 lastUpdated: "2026-02-26"

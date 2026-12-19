@@ -5,7 +5,9 @@ birth: "1915-09-28"
 death: "1953-06-19"
 nationality: "United States"
 occupation: ["Spy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/68/Julius_and_Ethel_Rosenberg_NYWTS.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Julius_and_Ethel_Rosenberg_NYWTS.jpg"
+imageCredit: "Roger Higgins, photographer from \"New York World-Telegram and the Sun\", Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ethel_Rosenberg"
 lastUpdated: "2026-02-26"

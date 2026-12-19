@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Swimmer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Missy_Franklin_National_Character_and_Leadership_Symposium_2024_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMissy_Franklin_National_Character_and_Leadership_Symposium_2024_(cropped).jpg"
+imageCredit: "Rayna Grace, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Missy_Franklin"
 lastUpdated: "2026-02-26"

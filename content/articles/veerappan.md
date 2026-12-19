@@ -5,7 +5,9 @@ birth: "1952-01-18"
 death: "2004-10-18"
 nationality: "India"
 occupation: ["Organized Crime"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/55/Veerappan%2C_Chasing_the_Brigand_%28Book%2C_2017%29_01_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Veerappan%2C_Chasing_the_Brigand_(Book%2C_2017)_01_(cropped).jpg"
+imageCredit: "Ministry of Home Affairs, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Veerappan"
 lastUpdated: "2026-02-26"

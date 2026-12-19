@@ -4,7 +4,9 @@ name: "U Pe Myint"
 birth: "1949-12-15"
 nationality: "Myanmar"
 occupation: ["Politician", "Journalist", "Writer", "Physician", "Translator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Union_Minister_of_Information_Myanmar_Dr_Pe_Myint_in_Myanmar_Dress.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Union_Minister_of_Information_Myanmar_Dr_Pe_Myint_in_Myanmar_Dress.jpg"
+imageCredit: "Ministry of Information, Myanmar, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pe_Myint"
 lastUpdated: "2026-01-08"

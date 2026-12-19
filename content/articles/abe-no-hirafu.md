@@ -6,6 +6,8 @@ death: "664-01-01"
 nationality: "Japan"
 occupation: ["Military Commander", "Politician", "Provincial Governor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Abe_no_Hirafu.JPG/800px-Abe_no_Hirafu.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Abe_no_Hirafu.JPG"
+imageCredit: "Yoshitoshi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abe_no_Hirafu"
 lastUpdated: "2026-01-07"

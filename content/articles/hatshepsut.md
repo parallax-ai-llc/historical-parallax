@@ -6,6 +6,8 @@ death: "1458-01-01"
 nationality: "Egypt"
 occupation: ["Pharaoh", "Regent", "Queen"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/07/Hatshepsut.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHatshepsut.jpg"
+imageCredit: "User:Postdlf, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hatshepsut"
 lastUpdated: "2025-12-20"

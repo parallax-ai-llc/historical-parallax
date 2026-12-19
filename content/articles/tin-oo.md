@@ -6,6 +6,8 @@ death: "2024-06-01"
 nationality: "Myanmar"
 occupation: ["Military General", "Politician", "Pro-Democracy Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Tin_Oo_arrives_to_attend_a_ceremony.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATin_Oo_arrives_to_attend_a_ceremony.JPG"
+imageCredit: "Htoo Tay Zar, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tin_Oo"
 lastUpdated: "2026-01-08"

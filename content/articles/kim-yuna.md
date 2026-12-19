@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Olympic Champion", "Figure Skater"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e7/YuNaKimInVancouver.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYuNaKimInVancouver.jpg"
+imageCredit: "Sfcphoto.KeunHwa, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Yuna"
 lastUpdated: "2026-02-26"

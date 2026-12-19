@@ -5,7 +5,9 @@ birth: "1975-04-13"
 death: "living"
 nationality: "Indian"
 occupation: ["Aerospace Engineer", "Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Ritu_Karidal_at_ISRO.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ritu_Karidal_at_ISRO.jpg"
+imageCredit: "Press Information Bureau, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ritu_Karidhal"
 lastUpdated: "2026-02-21"

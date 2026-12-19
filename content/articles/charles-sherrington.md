@@ -6,6 +6,8 @@ death: "1952-03-04"
 nationality: "British"
 occupation: ["Neurophysiologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c4/Charles_Scott_Sherrington2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_Scott_Sherrington2.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Sherrington"
 lastUpdated: "2026-02-21"

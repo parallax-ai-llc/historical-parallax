@@ -6,6 +6,9 @@ occupation: ["Racing Driver", "F1 Driver", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nico_H%C3%BClkenberg"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/de/2019_Formula_One_tests_Barcelona%2C_Hulkenberg_%2840287128313%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2019_Formula_One_tests_Barcelona%2C_Hulkenberg_(40287128313).jpg"
+imageCredit: "Marc Alvarado, CC BY-SA 2.0"
 ---
 
 ## Summary

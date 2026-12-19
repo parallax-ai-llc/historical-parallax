@@ -4,6 +4,8 @@ birth: "1954-02-24"
 nationality: "American (Canadian-born)"
 occupation: ["Game Designer", "Programmer", "Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Sid_Meier_-_Game_Developers_Conference_2010_-_Day_4_%283%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASid_Meier_-_Game_Developers_Conference_2010_-_Day_4_(3).jpg"
+imageCredit: "Official GDC, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sid_Meier"
 lastUpdated: "2026-03-12"

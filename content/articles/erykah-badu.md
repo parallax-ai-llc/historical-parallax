@@ -5,7 +5,9 @@ birth: "1971-02-26"
 death: "Unknown"
 nationality: "American"
 occupation: ["Singer", "Songwriter", "Actress"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/47/Erykah_Badu_at_EssenceFest_2025_-_01_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Erykah_Badu_at_EssenceFest_2025_-_01_(cropped).jpg"
+imageCredit: "Danielle G. Campbell, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Erykah_Badu"
 lastUpdated: "2026-02-21"

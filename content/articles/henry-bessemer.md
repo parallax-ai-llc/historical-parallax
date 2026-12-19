@@ -6,6 +6,8 @@ death: "1898-03-15"
 nationality: "British"
 occupation: ["Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Henry_Bessemer_1890s2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHenry_Bessemer_1890s2.jpg"
+imageCredit: "Unknown (Mondadori Publishers), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_Bessemer"
 lastUpdated: "2026-02-26"

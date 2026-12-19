@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Hong Kong"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Choylifut_Hong_Ying_Katwijk.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChoylifut_Hong_Ying_Katwijk.jpg"
+imageCredit: "Richardkiwi at Dutch Wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lam_Buk_Yin"
 lastUpdated: "2026-02-26"

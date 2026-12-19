@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Cameroon"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Paul_Biya_in_December_14th%2C_2022.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaul_Biya_in_December_14th%2C_2022.jpg"
+imageCredit: "United States Department of State Africa U.S.-Africa Leaders Summit: Photos and Videos, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Biya"
 lastUpdated: "2026-02-26"

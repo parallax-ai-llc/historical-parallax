@@ -6,6 +6,8 @@ death: "1934-02-17"
 nationality: "Belgium"
 occupation: ["King", "Military Leader", "Statesman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Albert_I_of_Belgium.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlbert_I_of_Belgium.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Albert_I_of_Belgium"
 lastUpdated: "2025-12-25"

@@ -4,6 +4,8 @@ birth: "1948-12-21"
 nationality: "American"
 occupation: ["Actor", "Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/29/SamuelLJackson.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASamuelLJackson.jpg"
+imageCredit: "Philip Romano, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Samuel_L._Jackson"
 lastUpdated: "2026-03-12"

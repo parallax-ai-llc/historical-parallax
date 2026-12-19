@@ -5,7 +5,9 @@ birth: "1892-06-21"
 death: "1971-06-01"
 nationality: "American"
 occupation: ["Theologian", "Ethicist", "Political Thinker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/87/Rev._Reinhold_Niebuhr_1927_Edit_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rev._Reinhold_Niebuhr_1927_Edit_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Reinhold_Niebuhr"
 lastUpdated: "2026-02-21"

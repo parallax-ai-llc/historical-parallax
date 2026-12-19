@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Iranian-American"
 occupation: ["Photographer", "Filmmaker", "Visual Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/Viennale_talk_%282%29%2C_Shirin_Neshat.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AViennale_talk_(2)%2C_Shirin_Neshat.jpg"
+imageCredit: "Manfred Werner - Tsui, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shirin_Neshat"
 lastUpdated: "2026-02-21"

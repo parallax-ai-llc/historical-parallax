@@ -6,6 +6,8 @@ death: "1988-01-13"
 nationality: "Taiwan/China"
 occupation: ["President of the Republic of China", "Political Leader", "Military Officer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/%E7%AC%AC7%E4%BB%BB%E7%B8%BD%E7%B5%B1%E8%94%A3%E7%B6%93%E5%9C%8B%E5%85%88%E7%94%9F%E7%8E%89%E7%85%A7.jpg/800px-%E7%AC%AC7%E4%BB%BB%E7%B8%BD%E7%B5%B1%E8%94%A3%E7%B6%93%E5%9C%8B%E5%85%88%E7%94%9F%E7%8E%89%E7%85%A7.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E7%AC%AC7%E4%BB%BB%E7%B8%BD%E7%B5%B1%E8%94%A3%E7%B6%93%E5%9C%8B%E5%85%88%E7%94%9F%E7%8E%89%E7%85%A7.jpg"
+imageCredit: "國民大會秘書處, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chiang_Ching-kuo"
 lastUpdated: "2025-01-08"

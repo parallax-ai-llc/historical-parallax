@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Biologist", "Geneticist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Craig_Mello_01_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACraig_Mello_01_(cropped).jpg"
+imageCredit: "Bengt Oberger, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Craig_Mello"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "2008-05-05"
 nationality: "Korean"
 occupation: ["Writer", "Novelist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/Park_Gyeong-ree_in_June_2021.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APark_Gyeong-ree_in_June_2021.png"
+imageCredit: "티비텐, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Park_Gyeong-ri"
 lastUpdated: "2026-02-21"

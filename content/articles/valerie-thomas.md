@@ -5,7 +5,9 @@ birth: "1943-02-08"
 death: "living"
 nationality: "American"
 occupation: ["Physicist", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Valerie_L._Thomas_standing_with_a_stack_of_early_Landsat_Computer_Compatible_Tapes.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Valerie_L._Thomas_standing_with_a_stack_of_early_Landsat_Computer_Compatible_Tapes.jpg"
+imageCredit: "Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Valerie_Thomas"
 lastUpdated: "2026-02-21"

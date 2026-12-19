@@ -6,6 +6,8 @@ death: "2011-10-20"
 nationality: "Libya"
 occupation: ["Revolutionary Leader", "Dictator of Libya"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Muammar_al-Gaddafi_at_the_AU_summit.jpg/800px-Muammar_al-Gaddafi_at_the_AU_summit.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMuammar_al-Gaddafi_at_the_AU_summit.jpg"
+imageCredit: "U.S. Navy photo by Mass Communication Specialist 2nd Class Jesse B. Awalt/Released, Public domain"
 lastUpdated: "2025-12-22"
 ---
 

@@ -5,6 +5,8 @@ birth: "1960-04-30"
 nationality: "United States"
 occupation: ["Religious Leader", "Chairman of the Board, Religious Technology Center"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/David_Miscavige_-_Portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavid_Miscavige_-_Portrait.jpg"
+imageCredit: "Scientology Media, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Miscavige"
 lastUpdated: "2026-12-19"

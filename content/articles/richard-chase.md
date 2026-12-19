@@ -5,7 +5,9 @@ birth: "1950-05-23"
 death: "1980-12-26"
 nationality: "United States"
 occupation: ["Serial Killer", "Cannibal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/RichardTrentonChase.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:RichardTrentonChase.jpg"
+imageCredit: "Sacramento Police Department booking officer. January 28, 1978, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Chase"
 lastUpdated: "2026-02-21"

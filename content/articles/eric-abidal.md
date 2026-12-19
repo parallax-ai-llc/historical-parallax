@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Curaçao"
 occupation: ["Drug Trafficker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/%C3%89ric_Abidal_-_001.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%C3%89ric_Abidal_-_001.jpg"
+imageCredit: "Mutari 16:30, 5 March 2008 (UTC), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eric_Abidal"
 lastUpdated: "2026-02-26"

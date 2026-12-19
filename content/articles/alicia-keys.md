@@ -4,6 +4,8 @@ birth: "1981-01-25"
 nationality: "American"
 occupation: ["Musician", "Singer", "Pianist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c4/Alicia_Keys_%282025%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlicia_Keys_(2025).jpg"
+imageCredit: "PhilipRomanoPhoto, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alicia_Keys"
 lastUpdated: "2026-03-12"

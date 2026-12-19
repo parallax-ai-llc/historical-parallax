@@ -6,6 +6,8 @@ death: "1950-11-25"
 nationality: "China"
 occupation: ["Military Officer", "Political Secretary", "Revolutionary"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Mao_Anying_and_Mao_Zedong_1949.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMao_Anying_and_Mao_Zedong_1949.JPG"
+imageCredit: "徐肖冰, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mao_Anying"
 lastUpdated: "2026-01-07"

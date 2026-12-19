@@ -5,7 +5,9 @@ birth: "0810-01-01"
 death: "0893-02-06"
 nationality: "Byzantine"
 occupation: ["Patriarch", "Scholar", "Theologian"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/99/Facial_Chronicle_-_b.13%2C_p.414_-_Photios_baptising_king_of_Bulgars.gif"
+imageSource: "https://commons.wikimedia.org/wiki/File:Facial_Chronicle_-_b.13%2C_p.414_-_Photios_baptising_king_of_Bulgars.gif"
+imageCredit: "Anonymous Russian manuscript illuminators, 1560-1570s Facial Chronicle (Illustrated Chronicle of Ivan the Terrible) (in, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Photius_I_of_Constantinople"
 lastUpdated: "2026-02-21"

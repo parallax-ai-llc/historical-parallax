@@ -6,6 +6,8 @@ death: "1996-01-01"
 nationality: "South Korea"
 occupation: ["Historical Event", "Economic", "Korean History"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/GDP_history_Since_1950_~_2016.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGDP_history_Since_1950_~_2016.png"
+imageCredit: "Poiuyt7115, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Miracle_on_the_Han_River"
 lastUpdated: "2026-02-21"

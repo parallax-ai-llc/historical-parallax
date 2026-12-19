@@ -5,7 +5,9 @@ birth: "1945-08-01"
 death: "Unknown"
 nationality: "American"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Douglas_Osheroff_2011-08-08_cropped.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Douglas_Osheroff_2011-08-08_cropped.JPG"
+imageCredit: "Douglas_Osheroff_2011-08-08.jpg: Finemann derivative work: — Finemann, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Douglas_Osheroff"
 lastUpdated: "2026-02-26"

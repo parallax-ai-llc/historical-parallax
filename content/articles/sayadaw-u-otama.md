@@ -6,7 +6,9 @@ birth: "1879-12-28"
 death: "1939-09-09"
 nationality: "Myanmar"
 occupation: ["Buddhist Monk", "Independence Leader", "Author", "Political Activist"]
-image: "https://commons.wikimedia.org/wiki/Category:U_Ottama"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Ven.Ottama.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ven.Ottama.png"
+imageCredit: "Chaungoothar, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/U_Ottama"
 lastUpdated: "2026-01-08"

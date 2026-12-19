@@ -5,7 +5,9 @@ birth: "1946-05-03"
 death: "Unknown"
 nationality: "Sudanese-British"
 occupation: ["Entrepreneur", "Philanthropist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/Mo_Ibrahim.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mo_Ibrahim.jpg"
+imageCredit: "World Economic Forum from Cologny, Switzerland, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mo_Ibrahim"
 lastUpdated: "2026-02-21"

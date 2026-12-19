@@ -5,6 +5,8 @@ birth: "1965-02-18"
 nationality: "United States"
 occupation: ["Music Producer", "Rapper", "Entrepreneur", "Record Executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Dr._Dre_at_Coachella_2012_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADr._Dre_at_Coachella_2012_cropped.jpg"
+imageCredit: "Jason Persse, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dr._Dre"
 lastUpdated: "2025-12-31"

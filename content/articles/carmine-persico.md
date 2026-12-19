@@ -5,7 +5,9 @@ birth: "1933-08-08"
 death: "2019-03-07"
 nationality: "United States"
 occupation: ["Mafia Boss"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/CarminePersicoPhotoshoot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:CarminePersicoPhotoshoot.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carmine_Persico"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "French"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/df/Serge_Haroche_1_2012.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASerge_Haroche_1_2012.jpg"
+imageCredit: "Bengt Nyman, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Serge_Haroche"
 lastUpdated: "2026-02-21"

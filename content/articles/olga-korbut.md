@@ -5,7 +5,9 @@ birth: "1955-05-16"
 death: "Unknown"
 nationality: "Soviet/Belarusian"
 occupation: ["Athlete", "Olympic Champion", "Gymnast"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Olga_Korbut_c1972.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Olga_Korbut_c1972.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Olga_Korbut"
 lastUpdated: "2026-02-26"

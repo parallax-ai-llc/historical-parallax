@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "China"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1e/Xinjiang_in_China_%28de-facto%29.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Xinjiang_in_China_(de-facto).svg"
+imageCredit: "TUBS, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Uyghur_Genocide"
 lastUpdated: "2026-02-26"

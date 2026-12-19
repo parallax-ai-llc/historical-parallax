@@ -5,7 +5,9 @@ birth: "0858-01-01"
 death: "0929-01-01"
 nationality: "Syrian"
 occupation: ["Astronomer", "Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/59/Latin_7266%3B_folio_78r_%28BnF%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Latin_7266%3B_folio_78r_(BnF).jpg"
+imageCredit: "unknown, copied from a work by Al-Battani, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Al-Battani"
 lastUpdated: "2026-02-21"

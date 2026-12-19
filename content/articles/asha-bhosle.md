@@ -4,6 +4,8 @@ birth: "1933-09-08"
 nationality: "Indian"
 occupation: ["Singer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Ashaji.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAshaji.jpg"
+imageCredit: "Firoze Edassery, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Asha_Bhosle"
 lastUpdated: "2026-03-12"

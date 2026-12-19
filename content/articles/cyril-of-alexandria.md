@@ -6,6 +6,8 @@ death: "0444-01-01"
 nationality: "Egyptian"
 occupation: ["Bishop", "Theologian", "Church Father"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Chora-Kirche_2013-03-21zh_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChora-Kirche_2013-03-21zh_(cropped).jpg"
+imageCredit: "Rabe!, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cyril_of_Alexandria"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "0050-01-01"
 death: "0121-01-01"
 nationality: "Chinese"
 occupation: ["Inventor", "Official"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Cai-lun.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Cai-lun.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cai_Lun"
 lastUpdated: "2026-02-21"

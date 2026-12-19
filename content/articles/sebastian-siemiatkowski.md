@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Swedish"
 occupation: ["Entrepreneur", "Fintech"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Sebastian_Siemiatkowski_TC_2019.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASebastian_Siemiatkowski_TC_2019.jpg"
+imageCredit: "TechCrunch, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sebastian_Siemiatkowski"
 lastUpdated: "2026-02-21"

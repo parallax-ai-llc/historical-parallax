@@ -6,6 +6,9 @@ occupation: ["Comedian", "Director", "Producer", "Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mel_Brooks"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/94/MelBrooksApr10.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:MelBrooksApr10.jpg"
+imageCredit: "Angela George at https://www.flickr.com/photos/sharongraphics/, CC BY-SA 3.0"
 ---
 
 ## Summary

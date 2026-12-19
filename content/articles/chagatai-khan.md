@@ -6,6 +6,8 @@ death: "1242-07-01"
 nationality: "Mongolia"
 occupation: ["Khan", "Military Commander", "Legal Administrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/86/Chagatai_Khan.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChagatai_Khan.JPG"
+imageCredit: "Enerelt at en.wikipedia, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chagatai_Khan"
 lastUpdated: "2026-01-08"

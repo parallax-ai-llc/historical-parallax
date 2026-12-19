@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "American Football Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/01/Super_Bowl_44_Miami_Florida_NFL_Network_South_Beach_Set_Deon_Sanders_interviews_Jerry_Rice_%284331549867%29_%28cropped%29_-_Jerry_Rice.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASuper_Bowl_44_Miami_Florida_NFL_Network_South_Beach_Set_Deon_Sanders_interviews_Jerry_Rice_(4331549867)_(cropped)_-_Jerry_Rice.jpg"
+imageCredit: "Anthony Quintano from Honolulu, HI, United States, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jerry_Rice"
 lastUpdated: "2026-02-26"

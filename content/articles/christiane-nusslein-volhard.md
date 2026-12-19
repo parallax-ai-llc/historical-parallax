@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "German"
 occupation: ["Biologist", "Geneticist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Christiane_N%C3%BCsslein-Volhard_mg_4372.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChristiane_N%C3%BCsslein-Volhard_mg_4372.jpg"
+imageCredit: "Rama, CC BY-SA 2.0 fr"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Christiane_Nusslein-Volhard"
 lastUpdated: "2026-12-19"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "German"
 occupation: ["Physicist", "Oceanographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Hasselmann_thesis.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHasselmann_thesis.png"
+imageCredit: "Fluidikilis, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Klaus_Hasselmann"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1995-01-05"
 nationality: "Japanese"
 occupation: ["Seismologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Benioff_zone_earthquake_focus.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABenioff_zone_earthquake_focus.jpg"
+imageCredit: "USGS, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wadati_Kiyoo"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1862-06-07"
 death: "1947-05-20"
 nationality: "Hungarian-German"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Lenard.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lenard.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Philipp_Lenard"
 lastUpdated: "2026-02-21"

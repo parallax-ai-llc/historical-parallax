@@ -6,6 +6,8 @@ death: "2000-11-21"
 nationality: "Czech"
 occupation: ["Athlete", "Olympic Champion", "Long-Distance Runner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Fotothek_df_roe-neg_0006305_003_Emil_Z%C3%A1topek-2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFotothek_df_roe-neg_0006305_003_Emil_Z%C3%A1topek-2.jpg"
+imageCredit: "Fotothek_df_roe-neg_0006305_003_Emil_Zátopek.jpg: Roger Rössing derivative work: MachoCarioca, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emil_Z%C3%A1topek"
 lastUpdated: "2026-02-26"

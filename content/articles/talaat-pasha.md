@@ -6,6 +6,8 @@ death: "1921-03-15"
 nationality: "Ottoman Empire"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a6/Mehmed_talat.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMehmed_talat.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Talaat_Pasha"
 lastUpdated: "2026-02-26"

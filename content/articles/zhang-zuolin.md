@@ -6,6 +6,8 @@ death: "1928-06-04"
 nationality: "China"
 occupation: ["Warlord", "Military Governor", "Generalissimo"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7f/Zhang_Zuolin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AZhang_Zuolin.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhang_Zuolin"
 lastUpdated: "2026-01-07"

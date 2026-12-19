@@ -5,7 +5,9 @@ birth: "1896-04-30"
 death: "1982-08-27"
 nationality: "Indian"
 occupation: ["Saint", "Mystic"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Sri_Anandamayi_Ma.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sri_Anandamayi_Ma.jpg"
+imageCredit: "Anonymous follower, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anandamayi_Ma"
 lastUpdated: "2026-02-21"

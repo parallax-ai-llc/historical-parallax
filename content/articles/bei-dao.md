@@ -5,7 +5,9 @@ birth: "1949-08-02"
 death: "Unknown"
 nationality: "Chinese"
 occupation: ["Poet"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Bei_Dao.IMG_3385.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bei_Dao.IMG_3385.JPG"
+imageCredit: "Avjoska, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bei_Dao"
 lastUpdated: "2026-02-21"

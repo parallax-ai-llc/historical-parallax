@@ -6,6 +6,8 @@ death: "1996-09-20"
 nationality: "Hungarian"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Erdos_budapest_fall_1992_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AErdos_budapest_fall_1992_(cropped).jpg"
+imageCredit: "Kmhkmh, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Erd%C5%91s"
 lastUpdated: "2026-12-19"

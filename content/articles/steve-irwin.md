@@ -5,7 +5,9 @@ birth: "1962-02-22"
 death: "2006-09-04"
 nationality: "Australian"
 occupation: ["Wildlife Expert", "Television Presenter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Steve_Irwin_December_2005_%284x5_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Steve_Irwin_December_2005_(4x5_cropped).jpg"
+imageCredit: "Richard Giles aka rich 115, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Steve_Irwin"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,9 @@ occupation: ["Music Producer", "Rapper", "Songwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Timbaland"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Timbaland_%2847903248821%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Timbaland_(47903248821)_(cropped).jpg"
+imageCredit: "Collision Conf, CC BY 2.0"
 ---
 
 ## Summary

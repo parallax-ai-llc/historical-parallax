@@ -5,7 +5,9 @@ birth: "1984-10-18"
 death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Alpine Skier"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Lindsey_Vonn_-_240422_181204_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Lindsey_Vonn_-_240422_181204_(cropped).jpg"
+imageCredit: "Barcex, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lindsey_Vonn"
 lastUpdated: "2026-02-26"

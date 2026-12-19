@@ -6,6 +6,9 @@ occupation: ["Racing Driver", "F1 Driver", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oliver_Bearman"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/2025_Japan_GP_-_Haas_-_Oliver_Bearman_-_Thursday_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Haas_-_Oliver_Bearman_-_Thursday_(cropped).jpg"
+imageCredit: "Liauzh, CC BY-SA 4.0"
 ---
 
 ## Summary

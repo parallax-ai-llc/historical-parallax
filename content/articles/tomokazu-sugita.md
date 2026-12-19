@@ -6,6 +6,9 @@ occupation: ["Voice Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tomokazu_Sugita"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Tomokazu_Sugita_Profile_JGEPA.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tomokazu_Sugita_Profile_JGEPA.jpg"
+imageCredit: "Japan 独立行政法人男女共同参画機構, CC BY 4.0"
 ---
 
 ## Summary

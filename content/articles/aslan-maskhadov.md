@@ -6,6 +6,8 @@ death: "2005-03-08"
 nationality: "Russia"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a2/Aslan_Maskhadov.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAslan_Maskhadov.jpg"
+imageCredit: "Natalia Medvedeva, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aslan_Maskhadov"
 lastUpdated: "2026-02-26"

@@ -5,6 +5,8 @@ death: null
 nationality: "American"
 occupation: ["Basketball Player", "Business Owner", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Michael_Jordan_in_2014.jpg/800px-Michael_Jordan_in_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMichael_Jordan_in_2014.jpg"
+imageCredit: "DOD photo by D. Myles Cullen, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michael_Jordan"
 lastUpdated: "2025-12-22"

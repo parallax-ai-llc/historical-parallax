@@ -5,7 +5,9 @@ birth: "1891-10-24"
 death: "1961-05-30"
 nationality: "Dominican Republic"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Rafael_L._Trujillo_en_la_silla_presidencial_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rafael_L._Trujillo_en_la_silla_presidencial_(cropped).jpg"
+imageCredit: "Unknown author., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rafael_Trujillo"
 lastUpdated: "2026-02-26"

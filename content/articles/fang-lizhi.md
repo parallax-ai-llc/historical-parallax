@@ -5,7 +5,9 @@ birth: "1936-02-12"
 death: "2012-04-06"
 nationality: "Chinese"
 occupation: ["Astrophysicist", "Dissident"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Fang_Lizhi_%2810455658873%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fang_Lizhi_(10455658873)_(cropped).jpg"
+imageCredit: "Melirius, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fang_Lizhi"
 lastUpdated: "2026-02-21"

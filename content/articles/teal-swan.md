@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Cult Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/37/Teal_Swan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATeal_Swan.jpg"
+imageCredit: "Teal Swan, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Teal_Swan"
 lastUpdated: "2026-02-26"

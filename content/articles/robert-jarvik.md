@@ -6,6 +6,8 @@ death: "living"
 nationality: "American"
 occupation: ["Inventor", "Physician", "Biomedical Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/19/Robert_Jarvik_%281981%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_Jarvik_(1981)_(cropped).jpg"
+imageCredit: "Associated Press, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Jarvik"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,9 @@ occupation: ["Basketball Player", "Athlete", "Small Forward"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jayson_Tatum"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/84/Celtics_at_Wizards_2024-12-044_%28cropped_2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Celtics_at_Wizards_2024-12-044_(cropped_2).jpg"
+imageCredit: "Hameltion, CC BY-SA 4.0"
 ---
 
 ## Summary

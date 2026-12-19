@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Uganda"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d7/LRAweapons.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:LRAweapons.png"
+imageCredit: "UN Security Council, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lord's_Resistance_Army"
 lastUpdated: "2026-02-26"

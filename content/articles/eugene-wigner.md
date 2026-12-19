@@ -5,7 +5,9 @@ birth: "1902-11-17"
 death: "1995-01-01"
 nationality: "Hungarian-American"
 occupation: ["Physicist", "Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Wigner.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wigner.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eugene_Wigner"
 lastUpdated: "2026-02-21"

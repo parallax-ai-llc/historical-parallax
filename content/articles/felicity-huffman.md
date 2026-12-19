@@ -5,7 +5,9 @@ birth: "1962-12-09"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/FelicityHuffmanHWoFMar2012.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:FelicityHuffmanHWoFMar2012.jpg"
+imageCredit: "Angela George, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Felicity_Huffman"
 lastUpdated: "2026-02-26"

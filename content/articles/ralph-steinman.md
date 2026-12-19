@@ -5,7 +5,9 @@ birth: "1943-01-14"
 death: "2011-09-30"
 nationality: "Canadian-American"
 occupation: ["Immunologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/RMSt.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:RMSt.jpg"
+imageCredit: "Kupal123, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ralph_Steinman"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1963-05-16"
 nationality: "Soviet Union"
 occupation: ["Spy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Oleg_Penkovsky_CIA.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOleg_Penkovsky_CIA.png"
+imageCredit: "Central Intelligence Agency, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oleg_Penkovsky"
 lastUpdated: "2026-02-26"

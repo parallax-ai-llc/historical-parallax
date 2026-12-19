@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Pakistani"
 occupation: ["Athlete", "Cricket Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Wasim-akram-gesf-2018-7878.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWasim-akram-gesf-2018-7878.jpg"
+imageCredit: "Fuzheado, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wasim_Akram"
 lastUpdated: "2026-02-26"

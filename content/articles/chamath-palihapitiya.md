@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Sri Lankan-Canadian-American"
 occupation: ["Investor", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Chamath_Palihapitiya_in_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChamath_Palihapitiya_in_2025.jpg"
+imageCredit: "Cmichel67, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chamath_Palihapitiya"
 lastUpdated: "2026-02-21"

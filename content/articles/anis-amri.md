@@ -6,6 +6,8 @@ death: "2016-12-23"
 nationality: "Tunisia"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Terroranschlag-Berlin-Breitscheidplatz-2016_%282%29_%2831731061626%29_%28square_crop%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATerroranschlag-Berlin-Breitscheidplatz-2016_(2)_(31731061626)_(square_crop).jpg"
+imageCredit: "Andreas Trojak, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anis_Amri"
 lastUpdated: "2026-02-26"

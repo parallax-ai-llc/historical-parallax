@@ -4,7 +4,9 @@ name: "The Travis Walton Abduction"
 date: "1975-11-05"
 location: "Snowflake, Arizona, USA"
 category: ["Alien Abduction", "Close Encounter", "Missing Person", "Polygraphed Witnesses"]
-image: "https://upload.wikimedia.org/wikipedia/en/e/e5/Fire_in_the_Sky_poster.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Travis_Walton_2019_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Travis_Walton_2019_(cropped).jpg"
+imageCredit: "SMG2019, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Travis_Walton_UFO_incident"
 lastUpdated: "2025-12-21"

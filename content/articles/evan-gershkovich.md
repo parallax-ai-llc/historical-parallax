@@ -5,7 +5,9 @@ birth: "1991-10-26"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Political Prisoner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/Evan_Gershkovich_%282024%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Evan_Gershkovich_(2024)_(cropped).jpg"
+imageCredit: "Daniel Novakovič, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Evan_Gershkovich"
 lastUpdated: "2026-02-26"

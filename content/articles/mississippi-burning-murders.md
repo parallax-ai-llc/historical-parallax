@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Chaney%2C_Goodman%2C_Schwerner_station_wagon%2C_1964.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChaney%2C_Goodman%2C_Schwerner_station_wagon%2C_1964.jpg"
+imageCredit: "Federal Bureau of Investigation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mississippi_Burning_Murders"
 lastUpdated: "2026-02-26"

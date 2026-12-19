@@ -6,6 +6,8 @@ death: "1604-03-20"
 nationality: "Japan"
 occupation: ["Samurai", "Military Strategist", "Daimyō", "Tactician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Yoshitaka_Kuroda.jpg/800px-Yoshitaka_Kuroda.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYoshitaka_Kuroda.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kuroda_Yoshitaka"
 lastUpdated: "2026-01-07"

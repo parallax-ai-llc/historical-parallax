@@ -6,6 +6,8 @@ death: "2014-07-07"
 nationality: "Argentine/Spanish"
 occupation: ["Athlete", "Football Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Di_Stefano_1959.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADi_Stefano_1959.jpg"
+imageCredit: "Wim van Rossem for Anefo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano"
 lastUpdated: "2026-02-26"

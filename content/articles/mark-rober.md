@@ -6,6 +6,9 @@ occupation: ["YouTuber", "Engineer", "Inventor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mark_Rober"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Mark_Rober-_Close.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mark_Rober-_Close.png"
+imageCredit: "Newhcrossaint, CC BY-SA 4.0"
 ---
 
 ## Summary

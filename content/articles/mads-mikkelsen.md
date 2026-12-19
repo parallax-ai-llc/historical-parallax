@@ -6,6 +6,9 @@ occupation: ["Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mads_Mikkelsen"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Mads_Mikkelsen_at_82nd_Venice_International_Film_Festival_%28cropped2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mads_Mikkelsen_at_82nd_Venice_International_Film_Festival_(cropped2).jpg"
+imageCredit: "LucaFazPhoto, CC BY-SA 4.0"
 ---
 
 ## Summary

@@ -5,7 +5,9 @@ birth: "1858-03-18"
 death: "1919-06-06"
 nationality: "Japanese"
 occupation: ["Philosopher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Inoue_Enry%C5%8D.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Inoue_Enry%C5%8D.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Inoue_Enryo"
 lastUpdated: "2026-02-26"

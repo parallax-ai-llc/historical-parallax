@@ -6,6 +6,8 @@ death: "1861-03-03"
 nationality: "Russia"
 occupation: ["Historical Event", "Social Movement", "Reform"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Reading_of_the_Manifest_%28Liberation_of_peasants%29_-_Kustodiev%2C_1907.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AReading_of_the_Manifest_(Liberation_of_peasants)_-_Kustodiev%2C_1907.jpg"
+imageCredit: "Boris Kustodiev, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emancipation_of_Serfs_Russia"
 lastUpdated: "2026-02-21"

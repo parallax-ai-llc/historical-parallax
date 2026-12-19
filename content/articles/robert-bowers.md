@@ -5,7 +5,9 @@ birth: "1972-09-30"
 death: "N/A (Death Row)"
 nationality: "United States"
 occupation: ["Mass Murderer", "Antisemite"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b9/Tree_of_Life_%E2%80%93_Or_L%27Simcha_synagogue_facade.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tree_of_Life_%E2%80%93_Or_L'Simcha_synagogue_facade.jpg"
+imageCredit: "daveynin from United States, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pittsburgh_synagogue_shooting"
 lastUpdated: "2026-02-26"

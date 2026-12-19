@@ -5,7 +5,9 @@ birth: "1980-01-01"
 death: "Unknown"
 nationality: "Guinea"
 occupation: ["Coup Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/Mamadi_Doumbouya_2022.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mamadi_Doumbouya_2022.jpg"
+imageCredit: "Ambassade des Etats-Unis Conakry, Guinée, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mamady_Doumbouya"
 lastUpdated: "2026-02-26"

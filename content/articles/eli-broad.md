@@ -6,6 +6,8 @@ death: "2021-04-30"
 nationality: "American"
 occupation: ["Businessman", "Philanthropist", "Art Collector"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Eli_Broad_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEli_Broad_(cropped).jpg"
+imageCredit: "Jeremiah Garcia, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eli_Broad"
 lastUpdated: "2026-12-19"

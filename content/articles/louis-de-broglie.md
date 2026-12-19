@@ -5,7 +5,9 @@ birth: "1892-08-15"
 death: "1987-03-19"
 nationality: "French"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Broglie_Big.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Broglie_Big.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Louis_de_Broglie"
 lastUpdated: "2026-02-21"

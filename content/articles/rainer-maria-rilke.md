@@ -5,7 +5,9 @@ birth: "1875-12-04"
 death: "1926-12-29"
 nationality: "Austrian"
 occupation: ["Poet"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Rainer_Maria_Rilke_1900.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rainer_Maria_Rilke_1900.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rainer_Maria_Rilke"
 lastUpdated: "2026-02-21"

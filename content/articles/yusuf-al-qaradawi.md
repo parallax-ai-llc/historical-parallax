@@ -5,7 +5,9 @@ birth: "1926-09-09"
 death: "2022-09-26"
 nationality: "Egyptian-Qatari"
 occupation: ["Scholar", "Preacher", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Qardawi.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Qardawi.JPG"
+imageCredit: "Nmkuttiady, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yusuf_al-Qaradawi"
 lastUpdated: "2026-02-21"

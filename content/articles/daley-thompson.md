@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "British"
 occupation: ["Athlete", "Olympic Champion", "Decathlete"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Daley_Thomson_2007_Laureus_day.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADaley_Thomson_2007_Laureus_day.jpg"
+imageCredit: "Billpolo, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daley_Thompson"
 lastUpdated: "2026-02-26"

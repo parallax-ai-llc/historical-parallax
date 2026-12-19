@@ -5,7 +5,9 @@ birth: "1958-10-13"
 death: "2018-10-02"
 nationality: "Saudi Arabia"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Jamal_Khashoggi_in_March_2018_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jamal_Khashoggi_in_March_2018_(cropped).jpg"
+imageCredit: "April Brady / POMED, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jamal_Khashoggi"
 lastUpdated: "2026-02-26"

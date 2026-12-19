@@ -6,6 +6,8 @@ death: "2025-10-19"
 nationality: "France"
 occupation: ["Crime", "Art Theft"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Galerie_d%27Apollon_%28Louvre%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGalerie_d'Apollon_(Louvre).jpg"
+imageCredit: "Wilfredo Rodríguez (Wilfredor), CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2025_Louvre_heist"
 lastUpdated: "2026-10-02"

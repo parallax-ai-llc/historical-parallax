@@ -5,7 +5,9 @@ birth: "1921-05-25"
 death: "2020-12-12"
 nationality: "German-American"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/42/Jack-Steinberger-2008.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jack-Steinberger-2008.JPG"
+imageCredit: "Sigismund von Dobschütz, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jack_Steinberger"
 lastUpdated: "2026-02-21"

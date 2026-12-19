@@ -5,7 +5,9 @@ birth: "1968-11-22"
 death: "Unknown"
 nationality: "Danish-Canadian"
 occupation: ["Software Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/66/Rasmus_Lerdorf_August_2014_%28cropped%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rasmus_Lerdorf_August_2014_(cropped).JPG"
+imageCredit: "William Stadtwald Demchick, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rasmus_Lerdorf"
 lastUpdated: "2026-02-21"

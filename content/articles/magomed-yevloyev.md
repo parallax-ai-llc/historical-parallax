@@ -5,7 +5,9 @@ birth: "1971-08-15"
 death: "2008-08-31"
 nationality: "Russia"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9b/%D0%95%D0%B2%D0%BB%D0%BE%D0%B5%D0%B2%2C_%D0%9C%D0%B0%D0%B3%D0%BE%D0%BC%D0%B5%D0%B4_%D0%AF%D1%85%D1%8C%D1%8F%D0%B5%D0%B2%D0%B8%D1%87_%288_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2007%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:%D0%95%D0%B2%D0%BB%D0%BE%D0%B5%D0%B2%2C_%D0%9C%D0%B0%D0%B3%D0%BE%D0%BC%D0%B5%D0%B4_%D0%AF%D1%85%D1%8C%D1%8F%D0%B5%D0%B2%D0%B8%D1%87_(8_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2007).JPG"
+imageCredit: "Schekinov Alexey Victorovich, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Magomed_Yevloyev"
 lastUpdated: "2026-02-26"

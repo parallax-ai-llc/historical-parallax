@@ -5,7 +5,9 @@ birth: "1957-11-09"
 death: "Unknown"
 nationality: "Bosnia and Herzegovina"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Drago_Nikoli%C4%87.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Drago_Nikoli%C4%87.png"
+imageCredit: "ICTY, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Drago_Nikolic"
 lastUpdated: "2026-02-26"

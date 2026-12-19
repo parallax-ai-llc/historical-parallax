@@ -5,7 +5,9 @@ birth: "1970-09-08"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Nidal_Hasan%2C_2007.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nidal_Hasan%2C_2007.jpg"
+imageCredit: "Uniformed Services University of the Health Sciences, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nidal_Malik_Hasan"
 lastUpdated: "2026-02-26"

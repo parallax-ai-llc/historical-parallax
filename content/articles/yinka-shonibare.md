@@ -5,7 +5,9 @@ birth: "1962-08-09"
 death: "Unknown"
 nationality: "Nigerian-British"
 occupation: ["Sculptor", "Installation Artist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Yinka_Shonibare_CBE_RA%2C_in_front_of_Hibiscus_Rising._LEEDS_2023_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yinka_Shonibare_CBE_RA%2C_in_front_of_Hibiscus_Rising._LEEDS_2023_(cropped).jpg"
+imageCredit: "LEEDS 2023, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yinka_Shonibare"
 lastUpdated: "2026-02-21"

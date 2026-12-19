@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Irish"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Patrick_Collison_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APatrick_Collison_(cropped).jpg"
+imageCredit: "JD Lasica, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Patrick_Collison"
 lastUpdated: "2026-02-21"

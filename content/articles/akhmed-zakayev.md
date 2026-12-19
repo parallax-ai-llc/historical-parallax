@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russia"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Akhmed_Zakayev_%282018%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAkhmed_Zakayev_(2018).jpg"
+imageCredit: "Jelger Groeneveld, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Akhmed_Zakayev"
 lastUpdated: "2026-02-26"

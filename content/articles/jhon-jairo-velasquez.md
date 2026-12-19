@@ -7,6 +7,8 @@ death: "2020-02-06"
 nationality: "Colombia"
 occupation: ["Hitman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Jhon_Jairo_Vel%C3%A1squez.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJhon_Jairo_Vel%C3%A1squez.png"
+imageCredit: "Télam http://www.telam.com.ar, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jhon_Jairo_Vel%C3%A1squez"
 lastUpdated: "2026-12-19"

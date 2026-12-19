@@ -6,6 +6,8 @@ death: "1282-01-01"
 nationality: "German"
 occupation: ["Mystic", "Poet", "Beguine"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Merazhofen_Pfarrkirche_Chorgest%C3%BChl_links_Mechthild.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMerazhofen_Pfarrkirche_Chorgest%C3%BChl_links_Mechthild.jpg"
+imageCredit: "Photo: Andreas Praefcke, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mechthild_of_Magdeburg"
 lastUpdated: "2026-02-21"

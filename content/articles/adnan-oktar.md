@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Turkey"
 occupation: ["Cult Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Adnan_oktar_03.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAdnan_oktar_03.jpg"
+imageCredit: "Harun Yahya International, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adnan_Oktar"
 lastUpdated: "2026-02-26"

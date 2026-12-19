@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Central African Republic"
 occupation: ["Criminal Conflict"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/War_in_Central_African_Republic.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWar_in_Central_African_Republic.svg"
+imageCredit: "Borysk5, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Central_African_Republic_Civil_War"
 lastUpdated: "2026-02-26"

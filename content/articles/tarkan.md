@@ -4,6 +4,8 @@ birth: "1972-10-17"
 nationality: "Turkish"
 occupation: ["Singer", "Songwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/62/Tarkan_%289%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATarkan_(9).jpg"
+imageCredit: "Hakki.T (Hakki Topcu), CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tarkan"
 lastUpdated: "2026-03-12"

@@ -6,6 +6,8 @@ death: "1934-12-24"
 nationality: "Korean"
 occupation: ["Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Kim_Sowol.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKim_Sowol.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Sowol"
 lastUpdated: "2026-02-21"

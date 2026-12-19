@@ -5,7 +5,9 @@ birth: "1854-12-13"
 death: "1921-07-29"
 nationality: "Dutch"
 occupation: ["Theologian", "Scholar"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/HermanBavinckBig.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:HermanBavinckBig.jpg"
+imageCredit: "Atelier Prinses, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Herman_Bavinck"
 lastUpdated: "2026-02-21"

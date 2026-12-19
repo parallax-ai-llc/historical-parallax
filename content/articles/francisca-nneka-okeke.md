@@ -5,7 +5,9 @@ birth: "1956-01-01"
 death: "Unknown"
 nationality: "Nigerian"
 occupation: ["Physicist", "Space scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Prof._Francisca_Okeke.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Prof._Francisca_Okeke.jpg"
+imageCredit: "Ugoji.john, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Francisca_Nneka_Okeke"
 lastUpdated: "2026-02-21"

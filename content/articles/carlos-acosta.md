@@ -6,6 +6,9 @@ occupation: ["Ballet Dancer", "Director"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carlos_Acosta"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/17/Premios_Goya_2019_-_Carlos_Acosta.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Premios_Goya_2019_-_Carlos_Acosta.jpg"
+imageCredit: "Pedro J Pacheco, CC BY-SA 4.0"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Chinese"
 occupation: ["Pianist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Lang_Lang_-_World_Economic_Forum_Annual_Meeting_2010_Davos_cropped_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALang_Lang_-_World_Economic_Forum_Annual_Meeting_2010_Davos_cropped_(cropped).jpg"
+imageCredit: "Lang_Lang_-_World_Economic_Forum_Annual_Meeting_2010_Davos.jpg: World Economic Forum from Cologny, Switzerland derivativ, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lang_Lang"
 lastUpdated: "2026-02-21"

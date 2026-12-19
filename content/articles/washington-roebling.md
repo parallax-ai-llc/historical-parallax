@@ -6,6 +6,8 @@ death: "1926-07-21"
 nationality: "American"
 occupation: ["Civil Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/93/WashingtonAugustusRoebling.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWashingtonAugustusRoebling.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Washington_Roebling"
 lastUpdated: "2026-02-21"

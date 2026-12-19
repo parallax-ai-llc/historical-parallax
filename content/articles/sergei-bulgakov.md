@@ -6,6 +6,8 @@ death: "1944-07-12"
 nationality: "Russian"
 occupation: ["Theologian", "Philosopher", "Priest"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bb/Sbulgakov.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASbulgakov.jpg"
+imageCredit: "Unknown authorUnknown author, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sergei_Bulgakov"
 lastUpdated: "2026-02-21"

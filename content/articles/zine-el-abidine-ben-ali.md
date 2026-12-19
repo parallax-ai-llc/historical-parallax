@@ -5,7 +5,9 @@ birth: "1936-09-03"
 death: "2019-09-19"
 nationality: "Tunisia"
 occupation: ["Dictator", "Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Zine_El_Abidine_Ben_Ali_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zine_El_Abidine_Ben_Ali_(cropped).jpg"
+imageCredit: "No mention, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zine_El_Abidine_Ben_Ali"
 lastUpdated: "2026-02-21"

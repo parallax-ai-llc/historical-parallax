@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Malian"
 occupation: ["Painter", "Textile Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Abdoulaye_KONATE.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Abdoulaye_KONATE.jpg"
+imageCredit: "KAG1LP2MDIAKITE, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdoulaye_Konate"
 lastUpdated: "2026-02-21"

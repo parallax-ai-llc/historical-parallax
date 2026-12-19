@@ -6,6 +6,8 @@ death: "1991-09-27"
 nationality: "Indian"
 occupation: ["Scholar", "Mystic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Swami_Lakshman_Joo_%28741301%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASwami_Lakshman_Joo_(741301).jpg"
+imageCredit: "Unspecified, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Swami_Lakshmanjoo"
 lastUpdated: "2026-02-21"

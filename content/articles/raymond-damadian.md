@@ -5,7 +5,9 @@ birth: "1936-03-16"
 death: "2022-08-03"
 nationality: "American"
 occupation: ["Physician", "Medical Researcher", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Raymond_Damadian.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Raymond_Damadian.jpg"
+imageCredit: "Madkennyboy, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Raymond_Damadian"
 lastUpdated: "2026-02-21"

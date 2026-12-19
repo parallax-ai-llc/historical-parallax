@@ -5,7 +5,9 @@ birth: "1908-01-01"
 death: "1960-06-30"
 nationality: "Belgium"
 occupation: ["Colonial Regime"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Flag_of_the_Congo_Free_State.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Flag_of_the_Congo_Free_State.svg"
+imageCredit: "See file history below for details., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Belgian_Congo"
 lastUpdated: "2026-02-26"

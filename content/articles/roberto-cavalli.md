@@ -6,6 +6,9 @@ occupation: ["Fashion Designer", "Entrepreneur", "Inventor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roberto_Cavalli"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/00/Roberto_Cavalli_Photographed_by_Ed_Kavishe.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Roberto_Cavalli_Photographed_by_Ed_Kavishe.jpg"
+imageCredit: "Ed Kavishe for http://www.fashionwirepress.com/, CC BY 3.0"
 ---
 
 ## Summary

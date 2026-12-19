@@ -7,6 +7,8 @@ coordinates: [7.4474, 46.9480]
 category: ["Science", "Physics", "20th Century", "Genius"]
 outcome: "Revolutionized understanding of space, time, gravity, energy"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Albert_Einstein_Head.jpg/800px-Albert_Einstein_Head.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlbert_Einstein_Head.jpg"
+imageCredit: "Photograph by Orren Jack Turner, Princeton, N.J. Modified with Photoshop by PM_Poon and later by Dantadd., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theory_of_relativity"
 lastUpdated: "2025-12-22"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "French"
 occupation: ["Athlete", "Football Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Lilian_Thuram_-_F%C3%A9vrier_2013.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALilian_Thuram_-_F%C3%A9vrier_2013.jpg"
+imageCredit: "English : This photo has been taken by Matthieu Riegler (User:Kyro) and released under the licenses stated below. You ar, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lilian_Thuram"
 lastUpdated: "2026-02-26"

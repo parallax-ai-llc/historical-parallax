@@ -6,6 +6,9 @@ occupation: ["Photographer", "Portrait Photographer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Annie_Leibovitz"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Annie_Leibovitz-SF-1-Crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Annie_Leibovitz-SF-1-Crop.jpg"
+imageCredit: "Robert Scoble from Half Moon Bay, USA, CC BY 2.0"
 ---
 
 ## Summary

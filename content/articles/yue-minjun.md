@@ -5,7 +5,9 @@ birth: "1962-11-01"
 death: "Unknown"
 nationality: "Chinese"
 occupation: ["Painter", "Sculptor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/10/HK_CWB_Times_Square_Yue_Minjun_Art_Exhibition_2008_Evening_2_a.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:HK_CWB_Times_Square_Yue_Minjun_Art_Exhibition_2008_Evening_2_a.jpg"
+imageCredit: "Moonkwan, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yue_Minjun"
 lastUpdated: "2026-02-21"

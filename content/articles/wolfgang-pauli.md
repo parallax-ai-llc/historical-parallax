@@ -6,6 +6,8 @@ death: "1958-12-15"
 nationality: "Austria"
 occupation: ["Theoretical Physicist", "Quantum Mechanics Pioneer", "Nobel Laureate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Pauli_wolfgang_c4.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APauli_wolfgang_c4.jpg"
+imageCredit: "Erik Gustafson, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wolfgang_Pauli"
 lastUpdated: "2025-12-28"

@@ -5,7 +5,9 @@ birth: "1953-10-02"
 death: "Unknown"
 nationality: "Sierra Leone"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c4/Ernest_Bai_Koroma_February_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ernest_Bai_Koroma_February_2015.jpg"
+imageCredit: "Ministry of Defence, OGL 3"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ernest_Bai_Koroma"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Portrait_of_David_Wineland.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_David_Wineland.jpg"
+imageCredit: "Credit Line: Photograph by James Burrus/NIST, courtesy of AIP Emilio Segrè Visual Archives, W. F. Meggers Gallery of Nob, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Wineland"
 lastUpdated: "2026-02-21"

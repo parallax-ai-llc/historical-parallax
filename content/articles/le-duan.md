@@ -6,6 +6,8 @@ death: "1986-07-10"
 nationality: "Vietnam"
 occupation: ["Communist Revolutionary", "General Secretary", "Political Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Le_duan.png/1200px-Le_duan.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALe_duan.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lê_Duẩn"
 lastUpdated: "2025-01-15"

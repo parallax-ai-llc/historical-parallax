@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Israeli-American"
 occupation: ["Computer Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/84/Shafi_Goldwasser.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShafi_Goldwasser.JPG"
+imageCredit: "Weizmann Institute of Science, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shafi_Goldwasser"
 lastUpdated: "2026-02-21"

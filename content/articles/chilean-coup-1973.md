@@ -5,6 +5,8 @@ date: "1973-09-11"
 location: "Santiago, Chile"
 category: ["Historical Event", "Military Coup", "Cold War", "US Intervention"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Golpe_de_Estado_1973.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Golpe_de_Estado_1973.jpg"
+imageCredit: "Biblioteca del Congreso Nacional de Chile, CC BY 3.0 cl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/1973_Chilean_coup_d%27%C3%A9tat"
 lastUpdated: "2025-12-21"

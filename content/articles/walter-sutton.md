@@ -6,6 +6,8 @@ death: "1916-11-10"
 nationality: "American"
 occupation: ["Geneticist", "Physician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/43/Walter_sutton.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Walter_sutton.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Walter_Sutton"
 lastUpdated: "2026-02-21"

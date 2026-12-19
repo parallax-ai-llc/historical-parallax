@@ -6,6 +6,9 @@ occupation: ["Author", "Journalist", "Podcaster"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Malcolm_Gladwell"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Malcolm_Gladwell%2C_author%2C_at_SXSW_2025_02_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Malcolm_Gladwell%2C_author%2C_at_SXSW_2025_02_(cropped).jpg"
+imageCredit: "Bea Phi, CC BY-SA 4.0"
 ---
 
 ## Summary

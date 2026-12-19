@@ -5,7 +5,9 @@ birth: "1890-09-10"
 death: "1973-11-13"
 nationality: "Italian"
 occupation: ["Fashion Designer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/97/%22Portrait_d%27Elsa_Schiaparelli%22_de_J._Dunand_%28mus%C3%A9e_des_arts_d%C3%A9coratifs%2C_Paris%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%22Portrait_d'Elsa_Schiaparelli%22_de_J._Dunand_(mus%C3%A9e_des_arts_d%C3%A9coratifs%2C_Paris).jpg"
+imageCredit: "Jean Dunand, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elsa_Schiaparelli"
 lastUpdated: "2026-03-18"

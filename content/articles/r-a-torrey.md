@@ -5,7 +5,9 @@ birth: "1856-01-28"
 death: "1928-10-26"
 nationality: "American"
 occupation: ["Evangelist", "Theologian", "Pastor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Reuben_Archer_Torrey_by_R_Harkness_picture.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Reuben_Archer_Torrey_by_R_Harkness_picture.jpg"
+imageCredit: "Robert Harkness, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/R._A._Torrey"
 lastUpdated: "2026-02-21"

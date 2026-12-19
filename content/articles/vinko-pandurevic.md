@@ -5,7 +5,9 @@ birth: "1959-06-25"
 death: "Unknown"
 nationality: "Bosnia and Herzegovina"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vinko_Pandurevi%C4%87.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vinko_Pandurevi%C4%87.jpg"
+imageCredit: "ICTY, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vinko_Pandurevic"
 lastUpdated: "2026-02-26"

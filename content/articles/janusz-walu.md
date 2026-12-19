@@ -5,7 +5,9 @@ birth: "1953-01-01"
 death: "Unknown"
 nationality: "Poland"
 occupation: ["Assassin"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/71/JanuszWalus.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:JanuszWalus.jpg"
+imageCredit: "Stowarzyszenie Niklot, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Janusz_Walu%C5%9B"
 lastUpdated: "2026-02-26"

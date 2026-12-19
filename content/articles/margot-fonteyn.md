@@ -7,6 +7,9 @@ occupation: ["Ballet Dancer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Margot_Fonteyn"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Margot_Fonteyn_-_1960s.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Margot_Fonteyn_-_1960s.jpg"
+imageCredit: "Hurok Concerts (U.S.), Public domain"
 ---
 
 ## Summary

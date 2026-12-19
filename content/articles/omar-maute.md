@@ -5,7 +5,9 @@ birth: "1985-01-01"
 death: "2017-10-16"
 nationality: "Philippines"
 occupation: ["Terrorist Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Omar_Maute.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Omar_Maute.jpg"
+imageCredit: "Philippine National Police, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Omar_Maute"
 lastUpdated: "2026-02-26"

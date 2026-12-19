@@ -6,6 +6,8 @@ death: "1704-10-28"
 nationality: "England"
 occupation: ["Philosopher", "Physician", "Political Theorist", "Economist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d1/JohnLocke.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohnLocke.png"
+imageCredit: "Godfrey Kneller, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Locke"
 lastUpdated: "2025-12-29"

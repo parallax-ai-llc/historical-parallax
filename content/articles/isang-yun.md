@@ -5,7 +5,9 @@ birth: "1917-09-17"
 death: "1995-11-03"
 nationality: "Korean-German"
 occupation: ["Composer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/13/Verleihung_des_Kulturpreises_1969_an_Isang_Yun_%28Kiel_45.359%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Verleihung_des_Kulturpreises_1969_an_Isang_Yun_(Kiel_45.359)_(cropped).jpg"
+imageCredit: "Magnussen, Friedrich (1914-1987), CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Isang_Yun"
 lastUpdated: "2026-02-21"

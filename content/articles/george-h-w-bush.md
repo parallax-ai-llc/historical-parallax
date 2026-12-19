@@ -7,6 +7,8 @@ nationality: "United States"
 occupation:
   ["Naval Aviator", "Businessman", "Diplomat", "CIA Director", "Vice President", "President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/George_H._W._Bush%2C_President_of_the_United_States%2C_1989_official_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGeorge_H._W._Bush%2C_President_of_the_United_States%2C_1989_official_portrait.jpg"
+imageCredit: "David Valdez, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_H._W._Bush"
 lastUpdated: "2025-12-20"

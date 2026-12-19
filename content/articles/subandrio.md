@@ -5,7 +5,9 @@ birth: "1914-09-15"
 death: "2004-07-03"
 nationality: "Indonesia"
 occupation: ["Physician", "Diplomat", "Politician", "Intelligence Chief"]
-image: "https://commons.wikimedia.org/wiki/Category:Subandrio"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/44/Subandrio_1964.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Subandrio_1964.jpg"
+imageCredit: "Harry Pot, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Subandrio"
 lastUpdated: "2026-01-15"

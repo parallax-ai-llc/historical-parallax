@@ -6,6 +6,8 @@ death: "1928-02-04"
 nationality: "Dutch"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Nobelprijswinnaars._H.A._Lorentz_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANobelprijswinnaars._H.A._Lorentz_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, PDM-owner"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hendrik_Lorentz"
 lastUpdated: "2026-02-21"

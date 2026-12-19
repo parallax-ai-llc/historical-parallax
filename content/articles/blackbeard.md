@@ -5,7 +5,9 @@ birth: "1680-01-01"
 death: "1718-11-22"
 nationality: "England"
 occupation: ["Pirate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/30/Edward_Teach_Commonly_Call%27d_Black_Beard_%28bw%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Edward_Teach_Commonly_Call'd_Black_Beard_(bw)_(cropped).jpg"
+imageCredit: "Joseph Nicholls (fl. 1726–55).[1] Although James Basire (1730–1802) is attributed as the engraver based on the signature, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Blackbeard"
 lastUpdated: "2026-02-21"

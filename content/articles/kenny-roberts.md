@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Motorcycle Racer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Kenny_Roberts.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKenny_Roberts.jpg"
+imageCredit: "Lawson Speedway, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kenny_Roberts"
 lastUpdated: "2026-02-26"

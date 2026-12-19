@@ -10,6 +10,9 @@ outcome: "Suppression of political left, Decades of silence, Truth and Reconcili
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bodo_League_massacre"
 lastUpdated: "2026-12-19"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Execution_of_South_Korean_political_prisoners_by_the_South_Korean_military_and_police_at_Daejeon%2C_South_Korea%2C_over_several_days_in_July_1950.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Execution_of_South_Korean_political_prisoners_by_the_South_Korean_military_and_police_at_Daejeon%2C_South_Korea%2C_over_several_days_in_July_1950.jpg"
+imageCredit: "U.S. Army, Public domain"
 ---
 
 ## 1. Introduction: The Preventive Genocide

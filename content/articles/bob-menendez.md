@@ -5,7 +5,9 @@ birth: "1954-01-01"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Senator_Bob_Menendez_%282022%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Senator_Bob_Menendez_(2022).jpg"
+imageCredit: "United States Senate, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bob_Menendez"
 lastUpdated: "2026-02-26"

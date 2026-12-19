@@ -5,7 +5,9 @@ birth: "1928-02-19"
 death: "2010-06-28"
 nationality: "Lebanese-Swiss"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/89/Nicolas_Hayek_-_Bibliothek_am_Guisanplatz.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nicolas_Hayek_-_Bibliothek_am_Guisanplatz.jpg"
+imageCredit: "Walter Rutishauser, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nicolas_Hayek"
 lastUpdated: "2026-02-21"

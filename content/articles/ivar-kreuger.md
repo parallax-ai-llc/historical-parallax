@@ -5,7 +5,9 @@ birth: "1880-03-02"
 death: "1932-03-12"
 nationality: "Sweden"
 occupation: ["Fraudster"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/29/Kreuger_ca1920.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kreuger_ca1920.jpg"
+imageCredit: "unknown photographer (studio photo), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ivar_Kreuger"
 lastUpdated: "2026-02-26"

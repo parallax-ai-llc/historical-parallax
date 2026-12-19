@@ -5,7 +5,9 @@ birth: "1967-02-14"
 death: "1967-02-14"
 nationality: "Mexico"
 occupation: ["Historical Event", "Treaty", "Arms Control"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b9/Dove_peace.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dove_peace.svg"
+imageCredit: "Original File: Teetaweepo; Conversion to SVG: JustMyThoughts, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treaty_of_Tlatelolco"
 lastUpdated: "2026-02-21"

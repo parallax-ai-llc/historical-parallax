@@ -6,6 +6,9 @@ occupation: ["Content Creator", "Filmmaker", "Entrepreneur"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nas_Daily"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Cropped_Nas_Daily_Meetup_Sri_Lanka.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Cropped_Nas_Daily_Meetup_Sri_Lanka.png"
+imageCredit: "Pasindu Lakshan Perera, CC BY-SA 4.0"
 ---
 
 ## Summary

@@ -15,6 +15,8 @@ occupation:
     "Author",
   ]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/27/Hillary_Clinton_official_Secretary_of_State_portrait_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHillary_Clinton_official_Secretary_of_State_portrait_crop.jpg"
+imageCredit: "United States Department of State, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hillary_Clinton"
 lastUpdated: "2025-12-21"

@@ -6,6 +6,9 @@ occupation: ["Esports Player", "League of Legends Pro", "Mid Laner"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Caps_(gamer)"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Caps_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Caps_2025.jpg"
+imageCredit: "Fomos Esports, CC BY 3.0"
 ---
 
 ## Summary

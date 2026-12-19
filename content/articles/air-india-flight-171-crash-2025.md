@@ -6,6 +6,8 @@ death: "2025-06-12"
 nationality: "India"
 occupation: ["Aviation Disaster", "Plane Crash"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/The_wreckage_of_the_crashed_Air_India_Flight_171.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThe_wreckage_of_the_crashed_Air_India_Flight_171.jpg"
+imageCredit: "Prime Minister's Office, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Air_India_Flight_171"
 lastUpdated: "2026-10-02"

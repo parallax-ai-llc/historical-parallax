@@ -5,6 +5,8 @@ birth: "1978-01-01"
 nationality: "India"
 occupation: ["Religious Leader", "Self-styled Godman", "Founder of Nithyananda Dhyanapeetam"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/40/Paramhamsa_Nithyananda.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AParamhamsa_Nithyananda.jpg"
+imageCredit: "Nithyananda Dhyanapeetam, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nithyananda"
 lastUpdated: "2026-12-19"

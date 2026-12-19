@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Bosnia and Herzegovina"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Memorijalni_centar_Srebrenica-Poto%C4%8Dari6.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Memorijalni_centar_Srebrenica-Poto%C4%8Dari6.JPG"
+imageCredit: "Andrija1234567, GFDL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bosnian_Genocide"
 lastUpdated: "2026-02-26"

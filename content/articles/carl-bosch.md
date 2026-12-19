@@ -5,7 +5,9 @@ birth: "1874-08-27"
 death: "1940-04-26"
 nationality: "German"
 occupation: ["Chemist", "Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Carl_Bosch.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carl_Bosch.jpg"
+imageCredit: "Nobel Foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carl_Bosch"
 lastUpdated: "2026-02-26"

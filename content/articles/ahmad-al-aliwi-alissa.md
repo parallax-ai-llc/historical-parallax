@@ -5,7 +5,9 @@ birth: "1999-04-17"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Mass Murderer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/56/King_Soopers_%28Table_Mesa_Dr%2C_Boulder%2C_CO%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:King_Soopers_(Table_Mesa_Dr%2C_Boulder%2C_CO).jpg"
+imageCredit: "Mapillary user \"dgrinbergs\", CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ahmad_Al_Aliwi_Alissa"
 lastUpdated: "2026-02-26"

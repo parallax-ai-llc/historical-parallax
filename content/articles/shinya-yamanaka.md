@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Biologist", "Physician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Shinya_Yamanaka_20141226.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShinya_Yamanaka_20141226.jpg"
+imageCredit: "日本学士院, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shinya_Yamanaka"
 lastUpdated: "2026-02-21"

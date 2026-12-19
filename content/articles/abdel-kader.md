@@ -6,6 +6,8 @@ death: "1883-05-26"
 nationality: "Algerian"
 occupation: ["Sufi Leader", "Military Commander", "Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2a/Abdul_Qadir_Gilani.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAbdul_Qadir_Gilani.jpg"
+imageCredit: "Abd al-Wadūd, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdel_Kader"
 lastUpdated: "2026-02-21"

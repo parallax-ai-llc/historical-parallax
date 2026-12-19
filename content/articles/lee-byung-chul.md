@@ -6,6 +6,8 @@ death: "1987-11-19"
 nationality: "Korea"
 occupation: ["Businessman", "Entrepreneur", "Industrialist", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Lee_Byung-chul.jpg/220px-Lee_Byung-chul.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALee_Byung-chul.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Byung-chul"
 lastUpdated: "2025-12-20"

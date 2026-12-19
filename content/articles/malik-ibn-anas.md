@@ -5,7 +5,9 @@ birth: "0711-01-01"
 death: "0795-01-01"
 nationality: "Medinan"
 occupation: ["Jurist", "Hadith Scholar"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c2/Imam_M%C4%81lik_ibn_Anas%2C_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Imam_M%C4%81lik_ibn_Anas%2C_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Malik_ibn_Anas"
 lastUpdated: "2026-02-21"

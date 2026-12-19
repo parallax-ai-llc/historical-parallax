@@ -5,7 +5,9 @@ birth: "1274-05-01"
 death: "1274-05-01"
 nationality: "Egypt"
 occupation: ["Historical Event", "Battle", "Ancient War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Egypt_Abou_Simbel6.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Egypt_Abou_Simbel6.jpg"
+imageCredit: "Unknown author, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Kadesh"
 lastUpdated: "2026-02-21"

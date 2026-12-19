@@ -5,7 +5,9 @@ birth: "1890-03-04"
 death: "1939-11-12"
 nationality: "Canadian"
 occupation: ["Physician", "Surgeon", "Medical Innovator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Norman_Bethune_graduation_1922.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Norman_Bethune_graduation_1922.jpg"
+imageCredit: "Credit: Library and Archives Canada/PA-160708Copyright: Expired, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Norman_Bethune"
 lastUpdated: "2026-02-21"

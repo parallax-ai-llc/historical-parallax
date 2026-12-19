@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indian"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a6/ABG_04.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AABG_04.jpg"
+imageCredit: "Leonardo2b1987, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adi_Godrej"
 lastUpdated: "2026-02-21"

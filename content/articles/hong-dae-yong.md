@@ -5,7 +5,9 @@ birth: "1731-01-01"
 death: "1783-01-01"
 nationality: "Korean"
 occupation: ["Astronomer", "Philosopher", "Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2a/Hongdaeyong.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hongdaeyong.jpg"
+imageCredit: "Um-Sung, who died in 1767, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hong_Dae-yong"
 lastUpdated: "2026-02-21"

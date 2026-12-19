@@ -6,6 +6,8 @@ death: "1553-08-06"
 nationality: "Italian"
 occupation: ["Physician", "Scholar", "Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Titian_Girolamo_FracastoroFXD.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATitian_Girolamo_FracastoroFXD.jpg"
+imageCredit: "Attributed to Titian, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Girolamo_Fracastoro"
 lastUpdated: "2026-02-21"

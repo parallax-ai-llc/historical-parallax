@@ -6,6 +6,8 @@ death: "1899-12-22"
 nationality: "American"
 occupation: ["Evangelist", "Publisher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Dwight_Lyman_Moody_c.1900.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADwight_Lyman_Moody_c.1900.jpg"
+imageCredit: "Copyright by Barron Fredricks, NYC.D11791 U.S. Copyright Office., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dwight_L._Moody"
 lastUpdated: "2026-02-21"

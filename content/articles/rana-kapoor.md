@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "India"
 occupation: ["Financial Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Rana_Kapoor%2C_CEO_of_Yes_bank%2C_at_the_World_Economic_Forum_on_India_2012.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARana_Kapoor%2C_CEO_of_Yes_bank%2C_at_the_World_Economic_Forum_on_India_2012.jpg"
+imageCredit: "World Economic Forum from Cologny, Switzerland, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rana_Kapoor"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Vatican City"
 occupation: ["Sacred Site", "Catholic Church", "Pilgrimage Destination", "Architectural Landmark"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg/1280px-Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABasilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg"
+imageCredit: "Alvesgaspar, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/St._Peter%27s_Basilica"
 lastUpdated: "2026-03-11"

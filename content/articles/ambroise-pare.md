@@ -6,6 +6,8 @@ death: "1590-12-20"
 nationality: "French"
 occupation: ["Surgeon", "Anatomist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Ambroise_Par%C3%A9.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAmbroise_Par%C3%A9.jpg"
+imageCredit: "William Holl, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ambroise_Par%C3%A9"
 aliases: ["ambroise-par"]

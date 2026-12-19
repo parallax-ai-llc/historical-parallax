@@ -5,7 +5,9 @@ birth: "1921-12-21"
 death: "1982-06-07"
 nationality: "United States"
 occupation: ["Impostor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Ferdinand_Waldo_Demara_in_1951_Navy_photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ferdinand_Waldo_Demara_in_1951_Navy_photo.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ferdinand_Demara"
 lastUpdated: "2026-02-26"

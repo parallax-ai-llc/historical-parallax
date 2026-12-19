@@ -6,6 +6,8 @@ death: "living"
 nationality: "Chinese-American"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Shing-Tung_Yau.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShing-Tung_Yau.jpg"
+imageCredit: "National Science Foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shing-Tung_Yau"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1431-01-01"
 death: "1506-09-13"
 nationality: "Italian"
 occupation: ["Painter", "Engraver"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/42/Mantegna_Bronze_Bust_San_Andrea_Mantua.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mantegna_Bronze_Bust_San_Andrea_Mantua.png"
+imageCredit: "Gian Marco Cavalli [?], Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andrea_Mantegna"
 lastUpdated: "2026-02-21"

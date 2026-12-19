@@ -5,7 +5,9 @@ birth: "2020-01-01"
 death: "N/A"
 nationality: "Germany"
 occupation: ["Fraudster"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wirecard_headquarters%2C_Aschheim_(49556187461).jpg"
+imageCredit: "Leo Molatore, CC BY-SA 2.0"
 socialLinks:
   wikipedia: ""
 lastUpdated: "2026-02-21"

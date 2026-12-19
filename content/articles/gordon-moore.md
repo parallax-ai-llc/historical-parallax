@@ -5,7 +5,9 @@ birth: "1929-01-03"
 death: "2023-03-24"
 nationality: "American"
 occupation: ["Chemist", "Entrepreneur"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Gordon_Moore_1978_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gordon_Moore_1978_(cropped).png"
+imageCredit: "Intel Free Press, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gordon_Moore"
 lastUpdated: "2026-02-21"

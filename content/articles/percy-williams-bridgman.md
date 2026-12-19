@@ -5,7 +5,9 @@ birth: "1882-04-21"
 death: "1961-08-20"
 nationality: "American"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Bridgman.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bridgman.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Percy_Williams_Bridgman"
 lastUpdated: "2026-02-21"

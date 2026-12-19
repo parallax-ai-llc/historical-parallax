@@ -6,6 +6,8 @@ death: "1976-01-12"
 nationality: "England"
 occupation: ["Author", "Playwright", "Novelist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cf/Agatha_Christie.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAgatha_Christie.JPG"
+imageCredit: "Diagram Lajard, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Agatha_Christie"
 lastUpdated: "2025-12-30"

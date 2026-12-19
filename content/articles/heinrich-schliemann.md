@@ -7,6 +7,9 @@ occupation: ["Archaeologist", "Businessman"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Heinrich_Schliemann"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Heinrich_Schliemann_%28HeidICON_28763%29_%28cropped%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Heinrich_Schliemann_(HeidICON_28763)_(cropped)_(cropped).jpg"
+imageCredit: "Ed. Schultze Hofphotograph Heidelberg Plöckstrasse 79, CC BY-SA 4.0"
 ---
 
 ## Summary

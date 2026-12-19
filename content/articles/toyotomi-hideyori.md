@@ -6,6 +6,8 @@ death: "1615-06-04"
 nationality: "Japan"
 occupation: ["Daimyo", "Samurai Lord", "Heir to Toyotomi Clan"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Toyotomi_Hideyori_3-cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AToyotomi_Hideyori_3-cropped.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Toyotomi_Hideyori"
 lastUpdated: "2026-01-07"

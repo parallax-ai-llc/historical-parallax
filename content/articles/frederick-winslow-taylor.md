@@ -5,7 +5,9 @@ birth: "1856-03-20"
 death: "1915-03-21"
 nationality: "American"
 occupation: ["Mechanical Engineer", "Management Consultant"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Fredrick_Winslow_Taylor_c1907_retouched.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fredrick_Winslow_Taylor_c1907_retouched.png"
+imageCredit: "Gessford (New York) [1], Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frederick_Winslow_Taylor"
 lastUpdated: "2026-02-21"

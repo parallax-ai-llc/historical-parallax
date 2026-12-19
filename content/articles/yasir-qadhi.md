@@ -5,7 +5,9 @@ birth: "1975-01-01"
 death: "N/A"
 nationality: "American"
 occupation: ["Scholar", "Author", "Educator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Yasir_Qadhi_MCC_East_Bay_2018_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yasir_Qadhi_MCC_East_Bay_2018_(cropped).png"
+imageCredit: "Muslim Community Center - MCC East Bay, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yasir_Qadhi"
 lastUpdated: "2026-02-21"

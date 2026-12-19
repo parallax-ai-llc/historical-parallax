@@ -6,6 +6,8 @@ death: "0407-01-01"
 nationality: "Syrian-Greek"
 occupation: ["Archbishop", "Theologian", "Church Father"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cf/Johnchrysostom.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohnchrysostom.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Chrysostom"
 lastUpdated: "2026-02-21"

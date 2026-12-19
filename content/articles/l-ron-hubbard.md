@@ -6,6 +6,8 @@ death: "1986-01-24"
 nationality: "United States"
 occupation: ["Writer", "Religious Leader", "Founder of Scientology"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/L._Ron_Hubbard_in_1950.jpg/800px-L._Ron_Hubbard_in_1950.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AL._Ron_Hubbard_in_1950.jpg"
+imageCredit: "Adam Cuerden, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/L._Ron_Hubbard"
 lastUpdated: "2025-12-30"

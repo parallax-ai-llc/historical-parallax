@@ -7,6 +7,9 @@ occupation: ["Music Producer", "Composer", "Arranger"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Quincy_Jones"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/81/Quincy_jones_1980_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Quincy_jones_1980_(cropped).jpg"
+imageCredit: "Los Angeles Times, CC BY 4.0"
 ---
 
 ## Summary

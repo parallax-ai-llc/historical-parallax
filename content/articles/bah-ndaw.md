@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mali"
 occupation: ["Political Victim"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/84/Visit_of_Josep_Borrell_Fontelles%2C_Vice-President_of_the_European_Commission%2C_to_Mali.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVisit_of_Josep_Borrell_Fontelles%2C_Vice-President_of_the_European_Commission%2C_to_Mali.jpg"
+imageCredit: "Michele Cattani, European Commission, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bah_Ndaw"
 lastUpdated: "2026-02-26"

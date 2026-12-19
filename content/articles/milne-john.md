@@ -6,6 +6,8 @@ death: "1913-07-31"
 nationality: "British"
 occupation: ["Seismologist", "Geologist", "Mining engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a0/Prof_John_Milne%2C_1913.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AProf_John_Milne%2C_1913.jpg"
+imageCredit: "Unknown photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Milne_John"
 lastUpdated: "2026-02-21"

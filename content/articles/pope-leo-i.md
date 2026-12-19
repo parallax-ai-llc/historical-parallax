@@ -6,6 +6,8 @@ death: "461-11-10"
 nationality: "Italy"
 occupation: ["Pope", "Bishop of Rome", "Theologian", "Doctor of the Church"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Pope_Leo_I.jpg/800px-Pope_Leo_I.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APope_Leo_I.jpg"
+imageCredit: "Artaud de Montor (1772–1849), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pope_Leo_I"
 lastUpdated: "2025-12-31"

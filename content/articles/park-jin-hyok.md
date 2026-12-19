@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "North Korea"
 occupation: ["Cybercriminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/48/Park_Jin_Hyok_%28Upscaled%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APark_Jin_Hyok_(Upscaled).jpg"
+imageCredit: "FBI, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Park_Jin_Hyok"
 lastUpdated: "2026-02-26"

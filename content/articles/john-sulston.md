@@ -5,7 +5,9 @@ birth: "1942-03-27"
 death: "2018-03-06"
 nationality: "British"
 occupation: ["Biologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/John_Sulston_%282008%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:John_Sulston_(2008).jpg"
+imageCredit: "Arienette22, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Sulston"
 lastUpdated: "2026-02-21"

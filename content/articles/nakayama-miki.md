@@ -5,7 +5,9 @@ birth: "1798-04-18"
 death: "1887-02-18"
 nationality: "Japanese"
 occupation: ["Religious Founder", "Prophet"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Miki_Nakayama.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Miki_Nakayama.JPG"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nakayama_Miki"
 lastUpdated: "2026-02-21"

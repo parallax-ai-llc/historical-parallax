@@ -5,7 +5,9 @@ birth: "1954-03-09"
 death: "N/A (Fugitive)"
 nationality: "Brazil / France / Japan"
 occupation: ["Fraudster", "Automotive Executive", "Business Executive"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Carlos_Ghosn_-_Mondial_de_l%27Automobile_de_Paris_2014_-_004_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carlos_Ghosn_-_Mondial_de_l'Automobile_de_Paris_2014_-_004_(cropped).jpg"
+imageCredit: "Thesupermat, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carlos_Ghosn"
 lastUpdated: "2026-12-19"

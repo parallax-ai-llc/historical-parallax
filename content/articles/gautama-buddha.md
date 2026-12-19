@@ -7,6 +7,9 @@ occupation: ["Spiritual Teacher", "Founder of Buddhism", "Philosopher"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gautama_Buddha"
 lastUpdated: "2025-12-22"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/Buddha_in_Sarnath_Museum_%28Dhammajak_Mutra%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Buddha_in_Sarnath_Museum_(Dhammajak_Mutra).jpg"
+imageCredit: "พระมหาเทวประภาส วชิรญาณเมธี (ผู้ถ่าย-ปล่อยสัญญาอนุญาตภาพให้นำไปใช้ได้เพื่อการศึกษาโดยอยู่ภา่ยใต้ cc-by-sa-3.0) ผู้สร้างส, CC BY-SA 3.0"
 ---
 
 ## Summary

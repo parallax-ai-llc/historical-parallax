@@ -7,6 +7,9 @@ occupation: ["Comedian", "Actress", "Author"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Phyllis_Diller"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c2/Phyllis_Diller_by_Allan_Warren.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Phyllis_Diller_by_Allan_Warren.jpg"
+imageCredit: "Allan warren, CC BY-SA 3.0"
 ---
 
 ## Summary

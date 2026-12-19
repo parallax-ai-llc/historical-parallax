@@ -6,6 +6,8 @@ death: "1800-08-18"
 nationality: "Korea"
 occupation: ["Monarch", "Scholar", "Reformer", "Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/King_JeongJo_of_Joseon.jpg/317px-King_JeongJo_of_Joseon.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:King_JeongJo_of_Joseon.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jeongjo_of_Joseon"
 lastUpdated: "2025-12-31"

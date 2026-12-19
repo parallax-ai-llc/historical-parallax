@@ -6,6 +6,9 @@ occupation: ["TikToker", "Singer", "Content Creator"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bella_Poarch"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/59/Bella_Poarch_-_Pink_Aura_Tour.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bella_Poarch_-_Pink_Aura_Tour.jpg"
+imageCredit: "Angie Freems, CC BY 3.0"
 ---
 
 ## Summary

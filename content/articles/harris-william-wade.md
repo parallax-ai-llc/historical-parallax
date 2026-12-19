@@ -6,6 +6,8 @@ death: "1929-01-01"
 nationality: "Liberian"
 occupation: ["Prophet", "Evangelist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Harris.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHarris.jpg"
+imageCredit: "Unknown author, Copyrighted free use"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Harris_William_Wade"
 lastUpdated: "2026-02-21"

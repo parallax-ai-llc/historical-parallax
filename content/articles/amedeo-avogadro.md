@@ -6,6 +6,8 @@ death: "1856-07-09"
 nationality: "Italian"
 occupation: ["Chemist", "Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/40/Amadeo_Avogadro.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAmadeo_Avogadro.png"
+imageCredit: "The original uploader was Anton at German Wikipedia., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Amedeo_Avogadro"
 lastUpdated: "2026-02-21"

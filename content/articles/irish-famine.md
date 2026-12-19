@@ -5,7 +5,9 @@ birth: "1845-09-01"
 death: "1852-01-01"
 nationality: "Ireland"
 occupation: ["Historical Event", "Disaster", "Famine"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Skibbereen_by_James_Mahony%2C_1847.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Skibbereen_by_James_Mahony%2C_1847.JPG"
+imageCredit: "James Mahony, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Irish_Famine"
 lastUpdated: "2026-02-21"

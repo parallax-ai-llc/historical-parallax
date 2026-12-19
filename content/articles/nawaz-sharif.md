@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Pakistan"
 occupation: ["Corrupt Politician", "Prime Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/46/PrimeMinisterNawazSharif.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APrimeMinisterNawazSharif.jpg"
+imageCredit: "Z A Balti, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nawaz_Sharif"
 lastUpdated: "2026-02-21"

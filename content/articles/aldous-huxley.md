@@ -6,6 +6,8 @@ death: "1963-11-22"
 nationality: "England"
 occupation: ["Writer", "Philosopher", "Novelist", "Screenwriter", "Essayist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Aldous_Huxley.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAldous_Huxley.JPG"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aldous_Huxley"
 lastUpdated: "2025-12-30"

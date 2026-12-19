@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indian"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Dr._Ashoke_Sen_in_Physics_department_of_Scottish_Church_College.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADr._Ashoke_Sen_in_Physics_department_of_Scottish_Church_College.jpg"
+imageCredit: "Souravdas1998, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ashoke_Sen"
 lastUpdated: "2026-02-21"

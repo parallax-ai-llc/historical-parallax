@@ -6,6 +6,8 @@ death: "1923-08-10"
 nationality: "Spanish"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Joaquin_Sorolla_by_Gertrude_K%C3%A4sebier%2C_1908.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJoaquin_Sorolla_by_Gertrude_K%C3%A4sebier%2C_1908.jpg"
+imageCredit: "Gertrude Käsebier, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joaquin_Sorolla"
 lastUpdated: "2026-02-21"

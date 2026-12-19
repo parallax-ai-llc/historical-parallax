@@ -6,6 +6,8 @@ death: "1946-06-09"
 nationality: "Thailand (Siam)"
 occupation: ["King of Thailand", "Law Student"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/King_Ananda_Mahidol_portrait_photograph.jpg/800px-King_Ananda_Mahidol_portrait_photograph.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKing_Ananda_Mahidol_portrait_photograph.jpg"
+imageCredit: "กรมแผนที่ทหารบก (Royal Thai Army Survey Department), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ananda_Mahidol"
 lastUpdated: "2026-01-08"

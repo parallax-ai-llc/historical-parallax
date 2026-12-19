@@ -7,6 +7,8 @@ death: "1957-12-24"
 nationality: "Japan"
 occupation: ["Political Philosopher", "Nationalist Ideologue", "Islamic Scholar", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Okawa_Shumei.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOkawa_Shumei.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Okawa_Shumei"
 lastUpdated: "2026-01-08"

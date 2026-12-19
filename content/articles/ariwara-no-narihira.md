@@ -6,6 +6,8 @@ death: "880-07-09"
 nationality: "Japan"
 occupation: ["Poet", "Courtier", "Imperial Guard Lieutenant"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Ariwara_no_Narihira.jpg/220px-Ariwara_no_Narihira.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAriwara_no_Narihira.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ariwara_no_Narihira"
 lastUpdated: "2026-01-07"

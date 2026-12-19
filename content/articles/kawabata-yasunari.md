@@ -6,6 +6,8 @@ death: "1972-04-16"
 nationality: "Japan"
 occupation: ["Novelist", "Short Story Writer", "Literary Critic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5c/Yasunari_Kawabata_1938.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYasunari_Kawabata_1938.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yasunari_Kawabata"
 lastUpdated: "2026-01-08"

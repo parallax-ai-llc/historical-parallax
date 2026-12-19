@@ -5,7 +5,9 @@ birth: "1996-08-16"
 death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Swimmer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Caeleb_Dressel_before_winning_100_fly_%2842769914221%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Caeleb_Dressel_before_winning_100_fly_(42769914221)_(cropped).jpg"
+imageCredit: "JD Lasica from Pleasanton, CA, US, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Caeleb_Dressel"
 lastUpdated: "2026-02-26"

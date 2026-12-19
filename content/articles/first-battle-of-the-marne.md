@@ -5,7 +5,9 @@ birth: "1914-09-05"
 death: "1914-09-12"
 nationality: "France"
 occupation: ["Historical Event", "Battle", "World War I"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/German_soldiers_Battle_of_Marne_WWI.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:German_soldiers_Battle_of_Marne_WWI.jpg"
+imageCredit: "German Army, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/First_Battle_of_the_Marne"
 lastUpdated: "2026-02-21"

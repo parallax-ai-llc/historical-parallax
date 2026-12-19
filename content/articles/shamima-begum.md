@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/85/Clock_Tower_-_Palace_of_Westminster%2C_London_-_May_2007_icon.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AClock_Tower_-_Palace_of_Westminster%2C_London_-_May_2007_icon.png"
+imageCredit: "Clock_Tower_-_Palace_of_Westminster,_London_-_May_2007.jpg: Diliff, CC BY 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shamima_Begum"
 lastUpdated: "2026-02-26"

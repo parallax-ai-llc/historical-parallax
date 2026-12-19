@@ -6,7 +6,9 @@ location: "Boston, Massachusetts, United States"
 coordinates: [-71.08, 42.35]
 category: ["Terrorism", "United States"]
 outcome: "3 killed, 264 injured"
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/90/1st_Boston_Marathon_blast_seen_from_2nd_floor_and_a_half_block_away.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:1st_Boston_Marathon_blast_seen_from_2nd_floor_and_a_half_block_away.jpg"
+imageCredit: "Aaron Tang, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Boston_Marathon_bombing"
 lastUpdated: "2026-02-26"

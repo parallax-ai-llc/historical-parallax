@@ -6,6 +6,8 @@ death: "1609-09-07"
 nationality: "Czech Jewish"
 occupation: ["Rabbi", "Philosopher", "Mystic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Rabbi_L%C3%B6w_Saloun.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARabbi_L%C3%B6w_Saloun.JPG"
+imageCredit: "Buchhändler, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Judah_Loew_ben_Bezalel"
 lastUpdated: "2026-02-21"

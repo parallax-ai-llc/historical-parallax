@@ -6,6 +6,8 @@ death: "1941-12-05"
 nationality: "Indian-Hungarian"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/91/Amrita_Sher-Gil_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAmrita_Sher-Gil_2.jpg"
+imageCredit: "Unknown authorUnknown author probably Umrao Singh Sher-Gil (1870–1954), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Amrita_Sher-Gil"
 lastUpdated: "2026-02-21"

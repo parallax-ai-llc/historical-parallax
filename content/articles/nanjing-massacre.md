@@ -9,6 +9,9 @@ outcome: "Nanjing War Crimes Tribunal (1947), Ongoing historical friction"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nanjing_Massacre"
 lastUpdated: "2026-12-19"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/72/Nanking_bodies_1937.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nanking_bodies_1937.jpg"
+imageCredit: "Originally Moriyasu Murase, 村瀬守保, Public domain"
 ---
 
 ## Summary

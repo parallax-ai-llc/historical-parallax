@@ -5,7 +5,9 @@ birth: "1921-01-26"
 death: "1999-10-03"
 nationality: "Japanese"
 occupation: ["Physicist", "Industrialist", "Inventor", "Entrepreneur"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/23/Morita_Akio.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Morita_Akio.jpg"
+imageCredit: "プレジデント社 撮影者不明, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Morita_Akio"
 lastUpdated: "2026-12-19"

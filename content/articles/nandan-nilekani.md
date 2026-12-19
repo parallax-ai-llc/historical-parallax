@@ -5,7 +5,9 @@ birth: "1955-06-02"
 death: "Unknown"
 nationality: "Indian"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/62/Nandan_M._Nilekani.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nandan_M._Nilekani.jpg"
+imageCredit: "World Economic Forum from Cologny, Switzerland, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nandan_Nilekani"
 lastUpdated: "2026-02-21"

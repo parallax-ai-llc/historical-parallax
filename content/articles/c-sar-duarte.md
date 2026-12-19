@@ -5,7 +5,9 @@ birth: "1963-12-28"
 death: "Unknown"
 nationality: "Mexico"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Anthony_Wayne_and_Chihuahua_Governor_C%C3%A9sar_Duarte_J%C3%A1quez_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Anthony_Wayne_and_Chihuahua_Governor_C%C3%A9sar_Duarte_J%C3%A1quez_(cropped).jpg"
+imageCredit: "U.S. Embassy in Mexico City, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/C%C3%A9sar_Duarte"
 lastUpdated: "2026-02-26"

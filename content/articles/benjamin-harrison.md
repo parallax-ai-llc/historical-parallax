@@ -6,6 +6,8 @@ death: "1901-03-13"
 nationality: "United States"
 occupation: ["President", "Lawyer", "Military Officer", "Senator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Benjamin_Harrison%2C_head_and_shoulders_bw_photo%2C_1896.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABenjamin_Harrison%2C_head_and_shoulders_bw_photo%2C_1896.jpg"
+imageCredit: "Pach Brothers, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Benjamin_Harrison"
 lastUpdated: "2025-12-20"

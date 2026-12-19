@@ -5,7 +5,9 @@ birth: "1895-01-12"
 death: "1948-08-09"
 nationality: "Indian-American"
 occupation: ["Biochemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Yellapragada_Subbarow_1995.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yellapragada_Subbarow_1995.jpg"
+imageCredit: "UnknownUnknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yellapragada_Subbarow"
 lastUpdated: "2026-02-21"

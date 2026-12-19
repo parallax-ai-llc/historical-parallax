@@ -6,7 +6,9 @@ birth: "1900-12-12"
 death: "1995-12-02"
 nationality: "Hungarian-American"
 occupation: ["Physicist", "Biophysicist", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Maria_Telkes_NYWTS.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Maria_Telkes_NYWTS.jpg"
+imageCredit: "New York World-Telegram and the Sun staff photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/M%C3%A1ria_Telkes"
 lastUpdated: "2026-12-19"

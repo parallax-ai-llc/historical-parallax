@@ -5,7 +5,9 @@ birth: "1988-03-27"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Insurrectionist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/99/Jacob_Chansley_2023_%28cropped_b%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jacob_Chansley_2023_(cropped_b).jpg"
+imageCredit: "Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jacob_Chansley"
 lastUpdated: "2026-02-26"

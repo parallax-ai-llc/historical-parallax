@@ -6,6 +6,9 @@ occupation: ["Esports Player", "League of Legends Pro", "Mid Laner"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chovy"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Anchovy_closeup.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Anchovy_closeup.jpg"
+imageCredit: "Unknown author, Public domain"
 ---
 
 ## Summary

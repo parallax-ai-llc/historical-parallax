@@ -5,7 +5,9 @@ birth: "1946-05-22"
 death: "2005-11-25"
 nationality: "Northern Irish"
 occupation: ["Athlete", "Football Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/George_best_1976.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:George_best_1976.jpg"
+imageCredit: "Bert Verhoeff for Anefo , NL-HaNA, ANEFO / neg. stroken, 1945-1989, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Best"
 lastUpdated: "2026-02-26"

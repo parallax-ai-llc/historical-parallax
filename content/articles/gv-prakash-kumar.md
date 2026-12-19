@@ -5,7 +5,9 @@ birth: "1987-06-25"
 death: "Unknown"
 nationality: "Indian"
 occupation: ["Musician", "Actor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/GV_Prakash_Kumar_at_Komban_Success_Meet.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:GV_Prakash_Kumar_at_Komban_Success_Meet.jpg"
+imageCredit: "Sriram Narasimhan Silverscreen Media Inc. (https://silverscreen.in), CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/GV_Prakash_Kumar"
 lastUpdated: "2026-02-26"

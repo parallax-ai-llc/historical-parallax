@@ -6,6 +6,8 @@ death: "-52-01-01"
 nationality: "Roman Republic"
 occupation: ["Political Criminal", "Gang Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/PClodius.imaginesillvstri00fulv_0026.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APClodius.imaginesillvstri00fulv_0026.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Clodius_Pulcher"
 lastUpdated: "2026-02-26"

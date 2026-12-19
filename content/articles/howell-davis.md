@@ -5,7 +5,9 @@ birth: "1690-01-01"
 death: "1719-06-19"
 nationality: "Wales"
 occupation: ["Pirate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b6/HowellDavies.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:HowellDavies.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Howell_Davis"
 lastUpdated: "2026-02-26"

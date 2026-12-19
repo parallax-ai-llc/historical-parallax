@@ -5,7 +5,9 @@ birth: "1968-02-09"
 death: "Unknown"
 nationality: "Indian-American"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Nikesh_Arora_TechCrunch_Disrupt_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nikesh_Arora_TechCrunch_Disrupt_2015.jpg"
+imageCredit: "TechCrunch, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nikesh_Arora"
 lastUpdated: "2026-02-21"

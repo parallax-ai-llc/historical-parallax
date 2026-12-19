@@ -6,6 +6,9 @@ occupation: ["Esports Player", "CS Pro", "Rifler"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Olofmeister"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Olofmeister_2020_interview_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Olofmeister_2020_interview_crop.jpg"
+imageCredit: "BLAST Premier, CC BY 3.0"
 ---
 
 ## Summary

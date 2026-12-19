@@ -5,7 +5,9 @@ birth: "1924-02-26"
 death: "2000-06-19"
 nationality: "Japan"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f7/Noboru_Takeshita_19871106.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Noboru_Takeshita_19871106.jpg"
+imageCredit: "内閣官房内閣広報室, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Noboru_Takeshita"
 lastUpdated: "2026-02-26"

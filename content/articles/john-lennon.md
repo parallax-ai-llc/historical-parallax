@@ -6,6 +6,8 @@ death: "1980-12-08"
 nationality: "England"
 occupation: ["Musician", "Singer", "Songwriter", "Peace Activist", "Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/John_Lennon_1969_%28cropped%29.jpg/800px-John_Lennon_1969_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Lennon_1969_(cropped).jpg"
+imageCredit: "Joost Evers / Anefo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Lennon"
 lastUpdated: "2026-01-03"

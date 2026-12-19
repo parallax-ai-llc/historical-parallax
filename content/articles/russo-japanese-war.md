@@ -6,6 +6,8 @@ death: "1905-09-05"
 nationality: "East Asia"
 occupation: ["Historical Event", "War", "Modern War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/RUSSOJAPANESEWARIMAGE.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARUSSOJAPANESEWARIMAGE.jpg"
+imageCredit: "Original uploader and author was Dustandshadow at en.wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Russo-Japanese_War"
 lastUpdated: "2026-02-21"

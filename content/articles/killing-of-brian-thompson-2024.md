@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Homicide", "Criminal Case"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/00/Shooting_of_Brian_Thompson_CCTV_frame_01.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShooting_of_Brian_Thompson_CCTV_frame_01.png"
+imageCredit: "No human author, CCTV, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Killing_of_Brian_Thompson"
 lastUpdated: "2026-10-02"

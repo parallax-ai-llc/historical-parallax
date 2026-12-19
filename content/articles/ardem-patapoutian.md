@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Armenian-American"
 occupation: ["Molecular Biologist", "Neuroscientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Ardem_Patapoutian_by_C_Michel_67_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AArdem_Patapoutian_by_C_Michel_67_(cropped).jpg"
+imageCredit: "Christopher Michel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ardem_Patapoutian"
 lastUpdated: "2026-02-21"

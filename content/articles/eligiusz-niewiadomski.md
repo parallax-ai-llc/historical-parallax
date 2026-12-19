@@ -6,6 +6,8 @@ death: "1923-01-31"
 nationality: "Poland"
 occupation: ["Assassin"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/20/E_Niewiadomski.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AE_Niewiadomski.jpg"
+imageCredit: "Polish press agency, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eligiusz_Niewiadomski"
 lastUpdated: "2026-02-26"

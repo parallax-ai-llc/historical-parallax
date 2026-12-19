@@ -4,6 +4,8 @@ birth: "1961-12-25"
 nationality: "British"
 occupation: ["Socialite", "Convicted Sex Trafficker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2d/Ghislaine_Maxwell_2007.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGhislaine_Maxwell_2007.jpg"
+imageCredit: "Ghislaine Maxwell, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ghislaine_Maxwell"
 lastUpdated: "2025-12-22"

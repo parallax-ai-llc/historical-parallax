@@ -5,7 +5,9 @@ birth: "1943-07-05"
 death: "1943-07-23"
 nationality: "Soviet Union"
 occupation: ["Historical Event", "Battle", "World War II"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Battle_of_Kursk_%28map%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Battle_of_Kursk_(map).jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Kursk"
 lastUpdated: "2026-02-21"

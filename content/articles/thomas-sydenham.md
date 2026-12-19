@@ -6,6 +6,8 @@ death: "1689-12-29"
 nationality: "English"
 occupation: ["Physician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/78/Thomas_Sydenham_by_Mary_Beale.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThomas_Sydenham_by_Mary_Beale.jpg"
+imageCredit: "Mary Beale, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thomas_Sydenham"
 lastUpdated: "2026-02-21"

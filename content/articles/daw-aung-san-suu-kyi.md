@@ -5,6 +5,8 @@ birth: "1945-06-19"
 nationality: "Myanmar"
 occupation: ["Politician", "Activist", "Nobel Peace Prize Laureate", "State Counsellor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Aung_San_Suu_Kyi_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAung_San_Suu_Kyi_2016.jpg"
+imageCredit: "Foreign and Commonwealth Office, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aung_San_Suu_Kyi"
 lastUpdated: "2026-01-08"

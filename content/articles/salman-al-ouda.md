@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Saudi Arabia"
 occupation: ["Political Prisoner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Salman_al-Ouda_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASalman_al-Ouda_(cropped).jpg"
+imageCredit: "Emad Alhusayni, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Salman_al-Ouda"
 lastUpdated: "2026-02-26"

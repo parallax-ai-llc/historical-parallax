@@ -6,6 +6,8 @@ death: "1949-10-29"
 nationality: "Russian Empire (Greek-Armenian)"
 occupation: ["Mystic", "Philosopher", "Spiritual Teacher", "Composer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Georges_Gurdjieff.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Georges_Gurdjieff.JPG"
+imageCredit: "Janet Flanner-Solita Solano papers., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Gurdjieff"
 lastUpdated: "2026-12-19"

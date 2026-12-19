@@ -5,7 +5,9 @@ birth: "1952-03-15"
 death: "Unknown"
 nationality: "British"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b0/Philip_Green.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Philip_Green.jpg"
+imageCredit: "Katie, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Philip_Green"
 lastUpdated: "2026-02-21"

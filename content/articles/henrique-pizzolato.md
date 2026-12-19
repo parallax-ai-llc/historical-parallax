@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Brazil"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Pizzolato119436.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APizzolato119436.jpg"
+imageCredit: "José Cruz, CC BY 3.0 br"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henrique_Pizzolato"
 lastUpdated: "2026-02-26"

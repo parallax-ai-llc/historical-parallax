@@ -5,7 +5,9 @@ birth: "1955-03-01"
 death: "Unknown"
 nationality: "China"
 occupation: ["Corrupt Official"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Fu_Zhenghua.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fu_Zhenghua.png"
+imageCredit: "Ministry of Home Affairs, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fu_Zhenghua"
 lastUpdated: "2026-02-26"

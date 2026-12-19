@@ -6,6 +6,8 @@ death: "1968-01-01"
 nationality: "Africa"
 occupation: ["Historical Event", "Political", "Decolonization"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/African_nations_order_of_independence_1950-1993.gif"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAfrican_nations_order_of_independence_1950-1993.gif"
+imageCredit: "No machine-readable author provided. Roke~commonswiki assumed (based on copyright claims)., CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Decolonization_of_Africa"
 lastUpdated: "2026-02-21"

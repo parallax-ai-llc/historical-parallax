@@ -6,6 +6,8 @@ death: "1826-07-04"
 nationality: "United States"
 occupation: ["Founding Father", "President", "Diplomat", "Architect", "Philosopher", "Lawyer", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Official_Presidential_portrait_of_Thomas_Jefferson_%28by_Rembrandt_Peale%2C_1800%29%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOfficial_Presidential_portrait_of_Thomas_Jefferson_(by_Rembrandt_Peale%2C_1800)(cropped).jpg"
+imageCredit: "Rembrandt Peale, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thomas_Jefferson"
 lastUpdated: "2025-12-21"

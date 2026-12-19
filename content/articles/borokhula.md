@@ -6,6 +6,8 @@ death: "1217"
 nationality: "Mongolia"
 occupation: ["Military General", "Imperial Guard Commander", "Royal Advisor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/YuanEmperorAlbumGenghisPortrait.jpg/440px-YuanEmperorAlbumGenghisPortrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYuanEmperorAlbumGenghisPortrait.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Boroqul"
 lastUpdated: "2026-01-08"

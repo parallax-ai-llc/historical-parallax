@@ -6,6 +6,9 @@ occupation: ["YouTuber", "Streamer", "Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Penguinz0"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Moistcritical_2026_Documentary_%28cropped_3%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Moistcritical_2026_Documentary_(cropped_3).png"
+imageCredit: "Mike Clum, CC BY-SA 4.0"
 ---
 
 ## Summary

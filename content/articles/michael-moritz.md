@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Welsh-American"
 occupation: ["Venture Capitalist", "Journalist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/63/Michael_Moritz_2013.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMichael_Moritz_2013.jpg"
+imageCredit: "TechCrunch, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michael_Moritz"
 lastUpdated: "2026-12-19"

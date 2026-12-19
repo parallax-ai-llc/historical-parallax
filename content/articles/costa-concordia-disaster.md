@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Italy"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c7/Collision_of_Costa_Concordia_11.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACollision_of_Costa_Concordia_11.jpg"
+imageCredit: "Rvongher, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Costa_Concordia_Disaster"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,9 @@ occupation: ["Actor", "Dancer", "Choreographer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gene_Kelly"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Committee_for_Free_Spain._Portrait_of_M._Woolf_and_Jack_%28possibly_Captain_Jack_White%29_Taken_for_the_Committee._%28Includes_photo_of_film_star_Gene_Kelly%29._Sep_1946_Slide_2_Trim_Edit.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Committee_for_Free_Spain._Portrait_of_M._Woolf_and_Jack_(possibly_Captain_Jack_White)_Taken_for_the_Committee._(Includes_photo_of_film_star_Gene_Kelly)._Sep_1946_Slide_2_Trim_Edit.png"
+imageCredit: "Metro-Goldwyn-Mayer, Public domain"
 ---
 
 ## Summary

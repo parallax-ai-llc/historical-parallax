@@ -5,7 +5,9 @@ birth: "1919-08-12"
 death: "1971-12-30"
 nationality: "Indian"
 occupation: ["Physicist", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Dr_Vikram_Sarabhai_ISRO.webp"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dr_Vikram_Sarabhai_ISRO.webp"
+imageCredit: "Indian Space Research Organisation (ISRO), GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vikram_Sarabhai"
 lastUpdated: "2026-02-21"

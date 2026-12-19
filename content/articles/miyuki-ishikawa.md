@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japan"
 occupation: ["Serial Killer", "Midwife"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Ishikawa_miyuki_portrait.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIshikawa_miyuki_portrait.png"
+imageCredit: "Unknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Miyuki_Ishikawa"
 lastUpdated: "2026-02-21"

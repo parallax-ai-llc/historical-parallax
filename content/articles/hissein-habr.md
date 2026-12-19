@@ -5,7 +5,9 @@ birth: "1942-08-13"
 death: "2021-08-24"
 nationality: "Chad"
 occupation: ["Dictator", "War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/68/Hiss%C3%A8ne_Habr%C3%A9_1989.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hiss%C3%A8ne_Habr%C3%A9_1989.png"
+imageCredit: "EC - Audiovisual Service, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hissein_Habr%C3%A9"
 lastUpdated: "2026-02-26"

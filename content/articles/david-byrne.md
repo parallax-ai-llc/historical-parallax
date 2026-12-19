@@ -4,6 +4,8 @@ birth: "1952-05-14"
 nationality: "Scottish-American"
 occupation: ["Musician", "Singer", "Songwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/54/David_Byrne_San_Diego.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavid_Byrne_San_Diego.jpg"
+imageCredit: "Raph_PH, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Byrne"
 lastUpdated: "2026-03-12"

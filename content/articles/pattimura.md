@@ -6,6 +6,8 @@ death: "1817-12-16"
 nationality: "Indonesia (Maluku)"
 occupation: ["Military Leader", "Revolutionary", "Freedom Fighter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Lambang_Kodam_Pattimura.svg/574px-Lambang_Kodam_Pattimura.svg.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALambang_Kodam_Pattimura.svg"
+imageCredit: "TNI Angkatan Darat, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pattimura"
 lastUpdated: "2025-01-15"

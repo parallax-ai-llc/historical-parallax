@@ -6,6 +6,8 @@ death: "2012-08-25"
 nationality: "United States"
 occupation: ["Astronaut", "Naval Aviator", "Test Pilot", "Aerospace Engineer", "University Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Neil_Armstrong_pose.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANeil_Armstrong_pose.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Neil_Armstrong"
 lastUpdated: "2025-12-31"

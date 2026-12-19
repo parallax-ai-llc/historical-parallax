@@ -6,6 +6,8 @@ death: "2005-10-10"
 nationality: "Uganda"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2d/President_John_F._Kennedy_with_Prime_Minister_Milton_Obote_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APresident_John_F._Kennedy_with_Prime_Minister_Milton_Obote_(cropped).jpg"
+imageCredit: "Warren K. Leffler, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Milton_Obote"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1944-12-10"
 death: "N/A"
 nationality: "American"
 occupation: ["Monk", "Scholar", "Translator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Ven._Bhikkhu_Bodhi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ven._Bhikkhu_Bodhi.jpg"
+imageCredit: "Venbodhi, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bhikkhu_Bodhi"
 lastUpdated: "2026-02-21"

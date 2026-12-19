@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "International"
 occupation: ["Financial Scandal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Countries_implicated_in_the_Paradise_Papers.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACountries_implicated_in_the_Paradise_Papers.svg"
+imageCredit: "JayCoop, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paradise_Papers"
 lastUpdated: "2026-02-26"

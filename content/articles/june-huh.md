@@ -5,7 +5,9 @@ birth: "1983-06-18"
 death: "Unknown"
 nationality: "Korean-American"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/June_Huh_MacArthur_Fellows_Program_2022.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:June_Huh_MacArthur_Fellows_Program_2022.jpg"
+imageCredit: "John D. and Catherine T. MacArthur Foundation, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/June_Huh"
 lastUpdated: "2026-02-21"

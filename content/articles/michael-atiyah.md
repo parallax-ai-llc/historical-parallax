@@ -6,6 +6,8 @@ death: "2019-01-11"
 nationality: "British-Lebanese"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/af/Michael_Francis_Atiyah.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMichael_Francis_Atiyah.jpg"
+imageCredit: "Gert-Martin Greuel, CC BY-SA 2.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michael_Atiyah"
 lastUpdated: "2026-02-21"

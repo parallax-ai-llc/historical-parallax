@@ -6,6 +6,9 @@ occupation: ["Basketball Player", "Athlete", "Point Guard"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ja_Morant"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Ja_Morant_2021.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ja_Morant_2021.jpg"
+imageCredit: "All-Pro Reels, CC BY-SA 2.0"
 ---
 
 ## Summary

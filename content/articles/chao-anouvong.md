@@ -5,7 +5,9 @@ birth: "1767-01-01"
 death: "1829-02-07"
 nationality: "Kingdom of Vientiane (modern-day Laos)"
 occupation: ["King", "Military Commander", "Rebel Leader"]
-image: "https://commons.wikimedia.org/wiki/File:Vientiane_-_Chao_Anouvong_Statue_-_0010.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/StadAnouvong-entrance-2011_%28version_2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:StadAnouvong-entrance-2011_(version_2).jpg"
+imageCredit: "User: Chaoborus, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anouvong"
 lastUpdated: "2026-01-08"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Turkey"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Mehmet_Aghar_in_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMehmet_Aghar_in_2023.jpg"
+imageCredit: "Press Service of the President of the Republic of Azerbaijan, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mehmet_A%C4%9Far"
 lastUpdated: "2026-02-26"

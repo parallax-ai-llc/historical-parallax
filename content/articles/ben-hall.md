@@ -5,7 +5,9 @@ birth: "1837-05-09"
 death: "1865-05-05"
 nationality: "Australia"
 occupation: ["Bushranger"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1a/Ben_Hall_1863_detail.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ben_Hall_1863_detail.jpg"
+imageCredit: "Freeman Brothers Studio, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ben_Hall_(bushranger)"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "living"
 nationality: "American"
 occupation: ["Physicist", "Computer Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/00/Krazy_Horse_Bennett.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKrazy_Horse_Bennett.jpg"
+imageCredit: "Bruno Massami, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Bennett"
 lastUpdated: "2026-02-21"

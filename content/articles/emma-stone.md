@@ -4,6 +4,8 @@ birth: "1988-11-06"
 nationality: "American"
 occupation: ["Actress", "Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/23/Emma_Stone_at_the_2025_Venice_Film_Festival-6313_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmma_Stone_at_the_2025_Venice_Film_Festival-6313_(cropped).jpg"
+imageCredit: "Harald Krichel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emma_Stone"
 lastUpdated: "2026-03-12"

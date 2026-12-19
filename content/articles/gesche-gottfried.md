@@ -5,7 +5,9 @@ birth: "1785-03-06"
 death: "1831-04-21"
 nationality: "Germany"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/59/GescheGottfried.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:GescheGottfried.jpg"
+imageCredit: "Rudolf Friedrich Suhrlandt, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gesche_Gottfried"
 lastUpdated: "2026-02-26"

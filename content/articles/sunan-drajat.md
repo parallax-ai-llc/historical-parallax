@@ -6,6 +6,8 @@ death: "1522-01-01"
 nationality: "Indonesia (Java)"
 occupation: ["Islamic Scholar", "Religious Leader", "Social Reformer", "Educator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Makam_Sunan_Drajat.jpg/800px-Makam_Sunan_Drajat.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMakam_Sunan_Drajat.jpg"
+imageCredit: "Government of Lamongan, Indonesia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sunan_Drajat"
 lastUpdated: "2026-01-08"

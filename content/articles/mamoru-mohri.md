@@ -5,7 +5,9 @@ birth: "1948-01-29"
 death: "living"
 nationality: "Japanese"
 occupation: ["Astronaut", "Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Mamoru_Mohri_portrait_%284x5_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mamoru_Mohri_portrait_(4x5_cropped).jpg"
+imageCredit: "NASA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mamoru_Mohri"
 lastUpdated: "2026-02-21"

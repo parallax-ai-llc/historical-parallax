@@ -5,7 +5,9 @@ birth: "1977-11-22"
 death: "2020-02-19"
 nationality: "Germany"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/FUJI6350_%281%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:FUJI6350_(1).jpg"
+imageCredit: "Christopher Glanzl, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tobias_Rathjen"
 lastUpdated: "2026-02-26"

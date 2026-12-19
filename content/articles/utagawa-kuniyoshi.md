@@ -5,7 +5,9 @@ birth: "1798-01-01"
 death: "1861-04-14"
 nationality: "Japanese"
 occupation: ["Printmaker", "Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/69/Utagawa-Kuniyoshi%2C_Self-Portrait%2C_Shunga_album%2C_1839.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Utagawa-Kuniyoshi%2C_Self-Portrait%2C_Shunga_album%2C_1839.jpg"
+imageCredit: "Utagawa Kuniyoshi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Utagawa_Kuniyoshi"
 lastUpdated: "2026-02-21"

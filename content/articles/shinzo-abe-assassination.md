@@ -6,6 +6,8 @@ death: "2022-07-08"
 nationality: "Japan"
 occupation: ["Assassin"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/The_vicinity_of_Kintetsu_Yamato-Saidaiji_station_northern_entrance_on_8th_July_2022.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThe_vicinity_of_Kintetsu_Yamato-Saidaiji_station_northern_entrance_on_8th_July_2022.jpg"
+imageCredit: "Tokumeigakarinoaoshima, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shinzo_Abe_assassination"
 lastUpdated: "2026-02-26"

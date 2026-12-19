@@ -7,6 +7,8 @@ coordinates: [-77.0502, 38.8951]
 category: ["Espionage", "Politics", "USA", "Corruption"]
 outcome: "Resignation of President Nixon"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Nixon_Farewell.jpg/800px-Nixon_Farewell.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANixon_Farewell.jpg"
+imageCredit: "White House Photo Office Collection, 01/20/1969 - 08/09/1974; Nixon Presidential Materials Staff, College Park, MD. ARC, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Watergate_scandal"
 lastUpdated: "2025-12-22"

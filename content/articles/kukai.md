@@ -6,6 +6,8 @@ death: "0835-04-22"
 nationality: "Japanese"
 occupation: ["Monk", "Scholar", "Calligrapher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Eight_Patriarchs_of_the_Shingon_Sect_of_Buddhism_Kukai_Cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEight_Patriarchs_of_the_Shingon_Sect_of_Buddhism_Kukai_Cropped.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kukai"
 lastUpdated: "2026-02-21"

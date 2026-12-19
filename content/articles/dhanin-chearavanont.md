@@ -5,7 +5,9 @@ birth: "1939-04-19"
 death: "Unknown"
 nationality: "Thai"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/%E0%B8%98%E0%B8%99%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B9%8C_%E0%B9%80%E0%B8%88%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%A7%E0%B8%99%E0%B8%99%E0%B8%97%E0%B9%8C_Dhanin_Chearavanont_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E0%B8%98%E0%B8%99%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B9%8C_%E0%B9%80%E0%B8%88%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%A7%E0%B8%99%E0%B8%99%E0%B8%97%E0%B9%8C_Dhanin_Chearavanont_(cropped).jpg"
+imageCredit: "TNN Online, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dhanin_Chearavanont"
 lastUpdated: "2026-02-21"

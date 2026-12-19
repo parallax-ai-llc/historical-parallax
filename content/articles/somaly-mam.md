@@ -5,7 +5,9 @@ birth: "1970-01-01"
 death: "Unknown"
 nationality: "Cambodia"
 occupation: ["Fraudster"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/08/Somaly_Mam%2C_2013.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Somaly_Mam%2C_2013.jpg"
+imageCredit: "Cropped from photo by TheIRD, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Somaly_Mam"
 lastUpdated: "2026-02-26"

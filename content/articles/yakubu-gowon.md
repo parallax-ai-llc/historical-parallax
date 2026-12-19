@@ -5,7 +5,9 @@ birth: "1934-10-19"
 death: "Unknown"
 nationality: "Nigeria"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/Gen._Yakubu_Gowon_GCFR_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gen._Yakubu_Gowon_GCFR_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yakubu_Gowon"
 lastUpdated: "2026-02-21"

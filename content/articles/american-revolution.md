@@ -6,6 +6,8 @@ death: "1783-09-03"
 nationality: "United States"
 occupation: ["Historical Event", "Revolution", "Independence"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADeclaration_of_Independence_(1819)%2C_by_John_Trumbull.jpg"
+imageCredit: "John Trumbull, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/American_Revolution"
 lastUpdated: "2026-02-21"

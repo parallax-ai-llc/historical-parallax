@@ -5,7 +5,9 @@ birth: "1936-09-25"
 death: "2020-09-15"
 nationality: "Mali"
 occupation: ["Dictator", "Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Moussa_Traor%C3%A9%2C_1989_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Moussa_Traor%C3%A9%2C_1989_(cropped).png"
+imageCredit: "European Communities, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Moussa_Traor%C3%A9"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1871-08-30"
 death: "1937-10-19"
 nationality: "New Zealander-British"
 occupation: ["Physicist", "Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Sir_Ernest_Rutherford_LCCN2014716719_-_restoration1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sir_Ernest_Rutherford_LCCN2014716719_-_restoration1.jpg"
+imageCredit: "Bain News Service, publisher Restored by: Bammesk, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ernest_Rutherford"
 lastUpdated: "2026-02-21"

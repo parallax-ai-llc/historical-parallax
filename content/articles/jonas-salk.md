@@ -6,6 +6,8 @@ death: "1995-06-23"
 nationality: "United States"
 occupation: ["Medical Researcher", "Virologist", "Epidemiologist", "Physician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Jonas_Salk_candid.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJonas_Salk_candid.jpg"
+imageCredit: "SAS Scandinavian Airlines, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jonas_Salk"
 lastUpdated: "2025-12-28"

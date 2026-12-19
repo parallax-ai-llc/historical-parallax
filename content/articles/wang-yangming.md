@@ -6,6 +6,8 @@ death: "1529-01-09"
 nationality: "Chinese"
 occupation: ["Philosopher", "Military Leader", "Confucian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/%E7%8E%8B%E5%AE%88%E4%BB%81.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E7%8E%8B%E5%AE%88%E4%BB%81.jpg"
+imageCredit: "Shen Junhui (沈俊繪), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wang_Yangming"
 lastUpdated: "2026-02-21"

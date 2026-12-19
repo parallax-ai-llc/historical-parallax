@@ -6,6 +6,8 @@ death: "1944-01-14"
 nationality: "Vietnam"
 occupation: ["Emperor", "Painter", "Sculptor", "Resistance Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Emperor_Ham_Nghi.jpg/800px-Emperor_Ham_Nghi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmperor_Ham_Nghi.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/H%C3%A0m_Nghi"
 lastUpdated: "2026-01-08"

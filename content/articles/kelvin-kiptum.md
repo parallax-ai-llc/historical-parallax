@@ -6,6 +6,8 @@ death: "2024-02-11"
 nationality: "Kenyan"
 occupation: ["Athlete", "Marathon Runner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d0/Kelvin_Kiptum_%28KEN%29_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKelvin_Kiptum_(KEN)_2023.jpg"
+imageCredit: "Katie Chan, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kelvin_Kiptum"
 lastUpdated: "2026-02-26"

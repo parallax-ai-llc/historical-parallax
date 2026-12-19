@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Cayman Islands"
 occupation: ["Financial Scandal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/14/A_terracotta_lekanis_dish_depicting_dawn_eos_on_chariot_with_four_horses_eros_a_woman_and_a_swan_late_4th_century_metropolitan_museum_of_art_cropped_detail_eos.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AA_terracotta_lekanis_dish_depicting_dawn_eos_on_chariot_with_four_horses_eros_a_woman_and_a_swan_late_4th_century_metropolitan_museum_of_art_cropped_detail_eos.jpg"
+imageCredit: "Unknown, Deiadameian (cropped detail), CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/EOS"
 lastUpdated: "2026-02-26"

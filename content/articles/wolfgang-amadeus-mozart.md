@@ -5,6 +5,8 @@ death: "1791-12-05"
 nationality: "Austrian (Salzburg)"
 occupation: ["Composer", "Pianist", "Violinist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Wolfgang-amadeus-mozart_1.jpg/800px-Wolfgang-amadeus-mozart_1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWolfgang-amadeus-mozart_1.jpg"
+imageCredit: "Barbara Krafft, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
 lastUpdated: "2025-12-22"

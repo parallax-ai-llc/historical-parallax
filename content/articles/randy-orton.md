@@ -4,6 +4,8 @@ birth: "1980-04-01"
 nationality: "American"
 occupation: ["Professional Wrestler"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Randy_Orton_RR24_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARandy_Orton_RR24_(cropped).jpg"
+imageCredit: "Diego Serrano, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Randy_Orton"
 lastUpdated: "2026-03-12"

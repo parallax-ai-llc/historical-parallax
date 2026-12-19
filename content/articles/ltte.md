@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Sri Lanka"
 occupation: ["Criminal Event"]
-image: "https://upload.wikimedia.org/wikipedia/en/a/a6/Ltte_emblem.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9b/Tamil_Eelam_Flag.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tamil_Eelam_Flag.svg"
+imageCredit: "Tyiqnqnenq, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/LTTE"
 lastUpdated: "2026-02-26"

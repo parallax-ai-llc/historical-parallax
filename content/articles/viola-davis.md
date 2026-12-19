@@ -6,6 +6,9 @@ occupation: ["Actress", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Viola_Davis"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Viola_Davis_2026_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Viola_Davis_2026_(cropped).jpg"
+imageCredit: "Maryland GovPics, CC BY 4.0"
 ---
 
 ## Summary

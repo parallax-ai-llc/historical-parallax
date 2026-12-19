@@ -6,6 +6,8 @@ death: "1534-03-05"
 nationality: "Italian"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Antonio_Allegri_da_Correggio.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAntonio_Allegri_da_Correggio.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Correggio"
 lastUpdated: "2026-02-21"

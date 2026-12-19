@@ -6,6 +6,8 @@ death: "1971-01-01"
 nationality: "Japan"
 occupation: ["Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Sada_Abe_portrait.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASada_Abe_portrait.JPG"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sada_Abe"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,9 @@ occupation: ["Voice Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Natsuki_Hanae"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a6/Natsuki_Hanae_by_Gage_Skidmore.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Natsuki_Hanae_by_Gage_Skidmore.jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 3.0"
 ---
 
 ## Summary

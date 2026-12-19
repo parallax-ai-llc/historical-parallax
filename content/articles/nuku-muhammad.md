@@ -5,7 +5,9 @@ birth: "1738-01-01"
 death: "1805-11-14"
 nationality: "Indonesia (Tidore)"
 occupation: ["Sultan", "Military Commander", "Anti-Colonial Resistance Leader"]
-image: "https://www.dreamstime.com/sultan-nuku-muhammad-amiruddin-indonesia-tidore-hero-patriotic-indonesian-man-warrior-fighter-brave-leader-maluku-island-sultan-image347554676"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/20/Nuku_Muhammad_Amiruddin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nuku_Muhammad_Amiruddin.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nuku_of_Tidore"
 lastUpdated: "2026-01-15"

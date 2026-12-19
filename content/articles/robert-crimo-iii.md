@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "United States"
 occupation: ["Mass Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Highland_Park_IL_police_after_shooting.jpg/3840px-Highland_Park_IL_police_after_shooting.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHighland_Park_IL_police_after_shooting.jpg"
+imageCredit: "Meme Star27, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Highland_Park_parade_shooting"
 lastUpdated: "2026-02-26"

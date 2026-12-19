@@ -7,6 +7,9 @@ occupation: ["Economist", "Political Scientist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Friedrich_List"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Friedrich_List_1845_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Friedrich_List_1845_crop.jpg"
+imageCredit: "Josef Kriehuber, Public domain"
 ---
 
 ## Summary

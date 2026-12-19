@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Austria"
 occupation: ["Kidnapping Victim"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Haus_familie_f.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHaus_familie_f.jpg"
+imageCredit: "wisdom, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elizabeth_Fritzl"
 lastUpdated: "2026-02-26"

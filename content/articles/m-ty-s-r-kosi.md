@@ -5,7 +5,9 @@ birth: "1892-03-09"
 death: "1971-02-05"
 nationality: "Hungary"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/54/M%C3%A1ty%C3%A1s_R%C3%A1kosi_General_Secretary_of_the_Hungarian_Communist_Party_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:M%C3%A1ty%C3%A1s_R%C3%A1kosi_General_Secretary_of_the_Hungarian_Communist_Party_(cropped).jpg"
+imageCredit: "Unknown photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/M%C3%A1ty%C3%A1s_R%C3%A1kosi"
 lastUpdated: "2026-02-26"

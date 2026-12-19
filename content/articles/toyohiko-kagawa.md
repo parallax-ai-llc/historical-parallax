@@ -5,7 +5,9 @@ birth: "1888-07-10"
 death: "1960-04-23"
 nationality: "Japanese"
 occupation: ["Social Reformer", "Pastor", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/KAGAWA_Toyohiko_young.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:KAGAWA_Toyohiko_young.JPG"
+imageCredit: "賀川豊彦記念・松沢資料館, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Toyohiko_Kagawa"
 lastUpdated: "2026-02-21"

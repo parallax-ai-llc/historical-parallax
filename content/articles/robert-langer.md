@@ -6,6 +6,8 @@ death: "living"
 nationality: "American"
 occupation: ["Chemical Engineer", "Biomedical Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Robert_Langer_in_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_Langer_in_2023.jpg"
+imageCredit: "cmichel67, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Langer"
 lastUpdated: "2026-02-21"

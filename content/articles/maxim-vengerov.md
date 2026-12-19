@@ -4,6 +4,8 @@ birth: "1974-08-20"
 nationality: "Israeli-Russian"
 occupation: ["Violinist", "Conductor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Vengerovfestival.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVengerovfestival.jpg"
+imageCredit: "Mrlibvid1, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maxim_Vengerov"
 lastUpdated: "2026-03-12"

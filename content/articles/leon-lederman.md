@@ -6,6 +6,8 @@ death: "2018-10-03"
 nationality: "American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/HD.3F.001_%2811086394836%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHD.3F.001_(11086394836).jpg"
+imageCredit: "ENERGY.GOV, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leon_Lederman"
 lastUpdated: "2026-02-21"

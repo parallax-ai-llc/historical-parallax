@@ -6,6 +6,8 @@ death: "1892-01-31"
 nationality: "English"
 occupation: ["Pastor", "Preacher", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Charles_Haddon_Spurgeon_by_Alexander_Melville.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_Haddon_Spurgeon_by_Alexander_Melville.jpg"
+imageCredit: "Alexander Melville, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Spurgeon"
 lastUpdated: "2026-02-21"

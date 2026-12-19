@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Sri Lanka"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Sri_Lanka_North_Eastern_Province_locator_map.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sri_Lanka_North_Eastern_Province_locator_map.svg"
+imageCredit: "User:Jeroen, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sri_Lankan_Civil_War"
 lastUpdated: "2026-02-26"

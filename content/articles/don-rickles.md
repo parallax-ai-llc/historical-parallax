@@ -7,6 +7,9 @@ occupation: ["Comedian", "Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Don_Rickles"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/55/Don_Rickles_1973.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Don_Rickles_1973.JPG"
+imageCredit: "Joseph Scandore-management, Public domain"
 ---
 
 ## Summary

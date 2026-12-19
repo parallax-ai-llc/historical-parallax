@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Pianist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Kun-Woo_Paik.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKun-Woo_Paik.jpg"
+imageCredit: "Korea.net / Korean Culture and Information Service (Cheong Wa Dae), CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kun-woo_Paik"
 lastUpdated: "2026-02-21"

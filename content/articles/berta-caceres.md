@@ -5,7 +5,9 @@ birth: "1971-03-04"
 death: "2016-03-02"
 nationality: "Honduran"
 occupation: ["Environmental Activist", "Indigenous Rights Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Berta_C%C3%A1ceres_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Berta_C%C3%A1ceres_(cropped).jpg"
+imageCredit: "UN Environment, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Berta_C%C3%A1ceres"
 lastUpdated: "2026-03-17"

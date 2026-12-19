@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Soviet Union"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Vinnycia16.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVinnycia16.jpg"
+imageCredit: "Ukrainian American Youth Association, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Great_Purge"
 lastUpdated: "2026-02-26"

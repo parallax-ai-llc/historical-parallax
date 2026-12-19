@@ -6,6 +6,8 @@ death: "2019-05-24"
 nationality: "United States"
 occupation: ["Theoretical Physicist", "Nobel Laureate", "Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Murray_Gell-Mann_-_World_Economic_Forum_Annual_Meeting_2012.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMurray_Gell-Mann_-_World_Economic_Forum_Annual_Meeting_2012.jpg"
+imageCredit: "World Economic Forum, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Murray_Gell-Mann"
 lastUpdated: "2025-12-28"

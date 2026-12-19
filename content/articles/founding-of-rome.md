@@ -5,7 +5,9 @@ birth: "0753-04-21"
 death: "0753-04-21"
 nationality: "Italy"
 occupation: ["Historical Event", "Empire", "Ancient History"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Kapitolinische_W%C3%B6lfin_Museum_Capitolini.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kapitolinische_W%C3%B6lfin_Museum_Capitolini.jpg"
+imageCredit: "Rabax63, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Founding_of_Rome"
 lastUpdated: "2026-02-21"

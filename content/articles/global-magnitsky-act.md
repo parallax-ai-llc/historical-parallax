@@ -5,7 +5,9 @@ birth: "2016-12-23"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Legislative Response"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5c/Great_Seal_of_the_United_States_%28obverse%29.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Great_Seal_of_the_United_States_(obverse).svg"
+imageCredit: "U.S. Government, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Global_Magnitsky_Act"
 lastUpdated: "2026-02-26"

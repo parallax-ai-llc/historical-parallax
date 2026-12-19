@@ -7,6 +7,9 @@ occupation: ["Photographer", "Fashion Photographer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_Lindbergh"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/92/Peter_Lindbergh_by_Stefan_Rappo_2015_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Peter_Lindbergh_by_Stefan_Rappo_2015_(cropped).jpg"
+imageCredit: "Fanzineredwiki, CC BY-SA 4.0"
 ---
 
 ## Summary

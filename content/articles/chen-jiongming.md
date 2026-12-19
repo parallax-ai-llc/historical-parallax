@@ -6,6 +6,8 @@ death: "1933-09-22"
 nationality: "China"
 occupation: ["Military Leader", "Statesman", "Revolutionary", "Federalist Politician", "Governor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/%E9%99%B3%E7%82%AF%E6%98%8E.jpg/800px-%E9%99%B3%E7%82%AF%E6%98%8E.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%E9%99%B3%E7%82%AF%E6%98%8E.jpg"
+imageCredit: "《新中國》 1920 年 第2卷 第5期, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chen_Jiongming"
 lastUpdated: "2025-01-07"

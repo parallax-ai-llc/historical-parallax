@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "German"
 occupation: ["Athlete", "Olympic Champion", "Swimmer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Kristin_Otto_1986.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKristin_Otto_1986.jpg"
+imageCredit: "Bundesarchiv_Bild_183-1986-1220-023,_Cornelis_Sirch,_Kathrin_Zimmermann,_Kristin_Otto.jpg: Sindermann, Jürgen derivative, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kristin_Otto"
 lastUpdated: "2026-02-26"

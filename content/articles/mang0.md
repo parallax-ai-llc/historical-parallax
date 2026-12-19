@@ -6,6 +6,9 @@ occupation: ["Esports Player", "Smash Bros Pro", "Streamer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mang0"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Mango_at_Big_House_7_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mango_at_Big_House_7_(cropped).jpg"
+imageCredit: "Sarah Mansfield, CC0"
 ---
 
 ## Summary

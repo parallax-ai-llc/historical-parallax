@@ -6,6 +6,8 @@ death: "1884-05-13"
 nationality: "American"
 occupation: ["Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/48/Cyrus_McCormick_engraving.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACyrus_McCormick_engraving.png"
+imageCredit: "Cyrus_McCormick_engraving.jpg: George Smillie[1] derivative work: — raeky (talk | edits), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cyrus_McCormick"
 lastUpdated: "2026-02-26"

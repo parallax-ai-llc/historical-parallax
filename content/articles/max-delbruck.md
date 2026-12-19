@@ -7,6 +7,8 @@ death: "1981-03-09"
 nationality: "German-American"
 occupation: ["Biophysicist", "Geneticist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/93/Maxdelbr%C3%BCck-cr.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMaxdelbr%C3%BCck-cr.jpg"
+imageCredit: "The original uploader was MalteAhrens at German Wikipedia., CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Max_Delbr%C3%BCck"
 lastUpdated: "2026-12-19"

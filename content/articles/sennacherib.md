@@ -6,6 +6,8 @@ death: "-681-01-01"
 nationality: "Assyria"
 occupation: ["Conqueror", "War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Sanherib-tr-4271.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASanherib-tr-4271.jpg"
+imageCredit: "Timo Roller, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sennacherib"
 lastUpdated: "2026-02-26"

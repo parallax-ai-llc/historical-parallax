@@ -6,6 +6,8 @@ death: "2024-09-29"
 nationality: "United States"
 occupation: ["Natural Disaster", "Hurricane"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1a/Helene_2024-09-27_0146Z.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHelene_2024-09-27_0146Z.jpg"
+imageCredit: "ABI imagery from NOAA'S GOES-16 Satellite, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hurricane_Helene"
 lastUpdated: "2026-10-02"

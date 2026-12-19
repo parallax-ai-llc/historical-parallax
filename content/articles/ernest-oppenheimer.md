@@ -5,7 +5,9 @@ birth: "1880-05-22"
 death: "1957-11-25"
 nationality: "South African-German"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/85/Oppenheimer1945_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Oppenheimer1945_(cropped).jpg"
+imageCredit: "Koos Raucamp (ANEFO), CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ernest_Oppenheimer"
 lastUpdated: "2026-02-21"

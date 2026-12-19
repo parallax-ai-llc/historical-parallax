@@ -6,6 +6,8 @@ death: "1917-02-11"
 nationality: "Brazilian"
 occupation: ["Physician", "Epidemiologist", "Bacteriologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Oswaldo_cruz.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOswaldo_cruz.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oswaldo_Cruz"
 lastUpdated: "2026-02-21"

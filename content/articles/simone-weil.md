@@ -5,7 +5,9 @@ birth: "1909-02-03"
 death: "1943-08-24"
 nationality: "French"
 occupation: ["Philosopher", "Mystic", "Activist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f1/Simone_Weil_1943.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Simone_Weil_1943.jpg"
+imageCredit: "Unknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Simone_Weil"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1856-05-04"
 nationality: "American"
 occupation: ["Surgeon", "Educator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Dr.JohnWarren_with_skull.gif"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADr.JohnWarren_with_skull.gif"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Collins_Warren"
 lastUpdated: "2026-02-21"

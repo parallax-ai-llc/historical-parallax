@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russia"
 occupation: ["Systemic Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Abramovich_Chukotka_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAbramovich_Chukotka_(cropped).jpg"
+imageCredit: "Marina Lystseva, GFDL 1.2"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Russian_Kleptocracy"
 lastUpdated: "2026-02-26"

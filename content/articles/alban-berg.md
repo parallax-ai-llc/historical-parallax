@@ -6,6 +6,8 @@ death: "1935-12-24"
 nationality: "Austrian"
 occupation: ["Composer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/87/Alban_Berg_%281885%E2%80%931935%29_~1930_%C2%A9_Max_Fenichel_%281885%E2%80%931942%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlban_Berg_(1885%E2%80%931935)_~1930_%C2%A9_Max_Fenichel_(1885%E2%80%931942).jpg"
+imageCredit: "Max Fenichel, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alban_Berg"
 lastUpdated: "2026-02-21"

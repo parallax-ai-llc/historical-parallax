@@ -6,6 +6,8 @@ death: "1929-02-28"
 nationality: "Austrian"
 occupation: ["Physician", "Immunologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/90/Pirquet.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APirquet.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Clemens_von_Pirquet"
 lastUpdated: "2026-02-21"

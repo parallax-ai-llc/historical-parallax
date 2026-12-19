@@ -5,7 +5,9 @@ birth: "1813-01-01"
 death: "1890-02-19"
 nationality: "Indian Parsi"
 occupation: ["Social Activist", "Community Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5a/Maneckji_Limji_Hataria.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Maneckji_Limji_Hataria.jpg"
+imageCredit: "Unknown photographerUnknown photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maneckji_Limji_Hataria"
 lastUpdated: "2026-02-21"

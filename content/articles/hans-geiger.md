@@ -6,6 +6,8 @@ death: "1945-09-24"
 nationality: "German"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Hans_geiger.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHans_geiger.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hans_Geiger"
 lastUpdated: "2026-12-19"

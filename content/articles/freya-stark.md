@@ -6,6 +6,8 @@ death: "1993-05-09"
 nationality: "British"
 occupation: ["Explorer", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Dame_Freya_Madeline_Stark_%281923%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADame_Freya_Madeline_Stark_(1923).jpg"
+imageCredit: "Herbert Arnould Olivier, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freya_Stark"
 lastUpdated: "2026-12-19"

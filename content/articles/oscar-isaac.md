@@ -4,6 +4,8 @@ birth: "1979-03-09"
 nationality: "Guatemalan-American"
 occupation: ["Actor", "Musician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Oscar_Isaac_at_82nd_Venice_International_Film_Festival-1_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOscar_Isaac_at_82nd_Venice_International_Film_Festival-1_(cropped).jpg"
+imageCredit: "LucaFazPhoto, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oscar_Isaac"
 lastUpdated: "2026-03-12"

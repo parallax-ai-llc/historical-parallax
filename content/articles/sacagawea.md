@@ -6,6 +6,8 @@ death: "1812-12-20"
 nationality: "American (Lemhi Shoshone)"
 occupation: ["Explorer", "Interpreter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/Detail_Lewis_%26_Clark_at_Three_Forks.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADetail_Lewis_%26_Clark_at_Three_Forks.jpg"
+imageCredit: "Edgar Samuel Paxson, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sacagawea"
 lastUpdated: "2026-02-26"

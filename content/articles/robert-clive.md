@@ -6,6 +6,8 @@ death: "1774-11-22"
 nationality: "United Kingdom"
 occupation: ["War Criminal", "Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/60/Robert_Clive%2C_1st_Baron_Clive_by_Nathaniel_Dance%2C_%28later_Sir_Nathaniel_Dance-Holland%2C_Bt%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_Clive%2C_1st_Baron_Clive_by_Nathaniel_Dance%2C_(later_Sir_Nathaniel_Dance-Holland%2C_Bt).jpg"
+imageCredit: "Nathaniel Dance, (later Sir Nathaniel Dance-Holland, Bt) (died 1811), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Clive"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1896-03-01"
 nationality: "Ethiopia"
 occupation: ["Historical Event", "Battle", "Colonial War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/33/Adoua_1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAdoua_1.jpg"
+imageCredit: "The Graphic, from details supplied by survivors, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Adwa"
 lastUpdated: "2026-02-21"

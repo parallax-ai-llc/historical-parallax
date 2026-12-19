@@ -5,7 +5,9 @@ birth: "1839-03-08"
 death: "1913-08-03"
 nationality: "American"
 occupation: ["Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Stamps_of_Romania%2C_2013-34.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stamps_of_Romania%2C_2013-34.jpg"
+imageCredit: "Post of Romania, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Josephine_Cochrane"
 lastUpdated: "2026-02-21"

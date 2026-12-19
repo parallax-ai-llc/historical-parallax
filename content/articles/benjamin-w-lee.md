@@ -5,7 +5,9 @@ birth: "1935-02-01"
 death: "1977-06-01"
 nationality: "Korean-American"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/73/PortraitBen.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:PortraitBen.jpg"
+imageCredit: "Fermilab, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Benjamin_W._Lee"
 lastUpdated: "2026-02-26"

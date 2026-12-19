@@ -5,7 +5,9 @@ birth: "1862-03-14"
 death: "1951-04-09"
 nationality: "Norwegian"
 occupation: ["Physicist", "Meteorologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Vilhelm_Bjerknes_Bust_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vilhelm_Bjerknes_Bust_01.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vilhelm_Bjerknes"
 lastUpdated: "2026-02-21"

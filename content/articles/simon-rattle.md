@@ -6,6 +6,9 @@ occupation: ["Conductor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Simon_Rattle"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Simon_Rattle_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Simon_Rattle_(cropped).jpg"
+imageCredit: "Petra Hajská, CC BY-SA 4.0"
 ---
 
 ## Summary

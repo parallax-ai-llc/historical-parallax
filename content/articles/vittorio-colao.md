@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Italian"
 occupation: ["Entrepreneur", "Telecom Executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Vittorio_Colao_2015_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVittorio_Colao_2015_(cropped).jpg"
+imageCredit: "Ministry of Finance of India, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vittorio_Colao"
 lastUpdated: "2026-02-21"

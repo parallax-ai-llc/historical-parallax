@@ -5,7 +5,9 @@ birth: "1918-11-09"
 death: "1996-09-17"
 nationality: "United States"
 occupation: ["Corrupt Politician", "Vice President"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/10/Spiro_Agnew.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Spiro_Agnew.jpg"
+imageCredit: "Seems to be his official VPOTUS portrait, and a small version is licensed as such at Wikipedia., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Spiro_Agnew"
 lastUpdated: "2026-02-21"

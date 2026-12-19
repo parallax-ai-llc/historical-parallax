@@ -6,6 +6,9 @@ occupation: ["Basketball Player", "Athlete", "Point Guard"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trae_Young"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Washington_Wizards_vs._Orlando_Magic_%2855682386647%29_HQ_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Washington_Wizards_vs._Orlando_Magic_(55682386647)_HQ_(cropped).jpg"
+imageCredit: "All-Pro Reels, CC BY-SA 4.0"
 ---
 
 ## Summary

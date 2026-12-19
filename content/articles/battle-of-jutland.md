@@ -5,7 +5,9 @@ birth: "1916-05-31"
 death: "1916-06-01"
 nationality: "Europe"
 occupation: ["Historical Event", "Battle", "Naval Battle"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/42/Map_of_the_Battle_of_Jutland%2C_1916.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Map_of_the_Battle_of_Jutland%2C_1916.svg"
+imageCredit: "Grandiose, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Jutland"
 lastUpdated: "2026-02-21"

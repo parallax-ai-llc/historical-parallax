@@ -6,6 +6,8 @@ death: "1883-09-03"
 nationality: "Russia"
 occupation: ["Novelist", "Short Story Writer", "Playwright", "Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Turgenev_by_Repin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATurgenev_by_Repin.jpg"
+imageCredit: "Ilya Repin, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ivan_Turgenev"
 lastUpdated: "2025-12-30"

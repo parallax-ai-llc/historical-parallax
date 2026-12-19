@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Basketball Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/de/Oscar_Robertson_2024.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOscar_Robertson_2024.jpg"
+imageCredit: "Governor Eric Holcomb, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oscar_Robertson"
 lastUpdated: "2026-02-26"

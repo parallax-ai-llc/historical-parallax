@@ -4,6 +4,8 @@ birth: "1950-12-12"
 nationality: "Indian"
 occupation: ["Actor", "Film Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Rajinikanth_in_2019.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARajinikanth_in_2019.jpg"
+imageCredit: "Dani Charles Silverscreen Media Inc. (https://silverscreen.in), CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rajinikanth"
 lastUpdated: "2026-03-12"

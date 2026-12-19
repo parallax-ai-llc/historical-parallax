@@ -5,7 +5,9 @@ birth: "1943-02-05"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Nolan_Bushnell_2013_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nolan_Bushnell_2013_(3x4_cropped).jpg"
+imageCredit: "Tech Cocktail, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nolan_Bushnell"
 lastUpdated: "2026-02-21"

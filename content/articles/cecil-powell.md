@@ -6,6 +6,8 @@ death: "1969-08-09"
 nationality: "British"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Cecil_Powell.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACecil_Powell.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cecil_Powell"
 lastUpdated: "2026-02-21"

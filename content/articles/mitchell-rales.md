@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Mitchell_Rales_2018.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMitchell_Rales_2018.jpg"
+imageCredit: "Joe Andrucyk via Maryland GovPics on Flickr, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mitchell_Rales"
 lastUpdated: "2026-02-21"

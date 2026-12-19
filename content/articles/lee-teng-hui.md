@@ -6,6 +6,8 @@ death: "2020-07-30"
 nationality: "Taiwan"
 occupation: ["Politician", "Economist", "President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Lee_Teng-hui_2004-cropped.jpg/800px-Lee_Teng-hui_2004-cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALee_Teng-hui_2004-cropped.jpg"
+imageCredit: "Unknown author, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Teng-hui"
 lastUpdated: "2026-01-08"

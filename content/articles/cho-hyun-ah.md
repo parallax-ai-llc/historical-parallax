@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korea"
 occupation: ["Corrupt Businesswoman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/95/CSIRO_ScienceImage_3083_CSIRO_has_identified_the_ideal_macadamia_preferred_by_consumers.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3083_CSIRO_has_identified_the_ideal_macadamia_preferred_by_consumers.jpg"
+imageCredit: "Carl Davies, CSIRO, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cho_Hyun-ah"
 lastUpdated: "2026-02-26"

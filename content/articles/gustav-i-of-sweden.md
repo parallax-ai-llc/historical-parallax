@@ -6,6 +6,8 @@ death: "1560-09-29"
 nationality: "Sweden"
 occupation: ["King", "Military Leader", "Statesman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/88/Gustav_Vasa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gustav_Vasa.jpg"
+imageCredit: "Jacob Binck, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gustav_I_of_Sweden"
 lastUpdated: "2025-12-25"

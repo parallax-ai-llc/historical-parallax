@@ -5,7 +5,9 @@ birth: "1979-06-30"
 death: "N/A (Imprisoned)"
 nationality: "Pakistan / United States"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Amd_mug_faisal-shahzad.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Amd_mug_faisal-shahzad.jpg"
+imageCredit: "U.S. Marshals Service, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Faisal_Shahzad"
 lastUpdated: "2026-02-26"

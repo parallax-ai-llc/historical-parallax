@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Olympic Champion", "Archer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/KOCIS_Korea_London_OhJinhyek_01_%287730608452%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKOCIS_Korea_London_OhJinhyek_01_(7730608452).jpg"
+imageCredit: "Korea.net / Korean Culture and Information Service (Korean Olympic Committee), CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oh_Jin-hyek"
 lastUpdated: "2026-02-26"

@@ -4,6 +4,8 @@ birth: "1944-01-09"
 nationality: "British"
 occupation: ["Musician", "Guitarist", "Songwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Jimmy_Page_at_the_Echo_music_award_2013.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJimmy_Page_at_the_Echo_music_award_2013.jpg"
+imageCredit: "Avda, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jimmy_Page"
 lastUpdated: "2026-03-12"

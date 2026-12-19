@@ -6,6 +6,8 @@ death: "1992-07-19"
 nationality: "Italy"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/56/PaoloBorsellino.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaoloBorsellino.jpg"
+imageCredit: "UnknownUnknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paolo_Borsellino"
 lastUpdated: "2026-02-26"

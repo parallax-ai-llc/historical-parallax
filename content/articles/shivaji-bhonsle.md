@@ -6,6 +6,8 @@ death: "1680-04-03"
 nationality: "India"
 occupation: ["Historical Criminal", "Rebel"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Shivaji_British_Museum.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShivaji_British_Museum.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shivaji_Bhonsle"
 lastUpdated: "2026-02-26"

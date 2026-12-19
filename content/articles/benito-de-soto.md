@@ -5,7 +5,9 @@ birth: "1805-01-01"
 death: "1832-01-25"
 nationality: "Spain"
 occupation: ["Pirate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/17/Benito_Soto_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Benito_Soto_(cropped).jpg"
+imageCredit: "G. Carlotto, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Benito_de_Soto"
 lastUpdated: "2026-02-26"

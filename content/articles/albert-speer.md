@@ -6,6 +6,8 @@ death: "1981-09-01"
 nationality: "Germany"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Bundesarchiv_Bild_146II-277%2C_Albert_Speer.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_146II-277%2C_Albert_Speer.jpg"
+imageCredit: "Binder (maybe Atelier Binder after Alexander Binders death in 1929), CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Albert_Speer"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1784-12-13"
 nationality: "England"
 occupation: ["Lexicographer", "Writer", "Literary Critic", "Poet", "Essayist", "Biographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Samuel_Johnson_by_Joshua_Reynolds.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASamuel_Johnson_by_Joshua_Reynolds.jpg"
+imageCredit: "Joshua Reynolds, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Samuel_Johnson"
 lastUpdated: "2025-12-29"

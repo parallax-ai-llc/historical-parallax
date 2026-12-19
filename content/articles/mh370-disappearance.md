@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Malaysia"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/11/MAS_plane.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMAS_plane.jpg"
+imageCredit: "The original uploader was Ohconfucius at English Wikipedia., CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/MH370_Disappearance"
 lastUpdated: "2026-02-26"

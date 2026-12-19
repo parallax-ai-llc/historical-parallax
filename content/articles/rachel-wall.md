@@ -5,7 +5,9 @@ birth: "1760-01-01"
 death: "1789-10-08"
 nationality: "United States"
 occupation: ["Pirate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Life%2C_last_words_and_dying_confession%2C_of_Rachel_Wall%2C_who%2C_with_William_Smith_and_William_Dunogan%2C_were_executed_at_Boston%2C_on_Thursday%2C_October_8%2C_1789%2C_for_high-way_robbery.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Life%2C_last_words_and_dying_confession%2C_of_Rachel_Wall%2C_who%2C_with_William_Smith_and_William_Dunogan%2C_were_executed_at_Boston%2C_on_Thursday%2C_October_8%2C_1789%2C_for_high-way_robbery.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rachel_Wall"
 lastUpdated: "2026-02-26"

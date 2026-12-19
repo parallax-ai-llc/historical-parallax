@@ -5,7 +5,9 @@ birth: "1885-10-07"
 death: "1962-11-18"
 nationality: "Danish"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Niels_Bohr.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Niels_Bohr.jpg"
+imageCredit: "The American Institute of Physics credits the photo [1] to AB Lagrelius &amp; Westphal, which is the Swedish company use, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Niels_Henrik_David_Bohr"
 lastUpdated: "2026-02-26"

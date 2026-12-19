@@ -6,6 +6,8 @@ death: "1932-01-06"
 nationality: "American"
 occupation: ["Business Executive", "Philanthropist", "Clothier"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/J._Rosenwald_LCCN2014706781_%28cropped%29_%28b%29.tif/lossy-page1-250px-J._Rosenwald_LCCN2014706781_%28cropped%29_%28b%29.tif.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJ._Rosenwald_LCCN2014706781_(cropped)_(b).tif"
+imageCredit: "Bain News Service, publisher, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Julius_Rosenwald"
 lastUpdated: "2026-12-19"

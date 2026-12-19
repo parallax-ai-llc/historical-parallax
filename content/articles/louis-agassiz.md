@@ -5,7 +5,9 @@ birth: "1807-05-28"
 death: "1873-12-14"
 nationality: "Swiss-American"
 occupation: ["Geologist", "Paleontologist", "Glaciologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/02/Louis_Agassiz_H6.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Louis_Agassiz_H6.jpg"
+imageCredit: "William Shaw Warren, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Louis_Agassiz"
 lastUpdated: "2026-02-21"

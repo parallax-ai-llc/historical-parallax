@@ -5,7 +5,9 @@ birth: "1893-06-29"
 death: "1972-06-28"
 nationality: "Indian"
 occupation: ["Statistician", "Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/44/Portrait_of_Prasanta_Chandra_Mahalanobis.webp"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portrait_of_Prasanta_Chandra_Mahalanobis.webp"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prasanta_Chandra_Mahalanobis"
 lastUpdated: "2026-02-21"

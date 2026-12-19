@@ -6,6 +6,8 @@ death: "1889-08-24"
 nationality: "Dutch-Surinamese-American"
 occupation: ["Inventor", "Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Jan_ernst_matzeliger.gif"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJan_ernst_matzeliger.gif"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jan_Ernst_Matzeliger"
 lastUpdated: "2026-02-21"

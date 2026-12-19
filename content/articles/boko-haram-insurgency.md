@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Nigeria"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Nigerian_Helicopter_-_Sambisa_Forest%2C_2017.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nigerian_Helicopter_-_Sambisa_Forest%2C_2017.png"
+imageCredit: "Hussaina Muhammad (VOA), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Boko_Haram_Insurgency"
 lastUpdated: "2026-02-26"

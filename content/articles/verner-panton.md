@@ -5,7 +5,9 @@ birth: "1926-02-13"
 death: "1998-09-05"
 nationality: "Danish"
 occupation: ["Designer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Verner_Panton_%281996%29_by_Erling_Mandelmann.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Verner_Panton_(1996)_by_Erling_Mandelmann.jpg"
+imageCredit: "Erling Mandelmann, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Verner_Panton"
 lastUpdated: "2026-02-21"

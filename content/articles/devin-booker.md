@@ -6,6 +6,9 @@ occupation: ["Basketball Player", "Athlete", "Shooting Guard"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Devin_Booker"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Devin_Booker%2C_Olympic_Games_2024_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Devin_Booker%2C_Olympic_Games_2024_(cropped).jpg"
+imageCredit: "Clément Bardot, CC BY-SA 4.0"
 ---
 
 ## Summary

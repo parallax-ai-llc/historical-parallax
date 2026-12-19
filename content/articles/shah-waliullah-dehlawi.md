@@ -6,6 +6,8 @@ death: "1762-08-20"
 nationality: "Indian"
 occupation: ["Scholar", "Reformer", "Sufi"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/81/Grave_of_Shah_Waliullah_Dehlawi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGrave_of_Shah_Waliullah_Dehlawi.jpg"
+imageCredit: "Jonathan A.C. Brown, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shah_Waliullah_Dehlawi"
 lastUpdated: "2026-02-21"

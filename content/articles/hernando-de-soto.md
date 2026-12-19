@@ -5,7 +5,9 @@ birth: "1500-01-01"
 death: "1542-05-21"
 nationality: "Spanish"
 occupation: ["Explorer", "Conquistador"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/14/De_Soto_by_Telfer_%26_Sartain.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:De_Soto_by_Telfer_%26_Sartain.jpg"
+imageCredit: "John Sartain, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hernando_de_Soto"
 lastUpdated: "2026-02-26"

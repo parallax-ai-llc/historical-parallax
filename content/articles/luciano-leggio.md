@@ -5,7 +5,9 @@ birth: "1925-01-06"
 death: "1993-11-15"
 nationality: "Italy"
 occupation: ["Organized Crime"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Luciano_Leggio.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Luciano_Leggio.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luciano_Leggio"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1959-09-09"
 death: "Unknown"
 nationality: "Senegal"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Idrissa_Seck_en_2024_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Idrissa_Seck_en_2024_(cropped).jpg"
+imageCredit: "Mamadoudiallo26, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Idrissa_Seck"
 lastUpdated: "2026-02-26"

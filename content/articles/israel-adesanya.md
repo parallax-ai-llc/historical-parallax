@@ -6,6 +6,9 @@ occupation: ["MMA Fighter", "Athlete", "UFC Champion"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Israel_Adesanya"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/12/Israel_Adesanya_at_UFC_230.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Israel_Adesanya_at_UFC_230.jpg"
+imageCredit: "MMMAnytt, CC BY 3.0"
 ---
 
 ## Summary

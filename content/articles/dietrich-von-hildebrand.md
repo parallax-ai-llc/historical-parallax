@@ -6,6 +6,8 @@ death: "1977-01-26"
 nationality: "German-American"
 occupation: ["Philosopher", "Theologian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Dietrich_von_Hildebrand_%281889%E2%80%931977%29_%C2%A9_Max_Fenichel_%281885%E2%80%931942%29_OeNB_9802368.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADietrich_von_Hildebrand_(1889%E2%80%931977)_%C2%A9_Max_Fenichel_(1885%E2%80%931942)_OeNB_9802368.png"
+imageCredit: "Max Fenichel, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dietrich_von_Hildebrand"
 lastUpdated: "2026-02-21"

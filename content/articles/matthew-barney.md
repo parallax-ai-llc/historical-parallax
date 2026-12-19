@@ -5,7 +5,9 @@ birth: "1967-03-25"
 death: "Unknown"
 nationality: "American"
 occupation: ["Sculptor", "Filmmaker", "Performance Artist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/30/Matthew_Barney_in_2007.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Matthew_Barney_in_2007.jpg"
+imageCredit: "https://www.flickr.com/photos/28193327@N00/, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Matthew_Barney"
 lastUpdated: "2026-02-21"

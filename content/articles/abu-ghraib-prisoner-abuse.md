@@ -6,6 +6,8 @@ death: "2004-04-28"
 nationality: "Iraq"
 occupation: ["War Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/AbuGhraibAbuse-standing-on-box.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAbuGhraibAbuse-standing-on-box.jpg"
+imageCredit: "United States government, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abu_Ghraib_Prisoner_Abuse"
 lastUpdated: "2026-02-26"

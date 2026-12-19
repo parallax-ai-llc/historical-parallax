@@ -6,6 +6,9 @@ occupation: ["Actor", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jake_Gyllenhaal"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Jake_Gyllenhaal_2019_by_Glenn_Francis.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jake_Gyllenhaal_2019_by_Glenn_Francis.jpg"
+imageCredit: "Toglenn, CC BY-SA 4.0"
 ---
 
 ## Summary

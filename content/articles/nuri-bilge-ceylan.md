@@ -5,7 +5,9 @@ birth: "1959-01-26"
 death: "Unknown"
 nationality: "Turkish"
 occupation: ["Film Director", "Photographer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/42/Nuri_Bilge_Ceylan%2C_Cines_del_Sur.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nuri_Bilge_Ceylan%2C_Cines_del_Sur.jpg"
+imageCredit: "Cines del Sur Granada Film Festival from Spain, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nuri_Bilge_Ceylan"
 lastUpdated: "2026-02-21"

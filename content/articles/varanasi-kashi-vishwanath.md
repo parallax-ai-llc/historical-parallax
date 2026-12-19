@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "India"
 occupation: ["Sacred Site", "Hindu Temple", "Pilgrimage Destination"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Varanasi_11.jpg/1280px-Varanasi_11.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVaranasi_11.jpg"
+imageCredit: "Steve Evans, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kashi_Vishwanath_Temple"
 lastUpdated: "2026-03-11"

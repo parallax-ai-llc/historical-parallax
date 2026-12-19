@@ -5,7 +5,9 @@ birth: "1991-01-23"
 death: "N/A"
 nationality: "Russia / Germany / US"
 occupation: ["Con Artist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Anna_Delvey_2026_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Anna_Delvey_2026_(cropped).jpg"
+imageCredit: "Mark Minton, CC BY-SA 4.0"
 socialLinks:
   wikipedia: ""
 lastUpdated: "2026-02-26"

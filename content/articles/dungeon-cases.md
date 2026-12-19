@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "International"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/D%26D_Game_1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AD%26D_Game_1.jpg"
+imageCredit: "Philip Mitchell, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dungeon_Cases"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1798-12-04"
 nationality: "Italian"
 occupation: ["Physician", "Physicist", "Biologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/51/Luigi_Galvani%2C_oil-painting.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALuigi_Galvani%2C_oil-painting.jpg"
+imageCredit: "Unidentified painter, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luigi_Galvani"
 lastUpdated: "2026-02-21"

@@ -7,6 +7,8 @@ nationality: "Soviet Union"
 occupation:
   ["Political Leader", "First Secretary of the Communist Party", "Premier of the Soviet Union"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Nikita_Khrushchev_1959.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANikita_Khrushchev_1959.jpg"
+imageCredit: "Unknown authorUnknown author, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nikita_Khrushchev"
 lastUpdated: "2025-12-21"

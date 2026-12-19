@@ -6,6 +6,8 @@ death: "2006-06-12"
 nationality: "Hungarian-Austrian"
 occupation: ["Composer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Gy%C3%B6rgy_Ligeti_%281984%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGy%C3%B6rgy_Ligeti_(1984).jpg"
+imageCredit: "Marcel Antonisse / Anefo, CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gyorgy_Ligeti"
 lastUpdated: "2026-02-21"

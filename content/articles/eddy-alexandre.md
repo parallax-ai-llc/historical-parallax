@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Financial Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b6/One_Pickwick_Plaza.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:One_Pickwick_Plaza.jpg"
+imageCredit: "Mx. Granger, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eddy_Alexandre"
 lastUpdated: "2026-02-26"

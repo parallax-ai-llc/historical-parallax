@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russia"
 occupation: ["Controversial Religious Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Patriarch_Kirill_in_Baku_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APatriarch_Kirill_in_Baku_2025.jpg"
+imageCredit: "Press Service of the President of the Republic of Azerbaijan, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Patriarch_Kirill"
 lastUpdated: "2026-02-26"

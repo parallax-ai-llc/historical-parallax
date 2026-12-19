@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "North Korea"
 occupation: ["State-Sponsored Hackers"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/de/Cartel_de_la_orden_de_captura_de_Park_Jin_Hyok.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACartel_de_la_orden_de_captura_de_Park_Jin_Hyok.png"
+imageCredit: "FBI, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lazarus_Group"
 lastUpdated: "2026-02-21"

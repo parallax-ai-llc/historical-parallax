@@ -6,6 +6,8 @@ death: "1944-10-23"
 nationality: "British"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Charles_Glover_Barkla_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_Glover_Barkla_01.jpg"
+imageCredit: "George Grantham Bain Collection (Library of Congress), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Glover_Barkla"
 lastUpdated: "2026-02-26"

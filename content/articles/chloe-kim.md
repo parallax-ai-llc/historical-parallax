@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Snowboarder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/77/Chloe_Kim_PCSFN_Headshot_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chloe_Kim_PCSFN_Headshot_2023.jpg"
+imageCredit: "President's Council on Sports, Fitness, and Nutrition, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chloe_Kim"
 lastUpdated: "2026-02-26"

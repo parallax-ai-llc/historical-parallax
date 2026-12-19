@@ -8,6 +8,9 @@ occupation: ["Poet", "Essayist", "Nobel Laureate in Literature"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wis%C5%82awa_Szymborska"
 lastUpdated: "2026-12-19"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Wis%C5%82awa_Szymborska_2009.10.23_%281%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wis%C5%82awa_Szymborska_2009.10.23_(1).jpg"
+imageCredit: "Mariusz Kubik, CC BY 3.0"
 ---
 
 ## Summary

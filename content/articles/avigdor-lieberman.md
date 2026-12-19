@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Israel"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/06/Avigdor_Lieberman_2017.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAvigdor_Lieberman_2017.jpg"
+imageCredit: "Jim Mattis, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Avigdor_Lieberman"
 lastUpdated: "2026-02-26"

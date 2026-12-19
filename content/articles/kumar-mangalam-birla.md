@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indian"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Kumar_Mangalam_Birla.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKumar_Mangalam_Birla.jpg"
+imageCredit: "Aashutoshgavane, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kumar_Mangalam_Birla"
 lastUpdated: "2026-02-21"

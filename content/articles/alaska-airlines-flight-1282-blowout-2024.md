@@ -6,6 +6,8 @@ death: "2024-01-05"
 nationality: "United States"
 occupation: ["Aviation Accident", "Aircraft Decompression"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/62/Alaska_Airlines_Flight_1282_NTSB_02.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlaska_Airlines_Flight_1282_NTSB_02.jpg"
+imageCredit: "National Transportation Safety Board, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alaska_Airlines_Flight_1282"
 lastUpdated: "2026-10-02"

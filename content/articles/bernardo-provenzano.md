@@ -5,7 +5,9 @@ birth: "1933-01-31"
 death: "2016-07-13"
 nationality: "Italy"
 occupation: ["Mafia Boss"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/01/Bernardo_Provenzano.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bernardo_Provenzano.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bernardo_Provenzano"
 lastUpdated: "2026-02-21"

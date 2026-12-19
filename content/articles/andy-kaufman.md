@@ -5,6 +5,8 @@ death: "1984-05-16"
 nationality: "American"
 occupation: ["Comedian", "Actor", "Performance Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Andy_Kaufman_1979.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndy_Kaufman_1979.jpg"
+imageCredit: "ABC, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andy_Kaufman"
 lastUpdated: "2026-03-12"

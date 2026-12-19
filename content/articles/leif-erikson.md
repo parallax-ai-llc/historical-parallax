@@ -6,6 +6,8 @@ death: "1020-01-01"
 nationality: "Norse"
 occupation: ["Explorer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/72/Leif_Erikson_Statue%2C_Duluth_%2815290644106%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALeif_Erikson_Statue%2C_Duluth_(15290644106).jpg"
+imageCredit: "Sculptor Daniels, John K. 1875-1978 Photo: Sharon Mollerus, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leif_Erikson"
 lastUpdated: "2026-02-26"

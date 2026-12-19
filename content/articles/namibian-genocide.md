@@ -5,7 +5,9 @@ birth: "1904-01-12"
 death: "1908-01-01"
 nationality: "Namibia"
 occupation: ["Genocide"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Herero_and_Nama_prisoners.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Herero_and_Nama_prisoners.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Namibian_Genocide"
 lastUpdated: "2026-02-26"

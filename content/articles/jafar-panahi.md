@@ -6,6 +6,9 @@ occupation: ["Director", "Screenwriter", "Film Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jafar_Panahi"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Jafar_Panahi_at_2025_Cannes_Film_Festival_Photocall_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jafar_Panahi_at_2025_Cannes_Film_Festival_Photocall_(cropped).jpg"
+imageCredit: "Kacy Bao, CC BY-SA 4.0"
 ---
 
 ## Summary

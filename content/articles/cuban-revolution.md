@@ -6,6 +6,8 @@ death: "1959-01-01"
 nationality: "Cuba"
 occupation: ["Historical Event", "Revolution", "Political"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Fidel_Castro_and_his_men_in_the_Sierra_Maestra.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFidel_Castro_and_his_men_in_the_Sierra_Maestra.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cuban_Revolution"
 lastUpdated: "2026-02-21"

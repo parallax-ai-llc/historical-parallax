@@ -6,6 +6,8 @@ death: ""
 nationality: "French"
 occupation: ["Electronic Music Duo", "Music Producers"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/68/Daft_Punk_in_2013_2-_centered.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADaft_Punk_in_2013_2-_centered.jpg"
+imageCredit: "Sony Music Entertainment, additional editing by W.carter, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daft_Punk"
 lastUpdated: "2026-03-18"

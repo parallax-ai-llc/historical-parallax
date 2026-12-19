@@ -6,6 +6,8 @@ death: "1974-04-19"
 nationality: "China"
 occupation: ["General", "Politician", "Water Conservancy Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Fu_Zuoyi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFu_Zuoyi.jpg"
+imageCredit: "Unknown; scanned by 天竺鼠 13:43, 9 January 2011 (UTC), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fu_Zuoyi"
 lastUpdated: "2026-01-07"

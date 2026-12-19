@@ -5,7 +5,9 @@ birth: "1948-03-20"
 death: "Unknown"
 nationality: "Panama"
 occupation: ["Financial Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Jurgen_Mossack.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jurgen_Mossack.jpg"
+imageCredit: "Jandrade97, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/J%C3%BCrgen_Mossack"
 lastUpdated: "2026-02-26"

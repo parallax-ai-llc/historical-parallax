@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean-Japanese"
 occupation: ["Artist", "Philosopher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Lee_Ufan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALee_Ufan.jpg"
+imageCredit: "Andrew Tupalev, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Ufan"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1650-07-18"
 nationality: "German"
 occupation: ["Astronomer", "Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ac/Scheiner_christoph.gif"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AScheiner_christoph.gif"
+imageCredit: "en:Christoph Thomas Scheffler., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Christoph_Scheiner"
 lastUpdated: "2026-02-21"

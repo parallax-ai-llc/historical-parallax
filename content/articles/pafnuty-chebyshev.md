@@ -6,6 +6,8 @@ death: "1894-12-08"
 nationality: "Russian"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Pafnuty_Lvovich_Chebyshev.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pafnuty_Lvovich_Chebyshev.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pafnuty_Chebyshev"
 lastUpdated: "2026-02-21"

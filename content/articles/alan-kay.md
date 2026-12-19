@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Computer Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Alan_Kay_and_the_prototype_of_the_Dynabook_%283009206205%29.jpg/3840px-Alan_Kay_and_the_prototype_of_the_Dynabook_%283009206205%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlan_Kay_and_the_prototype_of_the_Dynabook_(3009206205).jpg"
+imageCredit: "Marcin Wichary from San Francisco, U.S.A., CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alan_Kay"
 lastUpdated: "2026-02-21"

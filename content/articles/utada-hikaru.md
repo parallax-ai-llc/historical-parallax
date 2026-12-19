@@ -6,6 +6,9 @@ occupation: ["Singer", "Songwriter", "Record Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hikaru_Utada"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Hikaru_Utada_at_Spotify_Tokyo.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hikaru_Utada_at_Spotify_Tokyo.png"
+imageCredit: "Goldnrush Podcast, CC BY 4.0"
 ---
 
 ## Summary

@@ -6,7 +6,9 @@ birth: "1931-03-12"
 death: "2019-01-03"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Herb_Kelleher_%28131125herb%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Herb_Kelleher_(131125herb).jpg"
+imageCredit: "SouthwestArchive, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Herb_Kelleher"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Malaysia"
 occupation: ["Financial Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Nigel_Ng%2C_2020-11-14_A_%28crop_2x3%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANigel_Ng%2C_2020-11-14_A_(crop_2x3).jpg"
+imageCredit: "Albin Olsson, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roger_Ng"
 lastUpdated: "2026-02-26"

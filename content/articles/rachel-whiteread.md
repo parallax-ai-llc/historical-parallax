@@ -5,7 +5,9 @@ birth: "1963-04-20"
 death: "Unknown"
 nationality: "British"
 occupation: ["Sculptor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Rachel_Whiteread_2018.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rachel_Whiteread_2018.jpg"
+imageCredit: "Christian Zürn, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rachel_Whiteread"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Revolutionary", "Fugitive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Assata_Shakur_%281981_Press_Photo%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAssata_Shakur_(1981_Press_Photo).jpg"
+imageCredit: "Trenton Times, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Assata_Shakur"
 lastUpdated: "2026-02-26"

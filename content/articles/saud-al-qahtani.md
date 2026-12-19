@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Saudi Arabia"
 occupation: ["Intelligence Official"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Saud_al-Qahtani.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASaud_al-Qahtani.png"
+imageCredit: "Alsubaie544, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Saud_al-Qahtani"
 lastUpdated: "2026-02-26"

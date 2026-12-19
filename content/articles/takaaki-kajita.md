@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Takaaki_Kajita_cropped_1_Takaaki_Kajita_202010.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATakaaki_Kajita_cropped_1_Takaaki_Kajita_202010.jpg"
+imageCredit: "日本学術会議, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Takaaki_Kajita"
 lastUpdated: "2026-02-21"

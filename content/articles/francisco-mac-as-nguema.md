@@ -5,7 +5,9 @@ birth: "1924-01-01"
 death: "1979-09-29"
 nationality: "Equatorial Guinea"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Don_Francisco_Macias.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Don_Francisco_Macias.jpg"
+imageCredit: "Anefo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Francisco_Mac%C3%ADas_Nguema"
 lastUpdated: "2026-02-26"

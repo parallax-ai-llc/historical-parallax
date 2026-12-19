@@ -5,7 +5,9 @@ birth: "1951-04-01"
 death: "Unknown"
 nationality: "China"
 occupation: ["Corrupt Military Official"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e7/FangFenghui.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:FangFenghui.jpg"
+imageCredit: "http://www.defenselink.mil/, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fang_Fenghui"
 lastUpdated: "2026-02-26"

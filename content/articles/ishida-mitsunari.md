@@ -6,6 +6,8 @@ death: "1600-11-06"
 nationality: "Japan"
 occupation: ["Samurai", "Daimyo", "Military Commander", "Administrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Ishida_Mitsunari.jpg/800px-Ishida_Mitsunari.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIshida_Mitsunari.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ishida_Mitsunari"
 lastUpdated: "2026-01-08"

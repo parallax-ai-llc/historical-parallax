@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Jamaican"
 occupation: ["Athlete", "Olympic Champion", "Sprinter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b9/Elaine_Thompson_Herah_at_the_2019_Pan_American_Games.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AElaine_Thompson_Herah_at_the_2019_Pan_American_Games.jpg"
+imageCredit: "Editor4wikip, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elaine_Thompson-Herah"
 lastUpdated: "2026-02-26"

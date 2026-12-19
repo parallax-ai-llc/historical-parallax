@@ -6,6 +6,8 @@ death: "1887-01-01"
 nationality: "Tibetan"
 occupation: ["Buddhist Master", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/03/Patrul_Rinpoche.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APatrul_Rinpoche.jpg"
+imageCredit: "Nobody60, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Patrul_Rinpoche"
 lastUpdated: "2026-02-21"

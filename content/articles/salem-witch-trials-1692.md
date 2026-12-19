@@ -8,6 +8,8 @@ category: ["Trial", "Colonial America", "Religion", "Hysteria"]
 duration: "February 1692 - May 1693"
 outcome: "20 executed (19 hanged, 1 pressed); later declared unlawful"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Witchcraft_at_Salem_Village.jpg/800px-Witchcraft_at_Salem_Village.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWitchcraft_at_Salem_Village.jpg"
+imageCredit: "unattributed, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Salem_witch_trials"
 lastUpdated: "2025-12-22"

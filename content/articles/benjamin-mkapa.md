@@ -5,7 +5,9 @@ birth: "1938-11-12"
 death: "2020-07-24"
 nationality: "Tanzania"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b6/Benjamin_Mkapa_2010-05-07.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Benjamin_Mkapa_2010-05-07.jpg"
+imageCredit: "Copyright World Economic Forum (www.weforum.org)/Photo by Zahur Ramji / Mediapix, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Benjamin_Mkapa"
 lastUpdated: "2026-02-26"

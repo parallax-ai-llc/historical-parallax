@@ -5,7 +5,9 @@ birth: "1778-12-01"
 death: "1855-03-20"
 nationality: "English"
 occupation: ["Bricklayer", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c9/Joseph_Aspdin_plaque_7_Sep_2017.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joseph_Aspdin_plaque_7_Sep_2017.jpg"
+imageCredit: "Chemical Engineer, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Aspdin"
 lastUpdated: "2026-02-21"

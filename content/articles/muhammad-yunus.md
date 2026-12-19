@@ -5,7 +5,9 @@ birth: "1940-06-28"
 death: "Unknown"
 nationality: "Bangladesh"
 occupation: ["Controversial Figure"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Muhammad_Yunus_speaking_at_Jamuna_State_Guesthouse%2C_Dhaka_2026-02-16_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Muhammad_Yunus_speaking_at_Jamuna_State_Guesthouse%2C_Dhaka_2026-02-16_(cropped).jpg"
+imageCredit: "Press Information Department, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Muhammad_Yunus"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,9 @@ occupation: ["Fashion Designer", "Couturier", "Aristocrat"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hubert_de_Givenchy"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Hubert_de_Givenchy_in_Beverly_Hills%2C_1978.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hubert_de_Givenchy_in_Beverly_Hills%2C_1978.jpg"
+imageCredit: "Larry Bessel, Los Angeles Times, CC BY 4.0"
 ---
 
 ## Summary

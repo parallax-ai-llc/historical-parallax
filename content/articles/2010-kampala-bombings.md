@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Uganda"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6f/July_2010_Kampala_attacks.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJuly_2010_Kampala_attacks.png"
+imageCredit: "OpenStreetMap, plus modifications by User:LobStoR, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2010_Kampala_Bombings"
 lastUpdated: "2026-02-26"

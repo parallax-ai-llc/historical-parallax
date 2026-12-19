@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Disbarred Lawyer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/92/John_Eastman_by_Gage_Skidmore.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Eastman_by_Gage_Skidmore.jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Eastman"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1958-02-01"
 nationality: "American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/00/Clinton_Davisson.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AClinton_Davisson.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Clinton_Davisson"
 lastUpdated: "2026-02-26"

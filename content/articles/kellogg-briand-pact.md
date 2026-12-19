@@ -6,6 +6,8 @@ death: "1928-08-27"
 nationality: "France"
 occupation: ["Historical Event", "Treaty", "International Law"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dc/Kellogg%E2%80%93Briand_Pact_%281928%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKellogg%E2%80%93Briand_Pact_(1928).jpg"
+imageCredit: "Unknown photographer possibly Erich Salomon, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kellogg-Briand_Pact"
 lastUpdated: "2026-02-21"

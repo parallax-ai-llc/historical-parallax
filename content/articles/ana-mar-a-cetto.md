@@ -5,7 +5,9 @@ birth: "1946-05-01"
 death: "living"
 nationality: "Mexican"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Ana_Mar%C3%ADa_Cetto.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ana_Mar%C3%ADa_Cetto.jpg"
+imageCredit: "IAEA Imagebank, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ana_Mar%C3%ADa_Cetto"
 lastUpdated: "2026-02-21"

@@ -5,6 +5,8 @@ death: "2024-10-10"
 nationality: "American"
 occupation: ["Opera Singer", "Soprano"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/df/Leontyne_Price_%28color%29_by_Jack_Mitchell.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALeontyne_Price_(color)_by_Jack_Mitchell.jpg"
+imageCredit: "Jack Mitchell, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leontyne_Price"
 lastUpdated: "2026-03-12"

@@ -5,7 +5,9 @@ birth: "1075-01-01"
 death: "1141-01-01"
 nationality: "Spanish Jewish"
 occupation: ["Poet", "Philosopher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Letter_%28T-S_8J18.5%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Letter_(T-S_8J18.5).jpg"
+imageCredit: "en:Judah ha-Levi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yehuda_Halevi"
 lastUpdated: "2026-02-21"

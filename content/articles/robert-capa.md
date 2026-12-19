@@ -6,6 +6,8 @@ death: "1954-05-25"
 nationality: "Hungarian-American"
 occupation: ["Photographer", "Photojournalist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/63/RobertCapabyGerdaTaro.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobertCapabyGerdaTaro.jpg"
+imageCredit: "Gerda Taro, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Capa"
 lastUpdated: "2026-02-21"

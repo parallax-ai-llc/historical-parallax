@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese-American"
 occupation: ["Artist", "Musician", "Filmmaker", "Peace Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/MEX_MM_CONFERENCIA_YOKO_ONO_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMEX_MM_CONFERENCIA_YOKO_ONO_(cropped).jpg"
+imageCredit: "Secretaría de Cultura de la Ciudad de México, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yoko_Ono"
 lastUpdated: "2026-02-21"

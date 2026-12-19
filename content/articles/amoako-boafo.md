@@ -5,7 +5,9 @@ birth: "1984-01-01"
 death: "Unknown"
 nationality: "Ghanaian"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/30/Amoako_Boafo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Amoako_Boafo.jpg"
+imageCredit: "Francis Kokoroko, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Amoako_Boafo"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1665-01-12"
 nationality: "France"
 occupation: ["Mathematician", "Lawyer", "Magistrate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Pierre_de_Fermat.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APierre_de_Fermat.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pierre_de_Fermat"
 lastUpdated: "2025-12-28"

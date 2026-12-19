@@ -6,6 +6,8 @@ death: "2015-11-13"
 nationality: "France"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/58/Islamic_State_flag.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIslamic_State_flag.svg"
+imageCredit: "Yo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Samy_Amimour"
 lastUpdated: "2026-02-26"

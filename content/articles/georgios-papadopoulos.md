@@ -5,7 +5,9 @@ birth: "1919-05-05"
 death: "1999-06-27"
 nationality: "Greece"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/10/Georgios_Papadopoulos_speaking_%282%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Georgios_Papadopoulos_speaking_(2)_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Georgios_Papadopoulos"
 lastUpdated: "2026-02-26"

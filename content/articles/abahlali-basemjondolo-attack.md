@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Africa"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b2/Abahlali_baseMjondolo_Logo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAbahlali_baseMjondolo_Logo.jpg"
+imageCredit: "Abahlali baseMjondolo movement, FAL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abahlali_baseMjondolo_Attack"
 lastUpdated: "2026-02-26"

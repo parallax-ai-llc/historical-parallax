@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8b/Lori_Loughlin_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALori_Loughlin_2014.jpg"
+imageCredit: "sean.koo, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lori_Loughlin"
 lastUpdated: "2026-02-26"

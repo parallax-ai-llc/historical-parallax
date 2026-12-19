@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mali"
 occupation: ["Criminal Conflict"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/The_activity_area_of_the_ISGS.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThe_activity_area_of_the_ISGS.png"
+imageCredit: "מנחם.אל, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sahel_Jihadist_Crisis"
 lastUpdated: "2026-02-26"

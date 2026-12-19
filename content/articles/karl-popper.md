@@ -6,6 +6,8 @@ death: "1994-09-17"
 nationality: "Austria"
 occupation: ["Philosopher of Science", "Political Philosopher", "Academic", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/43/Karl_Popper.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKarl_Popper.jpg"
+imageCredit: "Franz Barta, No restrictions"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Karl_Popper"
 lastUpdated: "2025-12-29"

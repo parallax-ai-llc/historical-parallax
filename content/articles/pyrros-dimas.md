@@ -5,7 +5,9 @@ birth: "1971-10-13"
 death: "Unknown"
 nationality: "Greek"
 occupation: ["Athlete", "Olympic Champion", "Weightlifter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Piros_dimas_in_dion.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Piros_dimas_in_dion.jpg"
+imageCredit: "Lemur12, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pyrros_Dimas"
 lastUpdated: "2026-02-26"

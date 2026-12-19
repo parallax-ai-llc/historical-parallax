@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "Belgium / France"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/af/Salah_Abdeslam_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASalah_Abdeslam_(cropped).jpg"
+imageCredit: "none, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Salah_Abdeslam"
 lastUpdated: "2026-02-21"

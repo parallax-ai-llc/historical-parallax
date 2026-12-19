@@ -7,6 +7,9 @@ occupation: ["Comedian", "Actor", "Singer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Burns"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/49/George_Burns_1961.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:George_Burns_1961.JPG"
+imageCredit: "NBC/Elmer W. Holloway, Public domain"
 ---
 
 ## Summary

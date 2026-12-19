@@ -6,6 +6,9 @@ occupation: ["Golfer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jon_Rahm"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Jon_Rahm_Ryder_Cup_2025-130_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jon_Rahm_Ryder_Cup_2025-130_(cropped).jpg"
+imageCredit: "Bryan Berlin, CC BY-SA 4.0"
 ---
 
 ## Summary

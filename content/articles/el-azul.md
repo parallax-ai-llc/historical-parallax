@@ -6,6 +6,8 @@ death: "2014-06-11"
 nationality: "Mexico"
 occupation: ["Drug Lord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Esparragoza-Moreno.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEsparragoza-Moreno.jpeg"
+imageCredit: "United States Federal Government - FBI, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/El_Azul"
 lastUpdated: "2026-02-26"

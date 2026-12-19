@@ -6,6 +6,8 @@ death: "1927-03-31"
 nationality: "China"
 occupation: ["Political Reformer", "Scholar", "Philosopher", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Kang_Youwei.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKang_Youwei.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kang_Youwei"
 lastUpdated: "2026-01-07"

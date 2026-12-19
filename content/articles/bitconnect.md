@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "India"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/31/BitConnect.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:BitConnect.svg"
+imageCredit: "BitConnect, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bitconnect"
 lastUpdated: "2026-02-26"

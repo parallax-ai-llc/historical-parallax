@@ -7,6 +7,9 @@ occupation: ["Comedian", "Actor", "Writer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Garry_Shandling"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Garry_Shandling_at_the_39th_Emmy_Awards_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Garry_Shandling_at_the_39th_Emmy_Awards_cropped.jpg"
+imageCredit: "Alan Light, CC BY 2.0"
 ---
 
 ## Summary

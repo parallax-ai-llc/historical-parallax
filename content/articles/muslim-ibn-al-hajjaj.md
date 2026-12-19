@@ -5,7 +5,9 @@ birth: "0815-01-01"
 death: "0875-05-01"
 nationality: "Persian"
 occupation: ["Hadith Scholar"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Obbymanuscript.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Obbymanuscript.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Muslim_ibn_al-Hajjaj"
 lastUpdated: "2026-02-21"

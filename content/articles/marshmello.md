@@ -6,6 +6,9 @@ occupation: ["DJ", "Producer", "Musician"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marshmello"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/09/2016_Open_Beatz_-_Marshmello_-_by_2eight_-DSC_4448.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2016_Open_Beatz_-_Marshmello_-_by_2eight_-DSC_4448.jpg"
+imageCredit: "Stefan Brending (2eight), CC BY-SA 3.0"
 ---
 
 ## Summary

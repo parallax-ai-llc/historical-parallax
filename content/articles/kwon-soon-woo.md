@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Tennis Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/84/Kwon_RG22_%2821%29_%2852144070731%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKwon_RG22_(21)_(52144070731).jpg"
+imageCredit: "si.robi, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kwon_Soon-woo"
 lastUpdated: "2026-02-26"

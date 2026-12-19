@@ -5,7 +5,9 @@ birth: "1924-11-20"
 death: "2010-10-14"
 nationality: "Polish-French-American"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Benoit_Mandelbrot%2C_TED_2010_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Benoit_Mandelbrot%2C_TED_2010_(3x4_cropped).jpg"
+imageCredit: "Steve Jurvetson, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Benoit_Mandelbrot"
 lastUpdated: "2026-02-21"

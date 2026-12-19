@@ -5,7 +5,9 @@ birth: "1947-01-31"
 death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Baseball Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Nolan_Ryan_Tiger_Stadium_1990_CROP.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nolan_Ryan_Tiger_Stadium_1990_CROP.jpg"
+imageCredit: "Nolan_Ryan_Tiger_Stadium_1990.jpg: Chuck Andersen derivative work: Delaywaves talk, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nolan_Ryan"
 lastUpdated: "2026-02-21"

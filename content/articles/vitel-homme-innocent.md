@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Haiti"
 occupation: ["Gang Leader", "Kidnapper"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Vitel%27Homme_Innocent.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVitel'Homme_Innocent.png"
+imageCredit: "Federal Bureau of Investigation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vitel'Homme_Innocent"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1864-01-01"
 death: "1957-09-16"
 nationality: "Chinese"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Qi_Baishi_%281956%29%2C_by_Zheng_Jingkang.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Qi_Baishi_(1956)%2C_by_Zheng_Jingkang.jpg"
+imageCredit: "Zheng Jingkang, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Qi_Baishi"
 lastUpdated: "2026-02-21"

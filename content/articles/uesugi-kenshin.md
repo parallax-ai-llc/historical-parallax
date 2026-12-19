@@ -6,6 +6,8 @@ death: "1578-04-19"
 nationality: "Japan"
 occupation: ["Daimyo", "Military Commander", "Buddhist Monk"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5a/Uesugi_Kenshin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AUesugi_Kenshin.jpg"
+imageCredit: "(unknown), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Uesugi_Kenshin"
 lastUpdated: "2026-01-07"

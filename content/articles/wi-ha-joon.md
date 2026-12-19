@@ -4,6 +4,8 @@ birth: "1990-08-05"
 nationality: "South Korean"
 occupation: ["Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9e/Wi_Ha-joon_in_October_2025.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWi_Ha-joon_in_October_2025.png"
+imageCredit: "TV10, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wi_Ha-joon"
 lastUpdated: "2026-03-12"

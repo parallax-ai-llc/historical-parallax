@@ -6,6 +6,8 @@ death: "2006-10-25"
 nationality: "United States"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Danny_Rolling.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADanny_Rolling.jpg"
+imageCredit: "State of Florida Corrections, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Danny_Rolling"
 lastUpdated: "2026-02-21"

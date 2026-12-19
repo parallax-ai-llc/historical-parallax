@@ -5,7 +5,9 @@ birth: "1500-09-09"
 death: "1550-01-01"
 nationality: "Indonesia (Java)"
 occupation: ["Islamic Scholar", "Military Commander", "Qadhi (Islamic Judge)", "Cultural Reformer"]
-image: "https://commons.wikimedia.org/wiki/Category:Sunan_Kudus"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/30/COLLECTIE_TROPENMUSEUM_Sultansgraven_in_de_moskee_van_Koedoes_TMnr_10016645.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Sultansgraven_in_de_moskee_van_Koedoes_TMnr_10016645.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sunan_Kudus"
 lastUpdated: "2026-01-08"

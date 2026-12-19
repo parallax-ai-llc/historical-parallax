@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/41/Gwynne_Shotwell_at_2018_Commercial_Crew_announcement.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGwynne_Shotwell_at_2018_Commercial_Crew_announcement.jpg"
+imageCredit: "Bill Ingalls, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gwynne_Shotwell"
 lastUpdated: "2026-02-21"

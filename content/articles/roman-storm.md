@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Crypto Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Tornado_cash_logo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATornado_cash_logo.jpg"
+imageCredit: "Tornado Cash developers, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roman_Storm"
 lastUpdated: "2026-02-26"

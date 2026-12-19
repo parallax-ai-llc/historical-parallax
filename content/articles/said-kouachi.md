@@ -6,6 +6,8 @@ death: "2015-01-09"
 nationality: "France / Algeria"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fb/Charlie-Hebdo-2015-11.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharlie-Hebdo-2015-11.JPG"
+imageCredit: "Thierry Caro / Jérémie Hartmann, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charlie_Hebdo_shooting"
 aliases: ["sa-d-kouachi"]

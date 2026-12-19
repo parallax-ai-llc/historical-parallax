@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Sudan"
 occupation: ["Dictator", "War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/37/Abdel_Fattah_al-Burhan_in_April_2025_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAbdel_Fattah_al-Burhan_in_April_2025_(cropped).jpg"
+imageCredit: "Press Service of the President of the Republic of Azerbaijan, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdel_Fattah_al-Burhan"
 lastUpdated: "2026-02-26"

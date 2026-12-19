@@ -7,6 +7,9 @@ occupation: ["Peace Activist", "Writer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bertha_von_Suttner"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Bertha_von_Suttner_nobel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bertha_von_Suttner_nobel.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 ---
 
 ## Summary

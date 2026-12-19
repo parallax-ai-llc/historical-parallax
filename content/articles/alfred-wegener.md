@@ -5,7 +5,9 @@ birth: "1880-11-01"
 death: "1930-11-02"
 nationality: "German"
 occupation: ["Meteorologist", "Geophysicist", "Polar Researcher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/65/Alfred_Wegener_ca.1924-30.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alfred_Wegener_ca.1924-30.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alfred_Wegener"
 lastUpdated: "2026-02-21"

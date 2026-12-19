@@ -5,7 +5,9 @@ birth: "1952-07-01"
 death: "Unknown"
 nationality: "Colombia"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Presidente_%C3%81lvaro_Uribe_V%C3%A9lez.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Presidente_%C3%81lvaro_Uribe_V%C3%A9lez.jpg"
+imageCredit: "Departamento Nacional de Planeación, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/%C3%81lvaro_Uribe"
 lastUpdated: "2026-02-26"

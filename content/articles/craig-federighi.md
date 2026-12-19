@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Technologist", "Executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/71/2021_-_Centre_Stage_HM3_7569_%2851652201166%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2021_-_Centre_Stage_HM3_7569_(51652201166)_(cropped).jpg"
+imageCredit: "Harry Murphy / Web Summit / Sportsfile, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Craig_Federighi"
 lastUpdated: "2026-02-26"

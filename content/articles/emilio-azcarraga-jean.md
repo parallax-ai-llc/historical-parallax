@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mexican"
 occupation: ["Entrepreneur", "Media Mogul"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Comida_Inaugural_de_Sal%C3%B3n_de_Usos_Multiples_de_SITAYR_%2828856726923%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AComida_Inaugural_de_Sal%C3%B3n_de_Usos_Multiples_de_SITAYR_(28856726923)_(cropped).jpg"
+imageCredit: "Gobierno CDMX, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emilio_Azcarraga_Jean"
 lastUpdated: "2026-02-21"

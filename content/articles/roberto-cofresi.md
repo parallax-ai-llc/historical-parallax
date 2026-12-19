@@ -6,6 +6,8 @@ death: "1825-03-29"
 nationality: "Puerto Rico"
 occupation: ["Pirate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Statue_of_the_pirate_captain_Roberto_Cofres%C3%AD.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AStatue_of_the_pirate_captain_Roberto_Cofres%C3%AD.jpg"
+imageCredit: "Jerjes Medina Albino, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roberto_Cofresi"
 lastUpdated: "2026-02-26"

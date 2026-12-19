@@ -5,7 +5,9 @@ birth: "1967-02-14"
 death: "Unknown"
 nationality: "Greek-Cypriot"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/69/Sir_Stelios_Haji-Ioannou_Portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sir_Stelios_Haji-Ioannou_Portrait.jpg"
+imageCredit: "easy, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stelios_Haji-Ioannou"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,9 @@ occupation: ["Chef", "Restaurateur", "Culinary Innovator"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anne-Sophie_Pic"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Portrait_d%27Anne-Sophie_Pic.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portrait_d'Anne-Sophie_Pic.jpg"
+imageCredit: "Anne-Sophie Pic, CC BY-SA 4.0"
 ---
 
 ## Summary

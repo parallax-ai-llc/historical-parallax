@@ -7,6 +7,8 @@ death: "1225-08-16"
 nationality: "Japan"
 occupation: ["Political Leader", "Regent", "Nun"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Hojo_Masako.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHojo_Masako.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/H%C5%8Dj%C5%8D_Masako"
 lastUpdated: "2026-01-07"

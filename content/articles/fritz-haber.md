@@ -5,7 +5,9 @@ birth: "1868-12-09"
 death: "1934-01-29"
 nationality: "German"
 occupation: ["Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Portret_van_Professor_Fritz_Haber%2C_een_chemicus_uit_Duitsland_%28foto_1918-_1934%29%2C_SFA002023057.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portret_van_Professor_Fritz_Haber%2C_een_chemicus_uit_Duitsland_(foto_1918-_1934)%2C_SFA002023057.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fritz_Haber"
 lastUpdated: "2026-02-21"

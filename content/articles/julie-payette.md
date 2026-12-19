@@ -6,6 +6,9 @@ occupation: ["Astronaut", "Engineer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Julie_Payette"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Julie_Payette_2017.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Julie_Payette_2017.jpg"
+imageCredit: "Johanie Maheu, CC BY-SA 4.0"
 ---
 
 ## Summary

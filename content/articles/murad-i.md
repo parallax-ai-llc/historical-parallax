@@ -6,6 +6,8 @@ death: "1389-06-15"
 nationality: "Ottoman Empire"
 occupation: ["Sultan", "Military Commander", "Empire Builder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Murad_I_miniature.jpg/800px-Murad_I_miniature.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMurad_I_miniature.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Murad_I"
 lastUpdated: "2025-12-20"

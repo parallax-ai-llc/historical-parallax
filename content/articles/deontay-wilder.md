@@ -6,6 +6,9 @@ occupation: ["Boxer", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deontay_Wilder"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/92/Deontay_Wilder_2018_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Deontay_Wilder_2018_(cropped).jpg"
+imageCredit: "Zach Catanzareti Photo, CC BY-SA 2.0"
 ---
 
 ## Summary

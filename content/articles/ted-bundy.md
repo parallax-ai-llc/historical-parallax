@@ -6,6 +6,8 @@ death: "1989-01-24"
 nationality: "United States"
 occupation: ["Serial Killer", "Rapist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Ted_Bundy_headshot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATed_Bundy_headshot.jpg"
+imageCredit: "Unknown photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ted_Bundy"
 lastUpdated: "2026-02-21"

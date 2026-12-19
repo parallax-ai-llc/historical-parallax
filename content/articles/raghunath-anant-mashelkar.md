@@ -5,7 +5,9 @@ birth: "1943-01-01"
 death: "living"
 nationality: "Indian"
 occupation: ["Chemical Engineer", "Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Ramesh_Mashelkar_Apr09.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ramesh_Mashelkar_Apr09.jpg"
+imageCredit: "Fir0002, GFDL 1.2"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Raghunath_Anant_Mashelkar"
 lastUpdated: "2026-02-21"

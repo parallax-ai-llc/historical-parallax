@@ -5,7 +5,9 @@ birth: "1945-08-22"
 death: "N/A"
 nationality: "British"
 occupation: ["Dominican Friar", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/2025.02.22._Timothy_Radcliffe_OP_Warsaw_Poland_Photo_Mariusz_Kubik_02.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:2025.02.22._Timothy_Radcliffe_OP_Warsaw_Poland_Photo_Mariusz_Kubik_02.JPG"
+imageCredit: "Mariusz Kubik, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Timothy_Radcliffe"
 lastUpdated: "2026-02-21"

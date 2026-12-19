@@ -7,6 +7,9 @@ occupation: ["Astronaut", "Naval Aviator"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eugene_Cernan"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Cernan_s71-51308.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Cernan_s71-51308.jpg"
+imageCredit: "NASA, Public domain"
 ---
 
 ## Summary

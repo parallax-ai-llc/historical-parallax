@@ -5,7 +5,9 @@ birth: "1978-02-15"
 death: "2011-12-13"
 nationality: "Belgium"
 occupation: ["Mass Murderer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/15/20100722_liege13.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:20100722_liege13.JPG"
+imageCredit: "Jean Housen, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nordine_Amrani"
 lastUpdated: "2026-02-26"

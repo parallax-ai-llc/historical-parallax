@@ -6,6 +6,9 @@ occupation: ["Fashion Designer", "Businesswoman", "Model"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Donatella_Versace"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/95/Donatella_Versace_Time_Shankbone_2010.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Donatella_Versace_Time_Shankbone_2010.jpg"
+imageCredit: "David Shankbone, CC BY 3.0"
 ---
 
 ## Summary

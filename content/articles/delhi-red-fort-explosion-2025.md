@@ -6,6 +6,8 @@ death: "2025-11-10"
 nationality: "India"
 occupation: ["Terrorist Attack", "Car Bombing"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d0/2025_Delhi_car_explosion.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2025_Delhi_car_explosion.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2025_Delhi_Red_Fort_blast"
 lastUpdated: "2026-10-02"

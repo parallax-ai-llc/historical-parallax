@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Albania"
 occupation: ["Drug Trafficker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Elseid_Hysaj01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AElseid_Hysaj01.jpg"
+imageCredit: "Please report references to kulacgmx.at., CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ergys_Dashi"
 lastUpdated: "2026-02-26"

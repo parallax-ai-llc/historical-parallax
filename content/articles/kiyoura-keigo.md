@@ -6,6 +6,8 @@ death: "1942-11-05"
 nationality: "Japanese"
 occupation: ["Government official", "Modernizer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dc/Kiyoura_Keigo_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKiyoura_Keigo_2.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kiyoura_Keigo"
 lastUpdated: "2026-02-21"

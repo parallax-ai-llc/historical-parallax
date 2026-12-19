@@ -5,7 +5,9 @@ birth: "1558-08-24"
 death: "1594-10-08"
 nationality: "Japan"
 occupation: ["Historical Criminal", "Bandit"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/77/Hinasuke_Arashi_II.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hinasuke_Arashi_II.jpg"
+imageCredit: "恵比須屋庄七 / Shōshichi Ebisuya, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ishikawa_Goemon"
 lastUpdated: "2026-02-26"

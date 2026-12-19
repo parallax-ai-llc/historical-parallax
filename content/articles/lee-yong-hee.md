@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Nanotechnologist", "Graphene researcher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Lee_Kun-Hee.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALee_Kun-Hee.jpg"
+imageCredit: "Republic of Korea, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Yong-hee"
 lastUpdated: "2026-02-21"

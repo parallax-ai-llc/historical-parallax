@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1e/Baseball_%28crop%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABaseball_(crop).jpg"
+imageCredit: "Tage Olsin, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Jae-hyeon"
 lastUpdated: "2026-02-21"

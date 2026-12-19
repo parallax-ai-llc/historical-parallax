@@ -6,6 +6,9 @@ occupation: ["American Football Player", "Quarterback", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jalen_Hurts"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Jalen_Hurts_11-14-22_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jalen_Hurts_11-14-22_(cropped).jpg"
+imageCredit: "All-Pro Reels, CC BY-SA 2.0"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indian-British"
 occupation: ["Sitarist", "Composer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Anoushka_Shankar_-3623.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnoushka_Shankar_-3623.jpg"
+imageCredit: "Harald Krichel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anoushka_Shankar"
 lastUpdated: "2026-02-21"

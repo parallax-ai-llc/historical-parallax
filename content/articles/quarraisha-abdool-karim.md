@@ -5,7 +5,9 @@ birth: "1960-01-01"
 death: "Unknown"
 nationality: "South African"
 occupation: ["Epidemiologist", "Infectious Disease Researcher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/93/Quarraisha_Abdool_Karim.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Quarraisha_Abdool_Karim.jpg"
+imageCredit: "Natural Sciences, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Quarraisha_Abdool_Karim"
 lastUpdated: "2026-02-21"

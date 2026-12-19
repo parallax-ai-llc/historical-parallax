@@ -5,6 +5,8 @@ death: "2017-02-21"
 nationality: "American"
 occupation: ["Economist", "Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9d/Kenneth_Arrow%2C_Stanford_University.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKenneth_Arrow%2C_Stanford_University.jpg"
+imageCredit: "Linda A. Cicero / Stanford News Service, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kenneth_Arrow"
 lastUpdated: "2026-03-12"

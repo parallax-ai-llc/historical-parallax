@@ -5,6 +5,8 @@ death: "1937-05-23"
 nationality: "American"
 occupation: ["Industrialist", "Business Magnate", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/John_D._Rockefeller_1885.jpg/800px-John_D._Rockefeller_1885.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_D._Rockefeller_1885.jpg"
+imageCredit: "Published by Scientific American Compiling Dep't, New York. 1907., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_D._Rockefeller"
 lastUpdated: "2025-12-22"

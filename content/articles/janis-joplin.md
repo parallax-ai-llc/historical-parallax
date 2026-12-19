@@ -6,6 +6,8 @@ death: "1970-10-04"
 nationality: "United States"
 occupation: ["Singer", "Songwriter", "Rock Musician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c7/Janis_Joplin_seated_1970.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJanis_Joplin_seated_1970.JPG"
+imageCredit: "Albert B. Grossman Management (personal manager), New York., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Janis_Joplin"
 lastUpdated: "2025-12-31"

@@ -6,6 +6,8 @@ death: "2012-06-02"
 nationality: "Japanese"
 occupation: ["Engineer", "Statistician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Genichi_Taguchi.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGenichi_Taguchi.png"
+imageCredit: "Pedroramirezneira97, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Taguchi_Genichi"
 lastUpdated: "2026-02-21"

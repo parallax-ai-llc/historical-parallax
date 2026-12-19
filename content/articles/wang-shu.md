@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Chinese"
 occupation: ["Architect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/06/Wang-Shu_Taipei.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wang-Shu_Taipei.jpg"
+imageCredit: "Hsieh_Ying-Chun_and_Wang-Shu.jpg: Movez derivative work: ELEKHHT, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wang_Shu"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "0490-09-12"
 death: "0490-09-12"
 nationality: "Greece"
 occupation: ["Historical Event", "Battle", "Ancient War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/99/Scene_of_the_Battle_of_Marathon.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Scene_of_the_Battle_of_Marathon.jpg"
+imageCredit: "John Steeple Davis, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Marathon"
 lastUpdated: "2026-02-21"

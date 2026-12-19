@@ -4,7 +4,9 @@ name: "Paul McCartney"
 birth: "1942-06-18"
 nationality: "England"
 occupation: ["Musician", "Singer-Songwriter", "Composer", "Record Producer", "Multi-Instrumentalist"]
-image: "https://commons.wikimedia.org/wiki/Category:Paul_McCartney"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/MaccaLyricsRFH051121_%2815_of_18%29_%28updated%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:MaccaLyricsRFH051121_(15_of_18)_(updated)_(cropped).jpg"
+imageCredit: "Raph_PH, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_McCartney"
 lastUpdated: "2025-12-31"

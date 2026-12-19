@@ -6,6 +6,8 @@ death: "2013-12-05"
 nationality: "South Africa"
 occupation: ["Politician", "Human rights activist", "Lawyer", "President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Nelson_Mandela_1994.jpg/440px-Nelson_Mandela_1994.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANelson_Mandela_1994.jpg"
+imageCredit: "Kingkongphoto &amp; www.celebrity-photos.com from Laurel, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nelson_Mandela"
   official: "https://www.nelsonmandela.org/"

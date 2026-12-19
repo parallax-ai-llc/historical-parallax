@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Africa"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/87/Ace_Magashule.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAce_Magashule.png"
+imageCredit: "Unknown -- possibly eNCA employee, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ace_Magashule"
 lastUpdated: "2026-02-26"

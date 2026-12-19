@@ -6,6 +6,9 @@ occupation: ["Film Director", "Screenwriter", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alejandro_Gonz%C3%A1lez_I%C3%B1%C3%A1rritu"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/MKr386809_Alejandro_Gonz%C3%A1lez_I%C3%B1%C3%A1rritu_%28Amores_Perros%2C_Cannes_2025%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:MKr386809_Alejandro_Gonz%C3%A1lez_I%C3%B1%C3%A1rritu_(Amores_Perros%2C_Cannes_2025).jpg"
+imageCredit: "Martin Kraft, CC BY-SA 4.0"
 ---
 
 ## Summary

@@ -5,7 +5,9 @@ birth: "1983-05-26"
 death: "Unknown"
 nationality: "Indian"
 occupation: ["Athlete", "Olympic Medalist", "Wrestler"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Sushil_Kumar_%28wrestler%29_in_2014_CWG.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sushil_Kumar_(wrestler)_in_2014_CWG.png"
+imageCredit: "Ten Sports, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sushil_Kumar"
 lastUpdated: "2026-02-26"

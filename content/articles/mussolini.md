@@ -6,6 +6,8 @@ death: "1945-04-28"
 nationality: "Italy"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Mussolini_mezzobusto.jpg/800px-Mussolini_mezzobusto.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMussolini_mezzobusto.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mussolini"
 lastUpdated: "2026-02-26"

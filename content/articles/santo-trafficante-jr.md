@@ -6,6 +6,8 @@ death: "1987-03-17"
 nationality: "United States"
 occupation: ["Mafia"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Santo_Trafficante%2C_Jr.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASanto_Trafficante%2C_Jr.jpg"
+imageCredit: "US-amerikanische Bundesregierung, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Santo_Trafficante_Jr."
 lastUpdated: "2026-02-26"

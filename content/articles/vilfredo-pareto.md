@@ -7,6 +7,9 @@ occupation: ["Economist", "Sociologist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vilfredo_Pareto"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/Vilfredo_Pareto_1870s2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vilfredo_Pareto_1870s2.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 ---
 
 ## Summary

@@ -6,6 +6,9 @@ occupation: ["Rapper", "Singer", "Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jack_Harlow"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/Glasto2023_%28365_of_468%29_%2853008938551%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Glasto2023_(365_of_468)_(53008938551)_(cropped).jpg"
+imageCredit: "Raph_PH, CC BY 2.0"
 ---
 
 ## Summary

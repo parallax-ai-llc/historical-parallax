@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Malian"
 occupation: ["Singer", "Songwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/43/Salif_Keita.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASalif_Keita.JPG"
+imageCredit: "ProtoplasmaKid, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Salif_Keita"
 lastUpdated: "2026-02-21"

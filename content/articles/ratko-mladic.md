@@ -6,7 +6,9 @@ birth: "1942-03-12"
 death: "N/A (Imprisoned)"
 nationality: "Bosnia and Herzegovina"
 occupation: ["War Criminal", "Military Commander"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Evstafiev-ratko-mladic-1993-w.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Evstafiev-ratko-mladic-1993-w.jpg"
+imageCredit: "Фото: Михаил Евстафьев / Photo by Evstafiev Mikhail, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ratko_Mladi%C4%87"
 lastUpdated: "2026-12-19"

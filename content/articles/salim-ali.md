@@ -6,6 +6,8 @@ death: "1987-06-20"
 nationality: "Indian"
 occupation: ["Ornithologist", "Naturalist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dc/Salim_ali_mns.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASalim_ali_mns.jpg"
+imageCredit: "V. Santharam, CC BY 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Salim_Ali"
 lastUpdated: "2026-02-21"

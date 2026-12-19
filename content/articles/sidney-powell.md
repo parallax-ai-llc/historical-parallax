@@ -5,7 +5,9 @@ birth: "1955-05-01"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Election Interference"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Sidney_Powell_Mugshot.webp"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sidney_Powell_Mugshot.webp"
+imageCredit: "Fulton County Sheriff's Office, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sidney_Powell"
 lastUpdated: "2026-02-26"

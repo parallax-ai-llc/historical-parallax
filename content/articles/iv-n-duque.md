@@ -5,7 +5,9 @@ birth: "1976-08-01"
 death: "Unknown"
 nationality: "Colombia"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/88/Iv%C3%A1n_Duque_M%C3%A1rquez_%2849610487797%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Iv%C3%A1n_Duque_M%C3%A1rquez_(49610487797)_(cropped).jpg"
+imageCredit: "The White House from Washington, DC, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Iv%C3%A1n_Duque"
 lastUpdated: "2026-02-26"

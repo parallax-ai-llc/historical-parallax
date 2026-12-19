@@ -4,6 +4,8 @@ birth: "1986-01-01"
 nationality: "American"
 occupation: ["Stand-up Comedian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/88/Sam_Morril.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASam_Morril.jpg"
+imageCredit: "Raph_PH, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sam_Morril"
 lastUpdated: "2026-03-12"

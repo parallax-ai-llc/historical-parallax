@@ -6,6 +6,8 @@ death: "1748-11-07"
 nationality: "Japan"
 occupation: ["Merchant", "Family Head", "Author", "Art Collector"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Japanese_crest_Yotumeyui.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJapanese_crest_Yotumeyui.svg"
+imageCredit: "Original: Jjok Vector: Los688 and Sarang, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mitsui_family"
 lastUpdated: "2026-01-08"

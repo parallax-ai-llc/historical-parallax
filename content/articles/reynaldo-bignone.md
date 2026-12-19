@@ -5,7 +5,9 @@ birth: "1928-01-21"
 death: "2018-03-07"
 nationality: "Argentina"
 occupation: ["War Criminal", "Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/30/Reynaldo_Bignone-2_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Reynaldo_Bignone-2_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Reynaldo_Bignone"
 lastUpdated: "2026-02-26"

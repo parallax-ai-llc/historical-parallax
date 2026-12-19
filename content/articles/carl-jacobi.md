@@ -5,7 +5,9 @@ birth: "1804-12-10"
 death: "1851-02-18"
 nationality: "German"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/90/Carl_Jacobi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carl_Jacobi.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carl_Jacobi"
 lastUpdated: "2026-02-21"

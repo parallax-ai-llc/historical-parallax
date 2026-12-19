@@ -6,6 +6,8 @@ death: "530-BC-12-01"
 nationality: "Persia"
 occupation: ["King", "Military Commander", "Empire Builder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Great_Men_and_Famous_Women_Volume_1_-_Cyrus_the_Great.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGreat_Men_and_Famous_Women_Volume_1_-_Cyrus_the_Great.png"
+imageCredit: "Charles Francis Horne Clarence Cook, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cyrus_the_Great"
 lastUpdated: "2025-12-20"

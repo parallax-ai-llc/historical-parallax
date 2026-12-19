@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Trinidadian"
 occupation: ["Athlete", "Olympic Medalist", "Sprinter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/Ato_Boldon_Sydney_2000.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAto_Boldon_Sydney_2000.jpg"
+imageCredit: "Jimmy Harris (Blog), CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ato_Boldon"
 lastUpdated: "2026-02-26"

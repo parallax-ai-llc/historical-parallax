@@ -6,6 +6,8 @@ death: "1048-12-13"
 nationality: "Persian"
 occupation: ["Mathematician", "Astronomer", "Physicist", "Geographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/Biruni-russian.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABiruni-russian.jpg"
+imageCredit: "The original uploader was Romanm at Slovenian Wikipedia., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abu_Rayhan_Biruni"
 lastUpdated: "2026-02-21"

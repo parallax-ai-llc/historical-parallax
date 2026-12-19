@@ -6,6 +6,9 @@ occupation: ["Streamer", "Content Creator", "Esports Player"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/XQc"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d7/XQc_July_4_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:XQc_July_4_2023.jpg"
+imageCredit: "Esfand, CC BY 3.0"
 ---
 
 ## Summary

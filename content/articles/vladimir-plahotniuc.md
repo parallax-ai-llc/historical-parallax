@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Moldova"
 occupation: ["Oligarch"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Vlad_Plahotniuc_%28cropped_2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVlad_Plahotniuc_(cropped_2).jpg"
+imageCredit: "Vlad Plahotniuc, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vladimir_Plahotniuc"
 lastUpdated: "2026-02-26"

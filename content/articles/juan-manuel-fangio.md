@@ -6,6 +6,8 @@ death: "1995-07-17"
 nationality: "Argentina"
 occupation: ["Racing Driver", "Formula One Champion", "Businessman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Oscar_G%C3%A1lvez_y_Juan_Manuel_Fangio.jpg/800px-Oscar_G%C3%A1lvez_y_Juan_Manuel_Fangio.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOscar_G%C3%A1lvez_y_Juan_Manuel_Fangio.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Juan_Manuel_Fangio"
 lastUpdated: "2025-12-31"

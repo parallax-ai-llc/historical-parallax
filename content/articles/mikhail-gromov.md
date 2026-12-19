@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russian-French"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/08/Mikhael_Gromov.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMikhael_Gromov.jpg"
+imageCredit: "Institut des Hautes Études Scientifiques, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mikhail_Gromov"
 lastUpdated: "2026-02-21"

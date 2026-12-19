@@ -6,6 +6,8 @@ death: "1933-11-05"
 nationality: "Japan"
 occupation: ["Labor Organizer", "Socialist Activist", "Journalist", "Communist Revolutionary"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Sen_Katayama_in_1901.jpg/388px-Sen_Katayama_in_1901.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASen_Katayama_in_1901.jpg"
+imageCredit: "雨宮栄一, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sen_Katayama"
 lastUpdated: "2026-01-08"

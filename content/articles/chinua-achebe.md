@@ -6,6 +6,8 @@ death: "2013-03-21"
 nationality: "Nigeria"
 occupation: ["Novelist", "Poet", "Professor", "Literary Critic", "Essayist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Chinua_Achebe_-_Buffalo_25Sep2008_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chinua_Achebe_-_Buffalo_25Sep2008_crop.jpg"
+imageCredit: "Stuart C. Shapiro, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chinua_Achebe"
 lastUpdated: "2025-12-30"

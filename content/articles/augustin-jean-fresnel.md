@@ -6,6 +6,8 @@ death: "1827-07-14"
 nationality: "French"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/02/Augustin_Fresnel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAugustin_Fresnel.jpg"
+imageCredit: "E Rosette after a painting by A Tardieu, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Augustin-Jean_Fresnel"
 lastUpdated: "2026-02-26"

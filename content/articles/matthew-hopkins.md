@@ -5,7 +5,9 @@ birth: "1620-01-01"
 death: "1647-08-12"
 nationality: "England"
 occupation: ["Witch Hunter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c7/Matthew_Hopkins%2C_Witch-finder._Wellcome_L0000812.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Matthew_Hopkins%2C_Witch-finder._Wellcome_L0000812.jpg"
+imageCredit: "Unknown author, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Matthew_Hopkins"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1977-01-01"
 death: "Unknown"
 nationality: "Central African Republic"
 occupation: ["Warlord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Ali_Darassa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ali_Darassa.jpg"
+imageCredit: "Bertrand Yékoua / CorbeauNews, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ali_Darassa"
 lastUpdated: "2026-02-26"

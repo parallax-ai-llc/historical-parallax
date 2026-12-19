@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Architect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d0/Kengo_Kuma_at_Strelka_Institute.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKengo_Kuma_at_Strelka_Institute.jpg"
+imageCredit: "Strelka Institute for Media, Architecture and Design, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kengo_Kuma"
 lastUpdated: "2026-02-21"

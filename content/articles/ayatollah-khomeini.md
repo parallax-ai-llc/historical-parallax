@@ -6,6 +6,8 @@ death: "1989-06-03"
 nationality: "Iran"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Imam_Khomeini_in_Mehrabad.jpg/800px-Imam_Khomeini_in_Mehrabad.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AImam_Khomeini_in_Mehrabad.jpg"
+imageCredit: "Also uploaded by en:User:Sa.vakilian in en.wiki and by fa:User:Mrostam in fa.Wiki, GFDL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ayatollah_Khomeini"
 lastUpdated: "2026-02-26"

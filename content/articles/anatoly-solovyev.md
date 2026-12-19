@@ -6,6 +6,9 @@ occupation: ["Cosmonaut", "Pilot"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anatoly_Solovyev"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Anatoly_Solovyev_Portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Anatoly_Solovyev_Portrait.jpg"
+imageCredit: "NASA, Public domain"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "2015-02-08"
 nationality: "France"
 occupation: ["Terrorist", "Bomb Maker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Flag_of_Jihad.svg/1280px-Flag_of_Jihad.svg.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFlag_of_Jihad.svg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Drugeon"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1999-11-16"
 nationality: "American"
 occupation: ["Microbiologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/92/37._Tagung_1987_Mediziner_Daniel_Nathans_l%C3%A4chelnd_-_W134Nr.125411c_-_Willy_Pragher_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A37._Tagung_1987_Mediziner_Daniel_Nathans_l%C3%A4chelnd_-_W134Nr.125411c_-_Willy_Pragher_(cropped).jpg"
+imageCredit: "Willy Pragher, CC BY 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daniel_Nathans"
 lastUpdated: "2026-02-21"

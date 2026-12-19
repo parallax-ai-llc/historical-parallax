@@ -6,6 +6,8 @@ death: "1107-01-01"
 nationality: "Chinese"
 occupation: ["Philosopher", "Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Cheng_Yi_actor.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACheng_Yi_actor.jpg"
+imageCredit: "Kiwiyi, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cheng_Yi"
 lastUpdated: "2026-02-21"

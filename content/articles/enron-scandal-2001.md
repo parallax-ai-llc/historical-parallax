@@ -7,6 +7,8 @@ coordinates: [-95.3698, 29.7604]
 category: ["Fraud", "Business", "21st Century", "Corporate"]
 outcome: "Largest bankruptcy in US history (at time); Arthur Andersen dissolved"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Enron_Complex.jpg/800px-Enron_Complex.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEnron_Complex.jpg"
+imageCredit: "Alex, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Enron_scandal"
 lastUpdated: "2025-12-22"

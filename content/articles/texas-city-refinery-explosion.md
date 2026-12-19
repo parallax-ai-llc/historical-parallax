@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/BP_Texas_City_Explosion_Aftermath.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABP_Texas_City_Explosion_Aftermath.png"
+imageCredit: "U.S. Chemical Safety Board, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Texas_City_Refinery_Explosion"
 lastUpdated: "2026-02-26"

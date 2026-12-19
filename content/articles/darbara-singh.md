@@ -5,7 +5,9 @@ birth: "1960-01-01"
 death: "N/A (Imprisoned)"
 nationality: "India"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Darbara_Singh.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Darbara_Singh.png"
+imageCredit: "Government of Punjab, Public domain"
 socialLinks:
   wikipedia: ""
 lastUpdated: "2026-02-21"

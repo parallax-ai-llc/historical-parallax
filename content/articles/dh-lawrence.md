@@ -6,6 +6,8 @@ death: "1930-03-02"
 nationality: "England"
 occupation: ["Novelist", "Poet", "Essayist", "Literary Critic", "Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/D_H_Lawrence_passport_photograph.jpg/800px-D_H_Lawrence_passport_photograph.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AD_H_Lawrence_passport_photograph.jpg"
+imageCredit: "Unknown authorUnknown author (passport office), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/D._H._Lawrence"
 lastUpdated: "2025-12-30"

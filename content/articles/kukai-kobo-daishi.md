@@ -6,6 +6,8 @@ death: "835-04-22"
 nationality: "Japan"
 occupation: ["Buddhist Monk", "Scholar", "Poet", "Calligrapher", "Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Kobo_Daishi_%28Taisanji_Matsuyama%29.jpg/800px-Kobo_Daishi_%28Taisanji_Matsuyama%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKobo_Daishi_(Taisanji_Matsuyama).jpg"
+imageCredit: "Anonymous Kamakura-period artist, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/K%C5%ABkai"
 lastUpdated: "2026-01-07"

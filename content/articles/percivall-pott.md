@@ -6,6 +6,8 @@ death: "1788-12-22"
 nationality: "English"
 occupation: ["Surgeon"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/15/PercivallPottb026992.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APercivallPottb026992.JPG"
+imageCredit: "After Nathaniel Dance-Holland, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Percivall_Pott"
 lastUpdated: "2026-02-21"

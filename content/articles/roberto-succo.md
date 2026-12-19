@@ -6,6 +6,8 @@ death: "1988-05-23"
 nationality: "Italy / France"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/37/Roberto_Succo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARoberto_Succo.jpg"
+imageCredit: "Sally Thia, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roberto_Succo"
 lastUpdated: "2026-02-21"

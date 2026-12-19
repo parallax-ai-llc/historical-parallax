@@ -6,7 +6,9 @@ birth: "1884-06-27"
 death: "1915-03-27"
 nationality: "China"
 occupation: ["Anarchist Revolutionary", "Political Theorist", "Publisher", "Educator", "Esperantist"]
-image: "https://commons.wikimedia.org/wiki/Category:Liu_Shifu"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/df/Sifo.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sifo.png"
+imageCredit: "File:Liu_Shifu.jpg, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Liu_Shifu"
 lastUpdated: "2026-01-07"

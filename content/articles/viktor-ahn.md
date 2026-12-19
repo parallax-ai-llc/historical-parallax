@@ -5,7 +5,9 @@ birth: "1985-11-23"
 death: "Unknown"
 nationality: "South Korean/Russian"
 occupation: ["Athlete", "Olympic Champion", "Short Track Speed Skater"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/df/Viktor_Ahn_2016_in_south_korea.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Viktor_Ahn_2016_in_south_korea.png"
+imageCredit: "KBS 뷰, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Viktor_Ahn"
 lastUpdated: "2026-02-26"

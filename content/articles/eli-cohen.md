@@ -6,6 +6,8 @@ death: "1965-05-18"
 nationality: "Israel"
 occupation: ["Spy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Eli_Cohen_1959_Portrait_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEli_Cohen_1959_Portrait_(3x4_cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eli_Cohen"
 lastUpdated: "2026-02-26"

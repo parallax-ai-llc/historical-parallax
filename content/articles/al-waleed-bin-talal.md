@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Saudi Arabian"
 occupation: ["Entrepreneur", "Investor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Al_Waleed_bin_Talal_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAl_Waleed_bin_Talal_2015.jpg"
+imageCredit: "Hamit erik, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Al-Waleed_bin_Talal"
 lastUpdated: "2026-02-21"

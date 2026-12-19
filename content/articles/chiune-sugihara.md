@@ -6,6 +6,8 @@ death: "1986-07-31"
 nationality: "Japan"
 occupation: ["Diplomat", "Vice-Consul", "Righteous Among the Nations"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/Sugihara_b_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sugihara_b_(3x4_cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chiune_Sugihara"
 lastUpdated: "2026-12-19"

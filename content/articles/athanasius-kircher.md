@@ -6,6 +6,8 @@ death: "1680-11-28"
 nationality: "German"
 occupation: ["Jesuit Scholar", "Polymath"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Athanasius_Kircher_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAthanasius_Kircher_(cropped).jpg"
+imageCredit: "Cornelis Bloemaert, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Athanasius_Kircher"
 lastUpdated: "2026-02-21"

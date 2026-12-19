@@ -6,6 +6,8 @@ death: "2016-03-05"
 nationality: "Sudan"
 occupation: ["Terrorist Enabler"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/68/HassanAlTurabi_Feb2015_RomanDeckert.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHassanAlTurabi_Feb2015_RomanDeckert.jpg"
+imageCredit: "RomanDeckert, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hassan_al-Turabi"
 lastUpdated: "2026-02-26"

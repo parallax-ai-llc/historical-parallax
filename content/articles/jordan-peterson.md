@@ -6,6 +6,9 @@ occupation: ["Psychologist", "Author", "Podcaster"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jordan_Peterson"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/Jordan_Peterson_in_2018_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jordan_Peterson_in_2018_(3x4_cropped).jpg"
+imageCredit: "Gage Skidmore from Peoria, AZ, United States of America, CC BY-SA 2.0"
 ---
 
 ## Summary

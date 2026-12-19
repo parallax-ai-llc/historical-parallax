@@ -7,6 +7,9 @@ occupation: ["Comedian", "Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Patrice_O%27Neal"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a2/Patrice_O%27Neal_-_Jan_2006.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Patrice_O'Neal_-_Jan_2006.jpg"
+imageCredit: "King Taco, CC BY 2.0"
 ---
 
 ## Summary

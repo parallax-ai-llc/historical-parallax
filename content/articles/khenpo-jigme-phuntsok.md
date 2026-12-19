@@ -6,6 +6,8 @@ death: "2004-01-07"
 nationality: "Tibetan"
 occupation: ["Buddhist Master", "Abbot"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Jigme_Phuntsok.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJigme_Phuntsok.jpg"
+imageCredit: "Lotsawa House, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Khenpo_Jigme_Phuntsok"
 lastUpdated: "2026-02-21"

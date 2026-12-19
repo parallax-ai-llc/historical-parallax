@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Pakistani"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/de/Dr._Atta-ur-Rahman_FRS.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADr._Atta-ur-Rahman_FRS.jpg"
+imageCredit: "Piaarhipiaar, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Atta-ur-Rahman"
 lastUpdated: "2026-02-26"

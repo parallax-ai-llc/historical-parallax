@@ -6,6 +6,8 @@ death: "2024-05-20"
 nationality: "Iran"
 occupation: ["Aviation Accident", "Helicopter Crash"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/85/Raisi%27s_helicopter_leaving_Khudafarin_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARaisi's_helicopter_leaving_Khudafarin_(cropped).jpg"
+imageCredit: "Mina Noei, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2024_Varzaqan_helicopter_crash"
 lastUpdated: "2026-10-02"

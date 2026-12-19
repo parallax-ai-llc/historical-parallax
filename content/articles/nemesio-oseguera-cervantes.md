@@ -6,6 +6,8 @@ death: "N/A (Fugitive)"
 nationality: "Mexico"
 occupation: ["Drug Lord", "Cartel Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fb/El_Mencho_San_Francisco.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEl_Mencho_San_Francisco.jpeg"
+imageCredit: "Uncredited police photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nemesio_Oseguera_Cervantes"
 lastUpdated: "2026-02-21"

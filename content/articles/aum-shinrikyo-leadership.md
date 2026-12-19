@@ -6,6 +6,8 @@ death: "2018-07-06"
 nationality: "Japan"
 occupation: ["Cult Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/85/Aleph-logo.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAleph-logo.png"
+imageCredit: "Aleph (ja:Aleph_(宗教団体)), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aum_Shinrikyo_leadership"
 lastUpdated: "2026-02-26"

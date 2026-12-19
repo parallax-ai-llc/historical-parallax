@@ -5,7 +5,9 @@ birth: "1937-08-21"
 death: "Unknown"
 nationality: "Syria"
 occupation: ["War Criminal", "Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/Rifaat_al-Assad%2C_commander_of_the_Defense_Corps_in_the_1980s.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rifaat_al-Assad%2C_commander_of_the_Defense_Corps_in_the_1980s.png"
+imageCredit: "Not credited., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rifaat_al-Assad"
 lastUpdated: "2026-02-26"

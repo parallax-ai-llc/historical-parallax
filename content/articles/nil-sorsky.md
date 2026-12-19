@@ -5,7 +5,9 @@ birth: "1433-01-01"
 death: "1508-05-07"
 nationality: "Russian"
 occupation: ["Monk", "Mystic", "Reformer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Sv_nil_sorski.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sv_nil_sorski.jpg"
+imageCredit: "Ikonopisac, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nil_Sorsky"
 lastUpdated: "2026-02-21"

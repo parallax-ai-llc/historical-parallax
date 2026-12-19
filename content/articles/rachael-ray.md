@@ -6,6 +6,9 @@ occupation: ["TV Personality", "Cook", "Author"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rachael_Ray"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/17/Rachael_Ray%2C_Red_Dress_Collection_2007.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rachael_Ray%2C_Red_Dress_Collection_2007.jpg"
+imageCredit: "The Heart Truth, CC BY-SA 2.0"
 ---
 
 ## Summary

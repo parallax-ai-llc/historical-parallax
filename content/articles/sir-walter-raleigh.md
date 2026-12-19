@@ -6,6 +6,8 @@ death: "1618-10-29"
 nationality: "English"
 occupation: ["Explorer", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Sir_Walter_Ralegh_by_%27H%27_monogrammist.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASir_Walter_Ralegh_by_'H'_monogrammist.jpg"
+imageCredit: "anonymous, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sir_Walter_Raleigh"
 lastUpdated: "2026-02-26"

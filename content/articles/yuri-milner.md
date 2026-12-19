@@ -6,7 +6,9 @@ birth: "1961-11-11"
 death: "Unknown"
 nationality: "Russian-Israeli"
 occupation: ["Investor", "Philanthropist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/78/Yuri_Milner_in_2017_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yuri_Milner_in_2017_(cropped).jpg"
+imageCredit: "TechCrunch, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yuri_Milner"
 lastUpdated: "2026-12-19"

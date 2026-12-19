@@ -6,6 +6,9 @@ occupation: ["Economist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Stiglitz"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9e/Joseph_E._Stiglitz%2C_2019_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joseph_E._Stiglitz%2C_2019_(cropped).jpg"
+imageCredit: "Jérémy Barande, CC BY-SA 2.0"
 ---
 
 ## Summary

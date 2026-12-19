@@ -5,7 +5,9 @@ birth: "1976-09-28"
 death: "Unknown"
 nationality: "Russian"
 occupation: ["Athlete", "MMA Fighter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d8/Fedor_Emelianenko_Dec_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fedor_Emelianenko_Dec_2015.jpg"
+imageCredit: "Bruno Massami, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fedor_Emelianenko"
 lastUpdated: "2026-02-26"

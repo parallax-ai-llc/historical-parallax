@@ -6,6 +6,8 @@ death: "1920-07-20"
 nationality: "Indian"
 occupation: ["Saint", "Spiritual Mother"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/66/Sri_Ma_Sarada_Devi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASri_Ma_Sarada_Devi.jpg"
+imageCredit: "RKM ARCHIVES, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sarada_Devi"
 lastUpdated: "2026-02-21"

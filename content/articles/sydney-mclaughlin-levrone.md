@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Hurdler"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Sydney_McLaughlin_Oregon_2022%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASydney_McLaughlin_Oregon_2022(2).jpg"
+imageCredit: "Erik van Leeuwen (bron: Wikipedia), CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sydney_McLaughlin-Levrone"
 lastUpdated: "2026-02-26"

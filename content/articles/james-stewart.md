@@ -6,6 +6,9 @@ occupation: ["Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Stewart"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Annex_-_Stewart%2C_James_%28Call_Northside_777%29_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Annex_-_Stewart%2C_James_(Call_Northside_777)_01.jpg"
+imageCredit: "Studio publicity still, Public domain"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "1969-10-12"
 nationality: "Norwegian"
 occupation: ["Athlete", "Olympic Champion", "Figure Skater", "Actress"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/52/Sonja_Henie_1936.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sonja_Henie_1936.jpg"
+imageCredit: "Unknown (IOC Olympic Museum, Switzerland), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sonja_Henie"
 lastUpdated: "2026-02-26"

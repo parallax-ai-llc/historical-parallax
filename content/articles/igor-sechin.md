@@ -5,7 +5,9 @@ birth: "1960-09-07"
 death: "Unknown"
 nationality: "Russia"
 occupation: ["Corrupt Oligarch"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Igor_Sechin1_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Igor_Sechin1_(cropped).jpg"
+imageCredit: "Пресс-служба Президента России, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Igor_Sechin"
 lastUpdated: "2026-02-26"

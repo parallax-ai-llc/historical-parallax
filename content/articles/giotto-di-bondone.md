@@ -6,6 +6,8 @@ death: "1337-01-08"
 nationality: "Italy"
 occupation: ["Painter", "Architect", "Fresco Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/60/Giotto_-_Scrovegni_-_-18-_-_Adoration_of_the_Magi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGiotto_-_Scrovegni_-_-18-_-_Adoration_of_the_Magi.jpg"
+imageCredit: "Giotto, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giotto"
 lastUpdated: "2025-12-29"

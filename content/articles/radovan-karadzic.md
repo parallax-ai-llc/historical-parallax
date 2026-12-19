@@ -6,7 +6,9 @@ birth: "1945-06-19"
 death: "N/A (Imprisoned)"
 nationality: "Bosnia and Herzegovina"
 occupation: ["War Criminal", "Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Evstafiev-Radovan_Karadzic_3MAR94.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Evstafiev-Radovan_Karadzic_3MAR94.jpg"
+imageCredit: "Mikhail Evstafiev, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Radovan_Karad%C5%BEi%C4%87"
 lastUpdated: "2026-12-19"

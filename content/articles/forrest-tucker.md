@@ -5,7 +5,9 @@ birth: "1920-09-14"
 death: "2004-08-06"
 nationality: "United States"
 occupation: ["Bank Robber"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f7/Forrest_Tucker_Music_Man_1962.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Forrest_Tucker_Music_Man_1962.JPG"
+imageCredit: "Lowell State Teachers College, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Forrest_Tucker"
 lastUpdated: "2026-02-26"

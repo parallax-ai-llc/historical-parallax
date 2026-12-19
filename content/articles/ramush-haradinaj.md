@@ -5,7 +5,9 @@ birth: "1968-07-03"
 death: "Unknown"
 nationality: "Kosovo"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Ramush_Haradinaj_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ramush_Haradinaj_2025.jpg"
+imageCredit: "European Commission, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ramush_Haradinaj"
 lastUpdated: "2026-02-26"

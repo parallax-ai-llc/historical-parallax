@@ -6,6 +6,8 @@ death: "2006-12-30"
 nationality: "Iraq"
 occupation: ["Dictator", "War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/56/Saddam_Hussein_1979.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASaddam_Hussein_1979.jpg"
+imageCredit: "INA (Iraqi News Agency), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Saddam"
 lastUpdated: "2026-02-26"

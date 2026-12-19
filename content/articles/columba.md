@@ -6,6 +6,8 @@ death: "0597-06-09"
 nationality: "Irish"
 occupation: ["Abbot", "Missionary", "Saint"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Columba_at_Bridei%27s_fort.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AColumba_at_Bridei's_fort.jpg"
+imageCredit: "J. R. Skelton (Joseph Ratcliffe Skelton; 1865–1927) (illustrator), erroneously credited as John R. Skelton, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Columba"
 lastUpdated: "2026-02-21"

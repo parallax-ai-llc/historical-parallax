@@ -5,7 +5,9 @@ birth: "1896-11-13"
 death: "1987-08-07"
 nationality: "Japan"
 occupation: ["War Criminal", "Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/78/Nobusuke_Kishi_portrait_%28cropped%29%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nobusuke_Kishi_portrait_(cropped)(2).jpg"
+imageCredit: "外務省, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nobusuke_Kishi"
 lastUpdated: "2026-02-26"

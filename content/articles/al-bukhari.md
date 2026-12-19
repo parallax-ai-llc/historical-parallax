@@ -5,7 +5,9 @@ birth: "0810-07-21"
 death: "0870-09-01"
 nationality: "Bukharan"
 occupation: ["Hadith Scholar"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Imam_Al-Bukh%C4%81r%C4%AB%2C_%2C_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Imam_Al-Bukh%C4%81r%C4%AB%2C_%2C_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Al-Bukhari"
 lastUpdated: "2026-02-21"

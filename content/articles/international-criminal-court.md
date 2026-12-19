@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "International"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/60/International_Criminal_Court_%E2%80%93_State_Parties.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:International_Criminal_Court_%E2%80%93_State_Parties.svg"
+imageCredit: "Nice4What, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/International_Criminal_Court"
 lastUpdated: "2026-02-26"

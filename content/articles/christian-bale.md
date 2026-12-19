@@ -4,6 +4,8 @@ birth: "1974-01-30"
 nationality: "British"
 occupation: ["Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Christian_Bale-7837.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChristian_Bale-7837.jpg"
+imageCredit: "Harald Krichel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Christian_Bale"
 lastUpdated: "2026-03-12"

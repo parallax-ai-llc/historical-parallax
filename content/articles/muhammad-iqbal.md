@@ -5,7 +5,9 @@ birth: "1877-11-09"
 death: "1938-04-21"
 nationality: "Indian"
 occupation: ["Philosopher", "Poet", "Political Thinker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/44/Muhammad_Iqbal_in_1931.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Muhammad_Iqbal_in_1931.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Muhammad_Iqbal"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Australian"
 occupation: ["Athlete", "Olympic Champion", "Swimmer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/de/Olympian_Grant_Hackett_takes_the_Pledge_%2834690236782%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOlympian_Grant_Hackett_takes_the_Pledge_(34690236782)_(cropped).jpg"
+imageCredit: "PoolSafely, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Grant_Hackett"
 lastUpdated: "2026-02-26"

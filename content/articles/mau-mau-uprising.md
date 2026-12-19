@@ -6,6 +6,8 @@ death: "1960-01-01"
 nationality: "Kenya"
 occupation: ["Colonial Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e7/KAR_Mau_Mau.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:KAR_Mau_Mau.jpg"
+imageCredit: "Ministry of Defence POST-1945 OFFICIAL COLLECTION, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mau_Mau_Uprising"
 lastUpdated: "2026-02-26"

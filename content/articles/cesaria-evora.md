@@ -6,6 +6,8 @@ death: "2011-12-17"
 nationality: "Cape Verdean"
 occupation: ["Singer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Ces%C3%A1ria_%C3%89vora_2008.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACes%C3%A1ria_%C3%89vora_2008.jpg"
+imageCredit: "Foto: Silvio Tanaka, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cesaria_Evora"
 lastUpdated: "2026-02-21"

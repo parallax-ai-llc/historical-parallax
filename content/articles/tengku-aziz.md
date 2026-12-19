@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Malaysia"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/92/Tengku_Zafrul_2022_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATengku_Zafrul_2022_(cropped).jpg"
+imageCredit: "U.S. Embassy KL, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tengku_Aziz"
 lastUpdated: "2026-02-26"

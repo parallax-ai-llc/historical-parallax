@@ -6,6 +6,8 @@ death: "2021-07-25"
 nationality: "United States"
 occupation: ["Civil Rights Activist", "Educator", "Organizer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Robert_Parris_Moses.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_Parris_Moses.jpg"
+imageCredit: "Miller Center, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bob_Moses_(activist)"
 lastUpdated: "2026-12-19"

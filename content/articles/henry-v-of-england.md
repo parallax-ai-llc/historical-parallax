@@ -6,6 +6,8 @@ death: "1422-08-31"
 nationality: "England"
 occupation: ["King of England", "Military Commander", "Warrior King"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b9/King_Henry_V_at_the_Battle_of_Agincourt%2C_1415.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKing_Henry_V_at_the_Battle_of_Agincourt%2C_1415.png"
+imageCredit: "John Gilbert (1817–97), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_V_of_England"
 lastUpdated: "2025-12-21"

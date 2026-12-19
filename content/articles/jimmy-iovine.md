@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Music Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e7/JimmyIovineMaryJBligeJan10_Cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJimmyIovineMaryJBligeJan10_Cropped.jpg"
+imageCredit: "http://commons.wikimedia.org/wiki/File:JimmyIovineMaryJBligeJan10.jpg Angela George at https://www.flickr.com/photos/sha, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jimmy_Iovine"
 lastUpdated: "2026-02-21"

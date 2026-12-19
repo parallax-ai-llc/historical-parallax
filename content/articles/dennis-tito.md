@@ -5,7 +5,9 @@ birth: "1940-08-08"
 death: "Unknown"
 nationality: "American"
 occupation: ["Space Tourist", "Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Dennis_Tito.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dennis_Tito.jpg"
+imageCredit: "NASA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dennis_Tito"
 lastUpdated: "2026-02-26"

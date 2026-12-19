@@ -6,6 +6,8 @@ death: "1968-11-08"
 nationality: "Japanese"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/Kuroda_Chika.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKuroda_Chika.JPG"
+imageCredit: "朝日新聞社, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kuroda_Chika"
 lastUpdated: "2026-02-21"

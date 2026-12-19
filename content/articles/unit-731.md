@@ -8,6 +8,9 @@ outcome: "Complete immunity granted by USA in exchange for data, Soviet Khabarov
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Unit_731"
 lastUpdated: "2025-12-23"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/Unit_731_Complex.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Unit_731_Complex.jpg"
+imageCredit: "Unknown author, Public domain"
 ---
 
 ## Summary

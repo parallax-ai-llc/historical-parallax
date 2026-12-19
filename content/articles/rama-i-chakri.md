@@ -6,6 +6,8 @@ death: "1809-09-07"
 nationality: "Thailand (Siam)"
 occupation: ["King", "Military Commander", "Dynasty Founder", "Legal Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Buddha_Yodfa_Chulaloke_portrait.jpg/359px-Buddha_Yodfa_Chulaloke_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABuddha_Yodfa_Chulaloke_portrait.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rama_I"
 lastUpdated: "2026-01-08"

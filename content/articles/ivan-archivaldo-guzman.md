@@ -5,7 +5,9 @@ birth: "1983-01-01"
 death: "N/A (Imprisoned)"
 nationality: "Mexico"
 occupation: ["Drug Lord", "Cartel Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Ivan_Archivaldo_Guzman_Salazar_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ivan_Archivaldo_Guzman_Salazar_(cropped).jpg"
+imageCredit: "SSCreader, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Iv%C3%A1n_Archivaldo_Guzm%C3%A1n_Salazar"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1941-05-30"
 nationality: "Thailand (Siam)"
 occupation: ["Monarch", "Military Officer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Prajadhipok_portrait.jpg/800px-Prajadhipok_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APrajadhipok_portrait.jpg"
+imageCredit: "unknown (to uploader), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prajadhipok"
 lastUpdated: "2026-01-08"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/99/Mike_Grimm.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMike_Grimm.jpg"
+imageCredit: "United States Congress, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michael_Grimm"
 lastUpdated: "2026-02-26"

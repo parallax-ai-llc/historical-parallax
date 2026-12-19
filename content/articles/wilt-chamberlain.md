@@ -6,6 +6,8 @@ death: "1999-10-12"
 nationality: "United States"
 occupation: ["Professional Basketball Player", "Athlete", "Entertainer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/43/Wilt_Chamberlain_1960.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWilt_Chamberlain_1960.jpg"
+imageCredit: "Bill Allen, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wilt_Chamberlain"
 lastUpdated: "2025-12-31"

@@ -6,6 +6,8 @@ death: "1623-04-19"
 nationality: "Japan"
 occupation: ["Daimyō", "Samurai", "Military Commander", "Feudal Lord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Uesugi_Kagekatsu.jpg/800px-Uesugi_Kagekatsu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AUesugi_Kagekatsu.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Uesugi_Kagekatsu"
 lastUpdated: "2026-01-08"

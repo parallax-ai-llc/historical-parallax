@@ -6,6 +6,8 @@ death: "2020-12-14"
 nationality: "Indian"
 occupation: ["Aerospace scientist", "Fluid dynamicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1e/Rodham_Narasimha.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARodham_Narasimha.jpg"
+imageCredit: "Sudheerulz, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roddam_Narasimha"
 lastUpdated: "2026-02-21"

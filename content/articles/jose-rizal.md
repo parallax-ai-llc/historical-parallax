@@ -5,7 +5,9 @@ birth: "1861-06-19"
 death: "1896-12-30"
 nationality: "Philippines"
 occupation: ["Ophthalmologist", "Writer", "Polymath", "Nationalist", "Political Reformer"]
-image: "https://commons.wikimedia.org/wiki/Jos%C3%A9_Rizal"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c9/Jose_Rizal_full.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jose_Rizal_full.jpg"
+imageCredit: "unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/José_Rizal"
 lastUpdated: "2025-01-15"

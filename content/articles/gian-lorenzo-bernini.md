@@ -6,6 +6,8 @@ death: "1680-11-28"
 nationality: "Italy"
 occupation: ["Sculptor", "Architect", "Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d1/Gian_lorenzo_bernini_selfportrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGian_lorenzo_bernini_selfportrait.jpg"
+imageCredit: "Gian Lorenzo Bernini, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gian_Lorenzo_Bernini"
 lastUpdated: "2025-12-29"

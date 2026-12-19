@@ -6,6 +6,8 @@ death: "1993-11-09"
 nationality: "United States"
 occupation: ["Prison Gang Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Joe_Morgan_Reds_1972.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJoe_Morgan_Reds_1972.jpg"
+imageCredit: "Cincinnati Reds, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joe_Morgan"
 lastUpdated: "2026-02-26"

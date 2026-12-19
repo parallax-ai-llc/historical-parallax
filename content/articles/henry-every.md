@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Pirate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Every%2CHenry.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEvery%2CHenry.JPG"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_Every"
 lastUpdated: "2026-02-26"

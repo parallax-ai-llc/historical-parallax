@@ -6,6 +6,8 @@ death: "1946-02-23"
 nationality: "Japan"
 occupation: ["Military General", "Imperial Japanese Army Officer", "Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Face_detail%2C_Yamashita_Tomoyuki_Osaka_%28cropped%29.jpg/800px-Face_detail%2C_Yamashita_Tomoyuki_Osaka_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFace_detail%2C_Yamashita_Tomoyuki_Osaka_(cropped).jpg"
+imageCredit: "Unknown Japanese Army Photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tomoyuki_Yamashita"
 lastUpdated: "2025-12-27"

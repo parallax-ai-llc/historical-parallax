@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/61/Sheryl_Sandberg_WEF_2013_%28crop_by_James_Tamim%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASheryl_Sandberg_WEF_2013_(crop_by_James_Tamim).jpg"
+imageCredit: "World Economic Forum from Cologny, Switzerland, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sheryl_Sandberg"
 lastUpdated: "2026-02-21"

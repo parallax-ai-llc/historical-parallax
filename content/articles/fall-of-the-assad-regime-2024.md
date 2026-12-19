@@ -6,6 +6,8 @@ death: "2024-12-08"
 nationality: "Syria"
 occupation: ["Regime Change", "Syrian Civil War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Syrians_celebrate_the_fall_of_Assad_at_the_Umayyad_mosque%2C_14_December_2024.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASyrians_celebrate_the_fall_of_Assad_at_the_Umayyad_mosque%2C_14_December_2024.jpg"
+imageCredit: "Voice of America, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fall_of_the_Assad_regime"
 lastUpdated: "2026-10-02"

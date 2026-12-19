@@ -6,6 +6,8 @@ death: "2025-04-29"
 nationality: "Spain"
 occupation: ["Infrastructure Failure", "Power Outage"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f7/Power_outages_in_Madrid_-_2025-04-28_02.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APower_outages_in_Madrid_-_2025-04-28_02.jpg"
+imageCredit: "Javier Perez Montes, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2025_Iberian_Peninsula_blackout"
 lastUpdated: "2026-10-02"

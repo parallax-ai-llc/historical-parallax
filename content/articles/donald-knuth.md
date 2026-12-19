@@ -5,6 +5,8 @@ birth: "1938-01-10"
 nationality: "United States"
 occupation: ["Computer Scientist", "Mathematician", "Professor", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/KnuthAtOpenContentAlliance.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKnuthAtOpenContentAlliance.jpg"
+imageCredit: "Flickr user Jacob Appelbaum, uploaded to en.wikipedia by users BeSherman, Duozmo, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Donald_Knuth"
 lastUpdated: "2025-12-29"

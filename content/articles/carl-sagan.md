@@ -6,6 +6,8 @@ death: "1996-12-20"
 nationality: "United States"
 occupation: ["Astronomer", "Astrophysicist", "Science Communicator", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Carl_Sagan_Planetary_Society.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACarl_Sagan_Planetary_Society.JPG"
+imageCredit: "NASA/JPL, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carl_Sagan"
 lastUpdated: "2025-12-29"

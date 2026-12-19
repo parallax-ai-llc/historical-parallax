@@ -5,7 +5,9 @@ birth: "1957-06-15"
 death: "N/A"
 nationality: "Sri Lanka / United States"
 occupation: ["Insider Trader", "Hedge Fund Manager"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Raj_Rajaratnam_in_2024.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Raj_Rajaratnam_in_2024.jpg"
+imageCredit: "Shankar2001, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Raj_Rajaratnam"
 lastUpdated: "2026-02-21"

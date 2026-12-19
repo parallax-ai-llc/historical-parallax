@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Kidnapping Victim", "Bank Robber"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Patti_Hearst1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APatti_Hearst1.jpg"
+imageCredit: "John Mathew Smith, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Patty_Hearst"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Hong Kong Chinese"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/LEE_Shau_Kee.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALEE_Shau_Kee.JPG"
+imageCredit: "Tksteven, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Shau-kee"
 lastUpdated: "2026-02-21"

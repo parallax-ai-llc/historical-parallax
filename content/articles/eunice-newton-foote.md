@@ -5,7 +5,9 @@ birth: "1819-07-17"
 death: "1888-09-30"
 nationality: "American"
 occupation: ["Scientist", "Inventor", "Women's rights activist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Passport_description_of_Foote.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Passport_description_of_Foote.jpg"
+imageCredit: "A. Bockes, A Pond (creators of the text), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eunice_Newton_Foote"
 lastUpdated: "2026-02-21"

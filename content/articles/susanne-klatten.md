@@ -5,7 +5,9 @@ birth: "1962-04-28"
 death: "Unknown"
 nationality: "German"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/Susanne_Klatten_2017.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Susanne_Klatten_2017.jpg"
+imageCredit: "Olaf Kosinsky, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Susanne_Klatten"
 lastUpdated: "2026-02-21"

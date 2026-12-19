@@ -6,6 +6,8 @@ death: "1913-03-30"
 nationality: "Vietnam"
 occupation: ["Regent", "Military Commander", "Political Leader", "Scholar-Official"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Ton_That_Thuyet.jpg/220px-Ton_That_Thuyet.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATon_That_Thuyet.jpg"
+imageCredit: "Unknown; but original uploader was Docteur Rieux at vi.wikipedia.org, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/T%C3%B4n_Th%E1%BA%A5t_Thuy%E1%BA%BFt"
 lastUpdated: "2026-01-08"

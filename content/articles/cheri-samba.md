@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Congolese"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Matonge.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Matonge.jpg"
+imageCredit: "Finne Boonen, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cheri_Samba"
 lastUpdated: "2026-02-21"

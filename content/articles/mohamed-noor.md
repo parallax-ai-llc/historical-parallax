@@ -5,7 +5,9 @@ birth: "1985-03-06"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Police Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/01/187-Mohamed-Noor-noor-Biology-5.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:187-Mohamed-Noor-noor-Biology-5.jpg"
+imageCredit: "Mafnoor, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mohamed_Noor"
 lastUpdated: "2026-02-26"

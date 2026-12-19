@@ -4,6 +4,8 @@ birth: "1994-02-01"
 nationality: "British"
 occupation: ["Singer", "Actor", "Fashion Icon"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b2/HarryStylesWembley170623_%2865_of_93%29_%2852982678051%29_%28cropped_2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHarryStylesWembley170623_(65_of_93)_(52982678051)_(cropped_2).jpg"
+imageCredit: "Raph_PH, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Harry_Styles"
 lastUpdated: "2026-03-12"

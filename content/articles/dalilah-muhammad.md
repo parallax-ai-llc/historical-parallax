@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Hurdler"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/Dalilah_Muhammad_%28USA%29_2022.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADalilah_Muhammad_(USA)_2022.jpg"
+imageCredit: "Erik van Leeuwen, GFDL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dalilah_Muhammad"
 lastUpdated: "2026-02-26"

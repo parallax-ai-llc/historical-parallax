@@ -6,6 +6,8 @@ death: "1967-08-16"
 nationality: "China"
 occupation: ["Banker", "Politician", "Finance Minister", "Premier"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Kong_Xiangxi.jpg/220px-Kong_Xiangxi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKong_Xiangxi.jpg"
+imageCredit: "Unknown; scanned by Internet Archive (https://archive.org/), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/H._H._Kung"
 lastUpdated: "2025-12-20"

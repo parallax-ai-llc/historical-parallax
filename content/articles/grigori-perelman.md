@@ -5,6 +5,8 @@ birth: "1966-06-13"
 nationality: "Russia"
 occupation: ["Mathematician", "Geometer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Perelman%2C_Grigori_%281966%29_Upright.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APerelman%2C_Grigori_(1966)_Upright.jpg"
+imageCredit: "George M. Bergman ; image crop: Off-shell, GFDL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Grigori_Perelman"
 lastUpdated: "2025-12-29"

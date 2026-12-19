@@ -5,7 +5,9 @@ birth: "1878-01-17"
 death: "1916-05-18"
 nationality: "China"
 occupation: ["Revolutionary Leader", "Military Governor", "Political Activist", "Green Gang Leader"]
-image: "https://commons.wikimedia.org/wiki/Category:Chen_Qimei"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Chen_Qi-mei.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chen_Qi-mei.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chen_Qimei"
 lastUpdated: "2026-01-07"

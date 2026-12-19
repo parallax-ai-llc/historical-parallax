@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "India"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Mayawati_in_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMayawati_in_2016.jpg"
+imageCredit: "BSP Supremo Mayawati, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mayawati"
 lastUpdated: "2026-02-26"

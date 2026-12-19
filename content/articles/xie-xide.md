@@ -5,7 +5,9 @@ birth: "1921-03-19"
 death: "2000-03-04"
 nationality: "Chinese"
 occupation: ["Physicist", "Semiconductor physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Xie_Xide-19980630.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Xie_Xide-19980630.jpg"
+imageCredit: "Barbara Kinney, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Xie_Xide"
 lastUpdated: "2026-02-21"

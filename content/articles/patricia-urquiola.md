@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Spanish-Italian"
 occupation: ["Designer", "Architect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/PATRICIA_URQUIOLA_05_040_%28cropped%29.tif"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APATRICIA_URQUIOLA_05_040_(cropped).tif"
+imageCredit: "Simon 171, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Patricia_Urquiola"
 lastUpdated: "2026-02-21"

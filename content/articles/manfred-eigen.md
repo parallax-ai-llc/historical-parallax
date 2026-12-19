@@ -5,7 +5,9 @@ birth: "1927-05-09"
 death: "2019-02-06"
 nationality: "German"
 occupation: ["Chemist", "Biophysicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Eigen%2CManfred_1996_G%C3%B6ttingen.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Eigen%2CManfred_1996_G%C3%B6ttingen.jpg"
+imageCredit: "GFHund, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Manfred_Eigen"
 lastUpdated: "2026-02-21"

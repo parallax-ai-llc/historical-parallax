@@ -5,7 +5,9 @@ birth: "2017-10-05"
 death: "Unknown"
 nationality: "Mozambique"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Testmapcabodelgado.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Testmapcabodelgado.png"
+imageCredit: "BlookyNapsta, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cabo_Delgado_Insurgency"
 lastUpdated: "2026-02-26"

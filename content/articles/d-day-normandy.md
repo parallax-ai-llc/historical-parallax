@@ -7,6 +7,8 @@ coordinates: [-0.8577, 49.4144]
 category: ["WWII", "Western Front", "Amphibious", "Allies"]
 outcome: "Successful Allied landing; Opening of the Second Front in Europe"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Into_the_Jaws_of_Death_23-0455M_edit.jpg/800px-Into_the_Jaws_of_Death_23-0455M_edit.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AInto_the_Jaws_of_Death_23-0455M_edit.jpg"
+imageCredit: "Chief Photographer's Mate (CPHoM) Robert F. Sargent, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Normandy_landings"
 lastUpdated: "2025-12-22"

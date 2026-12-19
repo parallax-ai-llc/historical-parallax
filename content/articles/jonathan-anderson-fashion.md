@@ -6,6 +6,9 @@ occupation: ["Fashion Designer", "Creative Director", "Entrepreneur"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jonathan_Anderson_(fashion_designer)"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/20/Jonathan_Anderson_in_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jonathan_Anderson_in_2014.jpg"
+imageCredit: "Marie Claire Korea, CC BY 3.0"
 ---
 
 ## Summary

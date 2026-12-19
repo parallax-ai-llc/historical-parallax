@@ -4,6 +4,8 @@ birth: "1933-04-29"
 nationality: "American"
 occupation: ["Musician", "Singer", "Songwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/03/Willie_UK2K7_2.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWillie_UK2K7_2.JPG"
+imageCredit: "Robbiework at English Wikipedia (Original text: Robbiework ), CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Willie_Nelson"
 lastUpdated: "2026-03-12"

@@ -6,6 +6,8 @@ death: "1926-06-10"
 nationality: "Spanish"
 occupation: ["Architect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/72/Antoni_Gaudi_1878.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAntoni_Gaudi_1878.jpg"
+imageCredit: "Pau Audouard Deglaire, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Antoni_Gaudi"
 lastUpdated: "2026-02-21"

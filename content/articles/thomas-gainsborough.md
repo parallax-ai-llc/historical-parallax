@@ -5,7 +5,9 @@ birth: "1727-05-14"
 death: "1788-08-02"
 nationality: "British"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Thomas_Gainsborough_by_Thomas_Gainsborough.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Thomas_Gainsborough_by_Thomas_Gainsborough.jpg"
+imageCredit: "Thomas Gainsborough, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thomas_Gainsborough"
 lastUpdated: "2026-02-21"

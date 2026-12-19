@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "France"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/40/Mountjoy_Prison.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMountjoy_Prison.jpg"
+imageCredit: "HNS, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pascal_Payet_Helicopter_Escapes"
 lastUpdated: "2026-02-26"

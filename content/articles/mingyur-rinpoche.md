@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Tibetan-Nepali"
 occupation: ["Meditation Master", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Yongey-Mingyur-Rinpoche-in-2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYongey-Mingyur-Rinpoche-in-2016.jpg"
+imageCredit: "Gazebo, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mingyur_Rinpoche"
 lastUpdated: "2026-02-21"

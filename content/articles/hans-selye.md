@@ -6,6 +6,8 @@ death: "1982-10-16"
 nationality: "Hungarian-Canadian"
 occupation: ["Endocrinologist", "Researcher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e7/Portrait_Hans_Selye.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_Hans_Selye.jpg"
+imageCredit: "Jean-Paul Rioux, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hans_Selye"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1628-03-10"
 death: "1694-11-29"
 nationality: "Italian"
 occupation: ["Physician", "Anatomist", "Biologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a3/Marcello_Malpighi_by_Carlo_Cignani.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marcello_Malpighi_by_Carlo_Cignani.jpg"
+imageCredit: "Carlo Cignani, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marcello_Malpighi"
 lastUpdated: "2026-02-21"

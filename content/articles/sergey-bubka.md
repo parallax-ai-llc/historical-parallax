@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ukrainian"
 occupation: ["Athlete", "Olympic Champion", "Pole Vaulter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Sergey_Bubka_2013.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASergey_Bubka_2013.jpg"
+imageCredit: "Vinod Divakaran / Doha Stadium Plus Qatar, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sergey_Bubka"
 lastUpdated: "2026-02-26"

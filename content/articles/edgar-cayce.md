@@ -6,6 +6,8 @@ death: "1945-01-03"
 nationality: "American"
 occupation: ["Psychic", "Clairvoyant", "Photographer", "Sunday School Teacher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Cayce_1910.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Cayce_1910.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edgar_Cayce"
 lastUpdated: "2026-12-19"

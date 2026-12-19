@@ -6,6 +6,8 @@ death: "living"
 nationality: "British"
 occupation: ["Astronaut", "Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Dr._Helen_Sharman_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADr._Helen_Sharman_(cropped).jpg"
+imageCredit: "Anne-Katrin Purkiss, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Helen_Sharman"
 lastUpdated: "2026-02-21"

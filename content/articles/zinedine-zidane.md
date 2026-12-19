@@ -5,6 +5,8 @@ birth: "1972-06-23"
 nationality: "France"
 occupation: ["Professional Footballer", "Football Manager", "Sporting Director"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Zinedine_Zidane_by_Tasnim_03.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AZinedine_Zidane_by_Tasnim_03.jpg"
+imageCredit: "Hadi Abyar, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zinedine_Zidane"
 lastUpdated: "2025-12-31"

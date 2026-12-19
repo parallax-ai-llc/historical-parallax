@@ -6,6 +6,8 @@ death: "1880-07-09"
 nationality: "French"
 occupation: ["Physician", "Anatomist", "Anthropologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Paul_broca.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaul_broca.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Broca"
 lastUpdated: "2026-02-21"

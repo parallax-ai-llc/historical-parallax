@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ireland"
 occupation: ["Drug Lord", "Mafia"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Daniel-Joseph-Kinahan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADaniel-Joseph-Kinahan.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daniel_Kinahan"
 lastUpdated: "2026-02-26"

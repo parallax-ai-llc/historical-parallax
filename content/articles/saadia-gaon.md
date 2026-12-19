@@ -6,6 +6,8 @@ death: "0942-05-16"
 nationality: "Egyptian Jewish"
 occupation: ["Rabbi", "Philosopher", "Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/28/Guide_for_the_Perplexed_by_Maimonides.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGuide_for_the_Perplexed_by_Maimonides.jpg"
+imageCredit: "Moshe ben Maimon, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Saadia_Gaon"
 lastUpdated: "2026-02-21"

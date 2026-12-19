@@ -5,7 +5,9 @@ birth: "1910-09-23"
 death: "1937-04-17"
 nationality: "Korean"
 occupation: ["Poet", "Novelist", "Architect"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Leesang.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Leesang.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yi_Sang"
 lastUpdated: "2026-02-21"

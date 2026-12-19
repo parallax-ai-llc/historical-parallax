@@ -5,7 +5,9 @@ birth: "1955-01-01"
 death: "living"
 nationality: "American"
 occupation: ["Engineer", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/14/The_Next_Three_Billion-_Marian_Croak_speaking_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:The_Next_Three_Billion-_Marian_Croak_speaking_(cropped).jpg"
+imageCredit: "New America, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marian_Croak"
 lastUpdated: "2026-02-21"

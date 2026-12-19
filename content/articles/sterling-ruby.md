@@ -5,7 +5,9 @@ birth: "1972-01-10"
 death: "Unknown"
 nationality: "American"
 occupation: ["Sculptor", "Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/22/SterlingRubyPortrait2012.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:SterlingRubyPortrait2012.jpg"
+imageCredit: "This portrait of the artist was a work product created by an employee of Sterling Ruby Studio., CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sterling_Ruby"
 lastUpdated: "2026-02-21"

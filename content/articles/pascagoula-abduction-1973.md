@@ -4,7 +4,9 @@ name: "Pascagoula Abduction Incident"
 date: "1973-10-11"
 location: "Pascagoula, Mississippi, USA"
 category: ["Alien Abduction", "Robot Creatures", "Police Investigation", "Polygraph"]
-image: "https://upload.wikimedia.org/wikipedia/en/e/e0/Pascagoula_aliens_sketch.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Mississippi-Coast-towns-NOAA.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mississippi-Coast-towns-NOAA.jpg"
+imageCredit: "Wikid77, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pascagoula_Abduction"
 lastUpdated: "2025-12-21"

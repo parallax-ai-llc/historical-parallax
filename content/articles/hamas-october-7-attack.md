@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Israel"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/73/Fires_in_Israel_and_the_Gaza_strip_-_7_October_2023_%2853245908850%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFires_in_Israel_and_the_Gaza_strip_-_7_October_2023_(53245908850).jpg"
+imageCredit: "Pierre Markuse, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hamas_October_7_Attack"
 lastUpdated: "2026-02-26"

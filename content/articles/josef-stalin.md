@@ -5,7 +5,9 @@ birth: "1878-12-18"
 death: "1953-03-05"
 nationality: "Soviet Union"
 occupation: ["Dictator", "War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/08/StalinCropped1943.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:StalinCropped1943.jpg"
+imageCredit: "Franklin D. Roosevelt Library Public Domain Photographs, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Josef_Stalin"
 lastUpdated: "2026-02-26"

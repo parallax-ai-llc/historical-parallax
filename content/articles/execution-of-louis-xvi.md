@@ -5,7 +5,9 @@ birth: "1793-01-21"
 death: "1793-01-21"
 nationality: "France"
 occupation: ["Historical Event", "Political", "French Revolution"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Execution_of_Louis_XVI.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Execution_of_Louis_XVI.jpg"
+imageCredit: "Isidore Stanislas Helman / After Charles Monnet, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Execution_of_Louis_XVI"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1937-12-08"
 nationality: "Russian"
 occupation: ["Priest", "Philosopher", "Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Pavel_Florensky.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APavel_Florensky.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pavel_Florensky"
 lastUpdated: "2026-02-21"

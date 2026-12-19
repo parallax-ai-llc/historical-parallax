@@ -6,6 +6,8 @@ death: "1894-01-01"
 nationality: "German"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/30/HEINRICH_HERTZ.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHEINRICH_HERTZ.JPG"
+imageCredit: "Robert Krewaldt, Kaiserplatz 16, Bonn, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Heinrich_Hertz"
 lastUpdated: "2026-02-21"

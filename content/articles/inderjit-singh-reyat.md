@@ -5,7 +5,9 @@ birth: "1950-01-01"
 death: "Unknown"
 nationality: "Canada"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/86/Air_India_Boeing_747-237B_VT-EFO_%22Emperor_Kanishka%22_at_London_Heathrow_Airport_on_21_July_1984.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Air_India_Boeing_747-237B_VT-EFO_%22Emperor_Kanishka%22_at_London_Heathrow_Airport_on_21_July_1984.jpg"
+imageCredit: "Johan Ljungdahl, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Inderjit_Singh_Reyat"
 lastUpdated: "2026-02-26"

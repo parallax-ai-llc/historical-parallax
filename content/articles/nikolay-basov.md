@@ -6,6 +6,8 @@ death: "2001-07-01"
 nationality: "Soviet-Russian"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/Basov.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABasov.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nikolay_Basov"
 lastUpdated: "2026-02-26"

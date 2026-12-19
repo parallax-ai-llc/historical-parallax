@@ -6,6 +6,8 @@ death: "0887-01-01"
 nationality: "Andalusian"
 occupation: ["Inventor", "Aviator", "Polymath"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Armen_Firman_Abb%C3%A1s_Ibn_Firn%C3%A1s_%28MUNCYT%2C_Eulogia_Merle%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AArmen_Firman_Abb%C3%A1s_Ibn_Firn%C3%A1s_(MUNCYT%2C_Eulogia_Merle).jpg"
+imageCredit: "Eulogia Merle, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abbas_ibn_Firnas"
 lastUpdated: "2026-02-21"

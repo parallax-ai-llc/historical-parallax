@@ -5,7 +5,9 @@ birth: "1990-11-30"
 death: "Unknown"
 nationality: "Norwegian"
 occupation: ["Athlete", "Chess Grandmaster"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c6/Magnus_Carlsen_in_2023_%2852638550128%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Magnus_Carlsen_in_2023_(52638550128).jpg"
+imageCredit: "Frans Peeters from Roosendaal, The Netherlands, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Magnus_Carlsen"
 lastUpdated: "2026-02-26"

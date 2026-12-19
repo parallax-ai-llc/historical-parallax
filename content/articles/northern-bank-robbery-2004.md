@@ -6,7 +6,9 @@ location: "Belfast, Northern Ireland"
 coordinates: [-5.93, 54.6]
 category: ["Crime", "United Kingdom"]
 outcome: "£26.5 million stolen; attributed to IRA"
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9d/Northern_Bank%2C_Belfast%2C_May_2010.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Northern_Bank%2C_Belfast%2C_May_2010.JPG"
+imageCredit: "Ardfern, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Northern_Bank_robbery"
 lastUpdated: "2026-02-26"

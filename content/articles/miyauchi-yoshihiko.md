@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Entrepreneur", "Financier"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Yoshihiko_Miyauchi_2008.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYoshihiko_Miyauchi_2008.jpg"
+imageCredit: "World Economic Forum, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Miyauchi_Yoshihiko"
 lastUpdated: "2026-02-21"

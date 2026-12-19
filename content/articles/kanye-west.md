@@ -5,6 +5,8 @@ birth: "1977-06-08"
 nationality: "United States"
 occupation: ["Rapper", "Producer", "Fashion Designer", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Kanye_West_at_the_2009_Tribeca_Film_Festival_%28cropped%29.jpg/800px-Kanye_West_at_the_2009_Tribeca_Film_Festival_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKanye_West_at_the_2009_Tribeca_Film_Festival_(cropped).jpg"
+imageCredit: "David Shankbone, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kanye_West"
 lastUpdated: "2025-12-31"

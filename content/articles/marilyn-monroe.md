@@ -6,6 +6,8 @@ death: "1962-08-04"
 nationality: "United States"
 occupation: ["Actress", "Model", "Singer", "Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Marilyn_Monroe%2C_Korea%2C_1954_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marilyn_Monroe%2C_Korea%2C_1954_cropped.jpg"
+imageCredit: "Marilyn_Monroe,_Korea,_1954.jpg: USMC Archives derivative work: César, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marilyn_Monroe"
 lastUpdated: "2025-12-31"

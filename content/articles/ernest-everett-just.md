@@ -5,7 +5,9 @@ birth: "1883-08-14"
 death: "1941-10-27"
 nationality: "American"
 occupation: ["Biologist", "Zoologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/ErnestEverettJust1925.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:ErnestEverettJust1925.jpg"
+imageCredit: "Unknown, but a different U Chicago post of the photo shows a caption dating the photo to 1925 https://www.uchicagomedici, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ernest_Everett_Just"
 lastUpdated: "2026-02-21"

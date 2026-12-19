@@ -6,6 +6,8 @@ death: "1845-06-08"
 nationality: "United States"
 occupation: ["Military General", "Lawyer", "Politician", "President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/43/Andrew_jackson_head.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndrew_jackson_head.jpg"
+imageCredit: "Ralph Eleaser Whiteside Earl, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andrew_Jackson"
 lastUpdated: "2025-12-20"

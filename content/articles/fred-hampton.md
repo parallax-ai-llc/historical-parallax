@@ -7,6 +7,9 @@ occupation: ["Civil Rights Activist", "Political Organizer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fred_Hampton"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d8/Fred_Hampton_speaks_at_a_rally_in_Grant_Park%2C_Chicago%2C_1969_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fred_Hampton_speaks_at_a_rally_in_Grant_Park%2C_Chicago%2C_1969_crop.jpg"
+imageCredit: "UPI, CC0"
 ---
 
 ## Summary

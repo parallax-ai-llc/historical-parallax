@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Norway"
 occupation: ["Bank Robber"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/David_Toska2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavid_Toska2.jpg"
+imageCredit: "Lapsklaus, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Toska"
 lastUpdated: "2026-02-26"

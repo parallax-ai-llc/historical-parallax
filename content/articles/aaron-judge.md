@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Baseball Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Aaron_Judge_posing_with_Donald_Trump_2025-09-11_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAaron_Judge_posing_with_Donald_Trump_2025-09-11_(cropped).jpg"
+imageCredit: "The White House, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aaron_Judge"
 lastUpdated: "2026-02-26"

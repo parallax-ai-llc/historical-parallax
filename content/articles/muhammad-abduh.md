@@ -6,6 +6,8 @@ death: "1905-07-11"
 nationality: "Egypt"
 occupation: ["Islamic Scholar", "Jurist", "Religious Reformer", "Grand Mufti"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Muhammad_Abduh.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMuhammad_Abduh.jpg"
+imageCredit: "The original uploader was Zerida at English Wikipedia., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Muhammad_Abduh"
 lastUpdated: "2025-12-31"

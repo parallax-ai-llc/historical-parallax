@@ -6,6 +6,8 @@ death: "1977-12-25"
 nationality: "England"
 occupation: ["Actor", "Director", "Composer", "Filmmaker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Charlie_Chaplin_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharlie_Chaplin_portrait.jpg"
+imageCredit: "Strauss-Peyton Studio, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charlie_Chaplin"
 lastUpdated: "2025-12-31"

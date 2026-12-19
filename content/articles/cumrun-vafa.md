@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Iranian-American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/84/Cumrun_Vafa%2C_Harvard.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACumrun_Vafa%2C_Harvard.jpg"
+imageCredit: "Sahehco, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cumrun_Vafa"
 lastUpdated: "2026-02-21"

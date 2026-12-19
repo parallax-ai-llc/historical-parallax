@@ -4,6 +4,8 @@ birth: "1992-08-03"
 nationality: "American"
 occupation: ["Fashion Model", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Karlie_Kloss_Loegering_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKarlie_Kloss_Loegering_(cropped).png"
+imageCredit: "Heather-L-Photo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Karlie_Kloss"
 lastUpdated: "2026-03-12"

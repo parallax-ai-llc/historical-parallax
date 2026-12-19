@@ -5,7 +5,9 @@ birth: "1924-11-09"
 death: "2019-09-09"
 nationality: "Swiss-American"
 occupation: ["Photographer", "Filmmaker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Robert_Frank_%281953%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Robert_Frank_(1953).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Frank"
 lastUpdated: "2026-02-21"

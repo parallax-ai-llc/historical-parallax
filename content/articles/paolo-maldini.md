@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Italian"
 occupation: ["Athlete", "Football Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Paolo_Maldini_AC_Milan_Technical_director_2018.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaolo_Maldini_AC_Milan_Technical_director_2018.jpg"
+imageCredit: "GOAL TV, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paolo_Maldini"
 lastUpdated: "2026-02-26"

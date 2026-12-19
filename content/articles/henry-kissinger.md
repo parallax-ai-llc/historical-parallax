@@ -6,6 +6,8 @@ death: "2023-11-29"
 nationality: "United States"
 occupation: ["Diplomat", "Political Scientist", "National Security Advisor", "Secretary of State"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Henry_Kissinger_1976.jpg/800px-Henry_Kissinger_1976.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHenry_Kissinger_1976.jpg"
+imageCredit: "Bert Verhoeff for Anefo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_Kissinger"
 lastUpdated: "2025-12-21"

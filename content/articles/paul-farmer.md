@@ -6,6 +6,8 @@ death: "2022-02-21"
 nationality: "American"
 occupation: ["Physician", "Anthropologist", "Public Health Advocate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/10/Paul_Farmer_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaul_Farmer_2011.jpg"
+imageCredit: "Skoll Foundation, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Farmer"
 lastUpdated: "2026-02-21"

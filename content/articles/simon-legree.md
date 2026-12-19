@@ -5,7 +5,9 @@ birth: "1850-01-01"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Slave Owner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Harriet_Beecher_Stowe%2C_Uncle_Tom%27s_Cabin%2C_vol._1%2C_1852%2C_title_page.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Harriet_Beecher_Stowe%2C_Uncle_Tom's_Cabin%2C_vol._1%2C_1852%2C_title_page.jpg"
+imageCredit: "Harriet Beecher Stowe, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Simon_Legree"
 lastUpdated: "2026-02-26"

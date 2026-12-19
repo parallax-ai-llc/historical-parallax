@@ -6,6 +6,8 @@ death: "0289-00-00"
 nationality: "China"
 occupation: ["Philosopher", "Scholar", "Confucian Teacher", "Political Advisor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Half_Portraits_of_the_Great_Sage_and_Virtuous_Men_of_Old_-_Meng_Ke_%28%E5%AD%9F%E8%BB%BB%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHalf_Portraits_of_the_Great_Sage_and_Virtuous_Men_of_Old_-_Meng_Ke_(%E5%AD%9F%E8%BB%BB).jpg"
+imageCredit: "anonymous, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mencius"
 lastUpdated: "2025-12-29"

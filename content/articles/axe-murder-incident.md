@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korea"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/68/DMZ_incident_tree.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADMZ_incident_tree.jpg"
+imageCredit: "Service Depicted: ArmyCamera Operator: SPC 4 LONG, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Axe_Murder_Incident"
 lastUpdated: "2026-02-26"

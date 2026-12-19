@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Sri Lanka"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/99/75th_Medal_Ribbon_bar.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A75th_Medal_Ribbon_bar.jpg"
+imageCredit: "Colomboahq, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shavendra_Silva"
 lastUpdated: "2026-02-26"

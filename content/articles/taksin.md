@@ -6,6 +6,8 @@ death: "1782-04-10"
 nationality: "Thailand (Siam)"
 occupation: ["King", "Military Commander", "General"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/King_Taksin_of_Thonburi_Portrait_Painting.png/800px-King_Taksin_of_Thonburi_Portrait_Painting.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKing_Taksin_of_Thonburi_Portrait_Painting.png"
+imageCredit: "Italian artist or a disciple of a Jesuit., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Taksin"
 lastUpdated: "2026-01-08"

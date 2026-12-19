@@ -5,7 +5,9 @@ birth: "1982-02-10"
 death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Sprinter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/Justin_Gatlin_2009.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Justin_Gatlin_2009.jpg"
+imageCredit: "jeffmason, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Justin_Gatlin"
 lastUpdated: "2026-02-26"

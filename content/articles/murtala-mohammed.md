@@ -6,6 +6,8 @@ death: "1976-02-13"
 nationality: "Nigeria"
 occupation: ["Military Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Murtala_Mohammed.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMurtala_Mohammed.jpg"
+imageCredit: "Seven Ways Zaria, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Murtala_Mohammed"
 lastUpdated: "2026-02-26"

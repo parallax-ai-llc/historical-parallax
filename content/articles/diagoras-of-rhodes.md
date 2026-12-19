@@ -5,7 +5,9 @@ birth: "0480-01-01"
 death: "0420-01-01"
 nationality: "Greek"
 occupation: ["Athlete", "Boxer", "Ancient Olympic Champion"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Vinchon_Diagoras_port%C3%A9_en_triomphe.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vinchon_Diagoras_port%C3%A9_en_triomphe.JPG"
+imageCredit: "Auguste Vinchon, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diagoras_of_Rhodes"
 lastUpdated: "2026-02-26"

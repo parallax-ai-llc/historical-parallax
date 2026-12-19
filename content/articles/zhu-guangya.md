@@ -5,7 +5,9 @@ birth: "1924-12-25"
 death: "2011-02-26"
 nationality: "Chinese"
 occupation: ["Nuclear physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/%E6%9C%B1%E5%85%89%E4%BA%9E%E5%BC%B5%E6%96%87%E8%A3%95%E6%A5%8A%E6%8C%AF%E5%AF%A7%E6%9D%8E%E6%94%BF%E9%81%93.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E6%9C%B1%E5%85%89%E4%BA%9E%E5%BC%B5%E6%96%87%E8%A3%95%E6%A5%8A%E6%8C%AF%E5%AF%A7%E6%9D%8E%E6%94%BF%E9%81%93.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhu_Guangya"
 lastUpdated: "2026-02-21"

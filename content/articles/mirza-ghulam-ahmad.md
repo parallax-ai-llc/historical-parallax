@@ -6,6 +6,8 @@ death: "1908-05-26"
 nationality: "Indian"
 occupation: ["Religious Leader", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Mirza_Ghulam_Ahmad_%28c._1897%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMirza_Ghulam_Ahmad_(c._1897).jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mirza_Ghulam_Ahmad"
 lastUpdated: "2026-02-21"

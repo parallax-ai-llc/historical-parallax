@@ -6,6 +6,8 @@ death: "1949-06-03"
 nationality: "American"
 occupation: ["Entrepreneur", "Banker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/M._A._P._Giannini%2C_pr%C3%A9sident_de_la_Banque_d%27Italie.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AM._A._P._Giannini%2C_pr%C3%A9sident_de_la_Banque_d'Italie.jpg"
+imageCredit: "Agence Rol. Agence photographique, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Amadeo_Giannini"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1935-08-18"
 death: "Unknown"
 nationality: "Namibia"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f1/Pohamba_in_2010.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pohamba_in_2010.jpg"
+imageCredit: "Пресс-служба Правительства России, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hifikepunye_Pohamba"
 lastUpdated: "2026-02-26"

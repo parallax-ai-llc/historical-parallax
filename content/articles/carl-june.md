@@ -5,7 +5,9 @@ birth: "1953-04-13"
 death: "living"
 nationality: "American"
 occupation: ["Immunologist", "Oncologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/36/J._P._Allison_%26_C._H._June_%282015%29_%28June_cropped%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:J._P._Allison_%26_C._H._June_(2015)_(June_cropped).JPG"
+imageCredit: "Gerbil, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carl_June"
 lastUpdated: "2026-02-21"

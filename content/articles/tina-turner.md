@@ -6,6 +6,9 @@ occupation: ["Musician", "Singer", "Dancer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tina_Turner"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Tina_Turner_Breaks_All_the_Rules.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tina_Turner_Breaks_All_the_Rules.png"
+imageCredit: "HBO, Public domain"
 ---
 
 ## Summary

@@ -5,7 +5,9 @@ birth: "1994-05-23"
 death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Olympic Champion", "Skeleton Racer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/2019-01-04_Men%27s_at_the_2018-19_Skeleton_World_Cup_Altenberg_by_Sandro_Halank%E2%80%93238.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2019-01-04_Men's_at_the_2018-19_Skeleton_World_Cup_Altenberg_by_Sandro_Halank%E2%80%93238.jpg"
+imageCredit: "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yun_Sung-bin"
 lastUpdated: "2026-02-26"

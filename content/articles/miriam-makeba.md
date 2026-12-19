@@ -6,6 +6,8 @@ death: "2008-11-09"
 nationality: "South African"
 occupation: ["Singer", "Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Miriam_makeba_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMiriam_makeba_01.jpg"
+imageCredit: "Paul Weinberg, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Miriam_Makeba"
 lastUpdated: "2026-02-21"

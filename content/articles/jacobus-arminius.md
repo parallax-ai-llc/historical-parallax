@@ -5,7 +5,9 @@ birth: "1560-10-10"
 death: "1609-10-19"
 nationality: "Dutch"
 occupation: ["Theologian", "Pastor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/James_Arminius_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:James_Arminius_2.jpg"
+imageCredit: "David Bailly, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jacobus_Arminius"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "2023-11-15"
 nationality: "Japanese"
 occupation: ["Buddhist Leader", "Author", "Educator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/DaisakuIkedaTokyoMay2010.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADaisakuIkedaTokyoMay2010.jpg"
+imageCredit: "Rukomii, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daisaku_Ikeda"
 lastUpdated: "2026-02-21"

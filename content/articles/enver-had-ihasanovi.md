@@ -5,7 +5,9 @@ birth: "1950-10-05"
 death: "Unknown"
 nationality: "Bosnia and Herzegovina"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/21/Enver-Had%C5%BEihasanovi%C4%87-2001-ICTY.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Enver-Had%C5%BEihasanovi%C4%87-2001-ICTY.png"
+imageCredit: "International Criminal Tribunal for the former Yugoslavia (ICTY), Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Enver_Had%C5%BEihasanovi%C4%87"
 lastUpdated: "2026-02-26"

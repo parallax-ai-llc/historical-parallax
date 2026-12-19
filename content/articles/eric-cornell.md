@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b2/Physics_Nobel_Laureate_Eric_Allin_Cornell%2C_in_June_of_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APhysics_Nobel_Laureate_Eric_Allin_Cornell%2C_in_June_of_2015.jpg"
+imageCredit: "Betsythedevine, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eric_Cornell"
 lastUpdated: "2026-02-26"

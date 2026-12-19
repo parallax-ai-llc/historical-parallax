@@ -5,7 +5,9 @@ birth: "2003-01-01"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Cybercriminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/GIC_Booking_Image.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:GIC_Booking_Image.png"
+imageCredit: "Hillsborough County Sheriff's Office, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Graham_Ivan_Clark"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1916-12-15"
 nationality: "Myanmar"
 occupation: ["Monarch", "Last King of Burma", "Buddhist Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Thibaw_Min.jpg/220px-Thibaw_Min.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Thibaw_Min.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thibaw_Min"
 lastUpdated: "2026-01-08"

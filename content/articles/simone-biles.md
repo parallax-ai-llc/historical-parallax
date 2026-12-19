@@ -5,6 +5,8 @@ birth: "1997-03-14"
 nationality: "United States"
 occupation: ["Gymnast", "Olympic Athlete", "Advocate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Simone_Biles_Rio_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASimone_Biles_Rio_2016.jpg"
+imageCredit: "Fernando Frazão/Agência Brasil, CC BY 3.0 br"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Simone_Biles"
 lastUpdated: "2025-12-31"

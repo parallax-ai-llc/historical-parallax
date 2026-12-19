@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Tennis Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Hyeon_Chung.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHyeon_Chung.jpg"
+imageCredit: "CORNUT, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chung_Hyeon"
 lastUpdated: "2026-02-26"

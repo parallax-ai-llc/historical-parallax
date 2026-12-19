@@ -5,7 +5,9 @@ birth: "1948-12-07"
 death: "Unknown"
 nationality: "Serbia"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2a/Nikola_%C5%A0ainovi%C4%87.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nikola_%C5%A0ainovi%C4%87.png"
+imageCredit: "International Criminal Tribunal for the former Yugoslavia (ICTY), CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nikola_%C5%A0ainovi%C4%87"
 lastUpdated: "2026-02-26"

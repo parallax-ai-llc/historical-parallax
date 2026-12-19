@@ -5,6 +5,8 @@ birth: "1950-06-05"
 nationality: "Pakistan"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Hafiz_Saeed.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHafiz_Saeed.jpg"
+imageCredit: "Voice of America, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hafiz_Saeed"
 lastUpdated: "2026-12-19"

@@ -5,7 +5,9 @@ birth: "1810-11-30"
 death: "1880-12-11"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/69/Oliver_Winchester.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Oliver_Winchester.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oliver_Winchester"
 lastUpdated: "2026-02-21"

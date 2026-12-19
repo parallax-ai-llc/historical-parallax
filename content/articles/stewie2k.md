@@ -6,6 +6,9 @@ occupation: ["Esports Player", "CS Pro", "Rifler"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stewie2K"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Stewie2K_IEM_Sydney_2019_%2847926463753%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stewie2K_IEM_Sydney_2019_(47926463753)_(cropped).jpg"
+imageCredit: "Esports Kingdom, CC BY 2.0"
 ---
 
 ## Summary

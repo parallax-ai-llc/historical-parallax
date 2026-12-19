@@ -4,6 +4,8 @@ birth: "1973-04-01"
 nationality: "American"
 occupation: ["Journalist", "Political Commentator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/RachelMaddow-byPhilipRomano.jpg/3840px-RachelMaddow-byPhilipRomano.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARachelMaddow-byPhilipRomano.jpg"
+imageCredit: "PhilipRomanoPhoto, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rachel_Maddow"
 lastUpdated: "2026-03-12"

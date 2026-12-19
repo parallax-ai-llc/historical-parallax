@@ -6,6 +6,8 @@ death: "1908-06-24"
 nationality: "United States"
 occupation: ["Politician", "Lawyer", "President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Grover_Cleveland_-_NARA_-_518139_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGrover_Cleveland_-_NARA_-_518139_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author or not provided, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Grover_Cleveland"
 lastUpdated: "2025-12-21"

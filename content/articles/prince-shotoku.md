@@ -6,6 +6,8 @@ death: "622-04-08"
 nationality: "Japan"
 occupation: ["Regent", "Buddhist Scholar", "Statesman", "Prince"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Portrait_of_Prince_Sh%C5%8Dtoku_and_Two_Princes.jpg/800px-Portrait_of_Prince_Sh%C5%8Dtoku_and_Two_Princes.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_Prince_Sh%C5%8Dtoku_and_Two_Princes.jpg"
+imageCredit: "伝・阿佐太子 (Prince Asa), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prince_Sh%C5%8Dtoku"
 lastUpdated: "2025-12-20"

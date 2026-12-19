@@ -6,6 +6,8 @@ death: "1998-02-27"
 nationality: "American"
 occupation: ["Pharmacologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fa/George_H._Hitchings_1988.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:George_H._Hitchings_1988.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Hitchings"
 lastUpdated: "2026-12-19"

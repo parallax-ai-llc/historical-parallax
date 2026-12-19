@@ -4,6 +4,8 @@ birth: "1993-07-28"
 nationality: "English"
 occupation: ["Footballer", "Striker", "Athlete"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/91/Harry_Kane_on_October_10%2C_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHarry_Kane_on_October_10%2C_2023.jpg"
+imageCredit: "UK Prime Minister, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Harry_Kane"
 lastUpdated: "2026-03-12"

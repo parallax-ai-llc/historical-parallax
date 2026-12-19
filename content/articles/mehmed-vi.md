@@ -6,6 +6,8 @@ death: "1926-05-16"
 nationality: "Ottoman Empire"
 occupation: ["Sultan", "Caliph", "Padishah"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Sultan_Mehmed_VI_of_the_Ottoman_Empire.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASultan_Mehmed_VI_of_the_Ottoman_Empire.jpg"
+imageCredit: "George Grantham Bain, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mehmed_VI"
 lastUpdated: "2025-12-21"

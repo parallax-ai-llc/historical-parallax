@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Chad"
 occupation: ["Warlord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Wrestling_-_Sikeston%2C_MO_1938_-_1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWrestling_-_Sikeston%2C_MO_1938_-_1.jpg"
+imageCredit: "Russell Lee, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Baba_Ladd%C3%A9"
 lastUpdated: "2026-02-26"

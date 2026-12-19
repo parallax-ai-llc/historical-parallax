@@ -5,7 +5,9 @@ birth: "1894-07-08"
 death: "1984-04-08"
 nationality: "Soviet"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/44/Pyotr_Kapitsa_1930s.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pyotr_Kapitsa_1930s.jpg"
+imageCredit: "Unknown (Mondadori Publishers), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pyotr_Kapitsa"
 lastUpdated: "2026-02-21"

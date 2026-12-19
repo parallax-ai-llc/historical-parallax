@@ -5,7 +5,9 @@ birth: "1949-02-03"
 death: "Unknown"
 nationality: "Mexico"
 occupation: ["Drug Lord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Esparragoza-Moreno.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Esparragoza-Moreno.jpeg"
+imageCredit: "United States Federal Government - FBI, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Juan_Jos%C3%A9_Esparragoza_Moreno"
 lastUpdated: "2026-02-26"

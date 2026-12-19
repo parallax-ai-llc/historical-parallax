@@ -6,6 +6,8 @@ death: "1990-02-16"
 nationality: "American"
 occupation: ["Painter", "Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Haringpalladium_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHaringpalladium_(cropped).jpg"
+imageCredit: "Bernard Gotfryd, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Keith_Haring"
 lastUpdated: "2026-02-21"

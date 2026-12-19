@@ -6,6 +6,8 @@ death: "1891-05-08"
 nationality: "Russian"
 occupation: ["Author", "Occultist", "Religious Founder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Helena_Petrovna_Blavatsky.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHelena_Petrovna_Blavatsky.jpg"
+imageCredit: "Unsure, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Helena_Blavatsky"
 lastUpdated: "2026-02-21"

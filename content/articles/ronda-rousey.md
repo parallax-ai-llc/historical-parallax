@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Medalist", "MMA Fighter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Rousey_HOF_2018_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rousey_HOF_2018_(cropped).jpg"
+imageCredit: "Shared Account, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ronda_Rousey"
 lastUpdated: "2026-02-26"

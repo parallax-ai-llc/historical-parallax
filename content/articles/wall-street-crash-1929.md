@@ -6,6 +6,8 @@ death: "1929-10-29"
 nationality: "United States"
 occupation: ["Historical Event", "Economic Crisis", "Financial"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Crowd_outside_nyse.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Crowd_outside_nyse.jpg"
+imageCredit: "US-gov, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wall_Street_Crash_1929"
 lastUpdated: "2026-02-21"

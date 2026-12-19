@@ -6,6 +6,8 @@ death: "1521-08-13"
 nationality: "Mexico"
 occupation: ["Historical Event", "Siege", "Colonial Conquest"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/20/Conquista-de-M%C3%A9xico-por-Cort%C3%A9s-Tenochtitlan-Painting.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AConquista-de-M%C3%A9xico-por-Cort%C3%A9s-Tenochtitlan-Painting.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Siege_of_Tenochtitlan"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1993-11-09"
 nationality: "Indian"
 occupation: ["Yoga Master", "Peace Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Swami_Vishnudevananda_Portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASwami_Vishnudevananda_Portrait.jpg"
+imageCredit: "SivanandaEurope, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Swami_Vishnudevananda"
 lastUpdated: "2026-02-21"

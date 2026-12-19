@@ -6,6 +6,9 @@ occupation: ["Author", "Television Producer", "LGBTQ Activist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Janet_Mock"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Janet_Mock_Head_Shot_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Janet_Mock_Head_Shot_(cropped).png"
+imageCredit: "Juston Smith, CC BY-SA 4.0"
 ---
 
 ## Summary

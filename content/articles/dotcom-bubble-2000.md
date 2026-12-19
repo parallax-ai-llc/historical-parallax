@@ -8,6 +8,8 @@ category: ["Economic Crisis", "21st Century", "Technology", "Bubble"]
 duration: "1995-2002"
 impact: "NASDAQ fell 78%; $5 trillion in value destroyed"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Nasdaq_Composite_dot-com_bubble.svg/800px-Nasdaq_Composite_dot-com_bubble.svg.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANasdaq_Composite_dot-com_bubble.svg"
+imageCredit: "Lalala666 at English Wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dot-com_bubble"
 lastUpdated: "2025-12-22"

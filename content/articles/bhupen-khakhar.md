@@ -5,7 +5,9 @@ birth: "1934-03-10"
 death: "2003-08-08"
 nationality: "Indian"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/10/Bhupen_Khakhar.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bhupen_Khakhar.jpg"
+imageCredit: "cea + from The Netherlands, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bhupen_Khakhar"
 lastUpdated: "2026-02-21"

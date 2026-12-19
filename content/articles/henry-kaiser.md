@@ -6,6 +6,8 @@ death: "1967-08-24"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/52/Hkaiser.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHkaiser.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_Kaiser"
 lastUpdated: "2026-02-21"

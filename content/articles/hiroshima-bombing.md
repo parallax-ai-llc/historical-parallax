@@ -5,7 +5,9 @@ birth: "1945-08-06"
 death: "1945-08-06"
 nationality: "Japan"
 occupation: ["Historical Event", "Disaster", "Japanese History"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/54/Atomic_bombing_of_Japan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Atomic_bombing_of_Japan.jpg"
+imageCredit: "George R. Caron / Charles Levy, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hiroshima_Bombing"
 lastUpdated: "2026-02-21"

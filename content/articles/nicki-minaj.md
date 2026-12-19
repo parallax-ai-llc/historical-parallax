@@ -6,6 +6,9 @@ occupation: ["Rapper", "Singer", "Songwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nicki_Minaj"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Nicki_Minaj_2025_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nicki_Minaj_2025_(3x4_cropped).jpg"
+imageCredit: "Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 4.0"
 ---
 
 ## Summary

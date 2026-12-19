@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/87/Detroit_1967.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADetroit_1967.jpg"
+imageCredit: "Phil Cherner (email: phil@philcherner.com ; website: www.philcherner.com)., CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/1967_Detroit_Riots"
 lastUpdated: "2026-02-26"

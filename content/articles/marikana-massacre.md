@@ -5,7 +5,9 @@ birth: "2012-08-16"
 death: "Unknown"
 nationality: "South Africa"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Lonmin-platinummyn%2C_a%2C_Marikana%2C_Noordwes.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lonmin-platinummyn%2C_a%2C_Marikana%2C_Noordwes.jpg"
+imageCredit: "JMK, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marikana_Massacre"
 lastUpdated: "2026-02-26"

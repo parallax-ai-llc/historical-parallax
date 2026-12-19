@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Insurrection Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/86/Proud_Boys_at_Richmond_gun_rally_2020_%28cropped_to_Tarrio%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AProud_Boys_at_Richmond_gun_rally_2020_(cropped_to_Tarrio).jpg"
+imageCredit: "Jaredlholt, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Enrique_Tarrio"
 lastUpdated: "2026-02-26"

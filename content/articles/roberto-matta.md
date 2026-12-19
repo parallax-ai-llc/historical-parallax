@@ -6,6 +6,8 @@ death: "2002-11-23"
 nationality: "Chilean"
 occupation: ["Painter", "Architect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Matta_revista_cleaned.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMatta_revista_cleaned.jpg"
+imageCredit: "Autor desconocido, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roberto_Matta"
 lastUpdated: "2026-02-21"

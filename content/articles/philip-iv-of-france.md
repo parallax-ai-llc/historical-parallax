@@ -6,6 +6,8 @@ death: "1314-11-29"
 nationality: "France"
 occupation: ["King of France", "King of Navarre", "Count of Champagne"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Delpech_-_Philip_IV_of_France.jpg/800px-Delpech_-_Philip_IV_of_France.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADelpech_-_Philip_IV_of_France.jpg"
+imageCredit: "François-Séraphin Delpech, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Philip_IV_of_France"
 lastUpdated: "2025-12-20"

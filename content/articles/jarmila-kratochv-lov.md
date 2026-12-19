@@ -5,7 +5,9 @@ birth: "1951-01-26"
 death: "Unknown"
 nationality: "Czech"
 occupation: ["Athlete", "Sprinter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Jarmila_Kratochv%C3%ADlov%C3%A1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jarmila_Kratochv%C3%ADlov%C3%A1.jpg"
+imageCredit: "Djmig.cz, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jarmila_Kratochv%C3%ADlov%C3%A1"
 lastUpdated: "2026-02-26"

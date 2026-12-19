@@ -6,6 +6,8 @@ death: null
 nationality: "Germany"
 occupation: ["Politician", "Scientist", "Chancellor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/21/Angela_Merkel_2019.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAngela_Merkel_2019.jpg"
+imageCredit: "Kristof Roomp, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Angela_Merkel"
 lastUpdated: "2025-12-20"

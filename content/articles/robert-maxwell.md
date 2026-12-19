@@ -6,6 +6,8 @@ death: "1991-11-05"
 nationality: "United Kingdom"
 occupation: ["Fraudster"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e7/Robert_Maxwell_1989_%283x4_cropped_2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_Maxwell_1989_(3x4_cropped_2).jpg"
+imageCredit: "unknown photographer (Anefo), CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Maxwell"
 lastUpdated: "2026-02-26"

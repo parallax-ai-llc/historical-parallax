@@ -6,6 +6,8 @@ death: "1903-05-13"
 nationality: "Philippines"
 occupation: ["Revolutionary Leader", "Lawyer", "Statesman", "Political Philosopher", "Prime Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Apolinario_Mabini.jpg/800px-Apolinario_Mabini.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AApolinario_Mabini.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Apolinario_Mabini"
 lastUpdated: "2025-12-20"

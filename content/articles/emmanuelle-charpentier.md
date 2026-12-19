@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "French"
 occupation: ["Microbiologist", "Biochemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/66/Emmanuelle_Charpentier.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmmanuelle_Charpentier.jpg"
+imageCredit: "Bianca Fioretti, Hallbauer &amp; Fioretti, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emmanuelle_Charpentier"
 lastUpdated: "2026-02-21"

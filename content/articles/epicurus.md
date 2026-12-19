@@ -6,6 +6,8 @@ death: "270-01-01"
 nationality: "Greece"
 occupation: ["Philosopher", "Teacher", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/88/Epikouros_BM_1843.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEpikouros_BM_1843.jpg"
+imageCredit: "Unknown artistUnknown artist, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Epicurus"
 lastUpdated: "2025-12-29"

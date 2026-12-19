@@ -5,7 +5,9 @@ birth: "1897-01-17"
 death: "1946-05-25"
 nationality: "France"
 occupation: ["Serial Killer", "Doctor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Portraitpetiot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portraitpetiot.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marcel_Petiot"
 lastUpdated: "2026-02-21"

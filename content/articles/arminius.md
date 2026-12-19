@@ -6,6 +6,8 @@ death: "21 AD"
 nationality: "Germania"
 occupation: ["Military Leader", "Chieftain", "Roman Auxiliary Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Hermannsdenkmal_statue.jpg/800px-Hermannsdenkmal_statue.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hermannsdenkmal_statue.jpg"
+imageCredit: "Daniel Schwen, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arminius"
 lastUpdated: "2025-12-25"

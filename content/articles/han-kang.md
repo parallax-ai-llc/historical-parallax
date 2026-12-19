@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Novelist", "Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Han_Kang%2C_2024_Nobel_Prize_Laureate_in_Literature_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHan_Kang%2C_2024_Nobel_Prize_Laureate_in_Literature_(cropped).jpg"
+imageCredit: "John Sears, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Han_Kang"
 lastUpdated: "2026-02-21"

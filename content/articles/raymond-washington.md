@@ -5,7 +5,9 @@ birth: "1953-08-14"
 death: "1979-08-09"
 nationality: "United States"
 occupation: ["Gang Founder"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/17/Raymond_Washington.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Raymond_Washington.png"
+imageCredit: "State of California, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Raymond_Washington"
 lastUpdated: "2026-02-26"

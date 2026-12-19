@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Cambodia"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/79/Emblem_of_the_Khmer_Rouge_Tribunal.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmblem_of_the_Khmer_Rouge_Tribunal.svg"
+imageCredit: "Kaidor, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Meas_Muth"
 lastUpdated: "2026-02-26"

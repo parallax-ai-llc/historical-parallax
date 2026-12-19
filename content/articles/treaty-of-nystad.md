@@ -5,7 +5,9 @@ birth: "1721-09-10"
 death: "1721-09-10"
 nationality: "Russia"
 occupation: ["Historical Event", "Treaty", "Diplomacy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/83/NystatIngria.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:NystatIngria.png"
+imageCredit: "Mix321 at Polish Wikipedia, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treaty_of_Nystad"
 lastUpdated: "2026-02-21"

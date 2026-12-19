@@ -4,7 +4,9 @@ name: "May 1968 (France)"
 date: "1968-05-03"
 location: "Paris and nationwide, France"
 category: ["Historical Event", "Student Movement", "Worker Strike", "Social Revolution"]
-image: "https://upload.wikimedia.org/wikipedia/en/9/94/Atelier_Populaire_poster.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/40/11-12.06.68_Mai_68._Nuit_d%27%C3%A9meutes._Manif._Barricades.D%C3%A9g%C3%A2ts_%281968%29_-_53Fi1037.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:11-12.06.68_Mai_68._Nuit_d'%C3%A9meutes._Manif._Barricades.D%C3%A9g%C3%A2ts_(1968)_-_53Fi1037.jpg"
+imageCredit: "André Cros, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/May_1968_events_in_France"
 lastUpdated: "2025-12-21"

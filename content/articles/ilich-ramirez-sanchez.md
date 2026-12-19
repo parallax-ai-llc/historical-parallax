@@ -6,7 +6,9 @@ birth: "1949-10-12"
 death: "N/A (Imprisoned)"
 nationality: "Venezuela"
 occupation: ["Terrorist", "Assassin", "Revolutionary"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Carlos_the_Jackal_%28fake_Peruvian_passport_photo_-_%22Carlos_Andres_Martinez_Torres%22%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carlos_the_Jackal_(fake_Peruvian_passport_photo_-_%22Carlos_Andres_Martinez_Torres%22).jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ilich_Ram%C3%ADrez_S%C3%A1nchez"
 lastUpdated: "2026-12-19"

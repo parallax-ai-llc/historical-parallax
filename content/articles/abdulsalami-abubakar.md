@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Nigeria"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Abdulsalami_Abubakar_detail_DF-SC-02-04323.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Abdulsalami_Abubakar_detail_DF-SC-02-04323.jpg"
+imageCredit: "SSGT Karen L. Sanders, USAF, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdulsalami_Abubakar"
 lastUpdated: "2026-02-26"

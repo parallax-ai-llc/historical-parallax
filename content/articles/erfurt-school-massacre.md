@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Germany"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/47/GutenbergGymErfurt.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGutenbergGymErfurt.JPG"
+imageCredit: "ASK, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Erfurt_School_Massacre"
 lastUpdated: "2026-02-26"

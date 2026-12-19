@@ -6,6 +6,8 @@ death: "0010-01-01"
 nationality: "Judea"
 occupation: ["Religious Leader", "Scholar", "Sage", "Head of Sanhedrin"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Hillel_Farbiges_Glasfenster.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHillel_Farbiges_Glasfenster.jpg"
+imageCredit: "Ephraim Moses Lilien, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hillel_the_Elder"
 lastUpdated: "2025-12-31"

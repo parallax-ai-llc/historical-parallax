@@ -6,6 +6,8 @@ death: "2017-12-04"
 nationality: "United Kingdom"
 occupation: ["Spy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1a/Christine_Keeler_%28cropped_and_adjusted%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChristine_Keeler_(cropped_and_adjusted).jpg"
+imageCredit: "Hugo van Gelderen / Anefo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Christine_Keeler"
 lastUpdated: "2026-02-26"

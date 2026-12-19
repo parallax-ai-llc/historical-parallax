@@ -6,6 +6,8 @@ death: "1516-08-09"
 nationality: "Netherlands"
 occupation: ["Painter", "Artist", "Draughtsman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Hieronymus_Bosch_-_The_Garden_of_Earthly_Delights_-_The_exterior_%28shutters%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHieronymus_Bosch_-_The_Garden_of_Earthly_Delights_-_The_exterior_(shutters).jpg"
+imageCredit: "Hieronymus Bosch, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hieronymus_Bosch"
 lastUpdated: "2025-12-29"

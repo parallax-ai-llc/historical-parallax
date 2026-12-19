@@ -4,6 +4,8 @@ birth: "1965-02-07"
 nationality: "American"
 occupation: ["Comedian", "Actor", "Director"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/89/Chris_Rock_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChris_Rock_2014.jpg"
+imageCredit: "gdcgraphics, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chris_Rock"
 lastUpdated: "2026-03-12"

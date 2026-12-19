@@ -4,6 +4,8 @@ birth: "1936-11-09"
 nationality: "Latvian"
 occupation: ["Chess Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Mikhail_Tal_1962.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMikhail_Tal_1962.jpg"
+imageCredit: "Harry Pot for Anefo ]], CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mikhail_Tal"
 lastUpdated: "2026-03-12"

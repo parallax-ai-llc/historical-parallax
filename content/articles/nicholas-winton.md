@@ -6,6 +6,8 @@ death: "2015-07-01"
 nationality: "United Kingdom"
 occupation: ["Stockbroker", "Humanitarian", "Banker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/07/Nicholas_Winton_in_Prague.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANicholas_Winton_in_Prague.jpg"
+imageCredit: "cs:User:Li-sung, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nicholas_Winton"
 lastUpdated: "2026-12-19"

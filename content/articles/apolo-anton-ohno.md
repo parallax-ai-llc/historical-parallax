@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Medalist", "Short Track Speed Skater"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/ApoloOhno.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AApoloOhno.jpg"
+imageCredit: "Noelle Neu (http://ohnozone.net), CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Apolo_Anton_Ohno"
 lastUpdated: "2026-02-26"

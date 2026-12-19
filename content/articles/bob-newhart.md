@@ -7,6 +7,9 @@ occupation: ["Comedian", "Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bob_Newhart"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/40/Bob_Newhart_%22The_Bob_Newhart_Show%22_%281972_CBS_press_photo%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bob_Newhart_%22The_Bob_Newhart_Show%22_(1972_CBS_press_photo).jpg"
+imageCredit: "CBS Television, Public domain"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "Liberia"
 occupation: ["Warlord", "War Criminal", "President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/77/Charles_Taylor_1984_mugshot_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_Taylor_1984_mugshot_(cropped).jpg"
+imageCredit: "Plymouth County Sheriff's Office, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Taylor_(Liberian_politician)"
 lastUpdated: "2026-02-21"

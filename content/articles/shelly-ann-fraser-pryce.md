@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Jamaican"
 occupation: ["Athlete", "Olympic Champion", "Sprinter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Women%27s_100_m-_Beijing_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWomen's_100_m-_Beijing_2015.jpg"
+imageCredit: "Erik van Leeuwen, CC BY 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shelly-Ann_Fraser-Pryce"
 lastUpdated: "2026-02-26"

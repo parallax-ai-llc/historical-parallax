@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Macau / China"
 occupation: ["Triad Boss"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Wan_Kuok-koi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wan_Kuok-koi.jpg"
+imageCredit: "D7CY689, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wan_Kuok-koi"
 lastUpdated: "2026-02-21"

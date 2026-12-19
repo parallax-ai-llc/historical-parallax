@@ -6,6 +6,8 @@ death: "1940-03-10"
 nationality: "Russia"
 occupation: ["Novelist", "Playwright", "Physician", "Short Story Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Михаил-Булгаков.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB-%D0%91%D1%83%D0%BB%D0%B3%D0%B0%D0%BA%D0%BE%D0%B2.jpg"
+imageCredit: "Moisej Nappelbaum, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mikhail_Bulgakov"
 lastUpdated: "2025-12-30"

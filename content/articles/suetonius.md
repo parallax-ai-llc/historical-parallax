@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Roman Empire"
 occupation: ["Historian", "Biographer", "Antiquarian", "Imperial Secretary"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Suetonius_etching_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASuetonius_etching_(cropped).jpg"
+imageCredit: "Achille Réveil, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Suetonius"
 lastUpdated: "2026-12-19"

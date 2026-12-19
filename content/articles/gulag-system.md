@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Soviet Union"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c9/Gulag_Location_Map.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGulag_Location_Map.svg"
+imageCredit: "Antonu, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gulag_System"
 lastUpdated: "2026-02-26"

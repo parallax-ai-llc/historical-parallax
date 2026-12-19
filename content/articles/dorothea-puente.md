@@ -5,7 +5,9 @@ birth: "1929-01-09"
 death: "2011-03-27"
 nationality: "United States"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/91/Dorothy_Puente.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dorothy_Puente.jpg"
+imageCredit: "Sacramento Police Department, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dorothea_Puente"
 lastUpdated: "2026-02-21"

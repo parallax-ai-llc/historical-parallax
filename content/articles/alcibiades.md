@@ -6,6 +6,8 @@ death: "404-01-01"
 nationality: "Greece"
 occupation: ["Military General", "Statesman", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Bust_Alcibiades_Musei_Capitolini_MC1160.jpg/800px-Bust_Alcibiades_Musei_Capitolini_MC1160.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABust_Alcibiades_Musei_Capitolini_MC1160.jpg"
+imageCredit: "Unknown artistUnknown artist, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alcibiades"
 lastUpdated: "2025-12-25"

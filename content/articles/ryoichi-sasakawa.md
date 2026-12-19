@@ -6,6 +6,8 @@ death: "1995-07-18"
 nationality: "Japan"
 occupation: ["Fascist", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/RyoichiSasakawa_face.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARyoichiSasakawa_face.jpg"
+imageCredit: "Pnuao, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ryoichi_Sasakawa"
 lastUpdated: "2026-02-21"

@@ -5,6 +5,8 @@ birth: "1961-01-14"
 nationality: "Russian"
 occupation: ["Religious Leader", "Founder of the Church of the Last Testament", "Former Traffic Police Officer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d9/Vissarion_smiling.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVissarion_smiling.jpg"
+imageCredit: "Ekaterina Dawn, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vissarion"
 lastUpdated: "2026-12-19"

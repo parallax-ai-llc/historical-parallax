@@ -5,7 +5,9 @@ birth: "1920-12-06"
 death: "2002-08-31"
 nationality: "British"
 occupation: ["Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/43/George_Porter_Nobel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:George_Porter_Nobel.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Porter"
 lastUpdated: "2026-02-21"

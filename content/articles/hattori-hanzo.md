@@ -6,6 +6,8 @@ death: "1597-12-23"
 nationality: "Japan"
 occupation: ["Samurai", "Ninja", "Military Commander", "Strategist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Hattori_Hanzo.jpg/800px-Hattori_Hanzo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHattori_Hanzo.jpg"
+imageCredit: "Unknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hattori_Hanz%C5%8D"
 lastUpdated: "2026-01-07"

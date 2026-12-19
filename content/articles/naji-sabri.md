@@ -5,7 +5,9 @@ birth: "1959-01-01"
 death: "Unknown"
 nationality: "Iraq"
 occupation: ["Spy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/The_Baghdad_Observer_27th_January_1988.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:The_Baghdad_Observer_27th_January_1988.jpg"
+imageCredit: "Iraqi News Agency, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Naji_Sabri"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "2008-05-05"
 nationality: "Korean"
 occupation: ["Novelist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/40/Park_Kyung-ni.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APark_Kyung-ni.jpg"
+imageCredit: "LTI Korea, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Park_Kyong-ni"
 lastUpdated: "2026-02-21"

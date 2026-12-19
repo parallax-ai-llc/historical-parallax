@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Namibia"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/54/Sam_Nujoma_%282004%29_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASam_Nujoma_(2004)_cropped.jpg"
+imageCredit: "Ana Nascimento/ABr, CC BY 3.0 br"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sam_Nujoma"
 lastUpdated: "2026-02-26"

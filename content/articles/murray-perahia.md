@@ -6,6 +6,9 @@ occupation: ["Pianist", "Conductor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Murray_Perahia"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Murray_Perahia.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Murray_Perahia.jpg"
+imageCredit: "Levg, CC BY-SA 3.0"
 ---
 
 ## Summary

@@ -5,7 +5,9 @@ birth: "1942-05-28"
 death: "Unknown"
 nationality: "American"
 occupation: ["Neurologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Stanley_B._Prusiner_in_2024_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stanley_B._Prusiner_in_2024_(3x4_cropped).jpg"
+imageCredit: "Christopher Michel, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stanley_Prusiner"
 lastUpdated: "2026-02-26"

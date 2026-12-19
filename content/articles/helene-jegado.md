@@ -6,6 +6,8 @@ death: "1852-02-26"
 nationality: "France"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/25/H%C3%A9l%C3%A8ne_J%C3%A9gado.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AH%C3%A9l%C3%A8ne_J%C3%A9gado.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Helene_Jegado"
 lastUpdated: "2026-02-26"

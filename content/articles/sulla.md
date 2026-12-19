@@ -6,6 +6,8 @@ death: "78-01-01"
 nationality: "Roman Republic"
 occupation: ["Military General", "Dictator", "Statesman", "Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Sulla_Glyptothek_Munich_309.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASulla_Glyptothek_Munich_309.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sulla"
 lastUpdated: "2025-12-21"

@@ -6,6 +6,8 @@ death: "1908-11-15"
 nationality: "China"
 occupation: ["Empress Dowager", "Regent", "De Facto Ruler of China"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/The_Ci-Xi_Imperial_Dowager_Empress_%285%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThe_Ci-Xi_Imperial_Dowager_Empress_(5).JPG"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Empress_Dowager_Cixi"
 lastUpdated: "2026-01-01"

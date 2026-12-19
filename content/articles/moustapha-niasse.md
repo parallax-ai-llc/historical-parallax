@@ -5,7 +5,9 @@ birth: "1939-11-04"
 death: "Unknown"
 nationality: "Senegal"
 occupation: ["Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b0/Moustapha_Niasse_2009.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Moustapha_Niasse_2009.jpg"
+imageCredit: "Serigne diagne from dakar, senegal, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Moustapha_Niasse"
 lastUpdated: "2026-02-26"

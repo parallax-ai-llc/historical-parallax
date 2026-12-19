@@ -6,6 +6,8 @@ death: "1944-09-27"
 nationality: "French"
 occupation: ["Sculptor", "Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/69/Maillol1925.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMaillol1925.jpg"
+imageCredit: "Alfred Kuhn (1885-1940), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aristide_Maillol"
 lastUpdated: "2026-02-21"

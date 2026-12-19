@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "New Zealand / Netherlands"
 occupation: ["Fraudster"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Self-portrait_in_a_Straw_Hat_by_Elisabeth-Louise_Vig%C3%A9e-Lebrun.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASelf-portrait_in_a_Straw_Hat_by_Elisabeth-Louise_Vig%C3%A9e-Lebrun.jpg"
+imageCredit: "Élisabeth Louise Vigée Le Brun, Public domain"
 socialLinks:
   wikipedia: ""
 lastUpdated: "2026-02-21"

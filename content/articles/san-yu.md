@@ -6,6 +6,8 @@ death: "1996-01-28"
 nationality: "Myanmar"
 occupation: ["Military General", "Politician", "President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/San_Yu.jpg/220px-San_Yu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASan_Yu.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/San_Yu"
 lastUpdated: "2026-01-08"

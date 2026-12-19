@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Brazil"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Chico_Mendes_in_1988.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chico_Mendes_in_1988.jpg"
+imageCredit: "Miranda Smith, Miranda Productions, Inc., CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chico_Mendes_Assassination"
 lastUpdated: "2026-02-26"

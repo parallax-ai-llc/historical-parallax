@@ -11,6 +11,8 @@ occupation:
     "Political Leader",
   ]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Leonid_Brezjnev%2C_leider_van_de_Sovjet-Unie%2C_Bestanddeelnr_925-6564.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALeonid_Brezjnev%2C_leider_van_de_Sovjet-Unie%2C_Bestanddeelnr_925-6564.jpg"
+imageCredit: "Vladimir Musaelyan, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leonid_Brezhnev"
 lastUpdated: "2025-12-21"

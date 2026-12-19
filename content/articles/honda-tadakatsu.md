@@ -6,6 +6,8 @@ death: "1610-12-03"
 nationality: "Japan"
 occupation: ["Samurai General", "Daimyo", "Military Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Honda_Tadakatsu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHonda_Tadakatsu.jpg"
+imageCredit: "Papinot, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Honda_Tadakatsu"
 lastUpdated: "2026-01-08"

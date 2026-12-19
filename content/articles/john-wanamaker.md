@@ -5,7 +5,9 @@ birth: "1838-07-11"
 death: "1922-12-12"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d6/John_Wanamaker.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:John_Wanamaker.jpg"
+imageCredit: "Bain News Service, publisher., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Wanamaker"
 lastUpdated: "2026-02-21"

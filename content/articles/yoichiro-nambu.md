@@ -5,7 +5,9 @@ birth: "1921-01-18"
 death: "2015-07-05"
 nationality: "Japanese-American"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/11/YoichiroNambu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:YoichiroNambu.jpg"
+imageCredit: "Betsy Devine, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yoichiro_Nambu"
 lastUpdated: "2026-02-21"

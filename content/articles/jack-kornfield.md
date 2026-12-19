@@ -5,7 +5,9 @@ birth: "1945-07-16"
 death: "N/A"
 nationality: "American"
 occupation: ["Author", "Meditation Teacher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/77/Jack_Kornfield.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jack_Kornfield.jpg"
+imageCredit: "Unknown author, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jack_Kornfield"
 lastUpdated: "2026-02-21"

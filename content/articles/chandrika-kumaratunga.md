@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Sri Lanka"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/27/Chandrika_Kumaratunga_with_PM_Modi_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChandrika_Kumaratunga_with_PM_Modi_(cropped).jpg"
+imageCredit: "Prime Minister's Office, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chandrika_Kumaratunga"
 lastUpdated: "2026-02-26"

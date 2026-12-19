@@ -5,7 +5,9 @@ birth: "1902-08-24"
 death: "1976-10-15"
 nationality: "Italy / United States"
 occupation: ["Crime Boss", "Mafioso"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/62/Carlo_Gambino.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carlo_Gambino.jpg"
+imageCredit: "New York Police Department, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carlo_Gambino"
 lastUpdated: "2026-02-21"

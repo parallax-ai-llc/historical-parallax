@@ -6,6 +6,8 @@ death: "0415-03-31"
 nationality: "Roman Empire"
 occupation: ["Mathematician", "Astronomer", "Philosopher", "Teacher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/88/Hypatia_portrait.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHypatia_portrait.png"
+imageCredit: "Jules Maurice Gaspard, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hypatia"
 lastUpdated: "2025-12-27"

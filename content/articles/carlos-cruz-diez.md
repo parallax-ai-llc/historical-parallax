@@ -5,7 +5,9 @@ birth: "1923-08-17"
 death: "2019-07-27"
 nationality: "Venezuelan-French"
 occupation: ["Painter", "Sculptor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/Retrato_Cruz-Diez_France_2013.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Retrato_Cruz-Diez_France_2013.jpg"
+imageCredit: "Ateliercruzdiez, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carlos_Cruz-Diez"
 lastUpdated: "2026-02-21"

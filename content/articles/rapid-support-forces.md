@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Sudan"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Emblem_of_the_Rapid_Support_Forces.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Emblem_of_the_Rapid_Support_Forces.png"
+imageCredit: "Rapid Support Forces (Sudan), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rapid_Support_Forces"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1646-01-18"
 nationality: "Japan"
 occupation: ["Daimyo", "Military Commander", "Tea Master", "Cultural Patron"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Hosokawa_Tadaoki.jpg/800px-Hosokawa_Tadaoki.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHosokawa_Tadaoki.jpg"
+imageCredit: "不明。, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hosokawa_Tadaoki"
 lastUpdated: "2026-01-08"

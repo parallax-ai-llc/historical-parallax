@@ -6,7 +6,9 @@ birth: "1932-11-06"
 death: "Unknown"
 nationality: "Belgian"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/95/Francois_Englert_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Francois_Englert_(3x4_cropped).jpg"
+imageCredit: "Bengt Nyman from Vaxholm, Sweden, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Englert"
 lastUpdated: "2026-12-19"

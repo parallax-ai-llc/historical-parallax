@@ -6,6 +6,8 @@ death: "0484-01-01"
 nationality: "Indian"
 occupation: ["Buddhist Monk", "Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d8/Standing_%C5%9A%C4%81riputra.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AStanding_%C5%9A%C4%81riputra.png"
+imageCredit: "Unknown 17th century sculptor, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sariputta"
 lastUpdated: "2026-02-21"

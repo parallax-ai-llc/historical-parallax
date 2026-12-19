@@ -6,6 +6,8 @@ death: "1858-01-01"
 nationality: "India"
 occupation: ["Historical Criminal", "Rebel"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Photograph_of_Maharaja_Narinder_Singh_%28alt._spelt_as_%27Narendra_Singh%27%29_of_Patiala_State_with_attendants%2C_by_Jean_Baptiste_Oscar_Malitte%2C_ca.1860.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Photograph_of_Maharaja_Narinder_Singh_(alt._spelt_as_'Narendra_Singh')_of_Patiala_State_with_attendants%2C_by_Jean_Baptiste_Oscar_Malitte%2C_ca.1860.jpg"
+imageCredit: "Attributed to Oscar Mallitte, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paharis_Rebels_of_1857"
 lastUpdated: "2026-02-26"

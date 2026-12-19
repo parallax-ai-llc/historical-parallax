@@ -5,7 +5,9 @@ birth: "1783-09-03"
 death: "1783-09-03"
 nationality: "France"
 occupation: ["Historical Event", "Treaty", "Diplomacy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Treaty_of_Paris_%281783%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Treaty_of_Paris_(1783).jpg"
+imageCredit: "iDK, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treaty_of_Paris_1783"
 lastUpdated: "2026-02-21"

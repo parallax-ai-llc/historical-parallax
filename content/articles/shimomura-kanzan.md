@@ -5,7 +5,9 @@ birth: "1873-04-10"
 death: "1930-05-10"
 nationality: "Japan"
 occupation: ["Nihonga Painter", "Art Teacher", "Imperial Court Artist"]
-image: "https://www.ndl.go.jp/portrait/e/datas/279/"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/28/Shimomura_Kanzan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Shimomura_Kanzan.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kanzan_Shimomura"
 lastUpdated: "2026-01-08"

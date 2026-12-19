@@ -6,6 +6,8 @@ death: "1978-06-12"
 nationality: "Chinese"
 occupation: ["Historian", "Archaeologist", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/26/Guo_Moruo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGuo_Moruo.jpg"
+imageCredit: "Unknown; scanned by 天竺鼠 15:22, 14 December 2010 (UTC), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kuo_Moruo"
 lastUpdated: "2026-02-21"

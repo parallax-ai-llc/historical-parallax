@@ -7,6 +7,9 @@ occupation: ["Cult Leader", "Co-founder of Heaven's Gate"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marshall_Applewhite"
 lastUpdated: "2025-12-23"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Marshall_Applewhite_1974_mugshot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marshall_Applewhite_1974_mugshot.jpg"
+imageCredit: "Harlingen Police Department, Public domain"
 ---
 
 ## Summary

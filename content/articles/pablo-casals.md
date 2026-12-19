@@ -5,6 +5,8 @@ death: "1973-10-22"
 nationality: "Spanish"
 occupation: ["Cellist", "Conductor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/Pablocasals_%28cropped_3x4%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pablocasals_(cropped_3x4).jpg"
+imageCredit: "Bain News Service, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pablo_Casals"
 lastUpdated: "2026-03-12"

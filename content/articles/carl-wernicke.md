@@ -5,7 +5,9 @@ birth: "1848-05-15"
 death: "1905-06-15"
 nationality: "German"
 occupation: ["Physician", "Neurologist", "Neuropathologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/C._Wernicke.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:C._Wernicke.jpg"
+imageCredit: "Unknown authorUnknown author Verlag / publisher: J.F. Lehmann, München, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carl_Wernicke"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1972-10-26"
 nationality: "Russian-American"
 occupation: ["Aviation Pioneer", "Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Sikorsky%2C_Igor.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASikorsky%2C_Igor.jpg"
+imageCredit: "SDASM Archives, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Igor_Sikorsky"
 lastUpdated: "2026-02-21"

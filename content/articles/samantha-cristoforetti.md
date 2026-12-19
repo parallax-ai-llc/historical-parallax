@@ -6,6 +6,8 @@ death: "living"
 nationality: "Italian"
 occupation: ["Astronaut", "Pilot", "Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Samantha_Cristoforetti_official_portrait_in_an_EMU_spacesuit.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASamantha_Cristoforetti_official_portrait_in_an_EMU_spacesuit.jpg"
+imageCredit: "Robert Markowitz, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Samantha_Cristoforetti"
 lastUpdated: "2026-02-21"

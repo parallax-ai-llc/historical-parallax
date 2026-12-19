@@ -5,7 +5,9 @@ birth: "1894-07-17"
 death: "1966-06-20"
 nationality: "Belgian"
 occupation: ["Physicist", "Astronomer", "Priest"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/GLemaitre30.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:GLemaitre30.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Georges_Lema%C3%AEtre"
 lastUpdated: "2026-02-21"

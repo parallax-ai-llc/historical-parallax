@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Biochemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Paul_L._Modrich_0116.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaul_L._Modrich_0116.jpg"
+imageCredit: "Holger Motzkau, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Modrich"
 lastUpdated: "2026-02-26"

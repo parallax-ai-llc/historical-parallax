@@ -6,6 +6,8 @@ death: "1964-11-09"
 nationality: "American"
 occupation: ["Zoologist", "Marine Biologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Roger_Arliner_Young.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARoger_Arliner_Young.jpg"
+imageCredit: "Marine Biological Laboratory, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roger_Arliner_Young"
 lastUpdated: "2026-02-21"

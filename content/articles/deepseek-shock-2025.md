@@ -6,6 +6,8 @@ death: "2025-01-27"
 nationality: "China"
 occupation: ["Technology Event", "Market Selloff"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/DeepSeek_logo.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADeepSeek_logo.svg"
+imageCredit: "DeepSeek, MIT"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/DeepSeek"
 lastUpdated: "2026-10-02"

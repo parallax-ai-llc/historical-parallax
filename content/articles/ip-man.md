@@ -5,7 +5,9 @@ birth: "1893-10-01"
 death: "1972-12-02"
 nationality: "Chinese"
 occupation: ["Martial Artist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Yip_Man.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yip_Man.jpg"
+imageCredit: "Dever, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ip_Man"
 lastUpdated: "2026-02-26"

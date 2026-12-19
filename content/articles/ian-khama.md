@@ -5,7 +5,9 @@ birth: "1953-02-27"
 death: "Unknown"
 nationality: "Botswana"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d1/Ian_Khama_%282014%29_%28cropped%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ian_Khama_(2014)_(cropped)_(cropped).jpg"
+imageCredit: "Foreign and Commonwealth Office, OGL v1.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ian_Khama"
 lastUpdated: "2026-02-26"

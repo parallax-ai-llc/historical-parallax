@@ -7,6 +7,8 @@ death: null
 nationality: "American"
 occupation: ["Entrepreneur", "Business Magnate", "Investor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Jeff_Bezos_at_Amazon_Spheres_Grand_Opening_in_Seattle_-_2018_%2839074799225%29_%28cropped%29.jpg/800px-Jeff_Bezos_at_Amazon_Spheres_Grand_Opening_in_Seattle_-_2018_%2839074799225%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jeff_Bezos_at_Amazon_Spheres_Grand_Opening_in_Seattle_-_2018_(39074799225)_(cropped).jpg"
+imageCredit: "Seattle City Council from Seattle, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jeff_Bezos"
 lastUpdated: "2026-12-19"

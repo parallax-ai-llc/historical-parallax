@@ -5,7 +5,9 @@ birth: "1855-04-20"
 death: "1932-05-15"
 nationality: "Japan"
 occupation: ["Assassination Victim"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Inukai_Tsuyoshi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Inukai_Tsuyoshi.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tsuyoshi_Inukai"
 lastUpdated: "2026-02-26"

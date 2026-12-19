@@ -6,6 +6,8 @@ death: "2023-03-28"
 nationality: "Japanese"
 occupation: ["Composer", "Musician", "Producer", "Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ryuichi_Sakamoto_side.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARyuichi_Sakamoto_side.jpg"
+imageCredit: "KAB America, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ryuichi_Sakamoto"
 lastUpdated: "2026-02-21"

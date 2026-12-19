@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Immunologist", "Physician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Tasuku_Honjo_201311.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATasuku_Honjo_201311.jpg"
+imageCredit: "大臣官房人事課, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tasuku_Honjo"
 lastUpdated: "2026-02-21"

@@ -4,6 +4,8 @@ birth: "1980-03-19"
 nationality: "American"
 occupation: ["Stand-up Comedian", "Podcaster"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Theo_Von_Edited_James_Tamim.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATheo_Von_Edited_James_Tamim.jpg"
+imageCredit: "Lisa Gansky from New York, NY, USA, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theo_Von"
 lastUpdated: "2026-03-12"

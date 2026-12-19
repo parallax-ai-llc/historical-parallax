@@ -6,6 +6,8 @@ death: "1776-08-25"
 nationality: "Scotland"
 occupation: ["Philosopher", "Historian", "Economist", "Essayist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Painting_of_David_Hume.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APainting_of_David_Hume.jpg"
+imageCredit: "Allan Ramsay, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Hume"
 lastUpdated: "2025-12-29"

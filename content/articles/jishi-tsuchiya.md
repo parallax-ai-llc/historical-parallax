@@ -6,6 +6,8 @@ death: "2018-07-26"
 nationality: "Japan"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/10/Kazuo_Hasegawa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKazuo_Hasegawa.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jishi_Tsuchiya"
 lastUpdated: "2026-02-26"

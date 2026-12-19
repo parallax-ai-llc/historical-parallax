@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/87/Image_of_Triangle_Shirtwaist_Factory_fire_on_March_25_-_1911.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Image_of_Triangle_Shirtwaist_Factory_fire_on_March_25_-_1911.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Triangle_Shirtwaist_Factory_Fire"
 lastUpdated: "2026-02-26"

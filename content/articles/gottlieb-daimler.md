@@ -5,7 +5,9 @@ birth: "1834-03-17"
 death: "1900-03-06"
 nationality: "German"
 occupation: ["Engineer", "Inventor", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/Gottlieb_Daimler_1890s2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gottlieb_Daimler_1890s2.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gottlieb_Daimler"
 lastUpdated: "2026-02-21"

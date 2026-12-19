@@ -6,6 +6,9 @@ occupation: ["YouTuber", "Streamer", "Content Creator"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/TommyInnit"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/HMX_3271_%2853332035431%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:HMX_3271_(53332035431)_(cropped).jpg"
+imageCredit: "Harry Murphy/Web Summit, CC BY 2.0"
 ---
 
 ## Summary

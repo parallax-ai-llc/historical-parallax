@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Kenya"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/eb/President_Ruto_Potrait_2022_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APresident_Ruto_Potrait_2022_(cropped).jpg"
+imageCredit: "Government of Kenya, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ruto"
 lastUpdated: "2026-02-26"

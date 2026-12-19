@@ -5,7 +5,9 @@ birth: "1924-01-01"
 death: "2012-01-01"
 nationality: "Korean"
 occupation: ["Medical researcher", "Physician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Yun_Il-sun.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yun_Il-sun.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yun_Il-seon"
 lastUpdated: "2026-02-21"

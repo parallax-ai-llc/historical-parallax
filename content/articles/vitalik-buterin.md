@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Canadian-Russian"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vitalik_Buterin_TechCrunch_London_2015_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVitalik_Buterin_TechCrunch_London_2015_(cropped).jpg"
+imageCredit: "John Phillips, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vitalik_Buterin"
 lastUpdated: "2026-02-21"

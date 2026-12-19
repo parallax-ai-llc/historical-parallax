@@ -5,7 +5,9 @@ birth: "1926-09-19"
 death: "2020-11-12"
 nationality: "Japanese"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b9/Masatoshi_Koshiba_2002.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Masatoshi_Koshiba_2002.jpg"
+imageCredit: "内閣官房内閣広報室, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Masatoshi_Koshiba"
 lastUpdated: "2026-02-26"

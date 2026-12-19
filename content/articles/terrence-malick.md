@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Film Director", "Screenwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Terrence_Malick%2C_1993.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATerrence_Malick%2C_1993.jpg"
+imageCredit: "Jester-being, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Terrence_Malick"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Football Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b2/Chaduri2006.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChaduri2006.jpg"
+imageCredit: "de:Benutzer:CKA, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cha_Du-ri"
 lastUpdated: "2026-02-26"

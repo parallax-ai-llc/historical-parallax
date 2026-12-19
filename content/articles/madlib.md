@@ -5,6 +5,8 @@ birth: "1973-10-24"
 nationality: "American"
 occupation: ["Record producer", "DJ", "Rapper"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/53/4C1A9262-2_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A4C1A9262-2_(cropped).jpg"
+imageCredit: "Ohshereddy, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Madlib"
 lastUpdated: "2026-12-19"

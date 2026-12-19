@@ -5,7 +5,9 @@ birth: "1948-06-01"
 death: "N/A"
 nationality: "Mexico"
 occupation: ["Drug Lord", "Governor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/84/Mario_Ernesto_Villanueva_Madrid.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mario_Ernesto_Villanueva_Madrid.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mario_Villanueva"
 lastUpdated: "2026-02-21"

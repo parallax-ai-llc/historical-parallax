@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Kenyan"
 occupation: ["Athlete", "Olympic Champion", "Middle-Distance Runner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/40/David_Rudisha_Daegu_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavid_Rudisha_Daegu_2011.jpg"
+imageCredit: "Erik van Leeuwen, GFDL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Rudisha"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1761-01-14"
 death: "1761-01-14"
 nationality: "India"
 occupation: ["Historical Event", "Battle", "Early Modern War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/37/The_Third_battle_of_Panipat_13_January_1761.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:The_Third_battle_of_Panipat_13_January_1761.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Third_Battle_of_Panipat"
 lastUpdated: "2026-02-21"

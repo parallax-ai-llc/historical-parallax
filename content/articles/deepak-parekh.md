@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indian"
 occupation: ["Banker", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Secretary_Geithner_meets_with_India%27s_business_leaders_%288077875734%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASecretary_Geithner_meets_with_India's_business_leaders_(8077875734).jpg"
+imageCredit: "U.S. Department of the Treasury, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deepak_Parekh"
 lastUpdated: "2026-02-21"

@@ -6,7 +6,9 @@ birth: "1990-06-04"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Evan_Spiegel%2C_founder_of_Snapchat.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Evan_Spiegel%2C_founder_of_Snapchat.jpg"
+imageCredit: "cellanr, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Evan_Spiegel"
 lastUpdated: "2026-12-19"

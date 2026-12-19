@@ -5,7 +5,9 @@ birth: "1910-02-07"
 death: "1985-06-19"
 nationality: "Chinese"
 occupation: ["Archaeologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Xia_Nai_in_Anyang.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Xia_Nai_in_Anyang.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Xia_Nai"
 lastUpdated: "2026-02-21"

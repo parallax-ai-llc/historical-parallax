@@ -6,6 +6,8 @@ death: "1970-09-18"
 nationality: "United States"
 occupation: ["Musician", "Singer-Songwriter", "Guitarist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Jimi_Hendrix_1967.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJimi_Hendrix_1967.png"
+imageCredit: "A. Vente, CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jimi_Hendrix"
 lastUpdated: "2025-12-31"

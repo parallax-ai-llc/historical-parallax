@@ -6,6 +6,9 @@ occupation: ["TikToker", "Beatboxer", "Content Creator"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Spencer_X"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/Spencer_X_2020.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Spencer_X_2020.png"
+imageCredit: "Spencer X, CC0"
 ---
 
 ## Summary

@@ -5,7 +5,9 @@ birth: "1890-01-04"
 death: "1947-03-11"
 nationality: "Austria-Hungary / United States"
 occupation: ["Con Artist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/63/Victor_Lustig_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Victor_Lustig_(cropped).jpg"
+imageCredit: "Page from a 1935 Philadelphia newspaper, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Victor_Lustig"
 lastUpdated: "2026-02-21"

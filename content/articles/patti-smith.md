@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Singer", "Songwriter", "Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a2/Patti_Smith_at_the_81st_Venice_International_Film_Festival_in_2024.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APatti_Smith_at_the_81st_Venice_International_Film_Festival_in_2024.jpg"
+imageCredit: "Harald Krichel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Patti_Smith"
 lastUpdated: "2026-02-21"

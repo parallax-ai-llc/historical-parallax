@@ -6,6 +6,8 @@ death: "2000-09-06"
 nationality: "Indonesia"
 occupation: ["Military General", "Defense Minister", "Political Leader", "Military Strategist", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Abdul_Haris_Nasution%2C_Menteri_Koordinator_Kompartimen_Pertahanan_%26_Keamanan_-_Anggota_Kabinet_Dwikora.jpg/609px-Abdul_Haris_Nasution%2C_Menteri_Koordinator_Kompartimen_Pertahanan_%26_Keamanan_-_Anggota_Kabinet_Dwikora.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAbdul_Haris_Nasution%2C_Menteri_Koordinator_Kompartimen_Pertahanan_%26_Keamanan_-_Anggota_Kabinet_Dwikora.jpg"
+imageCredit: "Indonesian Historical, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdul_Haris_Nasution"
 lastUpdated: "2026-01-15"

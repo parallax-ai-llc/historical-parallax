@@ -5,7 +5,9 @@ birth: "1904-07-05"
 death: "2005-02-03"
 nationality: "German-American"
 occupation: ["Biologist", "Ornithologist", "Taxonomist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/af/Ernst_Mayr_PLoS.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ernst_Mayr_PLoS.jpg"
+imageCredit: "University of Konstanz, CC BY 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ernst_Mayr"
 lastUpdated: "2026-02-21"

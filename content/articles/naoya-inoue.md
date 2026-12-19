@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Athlete", "Boxer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/49/Naoya_Inoue_20230302suports_03.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANaoya_Inoue_20230302suports_03.jpg"
+imageCredit: "内閣官房内閣広報室, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Naoya_Inoue"
 lastUpdated: "2026-02-26"

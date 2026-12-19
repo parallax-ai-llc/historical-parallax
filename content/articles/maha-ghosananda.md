@@ -5,7 +5,9 @@ birth: "1929-05-23"
 death: "2007-03-12"
 nationality: "Cambodian"
 occupation: ["Monk", "Peace Activist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Maha_Ghosa_Ananda.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Maha_Ghosa_Ananda.jpg"
+imageCredit: "Unknown author, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maha_Ghosananda"
 lastUpdated: "2026-02-21"

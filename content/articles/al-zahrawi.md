@@ -5,7 +5,9 @@ birth: "0936-01-01"
 death: "1013-01-01"
 nationality: "Andalusian"
 occupation: ["Surgeon", "Physician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b6/Al-Zahrawi_Stamp%2C_Syria_%281964%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Al-Zahrawi_Stamp%2C_Syria_(1964).jpg"
+imageCredit: "Syrian Post, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Al-Zahrawi"
 lastUpdated: "2026-02-26"

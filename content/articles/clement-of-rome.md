@@ -6,6 +6,8 @@ death: "0099-01-01"
 nationality: "Roman"
 occupation: ["Bishop", "Church Father"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Clemens_Romanus.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AClemens_Romanus.jpg"
+imageCredit: "Unknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Clement_of_Rome"
 lastUpdated: "2026-02-26"

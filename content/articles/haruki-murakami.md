@@ -5,6 +5,8 @@ birth: "1949-01-12"
 nationality: "Japan"
 occupation: ["Novelist", "Translator", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Haruki_Murakami_2018.jpg/440px-Haruki_Murakami_2018.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHaruki_Murakami_2018.jpg"
+imageCredit: "Ministerio Cultura y Patrimonio, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Haruki_Murakami"
 lastUpdated: "2025-12-30"

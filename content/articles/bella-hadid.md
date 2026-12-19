@@ -6,6 +6,9 @@ occupation: ["Model", "Fashion Icon", "Activist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bella_Hadid"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Bella_Hadid_at_the_2026_Cannes_Film_Festival_01_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bella_Hadid_at_the_2026_Cannes_Film_Festival_01_(cropped).jpg"
+imageCredit: "Gabriel Hutchinson, CC BY-SA 4.0"
 ---
 
 ## Summary

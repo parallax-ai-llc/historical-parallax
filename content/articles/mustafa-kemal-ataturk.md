@@ -6,6 +6,8 @@ death: "1938-11-10"
 nationality: "Turkey"
 occupation: ["Field Marshal", "Statesman", "Reformer", "President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Ataturk1930s.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAtaturk1930s.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atat%C3%BCrk"
 lastUpdated: "2025-12-20"

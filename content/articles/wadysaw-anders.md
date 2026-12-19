@@ -7,6 +7,8 @@ death: "1970-05-12"
 nationality: "Poland"
 occupation: ["Military Officer", "General", "Politician", "Anti-Communist Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Wladyslaw_Anders.jpg/800px-Wladyslaw_Anders.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWladyslaw_Anders.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/W%C5%82adys%C5%82aw_Anders"
 lastUpdated: "2025-12-27"

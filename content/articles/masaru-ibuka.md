@@ -5,7 +5,9 @@ birth: "1908-04-11"
 death: "1997-12-19"
 nationality: "Japanese"
 occupation: ["Entrepreneur", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Ibuka_Masaru_at_Sony.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ibuka_Masaru_at_Sony.png"
+imageCredit: "Graham1250, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Masaru_Ibuka"
 lastUpdated: "2026-02-21"

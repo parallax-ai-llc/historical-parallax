@@ -5,7 +5,9 @@ birth: "0994-11-07"
 death: "1064-08-15"
 nationality: "Andalusian"
 occupation: ["Scholar", "Theologian", "Jurist", "Poet"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/Statue_of_Ab%C3%A9n_H%C3%A1zam_%28Ibn_Hazm%29_in_C%C3%B3rdoba%2C_2021.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Statue_of_Ab%C3%A9n_H%C3%A1zam_(Ibn_Hazm)_in_C%C3%B3rdoba%2C_2021.jpg"
+imageCredit: "Xosema, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ibn_Hazm"
 lastUpdated: "2026-02-21"

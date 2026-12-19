@@ -7,6 +7,8 @@ death: "1999-07-12"
 nationality: "American"
 occupation: ["Author", "Journalist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Bundesarchiv_Bild_102-00023%2C_Cornelius_Vanderbilt_jr..jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_102-00023%2C_Cornelius_Vanderbilt_jr..jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cornelius_Vanderbilt_IV"
 lastUpdated: "2026-12-19"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Sports Executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Dana_White_in_June_2025_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADana_White_in_June_2025_(cropped).jpg"
+imageCredit: "Press Service of the President of the Republic of Azerbaijan, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dana_White"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1927-04-02"
 death: "2006-11-17"
 nationality: "Hungarian/Spanish"
 occupation: ["Athlete", "Football Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/93/Ferenc_Puskas_en_1965.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ferenc_Puskas_en_1965.jpg"
+imageCredit: "Panini, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ferenc_Pusk%C3%A1s"
 lastUpdated: "2026-02-26"

@@ -5,6 +5,8 @@ birth: "1935-07-06"
 nationality: "Tibet"
 occupation: ["Spiritual Leader", "Buddhist Monk", "Author", "Nobel Peace Prize Laureate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Dalai_Lama_1430_Luca_Galuzzi_2007crop.jpg/800px-Dalai_Lama_1430_Luca_Galuzzi_2007crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADalai_Lama_1430_Luca_Galuzzi_2007crop.jpg"
+imageCredit: "cropped from photo by Luca Galuzzi (Lucag), CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/14th_Dalai_Lama"
 lastUpdated: "2025-12-31"

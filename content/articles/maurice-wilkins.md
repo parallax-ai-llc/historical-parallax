@@ -6,6 +6,8 @@ death: "2004-10-05"
 nationality: "New Zealand-British"
 occupation: ["Physicist", "Molecular Biologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7f/Maurice_H_F_Wilkins.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMaurice_H_F_Wilkins.jpg"
+imageCredit: "The original uploader was C. Goemans at German Wikipedia., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maurice_Wilkins"
 lastUpdated: "2026-02-21"

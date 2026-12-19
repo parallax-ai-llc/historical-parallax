@@ -6,6 +6,8 @@ death: "2006-02-28"
 nationality: "American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/69/Owen_Chamberlain.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Owen_Chamberlain.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Owen_Chamberlain"
 lastUpdated: "2026-02-26"

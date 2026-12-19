@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russia"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/08/Russian_troops_in_DUBAI-YURT.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARussian_troops_in_DUBAI-YURT.jpg"
+imageCredit: "Uploaded on Flickr by Jesse, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Grozny_Bombardment"
 lastUpdated: "2026-02-26"

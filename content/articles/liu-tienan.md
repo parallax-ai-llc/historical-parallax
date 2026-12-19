@@ -5,7 +5,9 @@ birth: "1954-10-01"
 death: "Unknown"
 nationality: "China"
 occupation: ["Corrupt Official"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/%E5%88%98%E9%93%81%E7%94%B7.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E5%88%98%E9%93%81%E7%94%B7.jpg"
+imageCredit: "吕瑞, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Liu_Tienan"
 lastUpdated: "2026-02-26"

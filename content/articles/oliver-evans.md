@@ -5,7 +5,9 @@ birth: "1755-09-13"
 death: "1819-04-15"
 nationality: "American"
 occupation: ["Inventor", "Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/79/Oliver_Evans_%28Engraving_by_W.G.Jackman%2C_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Oliver_Evans_(Engraving_by_W.G.Jackman%2C_cropped).jpg"
+imageCredit: "William G. Jackman, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oliver_Evans"
 lastUpdated: "2026-02-21"

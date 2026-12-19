@@ -5,7 +5,9 @@ birth: "1891-06-21"
 death: "1979-01-09"
 nationality: "Italian"
 occupation: ["Civil Engineer", "Architect"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/28/Pier_Luigi_Nervi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pier_Luigi_Nervi.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pier_Luigi_Nervi"
 lastUpdated: "2026-02-21"

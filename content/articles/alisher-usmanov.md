@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russia"
 occupation: ["Sanctioned Oligarch"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/47/Alisher_Usmanov_podium_2013_Fencing_WCH_SMS-IN_t204812.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlisher_Usmanov_podium_2013_Fencing_WCH_SMS-IN_t204812.jpg"
+imageCredit: "Marie-Lan Nguyen, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alisher_Usmanov"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korea"
 occupation: ["Criminal Mastermind", "Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cf/Choi_Soon-sil.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChoi_Soon-sil.jpg"
+imageCredit: "MBC PD수첩, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Choi_Soon-sil"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1488-01-01"
 death: "1575-03-24"
 nationality: "Spanish-Ottoman Jewish"
 occupation: ["Rabbi", "Jurist", "Mystic"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c6/Postcard_portrait_of_Joseph_Karo_by_Meir_Kunstadt%2C_early_1900s.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Postcard_portrait_of_Joseph_Karo_by_Meir_Kunstadt%2C_early_1900s.jpg"
+imageCredit: "Meir Kunstadt, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Karo"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "2011-04-24"
 nationality: "Vietnam"
 occupation: ["Political Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Madame_Nhu_in_her_thirties_%281950s%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMadame_Nhu_in_her_thirties_(1950s).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Madame_Ngo_Dinh_Nhu"
 lastUpdated: "2026-02-26"

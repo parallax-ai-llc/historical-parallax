@@ -5,7 +5,9 @@ birth: "1941-09-23"
 death: "Unknown"
 nationality: "Italy"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/98/RCurcio_galassia.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:RCurcio_galassia.jpg"
+imageCredit: "Cassinam, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Renato_Curcio"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1949-12-07"
 death: "Unknown"
 nationality: "American"
 occupation: ["Singer", "Songwriter", "Actor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/89/TomWaits-byPhilipRomano2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:TomWaits-byPhilipRomano2.jpg"
+imageCredit: "PhilipRomanoPhoto, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tom_Waits"
 lastUpdated: "2026-02-21"

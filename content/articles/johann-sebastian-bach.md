@@ -6,6 +6,8 @@ death: "1750-07-28"
 nationality: "Germany"
 occupation: ["Composer", "Organist", "Kapellmeister", "Cantor", "Violinist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Johann_Sebastian_Bach.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohann_Sebastian_Bach.jpg"
+imageCredit: "Elias Gottlob Haussmann, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach"
 lastUpdated: "2025-12-29"

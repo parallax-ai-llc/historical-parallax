@@ -5,6 +5,8 @@ death: "1950-01-21"
 nationality: "British"
 occupation: ["Novelist", "Essayist", "Journalist", "Critic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/George_Orwell_press_photo.jpg/800px-George_Orwell_press_photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGeorge_Orwell_press_photo.jpg"
+imageCredit: "Branch of the National Union of Journalists (BNUJ)., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Orwell"
 lastUpdated: "2025-12-22"

@@ -6,6 +6,8 @@ death: "1978-09-06"
 nationality: "German"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bb/Adi_dassler_young.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAdi_dassler_young.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adi_Dassler"
 lastUpdated: "2026-02-21"

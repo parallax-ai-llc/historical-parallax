@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Cambodia"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Cambodia_2011_monuments_20.jpg/3840px-Cambodia_2011_monuments_20.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACambodia_2011_monuments_20.jpg"
+imageCredit: "Jwslubbock, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Killing_Fields"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1907-10-15"
 death: "1968-10-26"
 nationality: "Chinese"
 occupation: ["Meteorologist", "Space scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a0/Zhao_jiu_zhang_in_1933.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zhao_jiu_zhang_in_1933.jpg"
+imageCredit: "Open source picture, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhao_Jiuzhang"
 lastUpdated: "2026-02-21"

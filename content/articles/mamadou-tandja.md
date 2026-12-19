@@ -5,7 +5,9 @@ birth: "1938-11-06"
 death: "2020-11-24"
 nationality: "Niger"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Tandja_in_Nigeria_June_2007.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tandja_in_Nigeria_June_2007.jpg"
+imageCredit: "Ibrahim Alfa Ahmed, Voice of America Hausa Service, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mamadou_Tandja"
 lastUpdated: "2026-02-26"

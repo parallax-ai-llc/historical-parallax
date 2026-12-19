@@ -8,6 +8,9 @@ occupation: ["Fashion Designer", "DJ", "Entrepreneur"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nigo"
 lastUpdated: "2026-12-19"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Nigo_in_Thailand%2C_2006.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nigo_in_Thailand%2C_2006.jpg"
+imageCredit: "Sry85, CC BY 2.5"
 ---
 
 ## Summary

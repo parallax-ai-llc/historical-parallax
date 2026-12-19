@@ -5,7 +5,9 @@ birth: "1918-11-03"
 death: "2010-08-26"
 nationality: "Spanish-Indian"
 occupation: ["Priest", "Philosopher", "Theologian"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/84/Raimon_Panikkar.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Raimon_Panikkar.jpg"
+imageCredit: "Milena Carrara, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Raimon_Panikkar"
 lastUpdated: "2026-02-21"

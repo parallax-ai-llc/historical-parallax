@@ -6,6 +6,8 @@ death: "2024-08-08"
 nationality: "Kenya"
 occupation: ["Protest Movement", "Civil Unrest"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/81/Kenya_2024_protests_%2821%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKenya_2024_protests_(21).jpg"
+imageCredit: "Capital FM Kenya, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kenya_Finance_Bill_protests"
 lastUpdated: "2026-10-02"

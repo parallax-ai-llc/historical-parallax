@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Rwanda"
 occupation: ["Political Prisoner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Paul_Rusesabagina.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaul_Rusesabagina.jpg"
+imageCredit: "Jesse_Jackson,_Jr._and_Paul_Rusesabagina.jpg: . Original uploader was TonyTheTiger at en.wikipedia derivative work: Dary, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Rusesabagina"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Ukraine / Russia"
 occupation: ["Crime Boss", "Arms Dealer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Semion_Mogilevich_FBI_2022-04-06.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASemion_Mogilevich_FBI_2022-04-06.jpg"
+imageCredit: "Federal Bureau of Investigation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Semion_Mogilevich"
 lastUpdated: "2026-02-21"

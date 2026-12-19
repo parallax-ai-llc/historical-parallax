@@ -5,7 +5,9 @@ birth: "1983-10-08"
 death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Motocross Rider", "Stunt Performer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e5/Travis_pastrana_%2852703419534%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Travis_pastrana_(52703419534)_(cropped).jpg"
+imageCredit: "Zach Catanzareti Photo, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Travis_Pastrana"
 lastUpdated: "2026-02-26"

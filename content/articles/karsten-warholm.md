@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Norwegian"
 occupation: ["Athlete", "Olympic Champion", "Hurdler"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/Karsten_Warholm_at_Istanbul_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKarsten_Warholm_at_Istanbul_2023.jpg"
+imageCredit: "Erik van Leeuwen, attribution: Erik van Leeuwen (bron: Wikipedia)., GFDL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Karsten_Warholm"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,9 @@ occupation: ["Music Producer", "Songwriter", "DJ"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giorgio_Moroder"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2d/Giorgio_Moroder_-_First_Avenue_Minneapolis_-_The_Current_%2844776142702%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Giorgio_Moroder_-_First_Avenue_Minneapolis_-_The_Current_(44776142702).jpg"
+imageCredit: "Andy Witchger, CC BY 2.0"
 ---
 
 ## Summary

@@ -5,7 +5,9 @@ birth: "1938-10-17"
 death: "2007-11-30"
 nationality: "American"
 occupation: ["Athlete", "Stunt Performer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/52/Evel_Knievel_c1974cr.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Evel_Knievel_c1974cr.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Evel_Knievel"
 lastUpdated: "2026-02-26"

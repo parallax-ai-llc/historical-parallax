@@ -5,6 +5,8 @@ birth: "1946-12-18"
 nationality: "United States"
 occupation: ["Film Director", "Producer", "Screenwriter", "Studio Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Steven_Spielberg_by_Gage_Skidmore.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASteven_Spielberg_by_Gage_Skidmore.jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Steven_Spielberg"
 lastUpdated: "2025-12-31"

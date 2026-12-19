@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korea"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a0/Korea_Portuguese_Business_Forum_01_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Korea_Portuguese_Business_Forum_01_(cropped).jpg"
+imageCredit: "Republic of Korea, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chey_Tae-won_SK_Group"
 lastUpdated: "2026-02-26"

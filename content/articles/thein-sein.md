@@ -5,6 +5,8 @@ birth: "1945-04-20"
 nationality: "Myanmar"
 occupation: ["Military Officer", "Politician", "President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/HE_Thein_Sein%2C_President_of_the_Republic_of_the_Union_of_Myanmar_%289292476975%29.jpg/800px-HE_Thein_Sein%2C_President_of_the_Republic_of_the_Union_of_Myanmar_%289292476975%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHE_Thein_Sein%2C_President_of_the_Republic_of_the_Union_of_Myanmar_(9292476975).jpg"
+imageCredit: "Chatham House, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thein_Sein"
 lastUpdated: "2026-01-08"

@@ -5,7 +5,9 @@ birth: "1931-09-07"
 death: "2013-02-28"
 nationality: "United Kingdom"
 occupation: ["Robber"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/53/BruceReynolds_crop.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:BruceReynolds_crop.jpeg"
+imageCredit: "Already released to public domain by unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bruce_Reynolds"
 lastUpdated: "2026-02-26"

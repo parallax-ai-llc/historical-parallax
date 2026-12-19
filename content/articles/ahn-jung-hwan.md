@@ -5,7 +5,9 @@ birth: "1976-01-27"
 death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Football Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Ahn_Jung-hwan_in_November_2021.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ahn_Jung-hwan_in_November_2021.png"
+imageCredit: "안정환 19, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ahn_Jung-hwan"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1374-07-19"
 nationality: "Italy"
 occupation: ["Poet", "Scholar", "Humanist", "Diplomat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/72/Francesco_Petrarca00.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFrancesco_Petrarca00.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Petrarch"
 lastUpdated: "2025-12-29"

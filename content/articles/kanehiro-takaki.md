@@ -5,7 +5,9 @@ birth: "1849-10-15"
 death: "1920-04-13"
 nationality: "Japanese"
 occupation: ["Naval surgeon", "Nutritional scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/77/Takaki_Kanehiro.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Takaki_Kanehiro.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kanehiro_Takaki"
 lastUpdated: "2026-02-21"

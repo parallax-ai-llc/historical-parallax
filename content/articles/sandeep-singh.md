@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indian"
 occupation: ["Athlete", "Field Hockey Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Jagbir_%26_Sandeep_Singh.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJagbir_%26_Sandeep_Singh.jpg"
+imageCredit: "Amarjeet50, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sandeep_Singh"
 lastUpdated: "2026-02-26"

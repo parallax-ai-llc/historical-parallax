@@ -6,6 +6,9 @@ occupation: ["Singer", "Songwriter", "Musician"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Teddy_Swims"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Teddy_Swims_Warner_Records_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Teddy_Swims_Warner_Records_(cropped).jpg"
+imageCredit: "Warner Records, CC BY 4.0"
 ---
 
 ## Summary

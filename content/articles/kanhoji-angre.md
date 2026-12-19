@@ -6,6 +6,8 @@ death: "1729-07-04"
 nationality: "India"
 occupation: ["Pirate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/44/Sarkhel_Kanhoji_Angre_I.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASarkhel_Kanhoji_Angre_I.jpg"
+imageCredit: "Pratish Khedekar, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kanhoji_Angre"
 lastUpdated: "2026-02-26"

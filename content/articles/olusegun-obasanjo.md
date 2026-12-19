@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Nigeria"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Olusegun_Obasanjo_2014.jpg/800px-Olusegun_Obasanjo_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOlusegun_Obasanjo_2014.jpg"
+imageCredit: "Africa Progress Panel, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Olusegun_Obasanjo"
 lastUpdated: "2026-02-26"

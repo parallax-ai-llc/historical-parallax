@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Canadian"
 occupation: ["Entrepreneur", "Investor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/KevinOLeary2023.jpg/3840px-KevinOLeary2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKevinOLeary2023.jpg"
+imageCredit: "Philip Romano, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kevin_O'Leary"
 lastUpdated: "2026-02-21"

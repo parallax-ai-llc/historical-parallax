@@ -6,6 +6,8 @@ death: "1972-08-11"
 nationality: "South African-American"
 occupation: ["Virologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Max_Theiler_nobel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMax_Theiler_nobel.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Max_Theiler"
 lastUpdated: "2026-02-21"

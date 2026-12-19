@@ -5,7 +5,9 @@ birth: "-600-01-01"
 death: "-554-01-01"
 nationality: "Ancient Greece"
 occupation: ["Tyrant", "Torturer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Falaride.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Falaride.png"
+imageCredit: "Giuseppe Emanuele Ortolani, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Phalaris"
 lastUpdated: "2026-02-26"

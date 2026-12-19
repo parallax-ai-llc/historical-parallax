@@ -5,7 +5,9 @@ birth: "0130-01-01"
 death: "0202-01-01"
 nationality: "Greek"
 occupation: ["Bishop", "Theologian", "Church Father"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Saint_irenee_saint_irenee.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Saint_irenee_saint_irenee.jpg"
+imageCredit: "Lucien Bégule, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Irenaeus_of_Lyon"
 lastUpdated: "2026-02-21"

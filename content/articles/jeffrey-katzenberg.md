@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Entertainment Executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/47/Jeffrey_Katzenberg_%2852166167548%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jeffrey_Katzenberg_(52166167548)_(cropped).jpg"
+imageCredit: "Collision Conf, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jeffrey_Katzenberg"
 lastUpdated: "2026-02-21"

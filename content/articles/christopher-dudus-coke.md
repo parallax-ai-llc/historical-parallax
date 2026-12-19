@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "Jamaica"
 occupation: ["Drug Lord", "Crime Boss"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/15/Christopher_Coke.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChristopher_Coke.jpg"
+imageCredit: "U.S. Marshal's Service, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Christopher_Coke"
 lastUpdated: "2026-02-21"

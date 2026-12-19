@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Computer Scientist", "Linguist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Larry_Wall_YAPC_2007.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALarry_Wall_YAPC_2007.jpg"
+imageCredit: "Randal Schwartz from Portland, OR, USA, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Larry_Wall"
 lastUpdated: "2026-02-21"

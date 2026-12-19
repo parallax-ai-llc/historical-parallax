@@ -6,6 +6,9 @@ occupation: ["TV Host", "Comedian", "Writer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stephen_Colbert"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Stephen_Colbert_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stephen_Colbert_2025.jpg"
+imageCredit: "Montclair Film, CC BY 4.0"
 ---
 
 ## Summary

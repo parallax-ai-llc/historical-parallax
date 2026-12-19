@@ -6,6 +6,8 @@ death: "1869-10-08"
 nationality: "United States"
 occupation: ["Politician", "Lawyer", "U.S. President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Mathew_Brady_-_Franklin_Pierce_-_alternate_crop_%28cropped%29.jpg/800px-Mathew_Brady_-_Franklin_Pierce_-_alternate_crop_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMathew_Brady_-_Franklin_Pierce_-_alternate_crop_(cropped).jpg"
+imageCredit: "Mathew Benjamin Brady / Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Franklin_Pierce"
 lastUpdated: "2025-12-21"

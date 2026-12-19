@@ -5,7 +5,9 @@ birth: "1973-08-12"
 death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2d/Richard_Reid_Mugshot.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Richard_Reid_Mugshot.png"
+imageCredit: "Plymouth County Correctional Facility, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Reid"
 lastUpdated: "2026-02-26"

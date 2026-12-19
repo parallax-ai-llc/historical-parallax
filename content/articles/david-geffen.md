@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Media Mogul"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/David_Geffen.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavid_Geffen.jpg"
+imageCredit: "Tony Barnard, Los Angeles Times, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Geffen"
 lastUpdated: "2026-02-21"

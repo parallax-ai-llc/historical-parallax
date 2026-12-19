@@ -5,6 +5,8 @@ death: "2020-12-07"
 nationality: "American"
 occupation: ["Test Pilot", "Air Force General"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/32/ChuckYeager.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChuckYeager.jpg"
+imageCredit: "United States Air Force, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chuck_Yeager"
 lastUpdated: "2026-03-12"

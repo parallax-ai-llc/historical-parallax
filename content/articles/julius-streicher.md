@@ -5,7 +5,9 @@ birth: "1885-02-12"
 death: "1946-10-16"
 nationality: "Germany"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Bundesarchiv_Bild_146-1997-011-24%2C_Julius_Streicher.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1997-011-24%2C_Julius_Streicher.jpg"
+imageCredit: "Hoffmann, Heinrich, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Julius_Streicher"
 lastUpdated: "2026-02-26"

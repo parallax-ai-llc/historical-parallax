@@ -6,6 +6,8 @@ death: "2016-07-23"
 nationality: "Indian-French"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Sayed_Haider_Raza_%281995%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASayed_Haider_Raza_(1995).png"
+imageCredit: "Pantalaskas, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Syed_Haider_Raza"
 lastUpdated: "2026-02-21"

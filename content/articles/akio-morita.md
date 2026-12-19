@@ -6,6 +6,8 @@ death: "1999-10-03"
 nationality: "Japan"
 occupation: ["Entrepreneur", "Business Executive", "Industrialist", "Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Morita_Akio.jpg/640px-Morita_Akio.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMorita_Akio.jpg"
+imageCredit: "プレジデント社 撮影者不明, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Akio_Morita"
 lastUpdated: "2025-12-31"

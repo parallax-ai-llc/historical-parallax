@@ -5,7 +5,9 @@ birth: "1976-10-05"
 death: "Unknown"
 nationality: "Russia"
 occupation: ["Dictator", "War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/Ramzan_Kadyrov%2C_August_2024_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ramzan_Kadyrov%2C_August_2024_(cropped).jpg"
+imageCredit: "Пресс-служба Президента Российской Федерации, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ramzan_Kadyrov"
 lastUpdated: "2026-02-26"

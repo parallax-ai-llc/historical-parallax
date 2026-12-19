@@ -6,6 +6,8 @@ death: "1087-09-09"
 nationality: "England"
 occupation: ["King of England", "Duke of Normandy", "Military Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Bayeux_Tapestry_WillelmDux.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABayeux_Tapestry_WillelmDux.jpg"
+imageCredit: "alipaiman, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_the_Conqueror"
 lastUpdated: "2025-12-20"

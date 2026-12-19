@@ -6,6 +6,8 @@ death: "1991-09-28"
 nationality: "United States"
 occupation: ["Jazz Trumpeter", "Composer", "Bandleader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Miles_Davis_by_Palumbo_cropped.jpg/800px-Miles_Davis_by_Palumbo_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMiles_Davis_by_Palumbo_cropped.jpg"
+imageCredit: "Tom Palumbo from New York City, USA, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Miles_Davis"
 lastUpdated: "2025-12-31"

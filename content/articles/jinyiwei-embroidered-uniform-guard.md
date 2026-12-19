@@ -6,6 +6,8 @@ death: "1644"
 nationality: "China"
 occupation: ["Secret Police", "Imperial Bodyguard", "Intelligence Agency", "Military Organization"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Jinyiwei.jpg/800px-Jinyiwei.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJinyiwei.jpg"
+imageCredit: "Unknown author, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Embroidered_Uniform_Guard"
 lastUpdated: "2025-12-20"

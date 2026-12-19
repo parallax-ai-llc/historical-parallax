@@ -5,7 +5,9 @@ birth: "1991-09-06"
 death: "N/A (Imprisoned)"
 nationality: "South Korea"
 occupation: ["Fraudster", "Cryptocurrency"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/29/Do_Kwon.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Do_Kwon.png"
+imageCredit: "FAQX, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Do_Kwon"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1906-12-17"
 death: "1993-05-13"
 nationality: "British-Indian"
 occupation: ["Monk", "Author", "Interreligious Dialogue Pioneer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Father_Bede_Griffiths_in_Aarhus%2C_Denmark%2C_June_1984.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Father_Bede_Griffiths_in_Aarhus%2C_Denmark%2C_June_1984.jpg"
+imageCredit: "Dialogcentret billedarkiv, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bede_Griffiths"
 lastUpdated: "2026-02-21"

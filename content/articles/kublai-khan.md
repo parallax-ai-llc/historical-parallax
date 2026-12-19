@@ -6,6 +6,8 @@ death: "1294-02-18"
 nationality: "Mongolia"
 occupation: ["Emperor", "Khan", "Military Commander", "Statesman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/YuanEmperorAlbumKhubilaiPortrait.jpg/800px-YuanEmperorAlbumKhubilaiPortrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYuanEmperorAlbumKhubilaiPortrait.jpg"
+imageCredit: "Araniko, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kublai_Khan"
 lastUpdated: "2025-12-20"

@@ -5,7 +5,9 @@ birth: "1980-03-21"
 death: "Unknown"
 nationality: "Norwegian"
 occupation: ["Athlete", "Olympic Champion", "Cross-Country Skier"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Marit_Bj%C3%B8rgen.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marit_Bj%C3%B8rgen.jpg"
+imageCredit: "Frankie Fouganthin, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marit_Bj%C3%B8rgen"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1891-04-07"
 death: "1958-03-11"
 nationality: "Danish"
 occupation: ["Inventor", "Carpenter", "Entrepreneur"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/42/Ole_Kirk_Christiansen%2C_1957_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ole_Kirk_Christiansen%2C_1957_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ole_Kirk_Christiansen"
 lastUpdated: "2026-02-21"

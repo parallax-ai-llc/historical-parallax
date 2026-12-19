@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Sierra Leone"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/21/MacKenzieSlcu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMacKenzieSlcu.jpg"
+imageCredit: "The original uploader was Kguirnela at English Wikipedia., CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sierra_Leone_Civil_War"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "2008-12-24"
 nationality: "British"
 occupation: ["Playwright", "Screenwriter", "Director", "Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/58/Harold_Pinter_1962.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHarold_Pinter_1962.jpg"
+imageCredit: "Jack de Nijs for Anefo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Harold_Pinter"
 lastUpdated: "2026-02-21"

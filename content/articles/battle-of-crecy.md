@@ -5,7 +5,9 @@ birth: "1346-08-26"
 death: "1346-08-26"
 nationality: "France"
 occupation: ["Historical Event", "Battle", "Medieval War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Battle_of_crecy_froissart.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Battle_of_crecy_froissart.jpg"
+imageCredit: "Loyset Liédet, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Crecy"
 lastUpdated: "2026-02-21"

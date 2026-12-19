@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Bhutanese-Tibetan"
 occupation: ["Buddhist Teacher", "Filmmaker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b6/Dzongsar_Jamyang_Khyentse_Rinpoche.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADzongsar_Jamyang_Khyentse_Rinpoche.jpg"
+imageCredit: "Pedro Rocha, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dzongsar_Jamyang_Khyentse_Rinpoche"
 lastUpdated: "2026-02-21"

@@ -7,6 +7,8 @@ coordinates: [-74.0060, 40.7128]
 category: ["Cybercrime", "Crypto", "Hacking", "Laundering"]
 outcome: "Theft of 119,756 BTC (worth $4.5 billion at recovery); 'Razzlekhan' and Ilya Lichtenstein arrested; Largest asset seizure in DOJ history"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Bitcoin_logo.svg/800px-Bitcoin_logo.svg.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABitcoin_logo.svg"
+imageCredit: "Bitboy, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bitfinex_hack"
 lastUpdated: "2025-12-23"

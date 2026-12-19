@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Argentina"
 occupation: ["Torturer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Miguel_Etchecolatz.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMiguel_Etchecolatz.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Miguel_Etchecolatz"
 lastUpdated: "2026-02-26"

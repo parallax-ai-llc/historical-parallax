@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Africa"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Dulcie_September_Gernika_2023_-_21_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADulcie_September_Gernika_2023_-_21_(cropped).jpg"
+imageCredit: "MiguelAlanCS, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dulcie_September_Assassination"
 lastUpdated: "2026-02-26"

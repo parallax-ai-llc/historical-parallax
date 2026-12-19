@@ -6,6 +6,8 @@ death: "1917-11-15"
 nationality: "Scottish"
 occupation: ["Preacher", "Author", "Chaplain"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/31/OswaldChambers.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOswaldChambers.jpg"
+imageCredit: "Contemporary photograph, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oswald_Chambers"
 lastUpdated: "2026-02-21"

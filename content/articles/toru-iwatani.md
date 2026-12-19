@@ -5,7 +5,9 @@ birth: "1955-01-25"
 death: "Unknown"
 nationality: "Japanese"
 occupation: ["Inventor", "Game Designer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/47/Toru_Iwatani%2C_creator_of_Pac-Man%2C_at_GDC_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Toru_Iwatani%2C_creator_of_Pac-Man%2C_at_GDC_2011.jpg"
+imageCredit: "Official GDC, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Toru_Iwatani"
 lastUpdated: "2026-02-21"

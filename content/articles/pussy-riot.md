@@ -5,7 +5,9 @@ birth: "2011-01-01"
 death: "Unknown"
 nationality: "Russia"
 occupation: ["Protest Group"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Pussy_Riot_by_Igor_Mukhin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pussy_Riot_by_Igor_Mukhin.jpg"
+imageCredit: "Igor Moukhin, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pussy_Riot"
 lastUpdated: "2026-02-26"

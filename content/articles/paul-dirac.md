@@ -6,6 +6,8 @@ death: "1984-10-20"
 nationality: "England"
 occupation: ["Theoretical Physicist", "Mathematician", "Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Paul_Dirac%2C_1933.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaul_Dirac%2C_1933.jpg"
+imageCredit: "Nobel Foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Dirac"
 lastUpdated: "2025-12-28"

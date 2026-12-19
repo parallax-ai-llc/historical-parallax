@@ -5,7 +5,9 @@ birth: "1954-01-28"
 death: "N/A"
 nationality: "American"
 occupation: ["Pastor", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9b/Rick_Warren_%282016%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rick_Warren_(2016).jpg"
+imageCredit: "Pulso Cristiano, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rick_Warren"
 lastUpdated: "2026-02-21"

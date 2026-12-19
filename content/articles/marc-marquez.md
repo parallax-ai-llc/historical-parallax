@@ -6,6 +6,8 @@ birth: "1993-02-17"
 nationality: "Spanish"
 occupation: ["Racing Driver", "MotoGP Champion", "Athlete", "Motorcycle Racer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Marc_M%C3%A1rquez_at_Estrella_Galicia_stand_during_2025_Dutch_TT.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMarc_M%C3%A1rquez_at_Estrella_Galicia_stand_during_2025_Dutch_TT.jpg"
+imageCredit: "TeamEG00, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marc_M%C3%A1rquez"
 lastUpdated: "2026-12-19"

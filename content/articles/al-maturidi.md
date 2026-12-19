@@ -6,6 +6,8 @@ death: "0944-01-01"
 nationality: "Samarqandi"
 occupation: ["Theologian", "Jurist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2a/Imammaturidi_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AImammaturidi_cropped.jpg"
+imageCredit: "Oltantr, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Al-Maturidi"
 lastUpdated: "2026-02-21"

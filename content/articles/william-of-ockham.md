@@ -6,6 +6,8 @@ death: "1347-04-10"
 nationality: "England"
 occupation: ["Philosopher", "Theologian", "Franciscan Friar", "Logician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/William_of_Ockham.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWilliam_of_Ockham.png"
+imageCredit: "self-created (Moscarlop), CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_of_Ockham"
 lastUpdated: "2025-12-29"

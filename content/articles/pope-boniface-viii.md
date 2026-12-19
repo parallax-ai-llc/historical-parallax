@@ -6,6 +6,8 @@ death: "1303-10-11"
 nationality: "Italy"
 occupation: ["Pope", "Canon Lawyer", "Cardinal", "Theologian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Ritratto_di_Papa_Bonifacio_VIII_per_Dell%27Altissimo%2C_Uffizi.jpg/800px-Ritratto_di_Papa_Bonifacio_VIII_per_Dell%27Altissimo%2C_Uffizi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARitratto_di_Papa_Bonifacio_VIII_per_Dell'Altissimo%2C_Uffizi.jpg"
+imageCredit: "Cristofano dell'Altissimo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pope_Boniface_VIII"
 lastUpdated: "2025-12-31"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Film Director", "Screenwriter", "Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Coen_brothers_Cannes_2015_2_%28CROPPED%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACoen_brothers_Cannes_2015_2_(CROPPED).jpg"
+imageCredit: "Georges Biard, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Coen_Brothers"
 lastUpdated: "2026-02-21"

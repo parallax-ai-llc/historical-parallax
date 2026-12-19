@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "North Korea"
 occupation: ["Terrorist", "Spy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/65/Hiroshi_Nakai_and_Kim_Hyon-hui_20100720_13_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHiroshi_Nakai_and_Kim_Hyon-hui_20100720_13_(cropped).jpg"
+imageCredit: "内閣官房 拉致問題対策本部事務局, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Hyon-hui"
 lastUpdated: "2026-02-26"

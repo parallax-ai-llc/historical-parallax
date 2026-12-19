@@ -5,7 +5,9 @@ birth: "1819-03-28"
 death: "1891-03-15"
 nationality: "English"
 occupation: ["Civil Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Joseph_Bazalgette_by_Lock_%26_Whitfield.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joseph_Bazalgette_by_Lock_%26_Whitfield.jpg"
+imageCredit: "Lock &amp; Whitfield / Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Bazalgette"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "17 CE"
 nationality: "Roman"
 occupation: ["Historian", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Titus-Livius-Austrian-Parliament-Building.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATitus-Livius-Austrian-Parliament-Building.jpg"
+imageCredit: "Acediscovery, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Livy"
 lastUpdated: "2026-12-19"

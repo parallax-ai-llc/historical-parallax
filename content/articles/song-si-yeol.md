@@ -6,6 +6,8 @@ death: "1689-07-19"
 nationality: "Korea"
 occupation: ["Neo-Confucian Scholar", "Politician", "Royal Tutor", "Calligrapher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Korea-Portrait_of_Song_Siyeol-Joseon.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Korea-Portrait_of_Song_Siyeol-Joseon.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Song_Si-yeol"
 lastUpdated: "2025-12-31"

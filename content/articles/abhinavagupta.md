@@ -6,6 +6,8 @@ death: "1016-01-01"
 nationality: "Indian"
 occupation: ["Philosopher", "Mystic", "Aesthetician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/37/SaivismFlag.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:SaivismFlag.svg"
+imageCredit: "Vidaikodiselvar S. Danabala, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abhinavagupta"
 lastUpdated: "2026-02-21"

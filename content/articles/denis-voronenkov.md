@@ -5,7 +5,9 @@ birth: "1971-04-10"
 death: "2017-03-23"
 nationality: "Russia"
 occupation: ["Assassination Victim"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Denis_Voronenkov_%281%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Denis_Voronenkov_(1).jpg"
+imageCredit: "duma.gov.ru, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Denis_Voronenkov"
 lastUpdated: "2026-02-26"

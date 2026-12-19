@@ -5,6 +5,8 @@ birth: "1987-11-29"
 nationality: "United States"
 occupation: ["Entrepreneur", "Software Developer", "Investor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Disrupt_SF_TechCrunch_Disrupt_San_Francisco_2019_-_Day_2_%2848838200316%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADisrupt_SF_TechCrunch_Disrupt_San_Francisco_2019_-_Day_2_(48838200316)_(cropped).jpg"
+imageCredit: "TechCrunch, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Greg_Brockman"
 lastUpdated: "2026-12-19"

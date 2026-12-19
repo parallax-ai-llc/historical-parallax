@@ -6,6 +6,8 @@ death: "1990-07-29"
 nationality: "Austria"
 occupation: ["Politician", "Diplomat", "Chancellor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Bruno_Kreisky_1983.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABruno_Kreisky_1983.jpg"
+imageCredit: "Votava (SPÖ Presse und Kommunikation), CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bruno_Kreisky"
 lastUpdated: "2025-12-20"

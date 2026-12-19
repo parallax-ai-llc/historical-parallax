@@ -5,7 +5,9 @@ birth: "1969-09-07"
 death: "2003-03-27"
 nationality: "Serbia"
 occupation: ["Organized Crime"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/50/%D0%92%D0%BE%D1%92%D0%B0_%D0%B7%D0%B5%D0%BC%D1%83%D0%BD%D1%81%D0%BA%D0%BE%D0%B3_%D0%BA%D0%BB%D0%B0%D0%BD%D0%B0%2C_%D0%94%D1%83%D1%88%D0%B0%D0%BD_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE%D1%98%D0%B5%D0%B2%D0%B8%D1%9B.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D1%92%D0%B0_%D0%B7%D0%B5%D0%BC%D1%83%D0%BD%D1%81%D0%BA%D0%BE%D0%B3_%D0%BA%D0%BB%D0%B0%D0%BD%D0%B0%2C_%D0%94%D1%83%D1%88%D0%B0%D0%BD_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE%D1%98%D0%B5%D0%B2%D0%B8%D1%9B.jpg"
+imageCredit: "LazarVjecr, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Du%C5%A1an_Spasojevi%C4%87"
 lastUpdated: "2026-02-26"

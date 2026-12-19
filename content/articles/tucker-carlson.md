@@ -6,6 +6,9 @@ occupation: ["Journalist", "Political Commentator"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tucker_Carlson"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8b/Tucker_Carlson_%2854670577849%29_%28cropped_2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tucker_Carlson_(54670577849)_(cropped_2).jpg"
+imageCredit: "Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 4.0"
 ---
 
 ## Summary

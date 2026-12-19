@@ -6,6 +6,8 @@ death: "1973-01-27"
 nationality: "France"
 occupation: ["Historical Event", "Treaty", "Peace Agreement"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Vietnam_Peace_Treaty_1973.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVietnam_Peace_Treaty_1973.jpg"
+imageCredit: "Sanjay Acharya, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paris_Peace_Accords"
 lastUpdated: "2026-02-21"

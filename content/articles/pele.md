@@ -6,6 +6,8 @@ death: "2022-12-29"
 nationality: "Brazilian"
 occupation: ["Football Player", "Sports Minister", "Ambassador", "Athlete"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Pele_by_John_Mathew_Smith.jpg/800px-Pele_by_John_Mathew_Smith.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APele_by_John_Mathew_Smith.jpg"
+imageCredit: "John Mathew Smith from Laurel Maryland, USA, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pel%C3%A9"
 lastUpdated: "2026-12-19"

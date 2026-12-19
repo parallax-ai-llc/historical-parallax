@@ -5,7 +5,9 @@ birth: "-0507-01-01"
 death: "-0444-01-01"
 nationality: "Chinese"
 occupation: ["Carpenter", "Inventor", "Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Luban_sculpture_weifang_2010_06_06.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Luban_sculpture_weifang_2010_06_06.jpg"
+imageCredit: "Rolfmueller, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lu_Ban"
 lastUpdated: "2026-02-21"

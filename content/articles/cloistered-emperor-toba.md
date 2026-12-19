@@ -6,6 +6,8 @@ death: "1156-07-20"
 nationality: "Japan"
 occupation: ["Emperor", "Cloistered Emperor", "Buddhist Monk"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Emperor_Toba.jpg/800px-Emperor_Toba.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmperor_Toba.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emperor_Toba"
 lastUpdated: "2025-12-20"

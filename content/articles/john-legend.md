@@ -4,6 +4,8 @@ birth: "1978-12-28"
 nationality: "American"
 occupation: ["Musician", "Singer", "Pianist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/55/JohnLegend-byPhilipRomano.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohnLegend-byPhilipRomano.jpg"
+imageCredit: "PhilipRomanoPhoto, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Legend"
 lastUpdated: "2026-03-12"

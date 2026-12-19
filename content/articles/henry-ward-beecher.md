@@ -5,7 +5,9 @@ birth: "1813-06-24"
 death: "1887-03-08"
 nationality: "American"
 occupation: ["Minister", "Social Reformer", "Orator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Henry_Ward_Beecher_-_Brady-Handy.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Henry_Ward_Beecher_-_Brady-Handy.jpg"
+imageCredit: "Mathew Benjamin Brady, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_Ward_Beecher"
 lastUpdated: "2026-02-21"

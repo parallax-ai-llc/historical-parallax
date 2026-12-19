@@ -6,6 +6,8 @@ death: "1962-07-06"
 nationality: "United States"
 occupation: ["Novelist", "Short Story Writer", "Screenwriter", "Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/06/Carl_Van_Vechten_-_William_Faulkner.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACarl_Van_Vechten_-_William_Faulkner.jpg"
+imageCredit: "Carl Van Vechten / Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_Faulkner"
 lastUpdated: "2025-12-30"

@@ -7,6 +7,8 @@ coordinates: [-74.3200, 40.0333]
 category: ["Disaster", "Aviation", "20th Century"]
 casualties: "36 deaths (13 passengers, 22 crew, 1 ground worker)"
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Hindenburg_disaster.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHindenburg_disaster.jpg"
+imageCredit: "Sam Shere, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hindenburg_disaster"
 lastUpdated: "2025-12-22"

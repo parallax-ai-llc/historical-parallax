@@ -5,7 +5,9 @@ birth: "1979-08-30"
 death: "Unknown"
 nationality: "United States"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Robert_Bales%2C_March_2012.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Robert_Bales%2C_March_2012.jpg"
+imageCredit: "U.S. Army, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Bales"
 lastUpdated: "2026-02-26"

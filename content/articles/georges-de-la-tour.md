@@ -5,7 +5,9 @@ birth: "1593-03-13"
 death: "1652-01-30"
 nationality: "French"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/12/La_Tour.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:La_Tour.jpg"
+imageCredit: "Georges de La Tour, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Georges_de_La_Tour"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1944-10-23"
 death: "1944-10-26"
 nationality: "Philippines"
 occupation: ["Historical Event", "Battle", "Naval Battle"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/USS_Princeton_%28CVL-23%29_burning_on_24_October_1944_%2880-G-287970%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:USS_Princeton_(CVL-23)_burning_on_24_October_1944_(80-G-287970).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Leyte_Gulf"
 lastUpdated: "2026-02-21"

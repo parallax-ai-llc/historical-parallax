@@ -6,6 +6,8 @@ death: "1040-01-01"
 nationality: "Indian"
 occupation: ["Scholar", "Tantric Master"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/Mahasiddha_Naropa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMahasiddha_Naropa.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Naropa"
 lastUpdated: "2026-02-21"

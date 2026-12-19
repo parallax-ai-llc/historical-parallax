@@ -6,6 +6,8 @@ death: "1943-03-28"
 nationality: "Russia"
 occupation: ["Composer", "Pianist", "Conductor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Sergei_Rachmaninoff_cph.3a40575.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASergei_Rachmaninoff_cph.3a40575.jpg"
+imageCredit: "Kubey-Rembrandt Studios (Philadephia, Pennsylvania), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sergei_Rachmaninoff"
 lastUpdated: "2025-12-29"

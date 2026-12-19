@@ -5,7 +5,9 @@ birth: "1978-03-11"
 death: "Unknown"
 nationality: "Ivorian"
 occupation: ["Athlete", "Football Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/77/Didier_Drogba_%282019%29_%28cropped2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Didier_Drogba_(2019)_(cropped2).jpg"
+imageCredit: "Y.Leclercq©, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Didier_Drogba"
 lastUpdated: "2026-02-26"

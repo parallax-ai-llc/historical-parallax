@@ -6,7 +6,9 @@ birth: "1982-09-28"
 death: "2022-07-26"
 nationality: "Japan"
 occupation: ["Mass Murderer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/Akihabara_massacre_02.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Akihabara_massacre_02.JPG"
+imageCredit: "Carpkazu, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tomohiro_Kat%C5%8D"
 lastUpdated: "2026-12-19"

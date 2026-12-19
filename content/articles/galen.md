@@ -6,6 +6,8 @@ death: "0216-01-01"
 nationality: "Roman Empire"
 occupation: ["Physician", "Surgeon", "Philosopher", "Medical Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/42/Galen_detail.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGalen_detail.jpg"
+imageCredit: "Pierre-Roch Vigneron, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Galen"
 lastUpdated: "2025-12-27"

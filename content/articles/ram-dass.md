@@ -5,7 +5,9 @@ birth: "1931-04-06"
 death: "2019-12-22"
 nationality: "American"
 occupation: ["Spiritual Teacher", "Author", "Psychologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c2/Ram_Dass.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ram_Dass.jpg"
+imageCredit: "Joan Halifax (Santa Fe, New Mexico), CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ram_Dass"
 lastUpdated: "2026-02-21"

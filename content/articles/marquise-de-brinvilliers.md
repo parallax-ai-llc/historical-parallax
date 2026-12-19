@@ -5,7 +5,9 @@ birth: "1630-07-02"
 death: "1676-07-17"
 nationality: "France"
 occupation: ["Poisoner", "Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/MarieMadeleinedAubray.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:MarieMadeleinedAubray.jpg"
+imageCredit: "Charles Le Brun, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marquise_de_Brinvilliers"
 lastUpdated: "2026-02-26"

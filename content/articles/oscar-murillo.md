@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Colombian-British"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5a/OscarMurilloPortrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOscarMurilloPortrait.jpg"
+imageCredit: "Verveine321, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oscar_Murillo"
 lastUpdated: "2026-02-21"

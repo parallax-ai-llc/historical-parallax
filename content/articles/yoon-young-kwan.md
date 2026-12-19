@@ -5,7 +5,9 @@ birth: "1951-01-01"
 death: "Unknown"
 nationality: "Korean"
 occupation: ["International relations scholar"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a6/Yoon_Young_Kwan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yoon_Young_Kwan.jpg"
+imageCredit: "Yoon_Wolfowitz.JPEG: ROBERT D. WARD, CIV derivative work: Daffy123, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yoon_Young-kwan"
 lastUpdated: "2026-02-21"

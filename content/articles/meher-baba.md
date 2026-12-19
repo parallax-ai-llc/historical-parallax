@@ -6,6 +6,8 @@ death: "1969-01-31"
 nationality: "Indian"
 occupation: ["Spiritual Master", "Mystic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Meher_Baba_1945.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMeher_Baba_1945.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Meher_Baba"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1827-03-05"
 nationality: "Italy"
 occupation: ["Physicist", "Chemist", "Inventor", "Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/52/Alessandro_Volta.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlessandro_Volta.jpeg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alessandro_Volta"
 lastUpdated: "2025-12-28"

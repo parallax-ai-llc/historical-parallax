@@ -4,6 +4,8 @@ birth: "1983-08-09"
 nationality: "Turkish"
 occupation: ["Chef", "Restaurateur", "Internet Personality"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Salt_Bae.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASalt_Bae.png"
+imageCredit: "Terron F.Beckham, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Salt_Bae"
 lastUpdated: "2026-03-11"

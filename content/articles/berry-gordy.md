@@ -6,6 +6,9 @@ occupation: ["Music Producer", "Record Executive", "Songwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Berry_Gordy"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Berry_Gordy.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Berry_Gordy.jpg"
+imageCredit: "Kingkongphoto &amp; www.celebrity-photos.com from Laurel Maryland, USA, CC BY-SA 2.0"
 ---
 
 ## Summary

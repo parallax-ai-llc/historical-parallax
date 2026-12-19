@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "United States"
 occupation: ["Cult Leader", "Child Rapist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Warren_Steed_Jeffs_%28FBI%29.webp"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWarren_Steed_Jeffs_(FBI).webp"
+imageCredit: "Federal Bureau of Investigation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Warren_Jeffs"
 lastUpdated: "2026-02-26"

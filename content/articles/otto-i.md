@@ -6,6 +6,8 @@ death: "973-05-07"
 nationality: "Holy Roman Empire"
 occupation: ["Holy Roman Emperor", "King of Germany", "King of Italy", "Military Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Otto_I%2C_Holy_Roman_Emperor.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOtto_I%2C_Holy_Roman_Emperor.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Otto_I,_Holy_Roman_Emperor"
 lastUpdated: "2025-12-21"

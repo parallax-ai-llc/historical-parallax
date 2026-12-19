@@ -5,7 +5,9 @@ birth: "1846-10-06"
 death: "1914-03-12"
 nationality: "American"
 occupation: ["Inventor", "Industrialist", "Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/George_Westinghouse_1884.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:George_Westinghouse_1884.png"
+imageCredit: "unknown (Life time: subject died before 1914), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Westinghouse"
 lastUpdated: "2026-02-21"

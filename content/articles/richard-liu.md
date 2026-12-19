@@ -5,7 +5,9 @@ birth: "1973-03-10"
 death: "Unknown"
 nationality: "Chinese"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Liu_Qiangdong.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Liu_Qiangdong.jpg"
+imageCredit: "World Economic Forum, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Liu"
 lastUpdated: "2026-12-19"

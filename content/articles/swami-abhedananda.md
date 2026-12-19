@@ -6,6 +6,8 @@ death: "1939-09-08"
 nationality: "Indian"
 occupation: ["Monk", "Author", "Vedantist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/01/Vivekananda_Baranagar_1887.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVivekananda_Baranagar_1887.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Swami_Abhedananda"
 lastUpdated: "2026-02-21"

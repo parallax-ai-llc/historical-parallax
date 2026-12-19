@@ -6,6 +6,8 @@ death: "1934-07-22"
 nationality: "United States"
 occupation: ["Bank Robber", "Outlaw"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/John_Dillinger_mug_shot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Dillinger_mug_shot.jpg"
+imageCredit: "FBI, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Dillinger"
 lastUpdated: "2026-02-21"

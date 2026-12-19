@@ -5,7 +5,9 @@ birth: "1949-11-24"
 death: "2020-12-17"
 nationality: "Burundi"
 occupation: ["Dictator", "War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/54/Pierre_Buyoya_at_Chatham_House_2013_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pierre_Buyoya_at_Chatham_House_2013_crop.jpg"
+imageCredit: "Chatham House, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pierre_Buyoya"
 lastUpdated: "2026-02-26"

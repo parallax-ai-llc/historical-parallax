@@ -5,7 +5,9 @@ birth: "1949-05-30"
 death: "Unknown"
 nationality: "Germany"
 occupation: ["Spy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Jack_Barsky_Official_Portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jack_Barsky_Official_Portrait.jpg"
+imageCredit: "Peter A. Lenard, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jack_Barsky"
 lastUpdated: "2026-02-26"

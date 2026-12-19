@@ -6,6 +6,8 @@ death: "1943-08-09"
 nationality: "Lithuanian-French"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/55/Signature_of_Chaim_Soutine.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASignature_of_Chaim_Soutine.JPG"
+imageCredit: "Wmpearl, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chaim_Soutine"
 lastUpdated: "2026-02-21"

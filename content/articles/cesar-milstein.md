@@ -7,6 +7,8 @@ death: "2002-03-24"
 nationality: "Argentine-British"
 occupation: ["Biochemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Milstein_lnp_restauraci%C3%B3n.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMilstein_lnp_restauraci%C3%B3n.jpg"
+imageCredit: "original file: Diario La Nueva Provincia de Bahía Blanca derivative work: Rexmania, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cesar_Milstein"
 lastUpdated: "2026-12-19"

@@ -6,6 +6,8 @@ death: "649-07-10"
 nationality: "China"
 occupation: ["Emperor", "Military Commander", "Political Reformer", "Statesman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Emperor_Taizong_in_Dunhuang.jpg/531px-Emperor_Taizong_in_Dunhuang.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmperor_Taizong_in_Dunhuang.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emperor_Taizong_of_Tang"
 lastUpdated: "2026-01-01"

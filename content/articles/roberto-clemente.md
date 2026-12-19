@@ -6,6 +6,8 @@ death: "1972-12-31"
 nationality: "Puerto Rican"
 occupation: ["Athlete", "Baseball Player", "Humanitarian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/06/Roberto_Clemente.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARoberto_Clemente.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roberto_Clemente"
 lastUpdated: "2026-02-26"

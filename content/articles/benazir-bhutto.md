@@ -6,6 +6,8 @@ death: "2007-12-27"
 nationality: "Pakistan"
 occupation: ["Politician", "Prime Minister", "Stateswoman", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Benazir_Bhutto.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABenazir_Bhutto.jpg"
+imageCredit: "iFaqeer, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Benazir_Bhutto"
 lastUpdated: "2025-12-21"

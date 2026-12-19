@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Singer", "Rapper", "Songwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Lauryn_Hill_Kongsberg_Jazzfestival_2019_%28221758%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALauryn_Hill_Kongsberg_Jazzfestival_2019_(221758)_(cropped).jpg"
+imageCredit: "Tore Sætre, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lauryn_Hill"
 lastUpdated: "2026-02-21"

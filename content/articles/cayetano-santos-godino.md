@@ -6,6 +6,8 @@ death: "1944-11-15"
 nationality: "Argentina"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/75/CayetanoSGodino1912.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACayetanoSGodino1912.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cayetano_Santos_Godino"
 lastUpdated: "2026-02-26"

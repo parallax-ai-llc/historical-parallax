@@ -6,6 +6,8 @@ death: "1375-12-21"
 nationality: "Italy"
 occupation: ["Writer", "Poet", "Humanist Scholar", "Diplomat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Andrea_del_Castagno_Giovanni_Boccaccio_c_1450.jpg/800px-Andrea_del_Castagno_Giovanni_Boccaccio_c_1450.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndrea_del_Castagno_Giovanni_Boccaccio_c_1450.jpg"
+imageCredit: "Andrea del Castagno, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giovanni_Boccaccio"
 lastUpdated: "2025-12-29"

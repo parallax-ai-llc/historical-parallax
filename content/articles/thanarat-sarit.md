@@ -6,6 +6,8 @@ death: "1963-12-08"
 nationality: "Thailand"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Sarit_Thanarat.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASarit_Thanarat.jpg"
+imageCredit: "Office of the Prime Minister, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thanarat_Sarit"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Russell_Alan_Hulse.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARussell_Alan_Hulse.jpg"
+imageCredit: "ENERGY.GOV, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Russell_Hulse"
 lastUpdated: "2026-02-26"

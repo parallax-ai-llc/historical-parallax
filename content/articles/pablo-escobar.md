@@ -6,6 +6,8 @@ death: "1993-12-02"
 nationality: "Colombia"
 occupation: ["Drug Lord", "Narcoterrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Pablo_Escobar_Mug_%28cropped%29%28b%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pablo_Escobar_Mug_(cropped)(b).jpg"
+imageCredit: "Colombian National Police, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pablo_Escobar"
 lastUpdated: "2026-02-21"

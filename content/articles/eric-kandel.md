@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Austrian-American"
 occupation: ["Neuroscientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Eric_Kandel_01.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEric_Kandel_01.JPG"
+imageCredit: "Bengt Oberger, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eric_Kandel"
 lastUpdated: "2026-02-26"

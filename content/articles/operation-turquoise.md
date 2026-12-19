@@ -5,7 +5,9 @@ birth: "1994-06-22"
 death: "Unknown"
 nationality: "Rwanda"
 occupation: ["Controversial Operation"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/RPF_advance_Rwandan_Genocide_1994.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:RPF_advance_Rwandan_Genocide_1994.svg"
+imageCredit: "User:BorysMapping, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Operation_Turquoise"
 lastUpdated: "2026-02-26"

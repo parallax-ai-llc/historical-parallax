@@ -6,6 +6,8 @@ death: "1908-05-02"
 nationality: "French"
 occupation: ["Bacteriologist", "Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Charles_Chamberland.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_Chamberland.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Chamberland"
 lastUpdated: "2026-02-21"

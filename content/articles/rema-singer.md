@@ -6,6 +6,9 @@ occupation: ["Singer", "Songwriter", "Musician"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rema_(musician)"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Rema_Performing_live_in_Boston_%28May_2025%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rema_Performing_live_in_Boston_(May_2025)_(cropped).jpg"
+imageCredit: "Osaym, CC BY-SA 4.0"
 ---
 
 ## Summary

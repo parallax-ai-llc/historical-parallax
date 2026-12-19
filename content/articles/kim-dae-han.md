@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korea"
 occupation: ["Arsonist", "Mass Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/2003%EB%85%84_2%EC%9B%94_%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C_%EB%8C%80%EA%B5%AC_%EC%A7%80%ED%95%98%EC%B2%A0_%ED%99%94%EC%9E%AC_%EC%B0%B8%EC%82%AC_%EC%97%B4%EC%B0%A8_%EB%82%B4%EB%B6%80_%EC%82%AC%EC%A7%84_Daegumetrofire02.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2003%EB%85%84_2%EC%9B%94_%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C_%EB%8C%80%EA%B5%AC_%EC%A7%80%ED%95%98%EC%B2%A0_%ED%99%94%EC%9E%AC_%EC%B0%B8%EC%82%AC_%EC%97%B4%EC%B0%A8_%EB%82%B4%EB%B6%80_%EC%82%AC%EC%A7%84_Daegumetrofire02.jpg"
+imageCredit: "최광모, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Dae-han"
 lastUpdated: "2026-02-26"

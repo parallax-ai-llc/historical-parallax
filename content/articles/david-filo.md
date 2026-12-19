@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/David_Filo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavid_Filo.jpg"
+imageCredit: "Mitchell Aidelbaum from San Francisco, CA, USA, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Filo"
 lastUpdated: "2026-02-21"

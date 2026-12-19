@@ -5,7 +5,9 @@ birth: "1908-10-23"
 death: "1990-06-22"
 nationality: "Soviet"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Ilya_Frank.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ilya_Frank.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ilya_Frank"
 lastUpdated: "2026-02-21"

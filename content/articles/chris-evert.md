@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Tennis Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/21/Chris_Evert.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChris_Evert.jpg"
+imageCredit: "unknown, Florida Memory, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chris_Evert"
 lastUpdated: "2026-02-26"

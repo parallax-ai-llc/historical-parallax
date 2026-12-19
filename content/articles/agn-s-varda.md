@@ -6,6 +6,8 @@ death: "2019-03-29"
 nationality: "Belgian-French"
 occupation: ["Film Director", "Photographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Agn%C3%A8s_Varda_%28Berlinale_2019%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAgn%C3%A8s_Varda_(Berlinale_2019)_(cropped).jpg"
+imageCredit: "Martin Kraft, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Agn%C3%A8s_Varda"
 lastUpdated: "2026-02-21"

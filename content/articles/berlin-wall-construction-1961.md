@@ -7,6 +7,8 @@ coordinates: [13.4050, 52.5200]
 summary: "The German Democratic Republic (East Germany) began the construction of the Berlin Wall, physically and ideologically dividing Berlin into East and West."
 tags: ["Cold War", "Germany", "Berlin Wall"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Berlinermauer.jpg/800px-Berlinermauer.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABerlinermauer.jpg"
+imageCredit: "Noir, CC BY-SA 3.0"
 lastUpdated: "2025-12-22"
 ---
 

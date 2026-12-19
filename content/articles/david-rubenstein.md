@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Financier"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/32/NBF2024-david-rubenstein_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANBF2024-david-rubenstein_(cropped).jpg"
+imageCredit: "Fuzheado, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Rubenstein"
 lastUpdated: "2026-02-21"

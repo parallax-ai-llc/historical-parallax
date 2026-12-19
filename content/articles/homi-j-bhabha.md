@@ -5,7 +5,9 @@ birth: "1909-10-30"
 death: "1966-01-24"
 nationality: "Indian"
 occupation: ["Nuclear Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/86/Homi_Jehangir_Bhabha_1960s.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Homi_Jehangir_Bhabha_1960s.jpg"
+imageCredit: "Unknown (Mondadori Publishers), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Homi_J._Bhabha"
 lastUpdated: "2026-02-21"

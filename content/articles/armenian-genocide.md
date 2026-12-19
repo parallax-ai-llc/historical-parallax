@@ -7,6 +7,8 @@ keyFigures: ["Talaat Pasha", "Enver Pasha", "Jemal Pasha"]
 casualties: "1.2 to 1.5 million deaths"
 outcome: "Creation of the Armenian Diaspora, Persistent denial by Turkey"
 image: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Column_of_deportees_walking_through_Harput_vilayet_during_the_Armenian_genocide_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Column_of_deportees_walking_through_Harput_vilayet_during_the_Armenian_genocide_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Armenian_genocide"
 lastUpdated: "2026-12-19"

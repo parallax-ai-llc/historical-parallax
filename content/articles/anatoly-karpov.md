@@ -4,6 +4,8 @@ birth: "1951-05-23"
 nationality: "Russian"
 occupation: ["Chess Player", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Anatoly_Karpov_2017_april.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnatoly_Karpov_2017_april.jpg"
+imageCredit: "Veni Markovski | Вени Марковски, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anatoly_Karpov"
 lastUpdated: "2026-03-12"

@@ -5,7 +5,9 @@ birth: "1961-01-01"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Aerospace Executive"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/NASA%E2%80%99s_Boeing_Crew_Flight_Test_Press_Conference_%28NHQ202405060021%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Boeing_Crew_Flight_Test_Press_Conference_(NHQ202405060021).jpg"
+imageCredit: "NASA Headquarters / NASA/Joel Kowsky, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tory_Bruno"
 lastUpdated: "2026-02-21"

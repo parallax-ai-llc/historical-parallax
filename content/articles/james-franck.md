@@ -5,7 +5,9 @@ birth: "1882-08-26"
 death: "1964-05-21"
 nationality: "German-American"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/71/James_Franck_1925.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:James_Franck_1925.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Franck"
 lastUpdated: "2026-02-21"

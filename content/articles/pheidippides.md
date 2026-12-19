@@ -5,7 +5,9 @@ birth: "0530-01-01"
 death: "0490-01-01"
 nationality: "Greek"
 occupation: ["Athlete", "Messenger", "Ancient Runner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Statue_of_Pheidippides_along_the_Marathon_Road.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Statue_of_Pheidippides_along_the_Marathon_Road.jpg"
+imageCredit: "The original uploader was Hammer of the Gods27 at English Wikipedia., CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pheidippides"
 lastUpdated: "2026-02-26"

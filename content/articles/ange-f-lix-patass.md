@@ -6,6 +6,8 @@ death: "2011-04-05"
 nationality: "Central African Republic"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Ange-F%C3%A9lix_Patass%C3%A9_%28cropped%29_in_2001.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnge-F%C3%A9lix_Patass%C3%A9_(cropped)_in_2001.jpg"
+imageCredit: "Tanguy Jockmans - European Commission, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ange-F%C3%A9lix_Patass%C3%A9"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1863-08-13"
 nationality: "France"
 occupation: ["Painter", "Muralist", "Lithographer", "Art Theorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d7/F%C3%A9lix_Nadar_1820-1910_portraits_Eug%C3%A8ne_Delacroix.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AF%C3%A9lix_Nadar_1820-1910_portraits_Eug%C3%A8ne_Delacroix.jpg"
+imageCredit: "Nadar, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Delacroix"
 lastUpdated: "2025-12-29"

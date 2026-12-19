@@ -5,7 +5,9 @@ birth: "1994-05-28"
 death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Rhythmic Gymnast"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Son_Yeon-jae_in_June_2025.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Son_Yeon-jae_in_June_2025.png"
+imageCredit: "K-POPIT 케이팝잇, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Son_Yeon-jae"
 lastUpdated: "2026-02-26"

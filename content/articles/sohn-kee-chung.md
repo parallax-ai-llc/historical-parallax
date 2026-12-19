@@ -6,6 +6,8 @@ death: "2002-11-15"
 nationality: "Korean"
 occupation: ["Marathon runner", "Sports scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Sohn_Kee-chung_1936.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sohn_Kee-chung_1936.jpg"
+imageCredit: "Asahi Shinbun, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sohn_Kee-chung"
 lastUpdated: "2026-02-21"

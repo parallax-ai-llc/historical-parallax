@@ -6,6 +6,8 @@ death: "1842-10-24"
 nationality: "Chile"
 occupation: ["Military Leader", "Supreme Director", "Revolutionary", "Statesman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Ohiggins.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOhiggins.jpg"
+imageCredit: "José Gil de Castro, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bernardo_O'Higgins"
 lastUpdated: "2025-12-20"

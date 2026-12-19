@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Russell_square_ambulances.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARussell_square_ambulances.jpg"
+imageCredit: "Francis Tyers, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2005_London_Bombings"
 lastUpdated: "2026-02-26"

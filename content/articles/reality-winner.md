@@ -5,7 +5,9 @@ birth: "1991-12-04"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Spy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Reality_Winner_2025_Texas_Book_Festival.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Reality_Winner_2025_Texas_Book_Festival.jpg"
+imageCredit: "Larry D. Moore, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Reality_Winner"
 lastUpdated: "2026-02-26"

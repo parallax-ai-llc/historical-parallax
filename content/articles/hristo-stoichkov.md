@@ -5,7 +5,9 @@ birth: "1966-02-08"
 death: "Unknown"
 nationality: "Bulgarian"
 occupation: ["Athlete", "Football Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Stoichkov_in_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stoichkov_in_2016.jpg"
+imageCredit: "Biser Todorov, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hristo_Stoichkov"
 lastUpdated: "2026-02-26"

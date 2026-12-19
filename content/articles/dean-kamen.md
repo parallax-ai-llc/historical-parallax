@@ -6,6 +6,8 @@ death: "living"
 nationality: "American"
 occupation: ["Inventor", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/72/Dean_Kamen_at_MAGNET_in_Cleveland_-_2025_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADean_Kamen_at_MAGNET_in_Cleveland_-_2025_(cropped).jpg"
+imageCredit: "US Department of Education, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dean_Kamen"
 lastUpdated: "2026-02-21"

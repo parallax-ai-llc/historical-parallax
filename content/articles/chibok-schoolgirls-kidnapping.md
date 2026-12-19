@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Nigeria"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Parents_of_Chibok_kidnapping_victims.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Parents_of_Chibok_kidnapping_victims.png"
+imageCredit: "VOA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chibok_Schoolgirls_Kidnapping"
 lastUpdated: "2026-02-26"

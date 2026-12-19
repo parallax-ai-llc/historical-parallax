@@ -6,6 +6,8 @@ death: "1916-08-17"
 nationality: "Italian"
 occupation: ["Sculptor", "Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Umberto_Boccioni%2C_portrait_photograph.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AUmberto_Boccioni%2C_portrait_photograph.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Umberto_Boccioni"
 lastUpdated: "2026-02-21"

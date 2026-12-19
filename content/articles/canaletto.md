@@ -5,7 +5,9 @@ birth: "1697-10-28"
 death: "1768-04-19"
 nationality: "Italian"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Giovanni_Antonio_Canal.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Giovanni_Antonio_Canal.jpg"
+imageCredit: "Antonio Visentini, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Canaletto"
 lastUpdated: "2026-02-21"

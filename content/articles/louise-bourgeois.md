@@ -6,6 +6,8 @@ death: "2010-05-31"
 nationality: "French-American"
 occupation: ["Sculptor", "Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Oliver_Mark_-_Louise_Bourgeois%2C_New_York_1996.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOliver_Mark_-_Louise_Bourgeois%2C_New_York_1996.jpg"
+imageCredit: "Unknown author, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Louise_Bourgeois"
 lastUpdated: "2026-02-21"

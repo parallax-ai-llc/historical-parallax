@@ -8,6 +8,8 @@ category: ["Trial", "Science", "Religion", "17th Century", "Renaissance"]
 duration: "April 12 - June 22, 1633"
 outcome: "Convicted of heresy; house arrest for life; heliocentrism banned"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Galileo_facing_the_Roman_Inquisition.jpg/800px-Galileo_facing_the_Roman_Inquisition.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGalileo_facing_the_Roman_Inquisition.jpg"
+imageCredit: "Cristiano Banti, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Galileo_affair"
 lastUpdated: "2025-12-22"

@@ -6,6 +6,8 @@ death: "2020-01-26"
 nationality: "United States"
 occupation: ["Professional Basketball Player", "Entrepreneur", "Film Producer", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Kobe_Bryant_8.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKobe_Bryant_8.jpg"
+imageCredit: "Kobe_Bryant_7144.jpg: Sgt. Joseph A. Lee derivative work: JoeJohnson2, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kobe_Bryant"
 lastUpdated: "2025-12-31"

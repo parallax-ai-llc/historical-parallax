@@ -5,7 +5,9 @@ birth: "1851-03-03"
 death: "1913-06-23"
 nationality: "Japanese"
 occupation: ["Physician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/Ogino_Ginko2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ogino_Ginko2.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ogino_Ginko"
 lastUpdated: "2026-02-21"

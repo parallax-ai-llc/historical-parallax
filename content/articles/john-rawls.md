@@ -6,6 +6,8 @@ death: "2002-11-24"
 nationality: "United States"
 occupation: ["Philosopher", "Political Theorist", "University Professor", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/83/John_Rawls_%281971_photo_portrait%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Rawls_(1971_photo_portrait).jpg"
+imageCredit: "Published by the Belknap Press of Harvard University Press. Photograph taken by Alec Rawls, John's son. The portrait was, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Rawls"
 lastUpdated: "2025-12-29"

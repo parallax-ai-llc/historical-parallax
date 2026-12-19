@@ -6,6 +6,8 @@ birth: "1973-08-21"
 nationality: "Russia"
 occupation: ["Computer Scientist", "Entrepreneur", "Business Executive", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Sergey_Brin_Ted_2010.jpg/1200px-Sergey_Brin_Ted_2010.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASergey_Brin_Ted_2010.jpg"
+imageCredit: "Steve Jurvetson, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sergey_Brin"
 lastUpdated: "2026-12-19"

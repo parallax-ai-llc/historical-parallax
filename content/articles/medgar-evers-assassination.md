@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Medgar_Evers_press_photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMedgar_Evers_press_photo.jpg"
+imageCredit: "Unknown; distributed by AP, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Medgar_Evers_Assassination"
 lastUpdated: "2026-02-26"

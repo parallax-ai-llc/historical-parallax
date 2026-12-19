@@ -7,6 +7,9 @@ occupation: ["Opera Singer", "Soprano"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Montserrat_Caball%C3%A9"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Montserrat_Caball%C3%A9_c._1969_%281%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Montserrat_Caball%C3%A9_c._1969_(1).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "1945-12-16"
 nationality: "Japan"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Fumimaro_Konoe_%28cropped%29%28b%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFumimaro_Konoe_(cropped)(b).jpg"
+imageCredit: "内閣情報部, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fumimaro_Konoe"
 lastUpdated: "2026-12-19"

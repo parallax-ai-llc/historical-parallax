@@ -4,6 +4,8 @@ birth: "1974-11-11"
 nationality: American
 occupation: ["Actor", "Producer", "Environmental Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Leonardo_Dicaprio_Cannes_2019.jpg/800px-Leonardo_Dicaprio_Cannes_2019.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALeonardo_Dicaprio_Cannes_2019.jpg"
+imageCredit: "Georges Biard, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leonardo_DiCaprio"
 lastUpdated: "2025-12-22"

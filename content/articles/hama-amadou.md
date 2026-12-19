@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Niger"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Hama_Amadou%2C_2001_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHama_Amadou%2C_2001_(cropped).jpg"
+imageCredit: "European Communities, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hama_Amadou"
 lastUpdated: "2026-02-26"

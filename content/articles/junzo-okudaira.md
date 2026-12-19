@@ -5,7 +5,9 @@ birth: "1949-01-01"
 death: "1972-05-30"
 nationality: "Japan"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Junz%C5%8D_Okudaira_1998.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Junz%C5%8D_Okudaira_1998.png"
+imageCredit: "警察庁, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Junzo_Okudaira"
 lastUpdated: "2026-02-26"

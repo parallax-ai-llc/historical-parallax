@@ -6,6 +6,9 @@ occupation: ["Author", "Illustrator", "Director", "Graphic Novelist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marjane_Satrapi"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Marjane_Satrapi_Cannes_2008%28Cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marjane_Satrapi_Cannes_2008(Cropped).jpg"
+imageCredit: "Georges Bird, CC BY 3.0"
 ---
 
 ## Summary

@@ -5,7 +5,9 @@ birth: "1953-01-01"
 death: "Unknown"
 nationality: "China"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/01/Liu_Zhijun.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Liu_Zhijun.jpg"
+imageCredit: "Nancy Pelosi, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Liu_Zhijun"
 lastUpdated: "2026-02-26"

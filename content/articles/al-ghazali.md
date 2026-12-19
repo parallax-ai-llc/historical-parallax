@@ -5,7 +5,9 @@ birth: "1058-01-01"
 death: "1111-12-18"
 nationality: "Persia"
 occupation: ["Philosopher", "Theologian", "Jurist", "Mystic", "Scholar"]
-image: "https://commons.wikimedia.org/wiki/File:Al-Ghazali.png"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/69/Al-Ghaz%C4%81l%C4%AB%2C_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Al-Ghaz%C4%81l%C4%AB%2C_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Al-Ghazali"
 lastUpdated: "2025-12-29"

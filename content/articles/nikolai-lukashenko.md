@@ -5,7 +5,9 @@ birth: "2004-08-31"
 death: "Unknown"
 nationality: "Belarus"
 occupation: ["Political Heir"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c6/%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%9B%D1%83%D0%BA%D0%B0%D1%88%D0%B5%D0%BD%D0%BA%D0%BE_%281%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%9B%D1%83%D0%BA%D0%B0%D1%88%D0%B5%D0%BD%D0%BA%D0%BE_(1).png"
+imageCredit: "Информационное агентство БелТА, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nikolai_Lukashenko"
 lastUpdated: "2026-02-26"

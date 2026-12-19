@@ -6,6 +6,9 @@ occupation: ["Esports Player", "Dota 2 Pro", "Mid Laner"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/SumaiL"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e5/EG.SumaiL_%2833656386512%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:EG.SumaiL_(33656386512)_(cropped).jpg"
+imageCredit: "Peter Rist, CC BY 2.0"
 ---
 
 ## Summary

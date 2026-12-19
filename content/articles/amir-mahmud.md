@@ -7,6 +7,8 @@ death: "1995-04-21"
 nationality: "Indonesia (Cimahi)"
 occupation: ["Military General", "Minister of Home Affairs", "Parliamentary Speaker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Amir_Machmud_-_TMP_Kalibata_1.jpg/800px-Amir_Machmud_-_TMP_Kalibata_1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAmir_Machmud_-_TMP_Kalibata_1.jpg"
+imageCredit: "Raymond Sutanto, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Amir_Machmud"
 lastUpdated: "2026-01-15"

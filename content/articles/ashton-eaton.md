@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Decathlete"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Ashton_Eaton_2_Daegu_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAshton_Eaton_2_Daegu_2011.jpg"
+imageCredit: "Erik van Leeuwen, GFDL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ashton_Eaton"
 lastUpdated: "2026-02-26"

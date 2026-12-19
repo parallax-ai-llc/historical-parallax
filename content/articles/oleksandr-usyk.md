@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ukrainian"
 occupation: ["Athlete", "Olympic Champion", "Boxer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2f/2022_-_Centre_Stage_EN1_4500_%2852471602047%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2022_-_Centre_Stage_EN1_4500_(52471602047)_(cropped).jpg"
+imageCredit: "Web Summit, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oleksandr_Usyk"
 lastUpdated: "2026-02-26"

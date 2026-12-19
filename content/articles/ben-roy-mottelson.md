@@ -5,7 +5,9 @@ birth: "1926-07-09"
 death: "2022-05-13"
 nationality: "American-Danish"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/47/Mottelson%2CBen_1963_Kopenhagen.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mottelson%2CBen_1963_Kopenhagen.jpg"
+imageCredit: "GFHund, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ben_Roy_Mottelson"
 lastUpdated: "2026-02-21"

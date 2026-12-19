@@ -6,6 +6,8 @@ death: "0031-10-18"
 nationality: "Roman Empire"
 occupation: ["Historical Criminal", "Conspirator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Sejanus_is_arrested_and_condemned_to_death.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASejanus_is_arrested_and_condemned_to_death.jpg"
+imageCredit: "Etching by G. Mochetti after drawing by Bartolomeo Pinelli, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sejanus"
 lastUpdated: "2026-02-26"

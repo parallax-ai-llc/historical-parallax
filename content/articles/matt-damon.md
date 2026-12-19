@@ -6,6 +6,9 @@ occupation: ["Actor", "Screenwriter", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Matt_Damon"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/MattDamon-byPhilipRomano2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:MattDamon-byPhilipRomano2.jpg"
+imageCredit: "PhilipRomano, CC BY-SA 4.0"
 ---
 
 ## Summary

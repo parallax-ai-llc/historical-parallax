@@ -6,6 +6,8 @@ death: "1763-02-12"
 nationality: "China"
 occupation: ["Novelist", "Poet", "Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Cao_Xueqin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACao_Xueqin.jpg"
+imageCredit: "Mankong, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cao_Xueqin"
 lastUpdated: "2026-01-07"

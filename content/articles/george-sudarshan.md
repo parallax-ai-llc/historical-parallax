@@ -5,7 +5,9 @@ birth: "1931-09-16"
 death: "2018-05-13"
 nationality: "Indian"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b5/ECG_Sudarshan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:ECG_Sudarshan.jpg"
+imageCredit: "Tabish q at English Wikipedia, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Sudarshan"
 lastUpdated: "2026-02-21"

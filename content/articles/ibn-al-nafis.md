@@ -5,7 +5,9 @@ birth: "1213-01-01"
 death: "1288-12-17"
 nationality: "Syrian-Egyptian"
 occupation: ["Physician", "Anatomist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Ibn_Al_Nafis_statue.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ibn_Al_Nafis_statue.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ibn_al-Nafis"
 lastUpdated: "2026-02-21"

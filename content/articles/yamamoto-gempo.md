@@ -5,7 +5,9 @@ birth: "1866-01-01"
 death: "1961-06-03"
 nationality: "Japanese"
 occupation: ["Zen Master", "Reformer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Gempo_Yamamoto%2C_%285-4-23%29_LOC_npcc.08416.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gempo_Yamamoto%2C_(5-4-23)_LOC_npcc.08416.jpg"
+imageCredit: "National Photo Company Collection, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yamamoto_Gempo"
 lastUpdated: "2026-02-21"

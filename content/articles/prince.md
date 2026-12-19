@@ -6,6 +6,8 @@ death: "2016-04-21"
 nationality: "United States"
 occupation: ["Musician", "Singer-Songwriter", "Record Producer", "Multi-Instrumentalist", "Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Prince_at_Coachella.jpg/800px-Prince_at_Coachella.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APrince_at_Coachella.jpg"
+imageCredit: "penner, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prince_(musician)"
 lastUpdated: "2025-12-31"

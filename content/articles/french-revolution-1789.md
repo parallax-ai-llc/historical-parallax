@@ -7,6 +7,8 @@ coordinates: [2.3522, 48.8566]
 category: ["Revolution", "Europe", "18th Century", "Political"]
 outcome: "End of absolute monarchy; rise of republicanism"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Prise_de_la_Bastille.jpg/800px-Prise_de_la_Bastille.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APrise_de_la_Bastille.jpg"
+imageCredit: "Jean-Pierre Houël, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/French_Revolution"
 lastUpdated: "2025-12-22"

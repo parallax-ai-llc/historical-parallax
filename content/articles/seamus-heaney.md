@@ -6,6 +6,8 @@ death: "2013-08-30"
 nationality: "Irish"
 occupation: ["Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Seamus_Heaney%2C_Irish_poet%2C_brightened_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASeamus_Heaney%2C_Irish_poet%2C_brightened_(cropped).jpg"
+imageCredit: "Gotfryd, Bernard, photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Seamus_Heaney"
 lastUpdated: "2026-02-21"

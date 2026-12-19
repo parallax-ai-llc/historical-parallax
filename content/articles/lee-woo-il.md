@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Paper scientist", "Pulp and paper researcher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Jung_Il-woo_in_May_2021.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJung_Il-woo_in_May_2021.png"
+imageCredit: "dramax iHQ, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Woo-il"
 lastUpdated: "2026-02-21"

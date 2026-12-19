@@ -5,7 +5,9 @@ birth: "1926-09-21"
 death: "2013-02-28"
 nationality: "American"
 occupation: ["Physicist", "Molecular Biologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/10/Donald_Glaser.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Donald_Glaser.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Donald_Glaser"
 lastUpdated: "2026-02-21"

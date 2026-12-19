@@ -6,6 +6,8 @@ death: "0651-08-31"
 nationality: "Irish"
 occupation: ["Bishop", "Missionary", "Saint"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Saint_Aidan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASaint_Aidan.jpg"
+imageCredit: "Randy OHC, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aidan_of_Lindisfarne"
 lastUpdated: "2026-02-21"

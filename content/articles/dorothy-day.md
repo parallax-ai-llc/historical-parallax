@@ -5,7 +5,9 @@ birth: "1897-11-08"
 death: "1980-11-29"
 nationality: "American"
 occupation: ["Activist", "Journalist", "Catholic Worker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/55/Dorothy_Day_Vivian_Cherry_Portrait_Edit.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dorothy_Day_Vivian_Cherry_Portrait_Edit.jpg"
+imageCredit: "Vivian Cherry, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dorothy_Day"
 lastUpdated: "2026-02-21"

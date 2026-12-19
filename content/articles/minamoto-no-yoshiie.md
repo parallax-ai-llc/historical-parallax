@@ -6,6 +6,8 @@ death: "1106-08-04"
 nationality: "Japan"
 occupation: ["Military Commander", "Samurai Warrior", "Chinjufu-shōgun", "Provincial Governor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Minamoto_no_Yoshiie.jpg/800px-Minamoto_no_Yoshiie.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMinamoto_no_Yoshiie.jpg"
+imageCredit: "菊池容斎, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Minamoto_no_Yoshiie"
 lastUpdated: "2026-01-07"

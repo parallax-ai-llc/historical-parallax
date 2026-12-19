@@ -6,6 +6,8 @@ death: "2013-11-17"
 nationality: "British"
 occupation: ["Novelist", "Short Story Writer", "Memoirist", "Playwright"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/26/Doris_Lessing_3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADoris_Lessing_3.jpg"
+imageCredit: "Doris_lessing_20060312_(jha).jpg: Elke Wetzig (elya) derivative work: PRA, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Doris_Lessing"
 lastUpdated: "2026-12-19"

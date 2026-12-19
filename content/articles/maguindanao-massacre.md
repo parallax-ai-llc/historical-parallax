@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Philippines"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Maguindanao_in_Philippines.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Maguindanao_in_Philippines.svg"
+imageCredit: "Milenioscuro, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maguindanao_Massacre"
 lastUpdated: "2026-02-26"

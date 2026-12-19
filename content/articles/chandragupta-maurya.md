@@ -6,6 +6,8 @@ death: "297 BCE"
 nationality: "India"
 occupation: ["Emperor", "Monarch", "Military Commander", "Jain Monk"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Chandragupt_maurya_Birla_mandir_6_dec_2009_%2831%29_%28cropped%29.JPG/678px-Chandragupt_maurya_Birla_mandir_6_dec_2009_%2831%29_%28cropped%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChandragupt_maurya_Birla_mandir_6_dec_2009_(31)_(cropped).JPG"
+imageCredit: "आशीष भटनागर at Hindi Wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chandragupta_Maurya"
 lastUpdated: "2025-12-20"

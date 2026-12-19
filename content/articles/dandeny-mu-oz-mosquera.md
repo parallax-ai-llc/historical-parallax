@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Colombia"
 occupation: ["Terrorist", "Hitman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/65/La_Quica.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALa_Quica.jpg"
+imageCredit: "Drug Enforcement Administration, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dandeny_Mu%C3%B1oz_Mosquera"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1965-06-21"
 death: "living"
 nationality: "Chinese"
 occupation: ["Astronaut", "Pilot"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/79/Yang_Liwei.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yang_Liwei.jpg"
+imageCredit: "Dyor, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yang_Liwei"
 lastUpdated: "2026-02-21"

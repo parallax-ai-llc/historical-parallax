@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Taiwanese-Canadian"
 occupation: ["Entrepreneur", "Investor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/61/Joseph_Tsai_at_the_2024_New_York_Liberty_Ticker_Tape_Parade_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJoseph_Tsai_at_the_2024_New_York_Liberty_Ticker_Tape_Parade_(cropped).jpg"
+imageCredit: "WOWyerrr, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joe_Tsai"
 lastUpdated: "2026-02-21"

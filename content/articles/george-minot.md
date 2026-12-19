@@ -6,6 +6,8 @@ death: "1950-02-25"
 nationality: "American"
 occupation: ["Physician", "Medical Researcher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b0/George_Minot_nobel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGeorge_Minot_nobel.jpg"
+imageCredit: "The Nobel Foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Minot"
 lastUpdated: "2026-02-21"

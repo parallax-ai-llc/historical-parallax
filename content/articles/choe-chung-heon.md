@@ -5,7 +5,9 @@ birth: "1149-01-01"
 death: "1219-10-29"
 nationality: "Goryeo (Korea)"
 occupation: ["Military Dictator", "General", "Political Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Tokyo_National_Museum_Toyokan_%2852504076964%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tokyo_National_Museum_Toyokan_(52504076964).jpg"
+imageCredit: "Dick Thomas Johnson from Tokyo, Japan, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Choe_Chung-heon"
 lastUpdated: "2025-12-31"

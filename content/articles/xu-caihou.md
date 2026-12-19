@@ -5,7 +5,9 @@ birth: "1943-06-01"
 death: "2015-03-15"
 nationality: "China"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Xu_Caihou_2009.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Xu_Caihou_2009.jpg"
+imageCredit: "R. D. Ward, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Xu_Caihou"
 lastUpdated: "2026-02-26"

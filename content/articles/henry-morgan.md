@@ -6,6 +6,8 @@ death: "1688-08-25"
 nationality: "Wales"
 occupation: ["Pirate", "Privateer", "Governor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Morgan%2CHenry.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMorgan%2CHenry.jpg"
+imageCredit: "Alexandre Exquemelin, Piratas de la America (1681), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_Morgan"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Chinese-American"
 occupation: ["Physicist", "Nobel laureate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Daniel_Chee_Tsui.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADaniel_Chee_Tsui.jpg"
+imageCredit: "The White House, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daniel_Tsui"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1938-11-19"
 nationality: "Russian-French"
 occupation: ["Philosopher", "Existentialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Si_L%C3%A9on_Chestov_noong_1927.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASi_L%C3%A9on_Chestov_noong_1927.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lev_Shestov"
 lastUpdated: "2026-02-21"

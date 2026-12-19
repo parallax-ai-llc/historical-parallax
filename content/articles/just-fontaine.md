@@ -5,7 +5,9 @@ birth: "1933-08-18"
 death: "2023-03-01"
 nationality: "French"
 occupation: ["Athlete", "Football Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Just_Fontaine_en_1958.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Just_Fontaine_en_1958.jpg"
+imageCredit: "Panini, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Just_Fontaine"
 lastUpdated: "2026-02-26"

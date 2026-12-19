@@ -6,6 +6,8 @@ death: "2011-06-25"
 nationality: "American"
 occupation: ["Computer Scientist", "Mathematician", "Rocket Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Annie_Easley.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnnie_Easley.jpg"
+imageCredit: "NASA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Annie_Easley"
 lastUpdated: "2026-02-21"

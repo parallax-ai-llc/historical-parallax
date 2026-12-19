@@ -4,6 +4,8 @@ birth: "1959-01-01"
 nationality: "South Korean"
 occupation: ["Philosopher", "Cultural Theorist", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/2015_Byung-Chul_Han_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2015_Byung-Chul_Han_(3x4_cropped).jpg"
+imageCredit: "ActuaLitté, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Byung-Chul_Han"
 lastUpdated: "2026-03-12"

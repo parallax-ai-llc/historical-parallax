@@ -5,7 +5,9 @@ birth: "1968-01-05"
 death: "1968-08-21"
 nationality: "Czechoslovakia"
 occupation: ["Historical Event", "Revolution", "Reform Movement"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/10_Soviet_Invasion_of_Czechoslovakia_-_Flickr_-_The_Central_Intelligence_Agency.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:10_Soviet_Invasion_of_Czechoslovakia_-_Flickr_-_The_Central_Intelligence_Agency.jpg"
+imageCredit: "The Central Intelligence Agency, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prague_Spring"
 lastUpdated: "2026-02-21"

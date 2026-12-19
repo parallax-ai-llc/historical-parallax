@@ -6,6 +6,8 @@ death: "1474-11-27"
 nationality: "Franco-Flemish"
 occupation: ["Composer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/DufayBinchois.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADufayBinchois.jpg"
+imageCredit: "Master of the Missal of Paul Beye, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guillaume_Dufay"
 lastUpdated: "2026-12-19"

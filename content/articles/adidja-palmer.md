@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Jamaica"
 occupation: ["Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Vybz_Kartel_at_Freedom_Street_concert.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVybz_Kartel_at_Freedom_Street_concert.jpg"
+imageCredit: "Pelpa Time Production, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adidja_Palmer"
 lastUpdated: "2026-02-26"

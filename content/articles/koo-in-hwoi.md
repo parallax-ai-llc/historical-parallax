@@ -6,6 +6,8 @@ death: "1969-12-31"
 nationality: "South Korean"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/Koo_In-Hwoi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKoo_In-Hwoi.jpg"
+imageCredit: "LG전자, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Koo_In-hwoi"
 lastUpdated: "2026-02-21"

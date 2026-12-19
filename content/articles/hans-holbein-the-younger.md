@@ -6,6 +6,8 @@ death: "1543-11-29"
 nationality: "German"
 occupation: ["Painter", "Printmaker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Hans_Holbein_the_Younger%2C_self-portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHans_Holbein_the_Younger%2C_self-portrait.jpg"
+imageCredit: "Hans Holbein the Younger, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hans_Holbein_the_Younger"
 lastUpdated: "2026-02-21"

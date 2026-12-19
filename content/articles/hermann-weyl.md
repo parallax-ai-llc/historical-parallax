@@ -7,6 +7,9 @@ occupation: ["Mathematician", "Physicist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hermann_Weyl"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/78/Hermann_Weyl_ETH-Bib_Portr_00890.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hermann_Weyl_ETH-Bib_Portr_00890.jpg"
+imageCredit: "ETH Zürich, CC BY-SA 3.0"
 ---
 
 ## Summary

@@ -5,7 +5,9 @@ birth: "1905-12-15"
 death: "1970-08-11"
 nationality: "Indian"
 occupation: ["Anthropologist", "Sociologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Irawati_Karve.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Irawati_Karve.jpg"
+imageCredit: "Devanshi Rao, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Iravati_Karve"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1133-05-13"
 death: "1212-02-29"
 nationality: "Japanese"
 occupation: ["Monk", "Religious Founder"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Takanobu-no-miei.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Takanobu-no-miei.jpg"
+imageCredit: "Fujiwara, Takanobu (1142-1205), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Honen"
 lastUpdated: "2026-02-21"

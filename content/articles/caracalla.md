@@ -6,6 +6,8 @@ death: "217-04-08"
 nationality: "Roman Empire"
 occupation: ["Roman Emperor", "Military Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Bust_of_emperor_Caracalla-IMG_9815.JPG/800px-Bust_of_emperor_Caracalla-IMG_9815.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABust_of_emperor_Caracalla-IMG_9815.JPG"
+imageCredit: "Rama, CC BY-SA 2.0 fr"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Caracalla"
 lastUpdated: "2025-12-20"

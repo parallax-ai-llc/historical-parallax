@@ -5,7 +5,9 @@ birth: "1850-05-18"
 death: "1925-02-03"
 nationality: "British"
 occupation: ["Mathematician", "Physicist", "Electrical Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/95/Oheaviside.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Oheaviside.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oliver_Heaviside"
 lastUpdated: "2026-02-21"

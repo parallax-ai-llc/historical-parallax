@@ -4,6 +4,8 @@ birth: "1992-05-19"
 nationality: "British"
 occupation: ["Singer", "Songwriter", "Musician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f1/SamSmith-byPhilipRomano.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASamSmith-byPhilipRomano.jpg"
+imageCredit: "PhilipRomanoPhoto, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sam_Smith"
 lastUpdated: "2026-03-12"

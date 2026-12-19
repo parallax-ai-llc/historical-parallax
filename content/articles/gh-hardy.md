@@ -7,6 +7,9 @@ occupation: ["Mathematician"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/G._H._Hardy"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Ghhardy%4072.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ghhardy%4072.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 ---
 
 ## Summary

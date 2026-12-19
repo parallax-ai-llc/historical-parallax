@@ -6,6 +6,8 @@ death: "1844-06-27"
 nationality: "United States"
 occupation: ["Religious Leader", "Prophet", "Translator", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/Joseph_Smith%2C_Jr._portrait_owned_by_Joseph_Smith_III.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJoseph_Smith%2C_Jr._portrait_owned_by_Joseph_Smith_III.jpg"
+imageCredit: "Likely William Warner Major see https://web.archive.org/web/20230122022915/http://silverepicent.com/photofound/photofoun, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Smith"
 lastUpdated: "2025-12-30"

@@ -6,6 +6,9 @@ occupation: ["Musician", "Guitarist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Slash_(musician)"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Slash_live_in_London_2022_%28Cropped_-_upright%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Slash_live_in_London_2022_(Cropped_-_upright).jpg"
+imageCredit: "Kreepin Deth, CC BY-SA 4.0"
 ---
 
 ## Summary

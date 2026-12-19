@@ -5,7 +5,9 @@ birth: "1970-09-03"
 death: "Unknown"
 nationality: "Russian"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Stanislav_Smirnov2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stanislav_Smirnov2.jpg"
+imageCredit: "Schmid, Renate, CC BY-SA 2.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stanislav_Smirnov"
 lastUpdated: "2026-02-21"

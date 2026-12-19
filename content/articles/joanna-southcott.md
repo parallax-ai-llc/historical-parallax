@@ -6,6 +6,8 @@ death: "1814-12-26"
 nationality: "United Kingdom"
 occupation: ["Religious Prophet", "Writer", "Domestic Servant"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/JOANNA_SOUTHCOTT-Devonshire_Characters_and_Strange_Events.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJOANNA_SOUTHCOTT-Devonshire_Characters_and_Strange_Events.jpg"
+imageCredit: "Wm. Sharp, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joanna_Southcott"
 lastUpdated: "2026-12-19"

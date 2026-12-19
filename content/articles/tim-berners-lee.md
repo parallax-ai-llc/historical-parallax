@@ -5,6 +5,8 @@ birth: "1955-06-08"
 nationality: "England"
 occupation: ["Computer Scientist", "Engineer", "Inventor", "Academic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Sir_Tim_Berners-Lee.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASir_Tim_Berners-Lee.jpg"
+imageCredit: "Paul Clarke, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tim_Berners-Lee"
 lastUpdated: "2025-12-29"

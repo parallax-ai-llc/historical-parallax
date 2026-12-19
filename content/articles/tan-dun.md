@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Chinese"
 occupation: ["Composer", "Conductor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ac/Tan_Dun.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATan_Dun.JPG"
+imageCredit: "en:User:Iluv2write at en.wikipedia.org, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tan_Dun"
 lastUpdated: "2026-02-21"

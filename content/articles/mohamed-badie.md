@@ -5,7 +5,9 @@ birth: "1943-09-09"
 death: "Unknown"
 nationality: "Egypt"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Mohammed_Badiea.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mohammed_Badiea.jpg"
+imageCredit: "Mohamedhph, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mohamed_Badie"
 lastUpdated: "2026-02-26"

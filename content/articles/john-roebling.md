@@ -5,7 +5,9 @@ birth: "1806-06-12"
 death: "1869-07-22"
 nationality: "German-American"
 occupation: ["Civil Engineer", "Bridge Designer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d0/Brooklyn_Museum_-_John_Augustus_Roebling.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_John_Augustus_Roebling.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Roebling"
 lastUpdated: "2026-02-21"

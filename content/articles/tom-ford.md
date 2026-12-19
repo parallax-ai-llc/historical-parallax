@@ -6,6 +6,9 @@ occupation: ["Fashion Designer", "Film Director", "Businessman"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tom_Ford"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/98/Tom_Ford_cropped_2009.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tom_Ford_cropped_2009.jpg"
+imageCredit: "nicolas genin from Paris, France, CC BY-SA 2.0"
 ---
 
 ## Summary

@@ -5,7 +5,9 @@ birth: "1941-11-20"
 death: "2021-02-17"
 nationality: "Italy"
 occupation: ["Camorra Boss"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Raffaele_Cutolo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Raffaele_Cutolo.jpg"
+imageCredit: "unkown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Raffaele_Cutolo"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Iran"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Hamid_Noury_at_the_Swedish_court_of_law.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHamid_Noury_at_the_Swedish_court_of_law.jpg"
+imageCredit: "Kevin Nha, Voice of America, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hamid_Nouri"
 lastUpdated: "2026-02-26"

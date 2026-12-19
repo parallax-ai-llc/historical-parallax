@@ -7,6 +7,8 @@ death: "Unknown"
 nationality: "Canada"
 occupation: ["Environmental Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Lac_megantic_burning.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALac_megantic_burning.jpg"
+imageCredit: "Sûreté du Québec, CC BY-SA 1.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lac-M%C3%A9gantic_rail_disaster"
 lastUpdated: "2026-12-19"

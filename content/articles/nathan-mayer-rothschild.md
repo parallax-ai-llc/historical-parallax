@@ -7,6 +7,8 @@ death: "1836-07-28"
 nationality: "England"
 occupation: ["Banker", "Financier", "Merchant"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9e/Nathan_Mayer_Rothschild.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANathan_Mayer_Rothschild.jpg"
+imageCredit: "The original uploader was Briangotts at English Wikipedia., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nathan_Mayer_Rothschild"
 lastUpdated: "2025-12-31"

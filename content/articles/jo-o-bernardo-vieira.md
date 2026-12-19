@@ -6,6 +6,8 @@ death: "2009-03-02"
 nationality: "Guinea-Bissau"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Jo%C3%A3o_Bernardo_Vieira_detail1%2C_1822WD944.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJo%C3%A3o_Bernardo_Vieira_detail1%2C_1822WD944.jpg"
+imageCredit: "Wilson Dias/ABr, CC BY 3.0 br"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jo%C3%A3o_Bernardo_Vieira"
 lastUpdated: "2026-02-26"

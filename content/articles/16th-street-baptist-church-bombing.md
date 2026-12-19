@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/15/16th_Street_Baptist_Church_bombing_girls.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A16th_Street_Baptist_Church_bombing_girls.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/16th_Street_Baptist_Church_Bombing"
 lastUpdated: "2026-02-26"

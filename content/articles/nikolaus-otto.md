@@ -5,7 +5,9 @@ birth: "1832-06-10"
 death: "1891-01-26"
 nationality: "German"
 occupation: ["Engineer", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Nikolaus_August_Otto.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nikolaus_August_Otto.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nikolaus_Otto"
 lastUpdated: "2026-02-21"

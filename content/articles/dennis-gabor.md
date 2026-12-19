@@ -6,6 +6,8 @@ death: "1979-02-09"
 nationality: "Hungarian-British"
 occupation: ["Physicist", "Electrical Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Dennis_Gabor_1971b.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADennis_Gabor_1971b.jpg"
+imageCredit: "Keystone, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dennis_Gabor"
 lastUpdated: "2026-02-21"

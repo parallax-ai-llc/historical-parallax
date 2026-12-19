@@ -6,6 +6,8 @@ death: "1949-02-12"
 nationality: "Egyptian"
 occupation: ["Teacher", "Activist", "Religious Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bb/Hassan_al-Banna.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHassan_al-Banna.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hasan_al-Banna"
 lastUpdated: "2026-02-21"

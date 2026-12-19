@@ -6,6 +6,8 @@ death: "0325-08-25"
 nationality: "Turkey"
 occupation: ["Historical Event", "Religion", "Council"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Nicea.jpg/1280px-Nicea.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANicea.jpg"
+imageCredit: "Giovanni Guerra (1544-1618), Cesare Nebbia (1534-1614) e aiuti, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/First_Council_of_Nicaea"
 lastUpdated: "2026-03-11"

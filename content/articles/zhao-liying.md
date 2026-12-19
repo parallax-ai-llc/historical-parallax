@@ -6,6 +6,9 @@ occupation: ["Actress", "Singer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhao_Liying"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Zanilia_Zhao_from_%22The_Unseen_Sister%22_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2024_%2854578224190%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zanilia_Zhao_from_%22The_Unseen_Sister%22_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2024_(54578224190).jpg"
+imageCredit: "Dick Thomas Johnson from Tokyo, Japan, CC BY 2.0"
 ---
 
 ## Summary

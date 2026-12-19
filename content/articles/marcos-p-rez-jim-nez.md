@@ -5,7 +5,9 @@ birth: "1914-04-25"
 death: "2001-09-20"
 nationality: "Venezuela"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/52/Foto_Ex_Dictador_Marcos_Perez_Jimenez_%281957%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Foto_Ex_Dictador_Marcos_Perez_Jimenez_(1957).jpg"
+imageCredit: "Ministerio del Fomento (1957), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marcos_P%C3%A9rez_Jim%C3%A9nez"
 lastUpdated: "2026-02-26"

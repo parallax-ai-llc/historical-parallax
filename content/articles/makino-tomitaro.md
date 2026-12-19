@@ -5,7 +5,9 @@ birth: "1862-04-24"
 death: "1957-01-18"
 nationality: "Japanese"
 occupation: ["Botanist", "Plant taxonomist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/19/Makino_Tomitaro.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Makino_Tomitaro.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Makino_Tomitaro"
 lastUpdated: "2026-02-21"

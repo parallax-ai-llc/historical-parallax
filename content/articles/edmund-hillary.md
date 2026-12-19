@@ -6,6 +6,8 @@ death: "2008-01-11"
 nationality: "New Zealand"
 occupation: ["Mountaineer", "Explorer", "Philanthropist", "Diplomat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/89/Edmund_Hillary%2C_c._1953%2C_with_autograph.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Edmund_Hillary%2C_c._1953%2C_with_autograph.jpg"
+imageCredit: "Photographer unidentified, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edmund_Hillary"
 lastUpdated: "2025-12-31"

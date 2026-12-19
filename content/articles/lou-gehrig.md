@@ -5,7 +5,9 @@ birth: "1903-06-19"
 death: "1941-06-02"
 nationality: "American"
 occupation: ["Athlete", "Baseball Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/60/Lou_Gehrig_in_1923_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lou_Gehrig_in_1923_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lou_Gehrig"
 lastUpdated: "2026-02-26"

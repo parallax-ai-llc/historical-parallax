@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Retail"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Arthur_Blank_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Arthur_Blank_2016.jpg"
+imageCredit: "Thomson200, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arthur_Blank"
 lastUpdated: "2026-02-21"

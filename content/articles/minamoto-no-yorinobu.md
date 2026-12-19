@@ -6,6 +6,8 @@ death: "1048-06-01"
 nationality: "Japan"
 occupation: ["Military Commander", "Samurai", "Provincial Governor", "Chinjufu-shōgun"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Minamoto_Yorinobu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMinamoto_Yorinobu.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Minamoto_no_Yorinobu"
 lastUpdated: "2026-01-07"

@@ -7,6 +7,9 @@ occupation: ["Violinist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Isaac_Stern"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Isaac_Stern_-_1980.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Isaac_Stern_-_1980.JPG"
+imageCredit: "PBS, Public domain"
 ---
 
 ## Summary

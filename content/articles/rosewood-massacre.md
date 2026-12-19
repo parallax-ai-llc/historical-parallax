@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Rosewood_Florida_rc12408.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rosewood_Florida_rc12408.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rosewood_Massacre"
 lastUpdated: "2026-02-26"

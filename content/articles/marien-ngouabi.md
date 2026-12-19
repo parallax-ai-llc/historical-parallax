@@ -5,7 +5,9 @@ birth: "1938-12-31"
 death: "1977-03-18"
 nationality: "Congo-Brazzaville"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6f/Marien_Ngouabi_in_March%2C_1972.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marien_Ngouabi_in_March%2C_1972.jpg"
+imageCredit: "Unknown authorUnknown author, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marien_Ngouabi"
 lastUpdated: "2026-02-26"

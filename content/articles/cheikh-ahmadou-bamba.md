@@ -6,6 +6,8 @@ death: "1927-07-19"
 nationality: "Senegalese"
 occupation: ["Sufi Master", "Scholar", "Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/18/AhmaduBamba.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAhmaduBamba.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cheikh_Ahmadou_Bamba"
 lastUpdated: "2026-02-21"

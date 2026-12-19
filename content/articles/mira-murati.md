@@ -5,6 +5,8 @@ birth: "1988-12-16"
 nationality: "Albania, United States"
 occupation: ["Engineer", "Technology Executive", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Guests_at_the_2026_Met_Gala_274_%28Mira_Murati%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGuests_at_the_2026_Met_Gala_274_(Mira_Murati).jpg"
+imageCredit: "SWinxy, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mira_Murati"
 lastUpdated: "2026-12-19"

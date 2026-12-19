@@ -5,6 +5,8 @@ birth: "1964-04-04"
 nationality: "Indonesia"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/91/Riduan_Isamuddin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARiduan_Isamuddin.jpg"
+imageCredit: "Department of Defense, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hambali"
 lastUpdated: "2026-12-19"

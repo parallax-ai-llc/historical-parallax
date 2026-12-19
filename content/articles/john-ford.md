@@ -6,6 +6,8 @@ death: "1973-08-31"
 nationality: "United States"
 occupation: ["Film Director", "Producer", "Naval Officer", "Documentary Filmmaker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e7/John_Ford_1946.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Ford_1946.jpg"
+imageCredit: "Los Angeles Daily News, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Ford"
 lastUpdated: "2025-12-31"

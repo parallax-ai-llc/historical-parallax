@@ -6,6 +6,8 @@ death: "1992-01-01"
 nationality: "United States"
 occupation: ["Computer Scientist", "Mathematician", "United States Navy Rear Admiral", "University Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Commodore_Grace_M._Hopper%2C_USN_%28covered%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACommodore_Grace_M._Hopper%2C_USN_(covered).jpg"
+imageCredit: "James S. Davis, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Grace_Hopper"
 lastUpdated: "2025-12-29"

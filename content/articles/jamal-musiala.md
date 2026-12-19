@@ -6,6 +6,9 @@ occupation: ["Footballer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jamal_Musiala"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/44/Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174_(cropped).jpg"
+imageCredit: "Bryan Berlin, CC BY-SA 4.0"
 ---
 
 ## Summary

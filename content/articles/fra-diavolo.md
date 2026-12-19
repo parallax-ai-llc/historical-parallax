@@ -5,7 +5,9 @@ birth: "1771-04-07"
 death: "1806-11-11"
 nationality: "Italy"
 occupation: ["Bandit", "Guerrilla"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c4/Fra_Diavolo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fra_Diavolo.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fra_Diavolo"
 lastUpdated: "2026-02-26"

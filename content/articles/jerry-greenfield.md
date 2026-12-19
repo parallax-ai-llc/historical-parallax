@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/Jerry_Greenfield.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJerry_Greenfield.jpg"
+imageCredit: "Dismas, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jerry_Greenfield"
 lastUpdated: "2026-02-21"

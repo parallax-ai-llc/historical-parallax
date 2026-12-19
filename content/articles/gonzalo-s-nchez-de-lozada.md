@@ -5,7 +5,9 @@ birth: "1930-07-01"
 death: "Unknown"
 nationality: "Bolivia"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c9/Gonz%C3%A1lo_S%C3%A1nchez_de_Lozada-Agencia_BrasilAntonio_Cruz.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gonz%C3%A1lo_S%C3%A1nchez_de_Lozada-Agencia_BrasilAntonio_Cruz.jpg"
+imageCredit: "Antônio Cruz/ABr, CC BY 3.0 br"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gonzalo_S%C3%A1nchez_de_Lozada"
 lastUpdated: "2026-02-26"

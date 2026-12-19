@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Brazil"
 occupation: ["Fraudster"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Ronaldinho_in_2019.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARonaldinho_in_2019.jpg"
+imageCredit: "Marcos Corrêa/PR, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ronaldinho_Ga%C3%BAcho"
 lastUpdated: "2026-02-26"

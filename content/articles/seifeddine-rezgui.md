@@ -6,6 +6,8 @@ death: "2015-06-26"
 nationality: "Tunisia"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Port_El_Kantaoui_Beach_%28348954999%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APort_El_Kantaoui_Beach_(348954999).jpg"
+imageCredit: "Tony Hisgett from Birmingham, UK, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2015_Sousse_attacks"
 lastUpdated: "2026-02-21"

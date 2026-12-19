@@ -6,6 +6,8 @@ death: "1943-02-09"
 nationality: "Solomon Islands"
 occupation: ["Historical Event", "Battle", "World War II"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Marines_rest_in_the_field_on_Guadalcanal.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMarines_rest_in_the_field_on_Guadalcanal.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Guadalcanal"
 lastUpdated: "2026-02-21"

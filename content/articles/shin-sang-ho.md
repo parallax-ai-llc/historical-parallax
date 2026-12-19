@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Ceramicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/98/1%282%29Dream_series%2CBuncheong_Ware%2C70x46x46cm%2C1991.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A1(2)Dream_series%2CBuncheong_Ware%2C70x46x46cm%2C1991.jpg"
+imageCredit: "Sanghoshin, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shin_Sang-ho"
 lastUpdated: "2026-02-21"

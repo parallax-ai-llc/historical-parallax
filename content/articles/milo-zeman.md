@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Czech Republic"
 occupation: ["Controversial Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/00/Milo%C5%A1_Zeman_2022.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMilo%C5%A1_Zeman_2022.jpg"
+imageCredit: "Haim Zach, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Milo%C5%A1_Zeman"
 lastUpdated: "2026-02-26"

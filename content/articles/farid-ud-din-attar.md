@@ -5,7 +5,9 @@ birth: "1145-01-01"
 death: "1221-01-01"
 nationality: "Persian"
 occupation: ["Poet", "Sufi Master", "Pharmacist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e5/Miniature_of_Attar_by_Hossein_Behzad.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Miniature_of_Attar_by_Hossein_Behzad.jpg"
+imageCredit: "Hossein Behzad, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Farid_ud-Din_Attar"
 lastUpdated: "2026-02-21"

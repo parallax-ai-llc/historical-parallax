@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Olympic Champion", "Archer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/89/AnSanMarieClaireKorea2021.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnSanMarieClaireKorea2021.png"
+imageCredit: "Marie Claire Korea, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/An_San"
 lastUpdated: "2026-02-26"

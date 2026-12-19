@@ -5,7 +5,9 @@ birth: "1933-09-02"
 death: "2015-10-14"
 nationality: "Benin"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Mathieu_K%C3%A9r%C3%A9kou_2006Feb10_%28cropped%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mathieu_K%C3%A9r%C3%A9kou_2006Feb10_(cropped).JPG"
+imageCredit: "Ricardo Stuckert/ABr, CC BY 3.0 br"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mathieu_K%C3%A9r%C3%A9kou"
 lastUpdated: "2026-02-26"

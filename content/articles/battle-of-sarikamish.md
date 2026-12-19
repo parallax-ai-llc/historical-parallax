@@ -5,7 +5,9 @@ birth: "1914-12-22"
 death: "1915-01-17"
 nationality: "Turkey"
 occupation: ["Historical Event", "Battle", "World War I"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Sarikam.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sarikam.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Sarikamish"
 lastUpdated: "2026-02-21"

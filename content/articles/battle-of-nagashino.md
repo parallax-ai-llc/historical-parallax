@@ -5,7 +5,9 @@ birth: "1575-06-29"
 death: "1575-06-29"
 nationality: "Japan"
 occupation: ["Historical Event", "Battle", "Japanese History"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/79/Battle-of-Nagashino-Map-Folding-Screen-1575.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Battle-of-Nagashino-Map-Folding-Screen-1575.png"
+imageCredit: "Unknown author (Edo period, circa 18th century), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Nagashino"
 lastUpdated: "2026-02-21"

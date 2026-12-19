@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "United States"
 occupation: ["Mafia Associate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/be/John_A._Gotti_FBI_surveillance_photo_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_A._Gotti_FBI_surveillance_photo_(3x4_cropped).jpg"
+imageCredit: "Federal Bureau of Investigations, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_A._Gotti"
 lastUpdated: "2026-02-26"

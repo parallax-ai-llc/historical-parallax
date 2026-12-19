@@ -5,7 +5,9 @@ birth: "1962-01-01"
 death: "Unknown"
 nationality: "Korean"
 occupation: ["Sculptor", "Installation Artist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/19/Do_Ho_Suh_and_Eitaro_Ogawa_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Do_Ho_Suh_and_Eitaro_Ogawa_(cropped).jpg"
+imageCredit: "Joyce at STPI Gallery, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Do_Ho_Suh"
 lastUpdated: "2026-02-21"

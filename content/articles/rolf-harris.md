@@ -6,6 +6,8 @@ death: "2023-05-10"
 nationality: "Australia"
 occupation: ["Entertainer", "Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Rolf_Harris.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARolf_Harris.jpg"
+imageCredit: "Zuzanna Neziri, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rolf_Harris"
 lastUpdated: "2026-02-26"

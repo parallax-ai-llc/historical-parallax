@@ -6,6 +6,8 @@ death: "2005-06-20"
 nationality: "American"
 occupation: ["Electrical Engineer", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/91/Jack_Kilby_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJack_Kilby_(cropped).png"
+imageCredit: "James R. Biard, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jack_Kilby"
 lastUpdated: "2026-02-21"

@@ -5,6 +5,8 @@ birth: "1954-12-28"
 nationality: "United States"
 occupation: ["Actor", "Director", "Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/40/Denzel_Washington_2018.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADenzel_Washington_2018.jpg"
+imageCredit: "MTV UK, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Denzel_Washington"
 lastUpdated: "2025-12-31"

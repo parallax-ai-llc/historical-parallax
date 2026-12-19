@@ -5,7 +5,9 @@ birth: "1909-04-22"
 death: "2012-12-30"
 nationality: "Italian"
 occupation: ["Neurobiologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Rita_Levi-Montalcini_%281986%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rita_Levi-Montalcini_(1986).png"
+imageCredit: "Kurt Hagblom, Firma Hagblom-Foto, restored by Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rita_Levi-Montalcini"
 lastUpdated: "2026-02-21"

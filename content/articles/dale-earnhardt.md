@@ -6,6 +6,8 @@ death: "2001-02-18"
 nationality: "American"
 occupation: ["Athlete", "Racing Driver"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Dale_Earnhardt_visits_Langley_AFB.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADale_Earnhardt_visits_Langley_AFB.jpg"
+imageCredit: "Camera Operator: TSGT JACK BRADEN, USAF, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dale_Earnhardt"
 lastUpdated: "2026-02-26"

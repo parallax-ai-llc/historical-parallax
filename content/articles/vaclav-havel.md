@@ -6,6 +6,8 @@ death: "2011-12-18"
 nationality: "Czech Republic"
 occupation: ["Playwright", "Dissident", "President", "Political Philosopher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Vaclav_Havel_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVaclav_Havel_cropped.jpg"
+imageCredit: "original: Jiří Jiroutek derivative work: ThecentreCZ, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/V%C3%A1clav_Havel"
 lastUpdated: "2025-12-25"

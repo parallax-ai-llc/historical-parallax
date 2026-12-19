@@ -5,7 +5,9 @@ birth: "1768-11-21"
 death: "1834-02-12"
 nationality: "German"
 occupation: ["Theologian", "Philosopher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Portret_van_Friedrich_Ernst_Daniel_Schleiermacher_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portret_van_Friedrich_Ernst_Daniel_Schleiermacher_(cropped).jpg"
+imageCredit: "Rijksmuseum, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Friedrich_Schleiermacher"
 lastUpdated: "2026-02-21"

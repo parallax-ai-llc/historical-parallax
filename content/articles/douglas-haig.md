@@ -6,6 +6,8 @@ death: "1928-01-29"
 nationality: "Great Britain"
 occupation: ["British Army Officer", "Field Marshal", "Military Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/00/Douglas_Haig%2C_1st_Earl_Haig.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADouglas_Haig%2C_1st_Earl_Haig.jpg"
+imageCredit: "John Singer Sargent, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Douglas_Haig,_1st_Earl_Haig"
 lastUpdated: "2025-12-27"

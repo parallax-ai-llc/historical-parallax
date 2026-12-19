@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Insurrectionist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Kelly_Meggs_mug_shot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKelly_Meggs_mug_shot.jpg"
+imageCredit: "US Marshall Orlando Office, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kelly_Meggs"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1931-11"
 nationality: "Myanmar"
 occupation: ["Educator", "Historian", "Writer", "Journalist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Ba_Than_%28historian%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABa_Than_(historian).png"
+imageCredit: "Hybernator, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ba_Than_(historian)"
 lastUpdated: "2026-01-08"

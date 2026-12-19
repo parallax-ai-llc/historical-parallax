@@ -6,6 +6,8 @@ death: "1598-09-18"
 nationality: "Japan"
 occupation: ["Military Leader", "Daimyo", "Imperial Chancellor", "Chief Imperial Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/54/Toyotomi_Hideyoshi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AToyotomi_Hideyoshi.jpg"
+imageCredit: "Kanō Mitsunobu, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Toyotomi_Hideyoshi"
 lastUpdated: "2025-12-21"

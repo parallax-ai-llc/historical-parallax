@@ -5,6 +5,8 @@ birth: "1941-01-05"
 nationality: "Japan"
 occupation: ["Film Director", "Animator", "Screenwriter", "Manga Artist", "Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Hayao_Miyazaki.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHayao_Miyazaki.jpg"
+imageCredit: "Thomas Schulz detengase @ Flickr, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hayao_Miyazaki"
 lastUpdated: "2025-12-31"

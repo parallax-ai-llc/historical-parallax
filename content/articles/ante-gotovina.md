@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Croatia"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/42/Ante-Gotovina-05082015-roberta-f.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnte-Gotovina-05082015-roberta-f.jpg"
+imageCredit: "Roberta F., CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ante_Gotovina"
 lastUpdated: "2026-02-26"

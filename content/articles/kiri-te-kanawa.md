@@ -4,6 +4,8 @@ birth: "1944-03-06"
 nationality: "New Zealand"
 occupation: ["Opera Singer", "Soprano"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Kiri_Te_Kanawa_80th_birthday_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kiri_Te_Kanawa_80th_birthday_(cropped).jpg"
+imageCredit: "New Zealand Government, Office of the Governor-General, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kiri_Te_Kanawa"
 lastUpdated: "2026-03-12"

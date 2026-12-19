@@ -4,6 +4,8 @@ birth: "1961-12-30"
 nationality: "American"
 occupation: ["Journalist", "Political Commentator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/12/Sean_Hannity_2020.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASean_Hannity_2020.jpg"
+imageCredit: "The White House from Washington, DC, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sean_Hannity"
 lastUpdated: "2026-03-12"

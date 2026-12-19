@@ -6,6 +6,8 @@ death: "1292-01-01"
 nationality: "England"
 occupation: ["Philosopher", "Franciscan Friar", "Natural Philosopher", "Theologian", "Polymath"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c6/Roger-bacon-statue.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARoger-bacon-statue.jpg"
+imageCredit: "Unknown author, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roger_Bacon"
 lastUpdated: "2025-12-27"

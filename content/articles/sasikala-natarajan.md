@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "India"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5a/VK_Sasikala.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVK_Sasikala.jpg"
+imageCredit: "Puthiyathalaimurai TV, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sasikala_Natarajan"
 lastUpdated: "2026-02-26"

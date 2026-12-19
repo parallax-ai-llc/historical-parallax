@@ -5,7 +5,9 @@ birth: "1617-12-31"
 death: "1682-04-03"
 nationality: "Spanish"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Autorretrato_de_Murillo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Autorretrato_de_Murillo.jpg"
+imageCredit: "Bartolomé Esteban Murillo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bartolome_Esteban_Murillo"
 lastUpdated: "2026-02-21"

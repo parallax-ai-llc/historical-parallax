@@ -5,7 +5,9 @@ birth: "1963-12-28"
 death: "Unknown"
 nationality: "Uzbekistan"
 occupation: ["Oligarch", "Suspected Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Mahmudov_Iskandar_Kahramonovich_president_of_UMMC_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mahmudov_Iskandar_Kahramonovich_president_of_UMMC_(cropped).jpg"
+imageCredit: "ООО \"УГМК-Холдинг\", CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Iskander_Makhmudov"
 lastUpdated: "2026-02-26"

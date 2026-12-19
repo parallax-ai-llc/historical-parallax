@@ -6,6 +6,8 @@ death: "1707-03-03"
 nationality: "India"
 occupation: ["Mughal Emperor", "Military Commander", "Administrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Aurangzeb_%28r._1658-1707%29.jpg/800px-Aurangzeb_%28r._1658-1707%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAurangzeb_(r._1658-1707).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aurangzeb"
 lastUpdated: "2025-12-21"

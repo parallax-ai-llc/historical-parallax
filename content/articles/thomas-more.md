@@ -6,6 +6,8 @@ death: "1535-07-06"
 nationality: "England"
 occupation: ["Lawyer", "Philosopher", "Statesman", "Author", "Lord Chancellor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Hans_Holbein_d._J._065.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHans_Holbein_d._J._065.jpg"
+imageCredit: "Hans Holbein the Younger, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thomas_More"
 lastUpdated: "2025-12-29"

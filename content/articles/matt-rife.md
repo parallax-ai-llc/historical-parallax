@@ -6,6 +6,9 @@ occupation: ["Stand-up Comedian", "Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Matt_Rife"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Matt_Rife_2024.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Matt_Rife_2024.jpg"
+imageCredit: "Jaime Aquino, CC BY-SA 4.0"
 ---
 
 ## Summary

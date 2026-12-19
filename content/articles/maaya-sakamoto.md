@@ -6,6 +6,9 @@ occupation: ["Voice Actress", "Singer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maaya_Sakamoto"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Signature_of_Maaya_Sakamoto.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Signature_of_Maaya_Sakamoto.svg"
+imageCredit: "Maaya Sakamoto, vectorization: Rachmat04, Public domain"
 ---
 
 ## Summary

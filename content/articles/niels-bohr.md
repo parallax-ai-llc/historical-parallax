@@ -6,6 +6,8 @@ death: "1962-11-18"
 nationality: "Denmark"
 occupation: ["Physicist", "Philosopher of Science", "Nobel Laureate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Niels_Bohr.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANiels_Bohr.jpg"
+imageCredit: "The American Institute of Physics credits the photo [1] to AB Lagrelius &amp; Westphal, which is the Swedish company use, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Niels_Bohr"
 lastUpdated: "2025-12-28"

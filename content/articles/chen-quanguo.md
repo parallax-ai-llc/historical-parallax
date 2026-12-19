@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "China"
 occupation: ["Human Rights Violator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Chen_Quanguo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChen_Quanguo.jpg"
+imageCredit: "中国新闻网, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chen_Quanguo"
 lastUpdated: "2026-02-26"

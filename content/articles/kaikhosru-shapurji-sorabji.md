@@ -5,7 +5,9 @@ birth: "1892-08-14"
 death: "1988-10-15"
 nationality: "British-Indian"
 occupation: ["Composer", "Mystic", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/Sorabji_in_1917%2C_photo_by_Histed_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sorabji_in_1917%2C_photo_by_Histed_(cropped).jpg"
+imageCredit: "Ernest Walter Histed (1862–1947), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kaikhosru_Shapurji_Sorabji"
 lastUpdated: "2026-02-21"

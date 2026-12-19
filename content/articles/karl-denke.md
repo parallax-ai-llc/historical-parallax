@@ -6,6 +6,8 @@ death: "1924-12-22"
 nationality: "Germany"
 occupation: ["Serial Killer", "Cannibal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/01/Karl_Denke.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKarl_Denke.jpg"
+imageCredit: "The original uploader was DanielMrakic at German Wikipedia., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Karl_Denke"
 lastUpdated: "2026-02-21"

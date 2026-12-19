@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russia"
 occupation: ["Organized Crime", "Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Vladislav_Reznik.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVladislav_Reznik.png"
+imageCredit: "duma.gov.ru, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vladislav_Reznik"
 lastUpdated: "2026-02-26"

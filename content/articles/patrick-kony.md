@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Uganda"
 occupation: ["War Criminal", "Cult Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Ugandan_districts_affected_by_Lords_Resistance_Army.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AUgandan_districts_affected_by_Lords_Resistance_Army.png"
+imageCredit: "Unknown author, CC BY 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Patrick_Kony"
 lastUpdated: "2026-02-26"

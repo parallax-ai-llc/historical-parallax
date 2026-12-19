@@ -5,7 +5,9 @@ birth: "1944-04-01"
 death: "Unknown"
 nationality: "India"
 occupation: ["Spy", "Arms Dealer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/45/Noshir_Gowada1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Noshir_Gowada1.jpg"
+imageCredit: "Cpo999, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Noshir_Gowadia"
 lastUpdated: "2026-02-26"

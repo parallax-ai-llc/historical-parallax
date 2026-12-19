@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Criminal Case"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/90/Grenfell_Fire_140617_451am2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGrenfell_Fire_140617_451am2.jpg"
+imageCredit: "Cbakerbrian, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Grenfell_Tower_Inquiry"
 lastUpdated: "2026-02-26"

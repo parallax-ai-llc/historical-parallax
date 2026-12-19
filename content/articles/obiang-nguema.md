@@ -5,7 +5,9 @@ birth: "1942-06-05"
 death: "Unknown"
 nationality: "Equatorial Guinea"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/85/2026_Teodoro_Obiang_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2026_Teodoro_Obiang_(cropped).jpg"
+imageCredit: "U.S. Department of State, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Obiang_Nguema"
 lastUpdated: "2026-02-26"

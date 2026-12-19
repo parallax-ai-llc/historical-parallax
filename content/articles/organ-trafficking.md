@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "International"
 occupation: ["Ongoing Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Organ_trade_legality_by_country.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOrgan_trade_legality_by_country.jpg"
+imageCredit: "Bennett1203, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Organ_Trafficking"
 lastUpdated: "2026-02-26"

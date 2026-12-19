@@ -4,6 +4,8 @@ birth: "2001-02-12"
 nationality: "Georgian"
 occupation: ["Footballer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Kvaratskhelia_asse_psg_2425.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKvaratskhelia_asse_psg_2425.png"
+imageCredit: "Paté kroute, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Khvicha_Kvaratskhelia"
 lastUpdated: "2026-03-12"

@@ -6,7 +6,9 @@ birth: "1939-08-26"
 death: "Unknown"
 nationality: "Brazilian-Swiss"
 occupation: ["Entrepreneur", "Financier"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Jorge_Paulo_Lemann_em_fevereiro_de_2012.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jorge_Paulo_Lemann_em_fevereiro_de_2012.png"
+imageCredit: "Fundação Estudar, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jorge_Paulo_Lemann"
 lastUpdated: "2026-12-19"

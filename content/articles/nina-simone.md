@@ -6,6 +6,8 @@ death: "2003-04-21"
 nationality: "United States"
 occupation: ["Singer", "Pianist", "Composer", "Civil Rights Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/Nina_Simone_1965.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANina_Simone_1965.jpg"
+imageCredit: "Kroon, Ron for Anefo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nina_Simone"
 lastUpdated: "2025-12-31"

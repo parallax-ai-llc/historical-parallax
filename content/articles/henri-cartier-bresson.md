@@ -6,6 +6,8 @@ death: "2004-08-03"
 nationality: "French"
 occupation: ["Photographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/58/Portrait_of_Henri_Cartier-Bresson_-_Paris_-_1954_-_Kimura_Ihei_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_Henri_Cartier-Bresson_-_Paris_-_1954_-_Kimura_Ihei_(cropped).png"
+imageCredit: "Ihei Kimura, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henri_Cartier-Bresson"
 lastUpdated: "2026-02-21"

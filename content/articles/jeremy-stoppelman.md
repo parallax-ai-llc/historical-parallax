@@ -4,6 +4,8 @@ birth: "1977-11-10"
 nationality: American
 occupation: ["Entrepreneur", "CEO of Yelp"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Jeremy_Stoppelman_LeWeb_conference.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJeremy_Stoppelman_LeWeb_conference.jpg"
+imageCredit: "LeWeb, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jeremy_Stoppelman"
 lastUpdated: "2025-12-22"

@@ -6,6 +6,8 @@ death: "1916-12-18"
 nationality: "France"
 occupation: ["Historical Event", "Battle", "World War I"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Battle_of_Verdun_map.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABattle_of_Verdun_map.png"
+imageCredit: "Drawn by Gdr, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Verdun"
 lastUpdated: "2026-02-21"

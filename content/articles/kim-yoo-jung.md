@@ -4,6 +4,8 @@ birth: "1999-09-22"
 nationality: "South Korean"
 occupation: ["Actress", "Singer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/26/Kim_Yoo-jung_in_October_2025_02.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKim_Yoo-jung_in_October_2025_02.png"
+imageCredit: "TV10, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Yoo-jung"
 lastUpdated: "2026-03-12"

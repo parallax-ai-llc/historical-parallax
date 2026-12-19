@@ -6,6 +6,8 @@ death: "1794-04-05"
 nationality: "France"
 occupation: ["Revolutionary Leader", "Lawyer", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Georges_Jacques_Danton.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGeorges_Jacques_Danton.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Georges_Danton"
 lastUpdated: "2025-12-21"

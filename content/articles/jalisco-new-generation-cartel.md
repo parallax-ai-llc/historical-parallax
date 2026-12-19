@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Mexico"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/de/CJNG_Logo.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:CJNG_Logo.svg"
+imageCredit: "Original: BaptisteGrandGrand Vector: Librero2109, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jalisco_New_Generation_Cartel"
 lastUpdated: "2026-02-26"

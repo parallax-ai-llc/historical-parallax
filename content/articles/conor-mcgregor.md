@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Irish"
 occupation: ["Athlete", "MMA Fighter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e5/Conor_McGregor_2025.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AConor_McGregor_2025.jpeg"
+imageCredit: "U.S. Secretary of Defense, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Conor_McGregor"
 lastUpdated: "2026-02-26"

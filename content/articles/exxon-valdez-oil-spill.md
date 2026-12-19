@@ -5,7 +5,9 @@ birth: "1989-03-24"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Corporate Crime"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Exxon_Valdez_Aerial.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Exxon_Valdez_Aerial.jpg"
+imageCredit: "Exxon Valdez Oil Spill Trustee Council, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Exxon_Valdez_Oil_Spill"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1944-05-22"
 death: "Unknown"
 nationality: "Serbia"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c4/Mom%C4%8Dilo_Peri%C5%A1i%C4%87.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mom%C4%8Dilo_Peri%C5%A1i%C4%87.jpg"
+imageCredit: "ICTY staff, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mom%C4%8Dilo_Peri%C5%A1i%C4%87"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1630-01-01"
 death: "1671-06-16"
 nationality: "Russia"
 occupation: ["Rebel Leader", "Pirate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/17/Stepan_Razin%2C_German_portrait_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stepan_Razin%2C_German_portrait_(cropped).jpg"
+imageCredit: "Пауль Фюрст, вдова и наследники, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stenka_Razin"
 lastUpdated: "2026-02-26"

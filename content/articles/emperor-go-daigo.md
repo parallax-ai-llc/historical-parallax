@@ -6,6 +6,8 @@ death: "1339-09-19"
 nationality: "Japan"
 occupation: ["Emperor of Japan", "Political Leader", "Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Emperor_Go-Daigo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmperor_Go-Daigo.jpg"
+imageCredit: "Gōshin, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emperor_Go-Daigo"
 lastUpdated: "2025-12-20"

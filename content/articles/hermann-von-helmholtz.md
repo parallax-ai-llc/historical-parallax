@@ -5,7 +5,9 @@ birth: "1821-08-31"
 death: "1894-09-08"
 nationality: "German"
 occupation: ["Physicist", "Physician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c7/Hermann_von_Helmholtz.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hermann_von_Helmholtz.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hermann_von_Helmholtz"
 lastUpdated: "2026-02-21"

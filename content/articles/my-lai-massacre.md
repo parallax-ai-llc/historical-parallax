@@ -9,6 +9,9 @@ outcome: "Global outrage, Court-martial of Calley (house arrest only), Anti-war 
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/My_Lai_massacre"
 lastUpdated: "2026-12-19"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/My_Lai_massacre_woman_and_children.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:My_Lai_massacre_woman_and_children.jpg"
+imageCredit: "Ronald L. Haeberle, Public domain"
 ---
 
 ## Summary

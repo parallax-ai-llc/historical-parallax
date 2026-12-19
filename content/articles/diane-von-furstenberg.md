@@ -6,6 +6,9 @@ occupation: ["Fashion Designer", "Businesswoman", "Philanthropist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diane_von_F%C3%BCrstenberg"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/43/Diane_von_Furstenberg_2012_Shankbone.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Diane_von_Furstenberg_2012_Shankbone.JPG"
+imageCredit: "David Shankbone, CC BY 3.0"
 ---
 
 ## Summary

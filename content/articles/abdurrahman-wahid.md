@@ -6,6 +6,8 @@ death: "2009-12-30"
 nationality: "Indonesia"
 occupation: ["Politician", "Islamic Scholar", "Religious Leader", "President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/President_Abdurrahman_Wahid_-_Indonesia.jpg/800px-President_Abdurrahman_Wahid_-_Indonesia.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:President_Abdurrahman_Wahid_-_Indonesia.jpg"
+imageCredit: "National Information and Communication Agency Republic of Indonesia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdurrahman_Wahid"
 lastUpdated: "2025-12-20"

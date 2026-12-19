@@ -5,7 +5,9 @@ birth: "1984-11-02"
 death: "Unknown"
 nationality: "Ukrainian"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Maryna_Vazovska_MFO_2013_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Maryna_Vazovska_MFO_2013_crop.jpg"
+imageCredit: "Original photo by Petra Lein, CC BY-SA 2.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maryna_Viazovska"
 lastUpdated: "2026-02-21"

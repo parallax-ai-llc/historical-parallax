@@ -6,6 +6,8 @@ death: "1636-03-06"
 nationality: "Italian"
 occupation: ["Physician", "Physiologist", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/65/Sanctorius.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASanctorius.jpg"
+imageCredit: "Giacomo Piccini, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Santorio_Santorio"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1891-11-18"
 death: "1979-09-16"
 nationality: "Italian"
 occupation: ["Architect", "Designer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Gio_Ponti_1950s.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gio_Ponti_1950s.jpg"
+imageCredit: "Unknown (Mondadori Publishers), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gio_Ponti"
 lastUpdated: "2026-02-21"

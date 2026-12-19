@@ -5,6 +5,8 @@ birth: "1983-01-13"
 nationality: "American"
 occupation: ["Entrepreneur", "AI Researcher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Dario_Amodei_at_TechCrunch_Disrupt_2023_01_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg"
+imageCredit: "TechCrunch, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dario_Amodei"
 lastUpdated: "2026-12-19"

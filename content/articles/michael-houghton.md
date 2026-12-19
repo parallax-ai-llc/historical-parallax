@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "British"
 occupation: ["Virologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Prof_Michael_Houghton.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AProf_Michael_Houghton.jpg"
+imageCredit: "Kerry Angelo Piper, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michael_Houghton"
 lastUpdated: "2026-02-21"

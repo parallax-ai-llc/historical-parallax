@@ -5,7 +5,9 @@ birth: "1832-05-16"
 death: "1901-01-06"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Philip_Danforth_Armour.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Philip_Danforth_Armour.jpg"
+imageCredit: "Elbert Hubbard - no picture credit, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Philip_Armour"
 lastUpdated: "2026-02-21"

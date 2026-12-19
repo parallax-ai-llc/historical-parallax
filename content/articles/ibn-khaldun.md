@@ -5,7 +5,9 @@ birth: "1332-05-27"
 death: "1406-03-17"
 nationality: "Tunisian-Arab"
 occupation: ["Historian", "Philosopher", "Sociologist", "Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Bust_of_Ibn_Khaldun_%28Casbah_of_Bejaia%2C_Algeria%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bust_of_Ibn_Khaldun_(Casbah_of_Bejaia%2C_Algeria).jpg"
+imageCredit: "Reda Kerbush, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ibn_Khaldun"
 lastUpdated: "2026-02-21"

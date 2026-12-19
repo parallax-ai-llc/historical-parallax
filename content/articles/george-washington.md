@@ -12,6 +12,8 @@ occupation:
     "Plantation Owner",
   ]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b6/Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg"
+imageCredit: "Gilbert Stuart, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Washington"
 lastUpdated: "2025-12-21"

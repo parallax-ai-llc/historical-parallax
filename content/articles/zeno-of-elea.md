@@ -6,6 +6,8 @@ death: "-430-01-01"
 nationality: "Greece"
 occupation: ["Philosopher", "Mathematician", "Dialectician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Zeno_of_Elea_Tibaldi_or_Carducci_Escorial.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AZeno_of_Elea_Tibaldi_or_Carducci_Escorial.jpg"
+imageCredit: "Pellegrini Tiballdi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zeno_of_Elea"
 lastUpdated: "2025-12-29"

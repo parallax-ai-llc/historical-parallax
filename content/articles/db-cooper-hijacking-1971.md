@@ -7,6 +7,8 @@ coordinates: [-122.6, 45.5]
 category: ["Crime", "United States"]
 outcome: "Hijacker parachuted with $200,000; never found"
 image: "https://upload.wikimedia.org/wikipedia/commons/9/99/CompositeB-FBI-1973.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACompositeB-FBI-1973.jpg"
+imageCredit: "Roy Rose, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/D._B._Cooper"
 lastUpdated: "2026-02-26"

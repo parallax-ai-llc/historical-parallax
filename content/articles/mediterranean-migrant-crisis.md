@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "International"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Map_of_the_European_Migrant_Crisis_2015.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMap_of_the_European_Migrant_Crisis_2015.png"
+imageCredit: "Maximilian Dörrbecker (Chumwa), CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mediterranean_Migrant_Crisis"
 lastUpdated: "2026-02-26"

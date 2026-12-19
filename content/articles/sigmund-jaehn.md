@@ -7,6 +7,9 @@ occupation: ["Cosmonaut", "Pilot"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sigmund_J%C3%A4hn"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c2/Sigmund_Jahn_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sigmund_Jahn_cropped.jpg"
+imageCredit: "Peter Koard, CC BY-SA 3.0 de"
 ---
 
 ## Summary

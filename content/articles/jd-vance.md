@@ -5,6 +5,8 @@ birth: "1984-08-02"
 nationality: "United States"
 occupation: ["Politician", "Author", "Venture Capitalist", "Lawyer", "50th Vice President of the United States"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/46/March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance_%28medium_crop%29_%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMarch_2026_Official_Vice_Presidential_Portrait_of_JD_Vance_(medium_crop)_(2).jpg"
+imageCredit: "Emily J. Higgins, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/JD_Vance"
 lastUpdated: "2026-12-19"

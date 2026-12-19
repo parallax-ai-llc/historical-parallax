@@ -6,6 +6,8 @@ death: "2000-06-10"
 nationality: "Syria"
 occupation: ["Military Officer", "Politician", "President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Hafez_al-Assad_official_portrait.jpg/800px-Hafez_al-Assad_official_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHafez_al-Assad_official_portrait.jpg"
+imageCredit: "Government of Syria, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hafez_al-Assad"
 lastUpdated: "2025-12-23"

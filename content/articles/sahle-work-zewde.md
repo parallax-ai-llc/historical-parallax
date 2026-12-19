@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ethiopia"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/65/%EC%82%AC%ED%9D%98%EB%A0%88%EC%9B%8C%ED%81%AC_%EC%A5%AC%EB%93%9C_%28Sahle-Work_Zewde%29_20221009.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%EC%82%AC%ED%9D%98%EB%A0%88%EC%9B%8C%ED%81%AC_%EC%A5%AC%EB%93%9C_(Sahle-Work_Zewde)_20221009.jpg"
+imageCredit: "대한민국 국회 의장비서실, KOGL Type 1"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sahle-Work_Zewde"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1933-10-09"
 death: "2017-02-08"
 nationality: "English"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/63/Peter_Mansfield_Leipzig.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Peter_Mansfield_Leipzig.jpg"
+imageCredit: "Prolineserver, GFDL 1.2"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_Mansfield"
 lastUpdated: "2026-02-21"

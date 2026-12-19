@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Sudan"
 occupation: ["Criminal Event"]
-image: "https://upload.wikimedia.org/wikipedia/en/2/22/JEM_Fighters_Group.png"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Map_of_Darfur_2011.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Map_of_Darfur_2011.png"
+imageCredit: "Sudan location map.svg: NordNordWest Map of Darfur-en.png: User:Пакко This derivative image: Idaltu, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Darfur_Conflict"
 lastUpdated: "2026-02-26"

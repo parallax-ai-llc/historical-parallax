@@ -6,6 +6,8 @@ death: "1913-12-07"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/17/A._Montgomery_Ward.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AA._Montgomery_Ward.jpg"
+imageCredit: "Engraved by Campbell, N. Y., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aaron_Montgomery_Ward"
 lastUpdated: "2026-02-21"

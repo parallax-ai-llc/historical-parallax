@@ -6,6 +6,8 @@ death: "1923-06-27"
 nationality: "Burmese"
 occupation: ["Monk", "Scholar", "Meditation Master"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/28/Ledi_Sayadaw_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALedi_Sayadaw_portrait.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ledi_Sayadaw"
 lastUpdated: "2026-02-21"

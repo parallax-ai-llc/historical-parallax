@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Polish"
 occupation: ["Novelist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Olga_Tokarczuk-9739.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOlga_Tokarczuk-9739.jpg"
+imageCredit: "Harald Krichel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Olga_Tokarczuk"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Malaysian"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/01/Jeffrey_Cheah.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJeffrey_Cheah.jpg"
+imageCredit: "Iamsky91, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tan_Sri_Jeffrey_Cheah"
 lastUpdated: "2026-02-21"

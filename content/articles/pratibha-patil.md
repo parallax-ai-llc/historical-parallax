@@ -5,7 +5,9 @@ birth: "1934-12-19"
 death: "Unknown"
 nationality: "India"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/61/The_President_of_India%2C_Smt._Pratibha_Patil.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:The_President_of_India%2C_Smt._Pratibha_Patil.jpg"
+imageCredit: "President's Secretariat, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pratibha_Patil"
 lastUpdated: "2026-02-26"

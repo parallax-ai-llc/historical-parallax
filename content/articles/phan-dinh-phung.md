@@ -6,6 +6,8 @@ death: "1896-01-21"
 nationality: "Vietnam"
 occupation: ["Scholar", "Military Leader", "Resistance Fighter", "Mandarin"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Phan_Dinh_Phung.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APhan_Dinh_Phung.jpg"
+imageCredit: "The original uploader was Blnguyen at English Wikipedia., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Phan_%C4%90%C3%ACnh_Ph%C3%B9ng"
 lastUpdated: "2026-01-08"

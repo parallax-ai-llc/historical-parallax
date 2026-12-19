@@ -5,7 +5,9 @@ birth: "2010-07-01"
 death: "2014-02-24"
 nationality: "Japan"
 occupation: ["Financial Scandal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Logo_of_Mt._Gox.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Logo_of_Mt._Gox.svg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mt._Gox"
 lastUpdated: "2026-02-26"

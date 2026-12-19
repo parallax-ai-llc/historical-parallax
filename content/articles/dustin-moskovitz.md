@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/87/Dustin_Moskovitz_Headshot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADustin_Moskovitz_Headshot.jpg"
+imageCredit: "Dustin Moskovitz, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dustin_Moskovitz"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1965-07-25"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Financial Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c9/Ramesh_%22Sunny%22_Balwani_%28SEC_testimony%2C_August_10%2C_2017%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ramesh_%22Sunny%22_Balwani_(SEC_testimony%2C_August_10%2C_2017)_(cropped).jpg"
+imageCredit: "United States Securities and Exchange Commission, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ramesh_Balwani"
 lastUpdated: "2026-02-26"

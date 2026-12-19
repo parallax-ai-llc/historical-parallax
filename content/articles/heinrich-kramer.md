@@ -6,6 +6,8 @@ death: "1505-01-01"
 nationality: "Germany"
 occupation: ["Inquisitor", "Witch Hunter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/63/Sprenger_-_Malleus_maleficarum%2C_1669_-_BEIC_9477645.tiff"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASprenger_-_Malleus_maleficarum%2C_1669_-_BEIC_9477645.tiff"
+imageCredit: "Sprenger, Jakob, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Heinrich_Kramer"
 lastUpdated: "2026-02-26"

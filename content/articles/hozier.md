@@ -6,6 +6,9 @@ occupation: ["Singer", "Songwriter", "Musician"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hozier_(musician)"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Andrew_Hozier-Byrne_in_Hallett_Nature_Sanctuary_in_Central_Park%2C_New_York_City%2C_15_March_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Andrew_Hozier-Byrne_in_Hallett_Nature_Sanctuary_in_Central_Park%2C_New_York_City%2C_15_March_2023.jpg"
+imageCredit: "AddisonByAddisonRaeFan, CC BY-SA 4.0"
 ---
 
 ## Summary

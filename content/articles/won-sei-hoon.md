@@ -5,7 +5,9 @@ birth: "1945-01-01"
 death: "Unknown"
 nationality: "South Korea"
 occupation: ["Corrupt Official"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/2005%EB%85%84_6%EC%9B%94_28%EC%9D%BC_%EC%9E%84%EC%9A%A9%EB%B0%B0%2C_%EC%9B%90%EC%84%B8%ED%9B%88%2C_%EC%84%9C%EC%83%81%ED%83%9C.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2005%EB%85%84_6%EC%9B%94_28%EC%9D%BC_%EC%9E%84%EC%9A%A9%EB%B0%B0%2C_%EC%9B%90%EC%84%B8%ED%9B%88%2C_%EC%84%9C%EC%83%81%ED%83%9C.jpg"
+imageCredit: "서울특별시 소방재난본부(Seoul Metropolitan Fire &amp; Disaster Headquarters), CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Won_Sei-hoon"
 lastUpdated: "2026-02-26"

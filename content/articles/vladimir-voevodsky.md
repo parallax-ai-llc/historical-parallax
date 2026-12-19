@@ -6,6 +6,8 @@ death: "2017-09-30"
 nationality: "Russian-American"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/79/VladimirVoevodsky.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVladimirVoevodsky.jpg"
+imageCredit: "Schmid, Renate, CC BY-SA 2.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vladimir_Voevodsky"
 lastUpdated: "2026-02-21"

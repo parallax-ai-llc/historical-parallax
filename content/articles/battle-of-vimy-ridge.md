@@ -5,7 +5,9 @@ birth: "1917-04-09"
 death: "1917-04-12"
 nationality: "France"
 occupation: ["Historical Event", "Battle", "World War I"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Richard_Jack-The_Taking_of_Vimy_Ridge_%28CWM_19710261-0160%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Richard_Jack-The_Taking_of_Vimy_Ridge_(CWM_19710261-0160).jpg"
+imageCredit: "Richard Jack, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Vimy_Ridge"
 lastUpdated: "2026-02-21"

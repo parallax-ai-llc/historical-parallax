@@ -5,7 +5,9 @@ birth: "1981-01-01"
 death: "N/A (Imprisoned)"
 nationality: "United States"
 occupation: ["Hacker", "Cybercriminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Albert-gonzalez.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Albert-gonzalez.jpg"
+imageCredit: "U.S. Secret Service/US Attorney for New Jersey, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Albert_Gonzalez"
 lastUpdated: "2026-02-26"

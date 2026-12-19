@@ -5,7 +5,9 @@ birth: "1916-07-01"
 death: "1916-11-18"
 nationality: "France"
 occupation: ["Historical Event", "Battle", "World War I"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/55/Going_over_the_top_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Going_over_the_top_01.jpg"
+imageCredit: "Ivor Castle, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_the_Somme"
 lastUpdated: "2026-02-21"

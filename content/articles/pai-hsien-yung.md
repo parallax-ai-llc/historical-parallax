@@ -5,6 +5,8 @@ birth: "1937-07-11"
 nationality: "Taiwan"
 occupation: ["Writer", "Novelist", "Professor", "Literary Editor", "Cultural Promoter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/%E7%99%BD%E5%85%88%E5%8B%87.tif/lossy-page1-800px-%E7%99%BD%E5%85%88%E5%8B%87.tif.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E7%99%BD%E5%85%88%E5%8B%87.tif"
+imageCredit: "目宿媒體股份有限公司, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pai_Hsien-yung"
 lastUpdated: "2026-01-08"

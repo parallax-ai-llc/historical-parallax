@@ -5,7 +5,9 @@ birth: "1942-05-04"
 death: "1942-05-08"
 nationality: "Pacific Ocean"
 occupation: ["Historical Event", "Battle", "Naval Battle"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Large_explosion_aboard_USS_Lexington_%28CV-2%29%2C_8_May_1942_%2880-G-16651%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Large_explosion_aboard_USS_Lexington_(CV-2)%2C_8_May_1942_(80-G-16651).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Coral_Sea"
 lastUpdated: "2026-02-21"

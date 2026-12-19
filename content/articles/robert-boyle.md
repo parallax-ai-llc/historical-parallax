@@ -6,6 +6,8 @@ death: "1691-12-31"
 nationality: "Ireland"
 occupation: ["Natural Philosopher", "Chemist", "Physicist", "Inventor", "Theologian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/49/Robert_Boyle_0001.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_Boyle_0001.jpg"
+imageCredit: "Johann Kerseboom, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Boyle"
 lastUpdated: "2025-12-28"

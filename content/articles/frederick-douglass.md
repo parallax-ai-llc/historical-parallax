@@ -6,6 +6,8 @@ death: "1895-02-20"
 nationality: "United States"
 occupation: ["Abolitionist", "Orator", "Writer", "Statesman", "Diplomat", "Social Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/20/Frederick_Douglass_%28circa_1879%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFrederick_Douglass_(circa_1879).jpg"
+imageCredit: "George Kendall Warren, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frederick_Douglass"
 lastUpdated: "2025-12-20"

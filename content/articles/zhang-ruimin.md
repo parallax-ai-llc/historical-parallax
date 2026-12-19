@@ -5,7 +5,9 @@ birth: "1949-01-05"
 death: "Unknown"
 nationality: "Chinese"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/68/Zhang_Ruimin_Signature.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zhang_Ruimin_Signature.svg"
+imageCredit: "Spike888, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhang_Ruimin"
 lastUpdated: "2026-12-19"

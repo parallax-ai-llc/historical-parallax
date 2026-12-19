@@ -5,7 +5,9 @@ birth: "1988-09-10"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Mass Murderer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Jared_Loughner_USMS.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jared_Loughner_USMS.jpg"
+imageCredit: "U.S. Marshals Service, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jared_Lee_Loughner"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1950-04-12"
 death: "Unknown"
 nationality: "Malawi"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/88/Joyce_Banda_2025_%28profile%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joyce_Banda_2025_(profile).jpg"
+imageCredit: "EU Election Observation Mission Malawi 2025, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joyce_Banda"
 lastUpdated: "2026-02-26"

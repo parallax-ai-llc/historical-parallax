@@ -5,7 +5,9 @@ birth: "1946-06-10"
 death: "Unknown"
 nationality: "Angola"
 occupation: ["Warlord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/90/Isaias_Samakuva_April_2017.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Isaias_Samakuva_April_2017.jpg"
+imageCredit: "Tvlivre Angola (https://www.youtube.com/channel/UCDuWUM7YkV-XL_bflctfAwQ), CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Isa%C3%ADas_Samakuva"
 lastUpdated: "2026-02-26"

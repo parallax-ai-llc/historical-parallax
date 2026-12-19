@@ -6,6 +6,8 @@ death: "354-01-01"
 nationality: "Greece"
 occupation: ["Historian", "Philosopher", "Military Leader", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Bust_of_Xenophon.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABust_of_Xenophon.jpg"
+imageCredit: "Carole Raddato, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Xenophon"
 lastUpdated: "2025-12-25"

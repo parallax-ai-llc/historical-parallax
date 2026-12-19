@@ -5,7 +5,9 @@ birth: "1935-11-19"
 death: "2020-03-01"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist", "Business Executive"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2d/JackWelchApril2012.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:JackWelchApril2012.jpg"
+imageCredit: "Hamilton83, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jack_Welch"
 lastUpdated: "2026-12-19"

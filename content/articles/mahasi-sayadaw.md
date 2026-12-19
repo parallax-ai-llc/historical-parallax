@@ -6,6 +6,8 @@ death: "1982-08-14"
 nationality: "Myanmar"
 occupation: ["Buddhist Monk", "Meditation Master", "Vipassanā Teacher", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Mahasi_Sayadaw.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMahasi_Sayadaw.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mahasi_Sayadaw"
 lastUpdated: "2026-01-08"

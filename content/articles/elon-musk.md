@@ -6,6 +6,8 @@ birth: "1971-06-28"
 nationality: South African, Canadian, American
 occupation: ["Entrepreneur", "CEO", "Engineer", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Elon_Musk_Royal_Society_%28crop2%29.jpg/800px-Elon_Musk_Royal_Society_%28crop2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AElon_Musk_Royal_Society_(crop2).jpg"
+imageCredit: "Debbie Rowe, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elon_Musk"
 lastUpdated: "2026-12-19"

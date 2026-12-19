@@ -7,6 +7,8 @@ death: "N/A"
 nationality: "Serbia"
 occupation: ["War Criminal", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Vojislav_%C5%A0e%C5%A1elj_2020.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVojislav_%C5%A0e%C5%A1elj_2020.png"
+imageCredit: "Plus Online, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vojislav_%C5%A0e%C5%A1elj"
 lastUpdated: "2026-12-19"

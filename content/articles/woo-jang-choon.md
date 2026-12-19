@@ -5,7 +5,9 @@ birth: "1898-04-08"
 death: "1959-08-10"
 nationality: "Korean-Japanese"
 occupation: ["Botanist", "Geneticist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/90/Woo_Jang-chun_as_an_adult_man_in_his_40s%2C_taken_when_he_was_in_Japan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Woo_Jang-chun_as_an_adult_man_in_his_40s%2C_taken_when_he_was_in_Japan.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Woo_Jang-choon"
 lastUpdated: "2026-02-26"

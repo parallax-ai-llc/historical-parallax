@@ -6,6 +6,8 @@ death: "2020-08-24"
 nationality: "Indonesian"
 occupation: ["Astronomer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/40/Bambang_Hidayat_at_the_International_Astronomical_Union_%28IAU%29_meeting%2C_Montreal%2C_Canada.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABambang_Hidayat_at_the_International_Astronomical_Union_(IAU)_meeting%2C_Montreal%2C_Canada.jpg"
+imageCredit: "AIP Emilio Segrè Visual Archives, John Irwin Slide Collection, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bambang_Hidayat"
 lastUpdated: "2026-02-21"

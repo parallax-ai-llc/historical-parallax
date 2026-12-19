@@ -6,6 +6,8 @@ death: "1992-05-23"
 nationality: "Italy"
 occupation: ["Judge", "Anti-Mafia Prosecutor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Giovanni_Falcone%2C_1984.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGiovanni_Falcone%2C_1984.jpg"
+imageCredit: "Informazione Fotografica, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giovanni_Falcone"
 lastUpdated: "2026-02-21"

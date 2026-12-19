@@ -5,7 +5,9 @@ birth: "1508-01-01"
 death: "1577-11-19"
 nationality: "Japan"
 occupation: ["Historical Criminal", "Warlord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Portrait_of_Matsunaga_Hisahide.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portrait_of_Matsunaga_Hisahide.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Matsunaga_Hisahide"
 lastUpdated: "2026-02-26"

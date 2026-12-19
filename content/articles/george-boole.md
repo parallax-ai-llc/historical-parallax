@@ -5,7 +5,9 @@ birth: "1815-11-02"
 death: "1864-12-08"
 nationality: "British"
 occupation: ["Mathematician", "Philosopher", "Logician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c7/Portrait_of_George_Boole.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portrait_of_George_Boole.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Boole"
 lastUpdated: "2026-02-21"

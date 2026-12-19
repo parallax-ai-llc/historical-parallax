@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korea"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Steve_Sanghyun_Noh_at_the_2024_Toronto_International_Film_Festival_3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASteve_Sanghyun_Noh_at_the_2024_Toronto_International_Film_Festival_3.jpg"
+imageCredit: "John Sears, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kwak_Noh-hyun"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1967-06-05"
 death: "1967-06-10"
 nationality: "Middle East"
 occupation: ["Historical Event", "War", "Modern War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/93/6DayWarEnglish.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:6DayWarEnglish.png"
+imageCredit: "Zvikorn, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Six-Day_War"
 lastUpdated: "2026-02-21"

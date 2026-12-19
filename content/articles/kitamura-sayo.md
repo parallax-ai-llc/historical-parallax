@@ -6,6 +6,8 @@ death: "1967-12-28"
 nationality: "Japanese"
 occupation: ["Religious Founder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Sayo_Kitamura_1948_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASayo_Kitamura_1948_cropped.jpg"
+imageCredit: "Tenshō Kōtai Jingūkyō 天照皇大神宮教, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kitamura_Sayo"
 lastUpdated: "2026-02-21"

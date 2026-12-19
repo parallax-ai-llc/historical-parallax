@@ -4,6 +4,8 @@ birth: "1996-07-01"
 nationality: "Canadian (Uzbek-born)"
 occupation: ["Esports Player", "Dota 2 Pro", "Carry"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Arteezy_The_International_2018.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Arteezy_The_International_2018.jpg"
+imageCredit: "Dota 2 The International, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arteezy"
 lastUpdated: "2026-03-11"

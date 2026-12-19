@@ -6,6 +6,8 @@ death: "1973-01-22"
 nationality: "United States"
 occupation: ["Politician", "Teacher", "U.S. President", "Senate Majority Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/37_Lyndon_Johnson_3x4.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A37_Lyndon_Johnson_3x4.jpg"
+imageCredit: "Arnold Newman, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lyndon_B._Johnson"
 lastUpdated: "2025-12-21"

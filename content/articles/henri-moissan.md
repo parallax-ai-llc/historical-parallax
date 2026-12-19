@@ -6,6 +6,8 @@ death: "1907-02-20"
 nationality: "French"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Henri_Moissan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHenri_Moissan.jpg"
+imageCredit: "sv:Generalstabens litografiska anstalt, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henri_Moissan"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1929-07-02"
 death: "N/A"
 nationality: "Philippines"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/93/Imelda_Marcos_of_the_Philippines_on_January_18%2C_1973_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Imelda_Marcos_of_the_Philippines_on_January_18%2C_1973_(cropped).jpg"
+imageCredit: "Carl Albert Research and Studies Center, Congressional Collection, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Imelda_Marcos"
 lastUpdated: "2026-02-21"

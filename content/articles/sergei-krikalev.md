@@ -6,6 +6,8 @@ death: "living"
 nationality: "Russian"
 occupation: ["Cosmonaut", "Mechanical Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Sergei_Krikalev_2022.jpg/3840px-Sergei_Krikalev_2022.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASergei_Krikalev_2022.jpg"
+imageCredit: "NASA/Kim Shiflett, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sergei_Krikalev"
 lastUpdated: "2026-02-21"

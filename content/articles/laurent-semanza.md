@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Rwanda"
 occupation: ["Genocidaire"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Nyamata_Memorial_Site_13.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANyamata_Memorial_Site_13.jpg"
+imageCredit: "Fanny Schertzer, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Laurent_Semanza"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1992-09-02"
 nationality: "United States"
 occupation: ["Geneticist", "Cytogeneticist", "Biologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Barbara_McClintock_%281902-1992%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABarbara_McClintock_(1902-1992).jpg"
+imageCredit: "Smithsonian Institution/Science Service; Restored by Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Barbara_McClintock"
 lastUpdated: "2025-12-28"

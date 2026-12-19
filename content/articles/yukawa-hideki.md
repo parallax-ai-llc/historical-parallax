@@ -6,6 +6,8 @@ death: "1981-09-08"
 nationality: "Japan"
 occupation: ["Theoretical Physicist", "University Professor", "Peace Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Yukawa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYukawa.jpg"
+imageCredit: "Nobel Foundation archive, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hideki_Yukawa"
 lastUpdated: "2026-01-08"

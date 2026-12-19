@@ -5,7 +5,9 @@ birth: "0001-01-01"
 death: "0100-01-01"
 nationality: "Chinese"
 occupation: ["Engineer", "Government official"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Yuan_Dynasty_-_waterwheels_and_smelting.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yuan_Dynasty_-_waterwheels_and_smelting.png"
+imageCredit: "Wang Zhen, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Du_Shi"
 lastUpdated: "2026-02-26"

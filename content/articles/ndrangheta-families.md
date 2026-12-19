@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "N/A"
 nationality: "Italy"
 occupation: ["Organized Crime"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/Ndrina_density_map-EN.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ndrina_density_map-EN.svg"
+imageCredit: "Espresso4, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/'Ndrangheta"
 lastUpdated: "2026-02-21"

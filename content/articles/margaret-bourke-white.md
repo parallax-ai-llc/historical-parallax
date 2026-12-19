@@ -5,6 +5,8 @@ death: "1971-08-27"
 nationality: "American"
 occupation: ["Photographer", "Photojournalist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Margaret_Bourke-White_1955.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMargaret_Bourke-White_1955.jpg"
+imageCredit: "Bureau of Industrial Service. This was a division of advertising agency Young &amp; Rubicam and was widely used for dist, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Margaret_Bourke-White"
 lastUpdated: "2026-03-12"

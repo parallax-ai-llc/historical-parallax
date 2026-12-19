@@ -6,6 +6,8 @@ death: "1905-03-15"
 nationality: "Swiss-American"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Meyer_Guggenheim.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMeyer_Guggenheim.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Meyer_Guggenheim"
 lastUpdated: "2026-02-21"

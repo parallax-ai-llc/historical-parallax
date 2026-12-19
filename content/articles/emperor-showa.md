@@ -6,6 +6,8 @@ death: "1989-01-07"
 nationality: "Japan"
 occupation: ["Emperor of Japan", "Head of State", "Constitutional Monarch"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Hirohito_in_dress_uniform.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHirohito_in_dress_uniform.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hirohito"
 lastUpdated: "2025-12-21"

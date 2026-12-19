@@ -6,6 +6,8 @@ death: "0680-10-10"
 nationality: "Iraq"
 occupation: ["Historical Event", "Religion", "Battle"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Battle_of_Karbala.jpg/1280px-Battle_of_Karbala.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABattle_of_Karbala.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Karbala"
 lastUpdated: "2026-03-11"

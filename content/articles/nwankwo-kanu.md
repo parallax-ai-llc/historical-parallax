@@ -5,7 +5,9 @@ birth: "1976-08-01"
 death: "Unknown"
 nationality: "Nigerian"
 occupation: ["Athlete", "Olympic Champion", "Football Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/1_nwankwo_kanu_2017_%28edited%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:1_nwankwo_kanu_2017_(edited).jpg"
+imageCredit: "Original: Chensiyuan / Derivative work: Danyele, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nwankwo_Kanu"
 lastUpdated: "2026-02-26"

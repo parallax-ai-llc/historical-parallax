@@ -5,7 +5,9 @@ birth: "1942-05-24"
 death: "Unknown"
 nationality: "Japan"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/26/Ichiro_Ozawa_20131116_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ichiro_Ozawa_20131116_(cropped).jpg"
+imageCredit: "東北地方整備局, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ichiro_Ozawa"
 lastUpdated: "2026-02-26"

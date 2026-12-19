@@ -6,6 +6,8 @@ death: "0550-01-01"
 nationality: "Indian"
 occupation: ["Mathematician", "Astronomer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Aryabhatta_of_Bihar.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Aryabhatta_of_Bihar.jpg"
+imageCredit: "Cpjha13, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aryabhata"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1948-12-01"
 death: "N/A"
 nationality: "British"
 occupation: ["Bishop", "Theologian", "Scholar"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Tom_Wright_%287896706290%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tom_Wright_(7896706290)_(cropped).jpg"
+imageCredit: "michael kooiman, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/N._T._Wright"
 lastUpdated: "2026-02-21"

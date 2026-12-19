@@ -5,7 +5,9 @@ birth: "1961-07-04"
 death: "Unknown"
 nationality: "American"
 occupation: ["Computer Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d1/Brendan_Eich_Mozilla_Foundation_official_photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Brendan_Eich_Mozilla_Foundation_official_photo.jpg"
+imageCredit: "Darcy Padilla, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brendan_Eich"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1994-02-28"
 nationality: "Vanuatu"
 occupation: ["Rebel Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/Benjamin_Zephaniah_20181206.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABenjamin_Zephaniah_20181206.jpg"
+imageCredit: "Edwardx, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jimmy_Rasta_Stevens"
 lastUpdated: "2026-02-26"

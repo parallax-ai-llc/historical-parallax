@@ -7,6 +7,8 @@ coordinates: [-71.0589, 42.3601]
 category: ["Fraud", "Business", "1920s", "Crime"]
 outcome: "Arrested; namesake of 'Ponzi Scheme'"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Charles_Ponzi.jpg/800px-Charles_Ponzi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_Ponzi.jpg"
+imageCredit: "Boston Library (NYT); en.wikipedia.org, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Ponzi"
 lastUpdated: "2025-12-22"

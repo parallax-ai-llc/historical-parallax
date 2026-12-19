@@ -5,6 +5,8 @@ death: "2014-01-20"
 nationality: "Italian"
 occupation: ["Conductor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Claudio_Abbado_Senato.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AClaudio_Abbado_Senato.jpg"
+imageCredit: "Senato della Repubblica, CC BY 3.0 it"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Claudio_Abbado"
 lastUpdated: "2026-03-12"

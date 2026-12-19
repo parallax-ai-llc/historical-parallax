@@ -5,7 +5,9 @@ birth: "1913-02-07"
 death: "1978-10-18"
 nationality: "Spain"
 occupation: ["Assassin", "Spy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Frank_Jackson_aka_Jacques_Mornard_Vandendresched_aka_Jaime_Ram%C3%B3n_Mercader_del_R%C3%ADo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Frank_Jackson_aka_Jacques_Mornard_Vandendresched_aka_Jaime_Ram%C3%B3n_Mercader_del_R%C3%ADo.jpg"
+imageCredit: "The Militant, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ram%C3%B3n_Mercader"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1911-03-16"
 death: "1979-02-07"
 nationality: "Germany"
 occupation: ["Nazi War Criminal", "Doctor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/10/Josef_Mengele%2C_Auschwitz._Album_H%C3%B6cker_%28cropped%29_b%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Josef_Mengele%2C_Auschwitz._Album_H%C3%B6cker_(cropped)_b(2).jpg"
+imageCredit: "File:Josef Mengele, Auschwitz. Album Höcker (cropped).jpg: Unknown, i.e. either Bernhard Walther or Ernst Hofmann or Kar, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Josef_Mengele"
 lastUpdated: "2026-02-21"

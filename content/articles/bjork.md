@@ -5,7 +5,9 @@ birth: "1965-11-21"
 death: "Unknown"
 nationality: "Icelandic"
 occupation: ["Singer", "Songwriter", "Producer", "Actress"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Bjork_Orkestral_Paris_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bjork_Orkestral_Paris_(cropped).png"
+imageCredit: "Frédéric Vicomte, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bjork"
 lastUpdated: "2026-02-21"

@@ -5,6 +5,8 @@ birth: "1939-11-01"
 nationality: "France"
 occupation: ["Physician", "Humanitarian", "Politician", "Diplomat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/R%C3%A9ception_pour_les_Fran%C3%A7ais_de_Shanghai_20100430_-_21_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AR%C3%A9ception_pour_les_Fran%C3%A7ais_de_Shanghai_20100430_-_21_(cropped).jpg"
+imageCredit: "This illustration was made by Peter Potrowl. Please credit this with : © Peter Potrowl in the immediate vicinity of the, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bernard_Kouchner"
 lastUpdated: "2026-12-19"

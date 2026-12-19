@@ -5,6 +5,8 @@ death: "1955-04-18"
 nationality: "German, Swiss, American"
 occupation: ["Theoretical Physicist", "Scientist", "Nobel Laureate", "Philosopher of Science"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Albert_Einstein_Head.jpg/800px-Albert_Einstein_Head.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlbert_Einstein_Head.jpg"
+imageCredit: "Photograph by Orren Jack Turner, Princeton, N.J. Modified with Photoshop by PM_Poon and later by Dantadd., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Albert_Einstein"
 lastUpdated: "2025-12-22"

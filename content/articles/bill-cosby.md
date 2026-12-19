@@ -5,7 +5,9 @@ birth: "1937-07-12"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Human Trafficker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/The_World_Affairs_Council_and_Girard_College_present_Bill_Cosby_%286343666943%29_%28cropped_to_Cosby%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:The_World_Affairs_Council_and_Girard_College_present_Bill_Cosby_(6343666943)_(cropped_to_Cosby).jpg"
+imageCredit: "The World Affairs Council of Philadelphia, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bill_Cosby"
 lastUpdated: "2026-02-26"

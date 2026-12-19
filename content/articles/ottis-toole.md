@@ -6,6 +6,8 @@ death: "1996-09-15"
 nationality: "United States"
 occupation: ["Serial Killer", "Arsonist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Ottis_Toole.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOttis_Toole.jpg"
+imageCredit: "Jacksonville Police Department, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ottis_Toole"
 lastUpdated: "2026-02-26"

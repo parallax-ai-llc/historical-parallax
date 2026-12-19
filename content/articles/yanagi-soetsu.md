@@ -5,7 +5,9 @@ birth: "1889-03-21"
 death: "1961-05-03"
 nationality: "Japanese"
 occupation: ["Art Critic", "Philosopher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e5/Soetsu.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Soetsu.JPG"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yanagi_Soetsu"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1850-07-09"
 nationality: "Persian"
 occupation: ["Religious Leader", "Prophet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9b/Shrine_Bab_North_West.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShrine_Bab_North_West.jpg"
+imageCredit: "This picture has been taken, uploaded and the copyright owned by Tom Habibi, but released in the licences below. Shrine, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/The_Bab"
 lastUpdated: "2026-02-21"

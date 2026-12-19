@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ethiopia"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/ET_Axum_asv2018-01_img34_view_from_hill.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AET_Axum_asv2018-01_img34_view_from_hill.jpg"
+imageCredit: "A.Savin, FAL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Axum_Massacre"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1849-10-06"
 death: "1936-11-27"
 nationality: "Greece"
 occupation: ["Arms Dealer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/29/Zaharoff%2C_Basil_%28Meurisse_1928%29_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zaharoff%2C_Basil_(Meurisse_1928)_cropped.jpg"
+imageCredit: "Agence de presse Meurisse, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Basil_Zaharoff"
 lastUpdated: "2026-02-26"

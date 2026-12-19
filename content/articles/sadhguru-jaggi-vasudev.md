@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Indian"
 occupation: ["Yogi", "Author", "Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/21/Sadhguru-Jaggi-Vasudev.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASadhguru-Jaggi-Vasudev.jpg"
+imageCredit: "Isha Foundation, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sadhguru_Jaggi_Vasudev"
 lastUpdated: "2026-02-21"

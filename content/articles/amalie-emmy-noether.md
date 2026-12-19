@@ -6,6 +6,8 @@ death: "1935-04-14"
 nationality: "German"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Emmy_Noether_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmmy_Noether_(3x4_cropped).jpg"
+imageCredit: "Unknown authorUnknown author Publisher: Mathematical Association of America [3], Brooklyn Museum [4], Agnes Scott Colleg, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Amalie_Emmy_Noether"
 lastUpdated: "2026-02-26"

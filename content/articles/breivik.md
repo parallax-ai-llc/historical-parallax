@@ -5,7 +5,9 @@ birth: "1979-02-13"
 death: "N/A"
 nationality: "Norway"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Anders_Behring_Breivik_-_Self-Portrait_in_%22Knights_Templar%22_Uniform_%28cropped%29.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Anders_Behring_Breivik_-_Self-Portrait_in_%22Knights_Templar%22_Uniform_(cropped).jpeg"
+imageCredit: "Anders Behring Breivik, Attribution"
 socialLinks:
   wikipedia: ""
 lastUpdated: "2026-02-21"

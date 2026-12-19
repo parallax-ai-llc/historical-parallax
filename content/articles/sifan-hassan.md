@@ -5,7 +5,9 @@ birth: "1993-01-01"
 death: "Unknown"
 nationality: "Dutch/Ethiopian"
 occupation: ["Athlete", "Olympic Champion", "Long-Distance Runner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c4/Sifan_Hassan_2023_Chicago_Marathon_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sifan_Hassan_2023_Chicago_Marathon_(cropped).jpg"
+imageCredit: "Chad Veal, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sifan_Hassan"
 lastUpdated: "2026-02-26"

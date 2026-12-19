@@ -5,7 +5,9 @@ birth: "1840-01-01"
 death: "1959-10-13"
 nationality: "Chinese"
 occupation: ["Chan Master", "Abbot"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Xuyun.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Xuyun.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Xu_Yun"
 lastUpdated: "2026-02-21"

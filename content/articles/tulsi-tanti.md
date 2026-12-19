@@ -5,7 +5,9 @@ birth: "1958-06-02"
 death: "2022-10-01"
 nationality: "Indian"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/af/Tulsi_R_Tanti.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tulsi_R_Tanti.JPG"
+imageCredit: "Shimansh, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tulsi_Tanti"
 lastUpdated: "2026-02-21"

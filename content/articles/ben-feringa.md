@@ -5,7 +5,9 @@ birth: "1951-05-18"
 death: "Unknown"
 nationality: "Dutch"
 occupation: ["Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Ben_Feringa_-_april_2017_05.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ben_Feringa_-_april_2017_05.png"
+imageCredit: "Richard Broekhuijzen, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ben_Feringa"
 lastUpdated: "2026-02-26"

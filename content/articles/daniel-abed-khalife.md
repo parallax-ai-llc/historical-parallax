@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Escaped Prisoner", "Spy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/40/Daniel_Khalife_graphics_bundle_mugshot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADaniel_Khalife_graphics_bundle_mugshot.jpg"
+imageCredit: "UK Government - Crown Prosecution Service, OGL 3"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daniel_Abed_Khalife"
 lastUpdated: "2026-02-26"

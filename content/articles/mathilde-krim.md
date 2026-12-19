@@ -6,6 +6,8 @@ death: "2018-01-15"
 nationality: "Italian-American"
 occupation: ["Medical Researcher", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mathilde_Krim_LOC_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mathilde_Krim_LOC_(cropped).jpg"
+imageCredit: "Bernard Gotfryd, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mathilde_Krim"
 lastUpdated: "2026-02-21"

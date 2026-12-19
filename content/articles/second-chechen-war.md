@@ -6,6 +6,8 @@ death: "2009-04-16"
 nationality: "Russia"
 occupation: ["Criminal Conflict"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Russian_troops_on_their_way_to_Grozny%2C_1999.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARussian_troops_on_their_way_to_Grozny%2C_1999.jpg"
+imageCredit: "Uploaded by Jesse, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Second_Chechen_War"
 lastUpdated: "2026-02-26"

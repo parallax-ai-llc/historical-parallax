@@ -6,6 +6,8 @@ death: "1992-06-15"
 nationality: "Japanese"
 occupation: ["Ecologist", "Primatologist", "Anthropologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Imanishi_Kinji.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Imanishi_Kinji.JPG"
+imageCredit: "朝日新聞社, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kinji_Imanishi"
 lastUpdated: "2026-02-21"

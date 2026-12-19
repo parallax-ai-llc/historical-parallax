@@ -6,6 +6,8 @@ death: "2023-01-01"
 nationality: "Haiti"
 occupation: ["Political Criminal", "Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Tecumseh02.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATecumseh02.jpg"
+imageCredit: "attributed to Owen Staples (1866–1949), based on the engraving published by Benson John Lossing[1], Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dany_Toussaint"
 lastUpdated: "2026-02-26"

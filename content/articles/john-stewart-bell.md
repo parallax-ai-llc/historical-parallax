@@ -5,7 +5,9 @@ birth: "1928-06-28"
 death: "1990-10-01"
 nationality: "Irish"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/55/John_bell_2_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:John_bell_2_(cropped).png"
+imageCredit: "CERN, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Stewart_Bell"
 lastUpdated: "2026-02-21"

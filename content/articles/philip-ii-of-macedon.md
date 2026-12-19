@@ -6,6 +6,8 @@ death: "336 BC"
 nationality: "Macedonia"
 occupation: ["King", "Military Commander", "Diplomat", "Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Philip_II_of_Macedon_CdM.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APhilip_II_of_Macedon_CdM.jpg"
+imageCredit: "Unknown artistUnknown artist, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Philip_II_of_Macedon"
 lastUpdated: "2025-12-20"

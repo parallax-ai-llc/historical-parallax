@@ -6,6 +6,8 @@ death: "1996-03-13"
 nationality: "Polish"
 occupation: ["Film Director", "Screenwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Krzysztof_Kie%C5%9Blowski_Portrait_1994.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKrzysztof_Kie%C5%9Blowski_Portrait_1994.jpg"
+imageCredit: "Alberto Terrile, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Krzysztof_Kieslowski"
 lastUpdated: "2026-02-21"

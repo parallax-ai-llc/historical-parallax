@@ -5,7 +5,9 @@ birth: "1996-12-03"
 death: "Unknown"
 nationality: "Hong Kong"
 occupation: ["Political Prisoner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Agnes_Chow_on_Tim_Mei_Avenue_%28beschnitten%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Agnes_Chow_on_Tim_Mei_Avenue_(beschnitten).jpg"
+imageCredit: "Honcques Laus, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Agnes_Chow"
 lastUpdated: "2026-02-26"

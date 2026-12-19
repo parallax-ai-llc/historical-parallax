@@ -5,7 +5,9 @@ birth: "1992-01-08"
 death: "N/A (Imprisoned)"
 nationality: "Germany"
 occupation: ["Terrorist", "Neo-Nazi"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/00/Halle_Synagoge_T%C3%BCr_%2803%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Halle_Synagoge_T%C3%BCr_(03).jpg"
+imageCredit: "Reise Reise, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2019_Halle_synagogue_shooting"
 lastUpdated: "2026-02-21"

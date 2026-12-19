@@ -6,6 +6,8 @@ death: "1881-06-23"
 nationality: "German"
 occupation: ["Botanist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/PSM_V22_D156_Matthias_Jacob_Schleiden.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:PSM_V22_D156_Matthias_Jacob_Schleiden.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Matthias_Schleiden"
 lastUpdated: "2026-02-21"

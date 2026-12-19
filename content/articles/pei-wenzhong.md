@@ -5,7 +5,9 @@ birth: "1904-01-19"
 death: "1982-09-18"
 nationality: "Chinese"
 occupation: ["Paleontologist", "Archaeologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/93/Pei_Wenzhong.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pei_Wenzhong.jpg"
+imageCredit: "Shizhao, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pei_Wenzhong"
 lastUpdated: "2026-02-21"

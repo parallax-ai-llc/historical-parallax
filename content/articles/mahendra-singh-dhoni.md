@@ -5,7 +5,9 @@ birth: "1981-07-07"
 death: "Unknown"
 nationality: "Indian"
 occupation: ["Athlete", "Cricket Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/MS_Dhoni_%28Prabhav_%2723_-_RiGI_2023%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:MS_Dhoni_(Prabhav_'23_-_RiGI_2023).jpg"
+imageCredit: "RIGI, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mahendra_Singh_Dhoni"
 lastUpdated: "2026-02-26"

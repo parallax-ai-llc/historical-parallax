@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "French"
 occupation: ["Film Director"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f7/Claire_Denis_at_Berlinale_2022_Ausschnitt.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AClaire_Denis_at_Berlinale_2022_Ausschnitt.jpg"
+imageCredit: "Elena Ternovaja, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Claire_Denis"
 lastUpdated: "2026-02-21"

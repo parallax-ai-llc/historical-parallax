@@ -6,6 +6,8 @@ death: "2001-02-25"
 nationality: "Australia"
 occupation: ["Cricketer", "Cricket Administrator", "Stockbroker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Donald_Bradman_australian_cricket_player_pic.JPG/800px-Donald_Bradman_australian_cricket_player_pic.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADonald_Bradman_australian_cricket_player_pic.JPG"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Don_Bradman"
 lastUpdated: "2025-12-31"

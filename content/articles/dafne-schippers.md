@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Dutch"
 occupation: ["Athlete", "World Champion", "Sprinter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Dafne_Schippers2_London_2017_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADafne_Schippers2_London_2017_(cropped).jpg"
+imageCredit: "Erik van Leeuwen, attribution: Erik van Leeuwen (bron: Wikipedia)., GFDL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dafne_Schippers"
 lastUpdated: "2026-02-26"

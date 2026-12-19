@@ -6,6 +6,8 @@ death: "1836-04-07"
 nationality: "South Korea"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Jeong_Yak-yong.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJeong_Yak-yong.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chung_Yak-yong"
 lastUpdated: "2026-02-26"

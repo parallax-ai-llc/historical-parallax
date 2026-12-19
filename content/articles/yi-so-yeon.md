@@ -5,7 +5,9 @@ birth: "1978-06-02"
 death: "living"
 nationality: "Korean"
 occupation: ["Astronaut", "Biotechnologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Yi_So-yeon_%28NASA_-_JSC2008-E-004174%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yi_So-yeon_(NASA_-_JSC2008-E-004174).jpg"
+imageCredit: "This image or video was catalogued by Lyndon B. Johnson Space Center of the United States National Aeronautics and Space, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yi_So-yeon"
 lastUpdated: "2026-02-21"

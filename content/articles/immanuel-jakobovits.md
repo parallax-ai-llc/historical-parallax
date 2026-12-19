@@ -5,7 +5,9 @@ birth: "1921-02-08"
 death: "1999-10-31"
 nationality: "German-British Jewish"
 occupation: ["Rabbi", "Ethicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Immanuel_Jakobovits.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Immanuel_Jakobovits.jpg"
+imageCredit: "Evers, Joost / Anefo, CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Immanuel_Jakobovits"
 lastUpdated: "2026-02-21"

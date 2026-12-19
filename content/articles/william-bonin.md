@@ -6,6 +6,8 @@ death: "1996-02-23"
 nationality: "United States"
 occupation: ["Serial Killer", "Rapist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/84/Bill_Bonin%27s_Feb._4%2C_1980_mugshot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABill_Bonin's_Feb._4%2C_1980_mugshot.jpg"
+imageCredit: "Los Angeles County Sheriff's Department, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_Bonin"
 lastUpdated: "2026-02-21"

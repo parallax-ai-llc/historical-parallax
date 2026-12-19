@@ -6,6 +6,9 @@ occupation: ["Music Producer", "Guitarist", "Songwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nile_Rodgers"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/NileRodgers-byPhilipRomano.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:NileRodgers-byPhilipRomano.jpg"
+imageCredit: "PhilipRomanoPhoto, CC BY-SA 4.0"
 ---
 
 ## Summary

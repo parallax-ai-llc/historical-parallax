@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Creator", "Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Katsuhiro_Otomo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKatsuhiro_Otomo.jpg"
+imageCredit: "Selbymay, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Katsuhiro_Otomo"
 lastUpdated: "2026-02-26"

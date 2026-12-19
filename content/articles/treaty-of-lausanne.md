@@ -5,7 +5,9 @@ birth: "1923-07-24"
 death: "1923-07-24"
 nationality: "Switzerland"
 occupation: ["Historical Event", "Treaty", "Diplomacy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/58/Turkey-Greece-Bulgaria_on_Treaty_of_Lausanne.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Turkey-Greece-Bulgaria_on_Treaty_of_Lausanne.png"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treaty_of_Lausanne"
 lastUpdated: "2026-02-21"

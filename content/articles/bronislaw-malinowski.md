@@ -5,7 +5,9 @@ birth: "1884-04-07"
 death: "1942-05-16"
 nationality: "Polish"
 occupation: ["Anthropologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Bronislawmalinowski.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bronislawmalinowski.jpg"
+imageCredit: "Unknown author, No restrictions"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bronis%C5%82aw_Malinowski"
 lastUpdated: "2026-03-17"

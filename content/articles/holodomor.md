@@ -9,6 +9,9 @@ outcome: "Decimation of Ukrainian peasantry, recognized as genocide by dozens of
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Holodomor"
 lastUpdated: "2026-12-19"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/27/HolodomorKharkiv_1933_Wienerberger.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:HolodomorKharkiv_1933_Wienerberger.jpg"
+imageCredit: "Alexander Wienerberger, Public domain"
 ---
 
 ## Summary

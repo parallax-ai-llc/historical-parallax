@@ -6,6 +6,8 @@ death: "1929-09-29"
 nationality: "Japanese"
 occupation: ["Military leader", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/86/Tanaka_Giichi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATanaka_Giichi.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tanaka_Giichi"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "April 30, 1945"
 nationality: "Austria / Germany"
 occupation: ["Dictator", "Nazi Party Leader", "Führer of Germany", "War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Hitler_portrait_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHitler_portrait_crop.jpg"
+imageCredit: "Heinrich Hoffmann, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adolf_Hitler"
 lastUpdated: "2025-12-21"

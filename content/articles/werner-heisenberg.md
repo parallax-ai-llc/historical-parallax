@@ -6,6 +6,8 @@ death: "1976-02-01"
 nationality: "Germany"
 occupation: ["Theoretical Physicist", "Philosopher", "Academic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Bundesarchiv_Bild183-R57262%2C_Werner_Heisenberg.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild183-R57262%2C_Werner_Heisenberg.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Werner_Heisenberg"
 lastUpdated: "2025-12-28"

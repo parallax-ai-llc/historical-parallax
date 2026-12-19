@@ -5,7 +5,9 @@ birth: "1959-10-17"
 death: "Unknown"
 nationality: "Mauritian"
 occupation: ["Chemist", "Biodiversity scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/Ameenah_Gurib-Fakim_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ameenah_Gurib-Fakim_(cropped).jpg"
+imageCredit: "Rachna Seenauth, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ameenah_Gurib-Fakim"
 lastUpdated: "2026-02-21"

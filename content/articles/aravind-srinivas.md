@@ -5,6 +5,8 @@ birth: "1994"
 nationality: "India"
 occupation: ["Computer Scientist", "Entrepreneur", "CEO of Perplexity AI"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c9/Aravind_Srinivas_2024.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAravind_Srinivas_2024.jpg"
+imageCredit: "TechCrunch, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aravind_Srinivas"
 lastUpdated: "2026-12-19"

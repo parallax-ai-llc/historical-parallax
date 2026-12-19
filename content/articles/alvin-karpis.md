@@ -6,6 +6,8 @@ death: "1979-08-26"
 nationality: "Canada / United States"
 occupation: ["Bank Robber", "Public Enemy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Alvin_Karpis.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlvin_Karpis.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alvin_Karpis"
 lastUpdated: "2026-02-26"

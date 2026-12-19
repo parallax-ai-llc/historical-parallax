@@ -6,6 +6,9 @@ occupation: ["Director", "Screenwriter", "Author"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mohsen_Makhmalbaf"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Mohsen_makhmalbaf.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mohsen_makhmalbaf.jpg"
+imageCredit: "Fabienkhan, CC BY-SA 2.5"
 ---
 
 ## Summary

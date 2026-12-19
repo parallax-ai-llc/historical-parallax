@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South African-Dutch"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Marlene_Dumas.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marlene_Dumas.jpg"
+imageCredit: "Jan Harm Bakhuys, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marlene_Dumas"
 lastUpdated: "2026-02-21"

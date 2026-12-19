@@ -5,7 +5,9 @@ birth: "1837-01-01"
 death: "1905-06-14"
 nationality: "Zanzibar / Tanzania"
 occupation: ["Slave Trader", "Ivory Trader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Photo_of_the_famous_slave_trader_Tippu_Tip.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Photo_of_the_famous_slave_trader_Tippu_Tip.jpg"
+imageCredit: "John Kirk (Life time: Subject died 14/6/1905 AD, author died 15/1/1922 AD), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tippu_Tip"
 lastUpdated: "2026-02-21"

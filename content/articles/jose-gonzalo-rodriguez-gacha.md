@@ -6,7 +6,9 @@ birth: "1947-05-14"
 death: "1989-12-15"
 nationality: "Colombia"
 occupation: ["Drug Lord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/86/Rodriguezgacha.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rodriguezgacha.png"
+imageCredit: "US gov, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jos%C3%A9_Gonzalo_Rodr%C3%ADguez_Gacha"
 lastUpdated: "2026-12-19"

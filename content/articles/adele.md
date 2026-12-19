@@ -4,7 +4,9 @@ name: "Adele"
 birth: "1988-05-05"
 nationality: "England"
 occupation: ["Singer", "Songwriter"]
-image: "https://commons.wikimedia.org/wiki/Category:Adele_(vocalist)"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Adele_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Adele_2016.jpg"
+imageCredit: "Marc E., CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adele"
 lastUpdated: "2025-12-31"

@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "Pakistan"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/91/Ramzi_Yousef_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARamzi_Yousef_(cropped).jpg"
+imageCredit: "U.S. government, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ramzi_Yousef"
 lastUpdated: "2026-02-21"

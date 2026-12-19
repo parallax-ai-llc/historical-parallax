@@ -6,6 +6,8 @@ death: "1899-09-12"
 nationality: "American"
 occupation: ["Financier", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Cornelius_Vanderbilt_II_by_John_Singer_Sargent_%281856-1925%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACornelius_Vanderbilt_II_by_John_Singer_Sargent_(1856-1925).jpg"
+imageCredit: "John Singer Sargent, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cornelius_Vanderbilt_II"
 lastUpdated: "2026-02-21"

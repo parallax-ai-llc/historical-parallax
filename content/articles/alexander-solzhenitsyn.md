@@ -6,6 +6,8 @@ death: "2008-08-03"
 nationality: "Russia"
 occupation: ["Writer", "Novelist", "Historian", "Political Dissident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Aleksandr_Solzhenitsyn_1974crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAleksandr_Solzhenitsyn_1974crop.jpg"
+imageCredit: "Bert Verhoeff for Anefo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aleksandr_Solzhenitsyn"
 lastUpdated: "2025-12-30"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "British"
 occupation: ["Chef", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Ramsay_on_Muppets4_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARamsay_on_Muppets4_(cropped).png"
+imageCredit: "The Muppets, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gordon_Ramsay"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1879-11-05"
 nationality: "British"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8b/Maxwell%27s_demon.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMaxwell's_demon.svg"
+imageCredit: "User:Htkym, CC BY 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maxwell's_demon"
 lastUpdated: "2026-02-26"

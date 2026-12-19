@@ -5,7 +5,9 @@ birth: "1985-02-24"
 death: "Unknown"
 nationality: "American"
 occupation: ["Philanthropist", "Entrepreneur"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Priscilla_Chan_at_SXSW_2025_01_%28cropped_3%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Priscilla_Chan_at_SXSW_2025_01_(cropped_3).jpg"
+imageCredit: "Rosiestep, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Priscilla_Chan"
 lastUpdated: "2026-02-21"

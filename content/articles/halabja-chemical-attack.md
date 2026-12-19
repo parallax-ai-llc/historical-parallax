@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Iraq"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Omer_Khawar_and_his_infant_by_Mehdi_Jamshidi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOmer_Khawar_and_his_infant_by_Mehdi_Jamshidi.jpg"
+imageCredit: "Mehdi Jamshidi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Halabja_Chemical_Attack"
 lastUpdated: "2026-02-26"

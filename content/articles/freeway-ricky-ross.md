@@ -5,6 +5,8 @@ birth: "1960-01-26"
 nationality: "United States"
 occupation: ["Drug Lord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/33/Freeway_Ricky_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFreeway_Ricky_2025.jpg"
+imageCredit: "BOSS TALK 101, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freeway_Ricky_Ross"
 lastUpdated: "2026-12-19"

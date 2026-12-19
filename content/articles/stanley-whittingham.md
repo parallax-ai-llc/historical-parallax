@@ -5,7 +5,9 @@ birth: "1941-12-22"
 death: "Unknown"
 nationality: "British-American"
 occupation: ["Chemist", "Nobel laureate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/72/Whittingham_stan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Whittingham_stan.jpg"
+imageCredit: "Mycactus39, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stanley_Whittingham"
 lastUpdated: "2026-02-21"

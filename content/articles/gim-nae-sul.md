@@ -6,7 +6,9 @@ birth: "1909-05-29"
 death: "1957-02-19"
 nationality: "Korea"
 occupation: ["Mystery Novelist", "Writer", "Radio Script Writer", "Playwright"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/03/%EA%B9%80%EB%82%B4%EC%84%B1_%EC%9E%91%EA%B0%80.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%EA%B9%80%EB%82%B4%EC%84%B1_%EC%9E%91%EA%B0%80.jpg"
+imageCredit: "동아일보, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Nae-sung"
 lastUpdated: "2026-01-07"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "International"
 occupation: ["Criminal Case"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Welcome_to_Video.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWelcome_to_Video.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Welcome_to_Video_Takedown"
 lastUpdated: "2026-02-26"

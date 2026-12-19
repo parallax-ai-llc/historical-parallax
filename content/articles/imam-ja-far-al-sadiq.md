@@ -5,7 +5,9 @@ birth: "0702-04-20"
 death: "0765-12-14"
 nationality: "Medinan"
 occupation: ["Imam", "Scholar", "Theologian"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Eight_imams_and_Hakima_next_to_Jawad.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Eight_imams_and_Hakima_next_to_Jawad.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Imam_Ja'far_al-Sadiq"
 lastUpdated: "2026-02-21"

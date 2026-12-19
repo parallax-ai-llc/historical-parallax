@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "German"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Hasso_Plattner.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHasso_Plattner.JPG"
+imageCredit: "Epic-chair, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hasso_Plattner"
 lastUpdated: "2026-12-19"

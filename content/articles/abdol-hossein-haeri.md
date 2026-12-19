@@ -6,6 +6,8 @@ death: "1992-01-01"
 nationality: "Iranian"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/Seyyed_Abdul_Javad_Alamhuda_Khorasani.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Seyyed_Abdul_Javad_Alamhuda_Khorasani.jpg"
+imageCredit: "Hamed Jafarnejad, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdol_Hossein_Haeri"
 lastUpdated: "2026-02-26"

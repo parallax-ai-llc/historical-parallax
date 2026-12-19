@@ -6,6 +6,9 @@ occupation: ["Baseball Player", "Outfielder", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mike_Trout"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Mike_Trout_%2852252097714%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mike_Trout_(52252097714)_(cropped).jpg"
+imageCredit: "Mogami Kariya, CC BY-SA 2.0"
 ---
 
 ## Summary

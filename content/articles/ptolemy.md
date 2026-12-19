@@ -6,6 +6,8 @@ death: "170-01-01"
 nationality: "Roman Empire"
 occupation: ["Astronomer", "Mathematician", "Geographer", "Music Theorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Claudius_Ptolemy-_The_World.jpg/1200px-Claudius_Ptolemy-_The_World.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AClaudius_Ptolemy-_The_World.jpg"
+imageCredit: "Lord Nicolas the German (Donnus Nicholas Germanus), cartographerJohann the Blockcutter of Armsheim (Johannes Schnitzer o, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ptolemy"
 lastUpdated: "2025-12-27"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Venezuela"
 occupation: ["Drug Lord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Cl%C3%ADver_Alcal%C3%A1_Cordones.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACl%C3%ADver_Alcal%C3%A1_Cordones.jpg"
+imageCredit: "United States Drug Enforcement Administration, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Walid_Makled"
 lastUpdated: "2026-02-26"

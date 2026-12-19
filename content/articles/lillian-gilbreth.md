@@ -6,6 +6,8 @@ death: "1972-01-02"
 nationality: "American"
 occupation: ["Industrial Engineer", "Psychologist", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Lillian_Moller_Gilbreth%2C_1921.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALillian_Moller_Gilbreth%2C_1921.jpg"
+imageCredit: "Richard Arthur Norton (1958- ) at en.wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lillian_Gilbreth"
 lastUpdated: "2026-02-21"

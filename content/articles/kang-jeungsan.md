@@ -5,7 +5,9 @@ birth: "1871-11-01"
 death: "1909-06-24"
 nationality: "Korean"
 occupation: ["Religious Founder"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/78/%EA%B0%95%EC%9D%BC%EC%88%9C_%EC%98%81%EC%A0%952.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%EA%B0%95%EC%9D%BC%EC%88%9C_%EC%98%81%EC%A0%952.jpg"
+imageCredit: "Unknown authorUnknown author, KOGL Type 1"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kang_Jeungsan"
 lastUpdated: "2026-02-21"

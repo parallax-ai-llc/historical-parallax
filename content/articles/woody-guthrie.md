@@ -5,7 +5,9 @@ birth: "1912-07-14"
 death: "1967-10-03"
 nationality: "American"
 occupation: ["Singer", "Songwriter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Woody_Guthrie_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Woody_Guthrie_2.jpg"
+imageCredit: "Al Aumuller/New York World-Telegram and the Sun (uploaded by User:Urban), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Woody_Guthrie"
 lastUpdated: "2026-02-21"

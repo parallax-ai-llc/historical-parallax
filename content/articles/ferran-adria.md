@@ -5,7 +5,9 @@ birth: "1962-05-14"
 death: ""
 nationality: "Spanish"
 occupation: ["Chef", "Restaurateur", "Culinary Innovator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Ferran_Adri%C3%A0_en_la_presentaci%C3%B3n_de_%27Un_proyecte_per_compartir%27.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ferran_Adri%C3%A0_en_la_presentaci%C3%B3n_de_'Un_proyecte_per_compartir'.jpg"
+imageCredit: "Generalitat de Catalunya, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ferran_Adri%C3%A0"
 lastUpdated: "2026-03-18"

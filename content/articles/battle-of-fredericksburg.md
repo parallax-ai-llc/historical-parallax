@@ -5,7 +5,9 @@ birth: "1862-12-11"
 death: "1862-12-15"
 nationality: "United States"
 occupation: ["Historical Event", "Battle", "American Civil War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/10/Gallant_Charge_of_Humphrey%27s_Division_at_the_Battle_of_Fredericksburg_LCCN2004661366_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gallant_Charge_of_Humphrey's_Division_at_the_Battle_of_Fredericksburg_LCCN2004661366_(cropped).jpg"
+imageCredit: "Waud, Alfred R. (Alfred Rudolph), 1828-1891, artist, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Fredericksburg"
 lastUpdated: "2026-02-21"

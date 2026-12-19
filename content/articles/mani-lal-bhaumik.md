@@ -5,7 +5,9 @@ birth: "1931-03-31"
 death: "living"
 nationality: "Indian-American"
 occupation: ["Physicist", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Dr_Mani_Bhaumik.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dr_Mani_Bhaumik.jpg"
+imageCredit: "Mani Bhaumik, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mani_Lal_Bhaumik"
 lastUpdated: "2026-02-21"

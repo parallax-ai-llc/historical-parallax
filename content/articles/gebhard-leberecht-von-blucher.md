@@ -6,6 +6,8 @@ death: "1819-09-12"
 nationality: "Prussia"
 occupation: ["Field Marshal", "Military Commander", "Prussian General"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Gebhard_Leberecht_von_Bl%C3%BCcher.jpg/800px-Gebhard_Leberecht_von_Bl%C3%BCcher.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGebhard_Leberecht_von_Bl%C3%BCcher.jpg"
+imageCredit: "The original uploader was Ktsquare at English Wikipedia., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gebhard_Leberecht_von_Bl%C3%BCcher"
 lastUpdated: "2025-12-25"

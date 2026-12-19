@@ -6,6 +6,8 @@ death: "1937-08-19"
 nationality: "Japan"
 occupation: ["Political Theorist", "Nationalist Author", "Revolutionary Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Kita_Ikki.jpg/220px-Kita_Ikki.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kita_Ikki.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kita_Ikki"
 lastUpdated: "2026-01-08"

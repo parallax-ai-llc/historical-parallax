@@ -6,6 +6,8 @@ death: "1903-02-03"
 nationality: "United Kingdom"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Amelia_Sach_and_Annie_Walters_1903.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAmelia_Sach_and_Annie_Walters_1903.jpg"
+imageCredit: "William Hartley, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Amelia_Sach_and_Annie_Walters"
 lastUpdated: "2026-02-26"

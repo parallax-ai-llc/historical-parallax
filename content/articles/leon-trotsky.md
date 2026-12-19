@@ -6,6 +6,8 @@ death: "1940-08-21"
 nationality: "Soviet Union"
 occupation: ["Revolutionary", "Political Theorist", "Military Leader", "Journalist", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/85/Bundesarchiv_Bild_183-R15068%2C_Leo_Dawidowitsch_Trotzki.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_183-R15068%2C_Leo_Dawidowitsch_Trotzki.jpg"
+imageCredit: "UnknownUnknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leon_Trotsky"
 lastUpdated: "2025-12-21"

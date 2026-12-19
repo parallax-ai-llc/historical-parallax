@@ -7,6 +7,8 @@ death: "2021-09-11"
 nationality: "Peru"
 occupation: ["Terrorist", "Revolutionary Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Abimael_Guzm%C3%A1n_Sendero_Luminoso.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Abimael_Guzm%C3%A1n_Sendero_Luminoso.jpg"
+imageCredit: "altemark, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abimael_Guzm%C3%A1n"
 lastUpdated: "2026-12-19"

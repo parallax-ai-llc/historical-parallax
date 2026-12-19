@@ -6,6 +6,8 @@ death: "1798-11-25"
 nationality: "Japanese"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Rakan_by_It%C5%8D_Jakuch%C5%AB9.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARakan_by_It%C5%8D_Jakuch%C5%AB9.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ajima_Naonobu"
 lastUpdated: "2026-02-21"

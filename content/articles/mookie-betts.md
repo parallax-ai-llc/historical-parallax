@@ -6,6 +6,9 @@ occupation: ["Baseball Player", "Outfielder", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mookie_Betts"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ac/Dodgers_at_Nationals_%2853676957188%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dodgers_at_Nationals_(53676957188)_(cropped).jpg"
+imageCredit: "All-Pro Reels from District of Columbia, USA, CC BY-SA 2.0"
 ---
 
 ## Summary

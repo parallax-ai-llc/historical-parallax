@@ -6,6 +6,8 @@ death: "370-01-01"
 nationality: "Greece"
 occupation: ["Physician", "Philosopher", "Medical Educator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Hippocrates.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHippocrates.jpg"
+imageCredit: "Unidentified engraver, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hippocrates"
 lastUpdated: "2025-12-27"

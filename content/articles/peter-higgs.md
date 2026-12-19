@@ -6,6 +6,8 @@ death: "2024-04-08"
 nationality: "England"
 occupation: ["Theoretical Physicist", "Professor", "Nobel Laureate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Peter_Higgs.jpg/800px-Peter_Higgs.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APeter_Higgs.jpg"
+imageCredit: "Fedekuki, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_Higgs"
 lastUpdated: "2025-12-28"

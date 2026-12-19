@@ -5,7 +5,9 @@ birth: "1491-10-23"
 death: "1556-07-31"
 nationality: "Spanish"
 occupation: ["Priest", "Religious Founder", "Mystic"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Ignatius_Loyola.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ignatius_Loyola.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ignatius_of_Loyola"
 lastUpdated: "2026-02-21"

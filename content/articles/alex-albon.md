@@ -6,6 +6,9 @@ occupation: ["Racing Driver", "F1 Driver", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alex_Albon"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Alex_Albon_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8626%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alex_Albon_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8626)_(cropped).jpg"
+imageCredit: "Yu Chu Chin, CC BY-SA 4.0"
 ---
 
 ## Summary

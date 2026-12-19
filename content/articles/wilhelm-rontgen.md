@@ -6,6 +6,8 @@ death: "1923-02-10"
 nationality: "Germany"
 occupation: ["Physicist", "Professor", "Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Roentgen2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARoentgen2.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"
 lastUpdated: "2026-12-19"

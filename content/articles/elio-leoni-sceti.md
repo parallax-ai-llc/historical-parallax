@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Italian"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Elio_Leoni_Sceti.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AElio_Leoni_Sceti.jpg"
+imageCredit: "Chris Lopez, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elio_Leoni_Sceti"
 lastUpdated: "2026-02-26"

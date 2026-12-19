@@ -5,7 +5,9 @@ birth: "0050-01-01"
 death: "0135-01-01"
 nationality: "Jewish"
 occupation: ["Rabbi", "Scholar", "Martyr"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Akiva.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Akiva.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rabbi_Akiva"
 lastUpdated: "2026-02-21"

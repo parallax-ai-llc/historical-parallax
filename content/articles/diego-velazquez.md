@@ -6,6 +6,8 @@ death: "1660-08-06"
 nationality: "Spain"
 occupation: ["Painter", "Court Artist", "Royal Chamberlain"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Diego_Vel%C3%A1zquez_Autorretrato_45_x_38_cm_-_Colecci%C3%B3n_Real_Academia_de_Bellas_Artes_de_San_Carlos_-_Museo_de_Bellas_Artes_de_Valencia.jpg/800px-Diego_Vel%C3%A1zquez_Autorretrato_45_x_38_cm_-_Colecci%C3%B3n_Real_Academia_de_Bellas_Artes_de_San_Carlos_-_Museo_de_Bellas_Artes_de_Valencia.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADiego_Vel%C3%A1zquez_Autorretrato_45_x_38_cm_-_Colecci%C3%B3n_Real_Academia_de_Bellas_Artes_de_San_Carlos_-_Museo_de_Bellas_Artes_de_Valencia.jpg"
+imageCredit: "Diego Velázquez, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez"
 lastUpdated: "2025-12-29"

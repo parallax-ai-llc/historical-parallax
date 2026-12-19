@@ -6,6 +6,9 @@ occupation: ["YouTube Group", "Content Creators", "Entertainers"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dude_Perfect"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/12/Dude_Perfect_logo.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dude_Perfect_logo.svg"
+imageCredit: "Dude Perfect, Public domain"
 ---
 
 ## Summary

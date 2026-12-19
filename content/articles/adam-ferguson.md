@@ -6,6 +6,8 @@ death: "1816-02-22"
 nationality: "Scottish"
 occupation: ["Philosopher", "Historian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/ProfAdamFerguson.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AProfAdamFerguson.jpg"
+imageCredit: "Joshua Reynolds, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adam_Ferguson"
 lastUpdated: "2026-03-17"

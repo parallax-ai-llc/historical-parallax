@@ -6,6 +6,8 @@ death: "1920-09-28"
 nationality: "Korea"
 occupation: ["Independence Activist", "Student", "Revolutionary", "Martyr"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Ryu_Gwan-sun.jpg/970px-Ryu_Gwan-sun.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARyu_Gwan-sun.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yu_Gwan-sun"
 lastUpdated: "2026-12-19"

@@ -6,6 +6,8 @@ death: "0873-01-01"
 nationality: "Arab-Iraqi"
 occupation: ["Philosopher", "Mathematician", "Physician", "Polymath"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Stamp_IQ_1962_6f.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AStamp_IQ_1962_6f.jpg"
+imageCredit: "Iraq Post, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Al-Kindi"
 lastUpdated: "2026-02-21"

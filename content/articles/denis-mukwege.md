@@ -6,6 +6,9 @@ occupation: ["Gynecologist", "Human Rights Activist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Denis_Mukwege"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Denis_Mukwege_2018.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Denis_Mukwege_2018.jpg"
+imageCredit: "Foreign and Commonwealth Office, CC BY 2.0"
 ---
 
 ## Summary

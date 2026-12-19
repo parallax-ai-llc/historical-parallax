@@ -6,6 +6,8 @@ birth: "1975-01-01"
 nationality: "Singapore"
 occupation: ["Author", "Journalist", "Professor", "Editor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Cheryl_Lu-Lien_Tan_Author_Photo.jpg/800px-Cheryl_Lu-Lien_Tan_Author_Photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Cheryl_Lu-Lien_Tan_Author_Photo.jpg"
+imageCredit: "ATigerintheKitchen, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cheryl_Lu-Lien_Tan"
 lastUpdated: "2026-01-08"

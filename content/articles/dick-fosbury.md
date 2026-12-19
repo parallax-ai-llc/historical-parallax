@@ -5,7 +5,9 @@ birth: "1947-03-06"
 death: "2023-03-12"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "High Jumper"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Dick_Fosbury_1968.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dick_Fosbury_1968.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dick_Fosbury"
 lastUpdated: "2026-02-26"

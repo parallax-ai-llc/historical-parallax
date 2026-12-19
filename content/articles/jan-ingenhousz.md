@@ -5,7 +5,9 @@ birth: "1730-12-08"
 death: "1799-09-07"
 nationality: "Dutch-British"
 occupation: ["Physiologist", "Biologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cf/Jan_Ingenhousz.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jan_Ingenhousz.jpg"
+imageCredit: "Unknnown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jan_Ingenhousz"
 lastUpdated: "2026-02-21"

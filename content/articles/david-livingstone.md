@@ -6,6 +6,8 @@ death: "1873-05-01"
 nationality: "Scotland"
 occupation: ["Missionary", "Explorer", "Physician", "Abolitionist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/33/David_Livingstone.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavid_Livingstone.jpg"
+imageCredit: "Thomas Annan / Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Livingstone"
 lastUpdated: "2025-12-31"

@@ -6,6 +6,8 @@ death: "1963-11-22"
 nationality: "United States"
 occupation: ["Historical Event", "Political", "American History"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/59/JFK_Motorcade_GettyImages-517330536.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJFK_Motorcade_GettyImages-517330536.jpg"
+imageCredit: "Walt Cisco, Dallas Morning News, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Assassination_of_JFK"
 lastUpdated: "2026-02-21"

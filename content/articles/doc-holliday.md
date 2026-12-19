@@ -6,6 +6,8 @@ death: "1887-11-08"
 nationality: "American"
 occupation: ["Dentist", "Gambler", "Gunfighter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/37/Doc_Holliday_in_Prescott_AZ.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADoc_Holliday_in_Prescott_AZ.jpg"
+imageCredit: "Template:D.F. Mitchell, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Doc_Holliday"
 lastUpdated: "2026-12-19"

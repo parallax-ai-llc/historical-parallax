@@ -5,7 +5,9 @@ birth: "1860-01-01"
 death: "N/A"
 nationality: "Italy"
 occupation: ["Criminal Organization"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/Ndrina_density_map-EN.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ndrina_density_map-EN.svg"
+imageCredit: "Espresso4, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/%27Ndrangheta"
 lastUpdated: "2026-02-26"

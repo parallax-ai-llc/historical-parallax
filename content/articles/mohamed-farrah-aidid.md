@@ -5,7 +5,9 @@ birth: "1934-12-15"
 death: "1996-08-01"
 nationality: "Somalia"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/%D0%9C%D0%BE%D1%85%D0%B0%D0%BC%D0%B5%D0%B4_%D0%A4%D0%B0%D1%80%D0%B0%D1%85_%D0%90%D0%B9%D0%B4%D0%B8%D0%B4.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D1%85%D0%B0%D0%BC%D0%B5%D0%B4_%D0%A4%D0%B0%D1%80%D0%B0%D1%85_%D0%90%D0%B9%D0%B4%D0%B8%D0%B4.jpg"
+imageCredit: "Administration of Aidid, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mohamed_Farrah_Aidid"
 lastUpdated: "2026-02-26"

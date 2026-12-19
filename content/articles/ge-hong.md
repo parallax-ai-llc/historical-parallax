@@ -5,7 +5,9 @@ birth: "0283-01-01"
 death: "0343-01-01"
 nationality: "Chinese"
 occupation: ["Alchemist", "Physician", "Scholar"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d1/Chinese_woodcut%2C_Famous_medical_figures%3B_Portrait_of_Ge_Hong_Wellcome_L0039323.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chinese_woodcut%2C_Famous_medical_figures%3B_Portrait_of_Ge_Hong_Wellcome_L0039323.jpg"
+imageCredit: "Gan Bozong (Tang period, 618-907), CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ge_Hong"
 lastUpdated: "2026-02-21"

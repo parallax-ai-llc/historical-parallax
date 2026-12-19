@@ -5,7 +5,9 @@ birth: "0600-01-01"
 death: "0600-01-01"
 nationality: "Indian"
 occupation: ["Physician", "Surgeon"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Susruta._Pen_drawing._Wellcome_V0006619.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Susruta._Pen_drawing._Wellcome_V0006619.jpg"
+imageCredit: "Unknown author, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sushruta"
 lastUpdated: "2026-02-26"

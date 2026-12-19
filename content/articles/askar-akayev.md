@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Kyrgyzstan"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Askar_Akaev_MoscowRia_08-2016_%28cropped_2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAskar_Akaev_MoscowRia_08-2016_(cropped_2).jpg"
+imageCredit: "A.Savin, FAL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Askar_Akayev"
 lastUpdated: "2026-02-26"

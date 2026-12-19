@@ -5,7 +5,9 @@ birth: "1905-03-05"
 death: "1982-02-01"
 nationality: "Indian"
 occupation: ["Linguist", "Cultural Leader", "Spiritual Figure"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Raghunath_Murmu_portrait.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Raghunath_Murmu_portrait.png"
+imageCredit: "Government of Odisha, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Raghunath_Murmu"
 lastUpdated: "2026-02-21"

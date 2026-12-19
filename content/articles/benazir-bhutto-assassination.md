@@ -5,7 +5,9 @@ birth: "2007-12-27"
 death: "Unknown"
 nationality: "Pakistan"
 occupation: ["Criminal Incident"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Benzir_Bhutto%27s_death_place_mark.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Benzir_Bhutto's_death_place_mark.JPG"
+imageCredit: "Khalid Mahmood, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Benazir_Bhutto_Assassination"
 lastUpdated: "2026-02-26"

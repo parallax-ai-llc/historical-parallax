@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/27/President_Ronald_Reagan_meets_with_aides_on_Iran-Contra_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_meets_with_aides_on_Iran-Contra_(cropped).jpg"
+imageCredit: "Series: Reagan White House Photographs, 1/20/1981 - 1/20/1989 Collection: White House Photographic Collection, 1/20/1981, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Iran-Contra_Affair"
 lastUpdated: "2026-02-26"

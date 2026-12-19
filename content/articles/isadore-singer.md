@@ -5,7 +5,9 @@ birth: "1924-05-03"
 death: "2021-02-11"
 nationality: "American"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/Isadore_Singer_1977_%28re-scanned_2%3B_border-less%29_%28cleaned%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Isadore_Singer_1977_(re-scanned_2%3B_border-less)_(cleaned)_(cropped).jpg"
+imageCredit: "George Bergman, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Isadore_Singer"
 lastUpdated: "2026-02-21"

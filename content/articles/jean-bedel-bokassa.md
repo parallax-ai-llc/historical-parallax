@@ -7,6 +7,8 @@ death: "1996-11-03"
 nationality: "Central African Republic"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e5/Bokassa_with_Ceausescu_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABokassa_with_Ceausescu_(cropped).jpg"
+imageCredit: "unknown, image comes from the National Archives, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean-Bedel_Bokassa"
 lastUpdated: "2026-12-19"

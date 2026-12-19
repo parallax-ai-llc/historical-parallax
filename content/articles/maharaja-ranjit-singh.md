@@ -5,7 +5,9 @@ birth: "1780-11-13"
 death: "1839-06-27"
 nationality: "Indian"
 occupation: ["Ruler", "Military Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Maharaj_Ranjit_Singh.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Maharaj_Ranjit_Singh.jpg"
+imageCredit: "Colonel James Skinner (1778-1841), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maharaja_Ranjit_Singh"
 lastUpdated: "2026-02-21"

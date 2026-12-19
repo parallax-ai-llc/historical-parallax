@@ -6,6 +6,8 @@ death: "1525-05-15"
 nationality: "Holy Roman Empire"
 occupation: ["Historical Event", "Revolution", "Rebellion"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Karte_bauernkrieg3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKarte_bauernkrieg3.jpg"
+imageCredit: "Sansculotte at German Wikipedia Later versions were uploaded by TMA-1, Wombat at de.wikipedia., CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peasants_War_Germany"
 lastUpdated: "2026-02-21"

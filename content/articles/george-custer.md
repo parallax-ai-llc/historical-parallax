@@ -6,6 +6,8 @@ death: "1876-06-25"
 nationality: "United States"
 occupation: ["Military Officer", "Cavalry Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d8/George_Armstrong_Custer.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGeorge_Armstrong_Custer.jpg"
+imageCredit: "Jose M. Mora (Little Bighorn Battlefield National Monument), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Armstrong_Custer"
 lastUpdated: "2025-12-27"

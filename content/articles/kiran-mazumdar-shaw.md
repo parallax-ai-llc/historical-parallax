@@ -6,6 +6,8 @@ death: "living"
 nationality: "Indian"
 occupation: ["Biotechnologist", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Kiran_Mazumdar-Shaw_HD2014_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kiran_Mazumdar-Shaw_HD2014_crop.jpg"
+imageCredit: "Sofia Negron, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kiran_Mazumdar-Shaw"
 lastUpdated: "2026-02-21"

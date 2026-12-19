@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Philippines"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/86/Islamic_State_-_East_Asia_Province.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIslamic_State_-_East_Asia_Province.svg"
+imageCredit: "أبو آسر, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abu_Sayyaf_Group"
 lastUpdated: "2026-02-26"

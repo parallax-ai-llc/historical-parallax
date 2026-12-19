@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Italian"
 occupation: ["Sculptor", "Installation Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/65/Museum_Boijmans_Van_Beuningen_2009-02-15_-_interior_-_02.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMuseum_Boijmans_Van_Beuningen_2009-02-15_-_interior_-_02.jpg"
+imageCredit: "Maurizio Cattelan, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maurizio_Cattelan"
 lastUpdated: "2026-02-21"

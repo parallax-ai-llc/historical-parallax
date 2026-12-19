@@ -6,6 +6,8 @@ death: "1861-06-13"
 nationality: "British"
 occupation: ["Anatomist", "Surgeon"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Henry_Gray_bw_photo_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHenry_Gray_bw_photo_portrait.jpg"
+imageCredit: "H. Pollock, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_Gray"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,9 @@ occupation: ["Fashion Designer", "Musician", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pharrell_Williams"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Pharrell_Williams_2024_%2854133384149%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pharrell_Williams_2024_(54133384149).jpg"
+imageCredit: "Web Summit/Ramsey Cardy/Sportsfile, CC BY 2.0"
 ---
 
 ## Summary

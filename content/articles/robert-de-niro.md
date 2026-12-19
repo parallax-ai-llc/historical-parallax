@@ -5,6 +5,8 @@ birth: "1943-08-17"
 nationality: "United States"
 occupation: ["Actor", "Producer", "Director", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/39/Robert_De_Niro_Cannes_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_De_Niro_Cannes_2016.jpg"
+imageCredit: "Georges Biard, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_De_Niro"
 lastUpdated: "2025-12-31"

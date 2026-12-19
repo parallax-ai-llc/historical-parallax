@@ -7,6 +7,9 @@ occupation: ["Oceanographer", "Engineer", "Explorer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jacques_Piccard"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Jacques_Piccard_%281979%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jacques_Piccard_(1979).jpg"
+imageCredit: "Koen Suyk / Anefo, CC0"
 ---
 
 ## Summary

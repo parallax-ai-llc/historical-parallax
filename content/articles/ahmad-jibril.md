@@ -5,7 +5,9 @@ birth: "1938-01-01"
 death: "2021-07-07"
 nationality: "Palestine"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Ahmed_Jibril_2015-01-26.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ahmed_Jibril_2015-01-26.jpg"
+imageCredit: "Khamenei.ir, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ahmad_Jibril"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "2014-07-16"
 nationality: "German"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/92/Aldi_Essen-Schonnebeck.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAldi_Essen-Schonnebeck.jpg"
+imageCredit: "The original uploader was USt at German Wikipedia., CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Karl_Albrecht"
 lastUpdated: "2026-02-21"

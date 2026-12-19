@@ -6,6 +6,8 @@ death: "1986-01-28"
 nationality: "American"
 occupation: ["Teacher", "Astronaut"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/ChristaMcAuliffe_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChristaMcAuliffe_(cropped).jpg"
+imageCredit: "NASA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Christa_McAuliffe"
 lastUpdated: "2026-02-26"

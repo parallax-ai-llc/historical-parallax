@@ -5,7 +5,9 @@ birth: "1922-01-09"
 death: "1984-03-26"
 nationality: "Guinea"
 occupation: ["Dictator", "Mass Murderer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/Ahmed_Seko%C3%BA_in_1962_at_White_House_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ahmed_Seko%C3%BA_in_1962_at_White_House_cropped.jpg"
+imageCredit: "Robert Knudsen. White House Photographs. John F. Kennedy Presidential Library and Museum, Boston, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ahmed_S%C3%A9kou_Tour%C3%A9"
 lastUpdated: "2026-02-26"

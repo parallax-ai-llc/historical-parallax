@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russia"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Intelligence_Community_Assessment_-_Assessing_Russian_Activities_and_Intentions_in_Recent_US_Elections.pdf"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIntelligence_Community_Assessment_-_Assessing_Russian_Activities_and_Intentions_in_Recent_US_Elections.pdf"
+imageCredit: "Office of the Director of National Intelligence, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Russian_Election_Interference"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Entrepreneur", "Technology commercialization expert"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/LEEDUKHWA3_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALEEDUKHWA3_(cropped).jpg"
+imageCredit: "Kinocine, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Min-hwa"
 lastUpdated: "2026-02-21"

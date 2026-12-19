@@ -5,7 +5,9 @@ birth: "1968-09-10"
 death: "living"
 nationality: "Argentine"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/JuanMaldacena.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:JuanMaldacena.jpg"
+imageCredit: "Lumidek at English Wikipedia, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Juan_Maldacena"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1892-01-23"
 nationality: "Japan"
 occupation: ["Political Theorist", "Democratic Activist", "Constitutional Scholar", "Member of Parliament", "Journalist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Ueki_Emori.jpg/440px-Ueki_Emori.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AUeki_Emori.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ueki_Emori"
 lastUpdated: "2026-01-08"

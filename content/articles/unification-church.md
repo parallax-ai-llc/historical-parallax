@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "South Korea"
 occupation: ["Criminal Event"]
-image: "https://upload.wikimedia.org/wikipedia/en/f/f4/Logo_of_the_Family_Federation_for_World_Peace_and_Unification.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Sun_Myung_Moon_and_Hak_Ja_Han.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sun_Myung_Moon_and_Hak_Ja_Han.jpg"
+imageCredit: "Unknown authorUnknown author; original uploader at en.wikipedia was Steve Dufour at en.wikipedia., CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Unification_Church"
 lastUpdated: "2026-02-26"

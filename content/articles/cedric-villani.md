@@ -7,6 +7,8 @@ death: "living"
 nationality: "French"
 occupation: ["Mathematician", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/73/Cedric_Villani_at_his_office_2015_n3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACedric_Villani_at_his_office_2015_n3.jpg"
+imageCredit: "Marie-Lan Nguyen, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cedric_Villani"
 lastUpdated: "2026-12-19"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Sierra Leonean"
 occupation: ["Biomedical engineer", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/04/David_Moinina_Sengeh_-_2022_%2852536514763%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavid_Moinina_Sengeh_-_2022_(52536514763)_(cropped).jpg"
+imageCredit: "Foreign, Commonwealth &amp; Development Office, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Sengeh"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1508-01-02"
 death: "1582-01-13"
 nationality: "Mongolia"
 occupation: ["Khan", "Military Leader", "Patron of Buddhism"]
-image: "https://commons.wikimedia.org/wiki/Category:Altan_Khan"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Altan_Khan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Altan_Khan.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Altan_Khan"
 lastUpdated: "2026-01-08"

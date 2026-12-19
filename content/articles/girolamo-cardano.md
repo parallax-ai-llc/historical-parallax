@@ -5,7 +5,9 @@ birth: "1501-09-24"
 death: "1576-09-21"
 nationality: "Italian"
 occupation: ["Mathematician", "Physician", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Girolamo_Cardano._Stipple_engraving_by_R._Cooper._Wellcome_V0001004.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Girolamo_Cardano._Stipple_engraving_by_R._Cooper._Wellcome_V0001004.jpg"
+imageCredit: "Unknown author, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Girolamo_Cardano"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1952-10-24"
 death: "N/A (Imprisoned)"
 nationality: "Mexico"
 occupation: ["Drug Lord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Rafael_Caro_Quintero.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rafael_Caro_Quintero.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rafael_Caro_Quintero"
 lastUpdated: "2026-02-21"

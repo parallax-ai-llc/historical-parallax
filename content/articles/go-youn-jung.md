@@ -6,6 +6,9 @@ occupation: ["Actress"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Go_Youn-jung"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/93/073126_Go_Younjung_at_the_5th_Blue_Dragon_Series_Awards_02.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:073126_Go_Younjung_at_the_5th_Blue_Dragon_Series_Awards_02.jpg"
+imageCredit: "K-POPIT 케이팝잇, CC BY 4.0"
 ---
 
 ## Summary

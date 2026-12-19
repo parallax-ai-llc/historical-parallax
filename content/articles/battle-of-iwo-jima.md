@@ -5,7 +5,9 @@ birth: "1945-02-19"
 death: "1945-03-26"
 nationality: "Japan"
 occupation: ["Historical Event", "Battle", "World War II"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b0/Raising_the_Flag_on_Iwo_Jima%2C_larger_-_edit1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Raising_the_Flag_on_Iwo_Jima%2C_larger_-_edit1.jpg"
+imageCredit: "Joe Rosenthal, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Iwo_Jima"
 lastUpdated: "2026-02-21"

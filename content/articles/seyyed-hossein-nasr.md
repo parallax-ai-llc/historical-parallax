@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Iranian-American"
 occupation: ["Philosopher", "Scholar", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Hossein_nasr.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHossein_nasr.jpg"
+imageCredit: "Tariqabjotu at English Wikipedia, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Seyyed_Hossein_Nasr"
 lastUpdated: "2026-02-21"

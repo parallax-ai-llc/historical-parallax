@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Financier"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c6/53rd_St_6th_Av_td_19_-_CBS_Building.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A53rd_St_6th_Av_td_19_-_CBS_Building.jpg"
+imageCredit: "Tdorante10, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Schwab"
 lastUpdated: "2026-02-21"

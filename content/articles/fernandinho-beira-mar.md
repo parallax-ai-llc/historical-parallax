@@ -5,7 +5,9 @@ birth: "1967-04-21"
 death: "Unknown"
 nationality: "Brazil"
 occupation: ["Drug Lord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dc/Luiz_Fernando_da_Costa%2C_mais_conhecido_como_Fernandinho_Beira-Mar_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Luiz_Fernando_da_Costa%2C_mais_conhecido_como_Fernandinho_Beira-Mar_(cropped).jpg"
+imageCredit: "Polícia Federal, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fernandinho_Beira-Mar"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1879-07-13"
 death: "1962-06-08"
 nationality: "French"
 occupation: ["Civil Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/27/Eug%C3%A8ne_Freyssinet_uniforme_%C3%A9cole_polytechnique.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Freyssinet_uniforme_%C3%A9cole_polytechnique.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Freyssinet"
 lastUpdated: "2026-02-21"

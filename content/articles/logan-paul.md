@@ -6,6 +6,9 @@ occupation: ["Content Creator", "Boxer", "Entrepreneur"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Logan_Paul"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Logan_Paul_in_2026_%28crop%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Logan_Paul_in_2026_(crop).jpg"
+imageCredit: "U.S. Air Force Staff Sgt. Eugene Oliver, Public domain"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "183 BC"
 nationality: "Roman Republic"
 occupation: ["Military General", "Consul", "Statesman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/30/Escipi%C3%B3n_africano.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEscipi%C3%B3n_africano.JPG"
+imageCredit: "Miguel Hermoso Cuesta, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Scipio_Africanus"
 lastUpdated: "2025-12-20"

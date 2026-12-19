@@ -5,6 +5,8 @@ birth: "1964-08-15"
 nationality: "United States"
 occupation: ["Philanthropist", "Businesswoman", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Melinda_Gates_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMelinda_Gates_2014.jpg"
+imageCredit: "Ministry of Women and Child Development, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Melinda_French_Gates"
 lastUpdated: "2026-12-19"

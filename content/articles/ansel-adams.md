@@ -5,7 +5,9 @@ birth: "1902-02-20"
 death: "1984-04-22"
 nationality: "American"
 occupation: ["Photographer", "Environmentalist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Ansel_Adams_and_camera.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ansel_Adams_and_camera.jpg"
+imageCredit: "J. Malcolm Greany, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ansel_Adams"
 lastUpdated: "2026-02-21"

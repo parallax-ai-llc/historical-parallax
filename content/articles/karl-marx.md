@@ -5,6 +5,8 @@ death: "1883-03-14"
 nationality: "German (stateless)"
 occupation: ["Philosopher", "Economist", "Historian", "Revolutionary"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Karl_Marx_001.jpg/800px-Karl_Marx_001.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKarl_Marx_001.jpg"
+imageCredit: "John Jabez Edwin Mayall, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Karl_Marx"
 lastUpdated: "2025-12-22"

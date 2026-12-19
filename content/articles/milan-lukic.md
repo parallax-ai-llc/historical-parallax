@@ -6,6 +6,8 @@ birth: "1967-09-06"
 nationality: "Bosnia and Herzegovina"
 occupation: ["War Criminal", "Paramilitary Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dc/LUKIC_Milan_copy.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALUKIC_Milan_copy.jpg"
+imageCredit: "http://www.state.gov, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Milan_Lukic"
 lastUpdated: "2026-12-19"

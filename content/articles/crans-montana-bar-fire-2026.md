@@ -6,6 +6,8 @@ death: "2026-01-01"
 nationality: "Switzerland"
 occupation: ["Disaster", "Nightclub Fire"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/93/Le_Constellation_-_2_janvier_2026.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALe_Constellation_-_2_janvier_2026.jpg"
+imageCredit: "Christian David, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2026_Crans-Montana_bar_fire"
 lastUpdated: "2026-10-02"

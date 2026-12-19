@@ -7,6 +7,8 @@ death: "Unknown"
 nationality: "Russia"
 occupation: ["Oligarch"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Roman_Abramovich_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARoman_Abramovich_(cropped).png"
+imageCredit: "Marina Lystseva, GFDL 1.2"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roman_Abramovich"
 lastUpdated: "2026-12-19"

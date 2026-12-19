@@ -6,6 +6,9 @@ occupation: ["Princess of Wales", "Humanitarian", "Icon"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diana,_Princess_of_Wales"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Diana%2C_Princess_of_Wales_1997_%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Diana%2C_Princess_of_Wales_1997_(2).jpg"
+imageCredit: "John Mathew Smith &amp; www.celebrity-photos.com from Laurel Maryland, USA (Archived link), CC BY-SA 2.0"
 ---
 
 ## Summary

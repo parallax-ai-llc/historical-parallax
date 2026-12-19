@@ -5,7 +5,9 @@ birth: "1967-01-01"
 death: "2021-01-09"
 nationality: "United States"
 occupation: ["Suicide Victim"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Howard_Liebengood.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Howard_Liebengood.jpg"
+imageCredit: "US Government Printing Office, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Howard_Liebengood"
 lastUpdated: "2026-02-26"

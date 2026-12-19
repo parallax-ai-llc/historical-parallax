@@ -6,6 +6,8 @@ death: "1997-06-25"
 nationality: "France"
 occupation: ["Oceanographer", "Naval Officer", "Filmmaker", "Inventor", "Environmental Activist", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Jacques-Yves_Cousteau.jpg/800px-Jacques-Yves_Cousteau.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJacques-Yves_Cousteau.jpg"
+imageCredit: "NASA employee, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jacques_Cousteau"
 lastUpdated: "2025-12-31"

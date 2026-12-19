@@ -6,6 +6,8 @@ death: "1954-05-14"
 nationality: "Germany"
 occupation: ["Military Officer", "General", "Military Theorist", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Bundesarchiv_Bild_101I-139-1112-17%2C_Heinz_Guderian.jpg/800px-Bundesarchiv_Bild_101I-139-1112-17%2C_Heinz_Guderian.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_101I-139-1112-17%2C_Heinz_Guderian.jpg"
+imageCredit: "Ludwig Knobloch, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Heinz_Guderian"
 lastUpdated: "2025-12-27"

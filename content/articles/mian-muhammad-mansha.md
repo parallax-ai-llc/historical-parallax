@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Pakistani"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Mian_Muhammad_Mansha.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMian_Muhammad_Mansha.jpg"
+imageCredit: "Azhariqbal73, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mian_Muhammad_Mansha"
 lastUpdated: "2026-02-21"

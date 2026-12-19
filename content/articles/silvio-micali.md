@@ -5,7 +5,9 @@ birth: "1954-10-13"
 death: "Unknown"
 nationality: "Italian-American"
 occupation: ["Computer Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b0/Silvio_Micali.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Silvio_Micali.jpg"
+imageCredit: "Rguillou228, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Silvio_Micali"
 lastUpdated: "2026-02-21"

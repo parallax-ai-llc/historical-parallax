@@ -7,6 +7,8 @@ death: "1989-04-22"
 nationality: "Italian-American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/41/Segre.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASegre.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emilio_Segr%C3%A8"
 lastUpdated: "2026-12-19"

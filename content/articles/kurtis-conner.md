@@ -4,6 +4,8 @@ birth: "1994-05-04"
 nationality: "Canadian"
 occupation: ["YouTuber", "Comedian", "Content Creator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9d/Kurtis_Conner_2022_%28cropped%29_6.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKurtis_Conner_2022_(cropped)_6.png"
+imageCredit: "User of the 2 Danny 2 Furious YouTube channel (https://www.youtube.com/channel/UCoo-9GEm2mpyYIXSptrKIpA), CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kurtis_Conner"
 lastUpdated: "2026-03-12"

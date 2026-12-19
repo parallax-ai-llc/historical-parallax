@@ -5,6 +5,8 @@ birth: "1961-08-04"
 nationality: "United States"
 occupation: ["Politician", "Lawyer", "Author", "44th President of the United States"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/President_Barack_Obama.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APresident_Barack_Obama.jpg"
+imageCredit: "Official White House Photo by Pete Souza, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Barack_Obama"
 lastUpdated: "2025-12-21"

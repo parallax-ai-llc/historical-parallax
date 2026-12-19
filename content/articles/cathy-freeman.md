@@ -5,7 +5,9 @@ birth: "1973-02-16"
 death: "Unknown"
 nationality: "Australian"
 occupation: ["Athlete", "Olympic Champion", "Sprinter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Cathy_Freeman_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Cathy_Freeman_(cropped).jpg"
+imageCredit: "Jason Pini/AusAID, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cathy_Freeman"
 lastUpdated: "2026-02-26"

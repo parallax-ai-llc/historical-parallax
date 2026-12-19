@@ -6,6 +6,8 @@ death: "1955-03-11"
 nationality: "Scotland"
 occupation: ["Bacteriologist", "Physician", "Microbiologist", "Pharmacologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Synthetic_Production_of_Penicillin_TR1468.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASynthetic_Production_of_Penicillin_TR1468.jpg"
+imageCredit: "Official photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alexander_Fleming"
 lastUpdated: "2025-12-28"

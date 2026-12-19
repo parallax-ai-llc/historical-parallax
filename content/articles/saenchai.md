@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Thai"
 occupation: ["Athlete", "Muay Thai Fighter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/SaenchaiSorKingstar.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASaenchaiSorKingstar.jpg"
+imageCredit: "Marty Rockatansky at English Wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Saenchai"
 lastUpdated: "2026-02-26"

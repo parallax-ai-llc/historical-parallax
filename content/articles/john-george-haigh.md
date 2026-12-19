@@ -6,6 +6,8 @@ death: "1949-08-10"
 nationality: "United Kingdom"
 occupation: ["Serial Killer", "Con Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/08/John_George_Haigh_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_George_Haigh_(3x4_cropped).jpg"
+imageCredit: "Sussex Constabulary, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_George_Haigh"
 lastUpdated: "2026-02-21"

@@ -5,6 +5,8 @@ birth: "1955-09-14"
 nationality: "United States, Peru, Vatican City"
 occupation: ["Pope", "Catholic Bishop", "Augustinian Friar", "Canon Lawyer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6f/Pope_Leo_XIV_3_%283x4_cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APope_Leo_XIV_3_(3x4_cropped).png"
+imageCredit: "Edgar Beltrán, The Pillar, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pope_Leo_XIV"
 lastUpdated: "2026-12-19"

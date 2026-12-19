@@ -5,7 +5,9 @@ birth: "1688-01-01"
 death: "1718-12-10"
 nationality: "Barbados"
 occupation: ["Pirate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/Bonnet.gif"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bonnet.gif"
+imageCredit: "Captain Charles Johnson, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stede_Bonnet"
 lastUpdated: "2026-02-26"

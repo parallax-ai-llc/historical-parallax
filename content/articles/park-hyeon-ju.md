@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Financial engineer", "Fintech pioneer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Kim_Min-ju_at_Undercover_High_School_promotions_03.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKim_Min-ju_at_Undercover_High_School_promotions_03.png"
+imageCredit: "https://www.youtube.com/@_TV10, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Park_Hyeon-ju"
 lastUpdated: "2026-02-21"

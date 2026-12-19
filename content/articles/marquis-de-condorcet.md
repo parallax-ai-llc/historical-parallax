@@ -7,6 +7,9 @@ occupation: ["Mathematician", "Philosopher", "Political Scientist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marquis_de_Condorcet"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/Nicolas_de_Condorcet.PNG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nicolas_de_Condorcet.PNG"
+imageCredit: "Unidentified painter / Formerly attributed to Jean-Baptiste Greuze, Public domain"
 ---
 
 ## Summary

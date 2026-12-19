@@ -6,6 +6,8 @@ death: "1957-11-04"
 nationality: "Persian-British"
 occupation: ["Religious Leader", "Translator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Shoghi_Effendi2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShoghi_Effendi2.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shoghi_Effendi"
 lastUpdated: "2026-02-21"

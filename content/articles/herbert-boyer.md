@@ -5,7 +5,9 @@ birth: "1936-07-10"
 death: "Unknown"
 nationality: "American"
 occupation: ["Biochemist", "Entrepreneur"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Dr._Herbert_Boyer.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dr._Herbert_Boyer.jpg"
+imageCredit: "Crystal Rictor 12, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Herbert_Boyer"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "2019-04-08"
 nationality: "South Korea"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Yang_Ho_Cho_photo_at_KE.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYang_Ho_Cho_photo_at_KE.jpg"
+imageCredit: "jae joon lee, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cho_Yang-ho_Korean_Air"
 lastUpdated: "2026-02-26"

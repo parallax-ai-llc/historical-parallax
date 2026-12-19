@@ -5,7 +5,9 @@ birth: "1942-12-01"
 death: "N/A (Imprisoned)"
 nationality: "China"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/64/Zhou_Yongkang.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zhou_Yongkang.jpg"
+imageCredit: "Barry Bahler, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhou_Yongkang"
 lastUpdated: "2026-02-21"

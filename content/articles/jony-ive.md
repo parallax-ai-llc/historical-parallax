@@ -4,6 +4,8 @@ birth: "1967-02-27"
 nationality: "British"
 occupation: ["Industrial Designer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Jonathan_Ive_%28OTRS%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJonathan_Ive_(OTRS).jpg"
+imageCredit: "Marcus Dawes https://www.marcusdawes.com marcus@marcusdawes.com, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jony_Ive"
 lastUpdated: "2026-03-12"

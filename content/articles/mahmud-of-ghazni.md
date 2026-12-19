@@ -5,7 +5,9 @@ birth: "0971-11-02"
 death: "1030-04-30"
 nationality: "Afghanistan"
 occupation: ["Historical Criminal", "Conqueror"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Mahmud_of_Ghazni%2C_Ghaznavid_ruler%2C_conquering_Qasdar_%28modern_Khuzdar%29_in_India%2C_miniature_from_the_Jami%CA%BF_al-Tawarikh_of_Rashid_al-Din_Il-Khanid_Tabriz_Ms_Or_20_f.108v.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mahmud_of_Ghazni%2C_Ghaznavid_ruler%2C_conquering_Qasdar_(modern_Khuzdar)_in_India%2C_miniature_from_the_Jami%CA%BF_al-Tawarikh_of_Rashid_al-Din_Il-Khanid_Tabriz_Ms_Or_20_f.108v.jpg"
+imageCredit: "1314-15, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
 lastUpdated: "2026-02-26"

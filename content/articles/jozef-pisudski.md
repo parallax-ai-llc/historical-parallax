@@ -7,6 +7,8 @@ death: "1935-05-12"
 nationality: "Poland"
 occupation: ["Military Commander", "Statesman", "Revolutionary", "Chief of State"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Jozef_Pilsudski1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJozef_Pilsudski1.jpg"
+imageCredit: "Witold Pikiel, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Józef_Piłsudski"
 lastUpdated: "2025-12-25"

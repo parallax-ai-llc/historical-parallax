@@ -6,6 +6,8 @@ death: "1804-02-16"
 nationality: "Japanese"
 occupation: ["Astronomer", "Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/Grave_of_Takahashi_Yoshitoki_%28Genkuji_Taito%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGrave_of_Takahashi_Yoshitoki_(Genkuji_Taito).jpg"
+imageCredit: "Nekosuki600 at Japanese Wikipedia, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Takahashi_Yoshitoki"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1986-06-01"
 death: "2017-06-03"
 nationality: "Morocco"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/London_Bridge_%289691084663%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:London_Bridge_(9691084663).jpg"
+imageCredit: "Digital-Designs, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rachid_Redouane"
 lastUpdated: "2026-02-26"

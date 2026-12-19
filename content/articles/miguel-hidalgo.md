@@ -6,6 +6,8 @@ death: "1811-07-30"
 nationality: "Mexico"
 occupation: ["Catholic Priest", "Revolutionary Leader", "Military Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Miguel_Hidalgo_y_Costilla.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMiguel_Hidalgo_y_Costilla.jpg"
+imageCredit: "Posada, José Guadalupe (1852-1913), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Miguel_Hidalgo_y_Costilla"
 lastUpdated: "2025-12-20"

@@ -5,7 +5,9 @@ birth: "1930-10-09"
 death: "Unknown"
 nationality: "Turkish"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Rahmi_Ko%C3%A7.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rahmi_Ko%C3%A7.jpg"
+imageCredit: "Nicoleon, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rahmi_Koc"
 lastUpdated: "2026-02-21"

@@ -4,6 +4,8 @@ birth: "1971-10-25"
 nationality: "Turkish"
 occupation: ["Novelist", "Essayist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Elif_Shafak_photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AElif_Shafak_photo.jpg"
+imageCredit: "Acthom123, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elif_Shafak"
 lastUpdated: "2026-03-12"

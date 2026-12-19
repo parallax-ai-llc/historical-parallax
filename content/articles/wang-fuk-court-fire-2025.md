@@ -6,6 +6,8 @@ death: "2025-11-28"
 nationality: "Hong Kong"
 occupation: ["Disaster", "Building Fire"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/Wang_Fuk_Court_fire_2025_night_view_%28am370%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wang_Fuk_Court_fire_2025_night_view_(am370).png"
+imageCredit: "am730, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wang_Fuk_Court_fire"
 lastUpdated: "2026-10-02"

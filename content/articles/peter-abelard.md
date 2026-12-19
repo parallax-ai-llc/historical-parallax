@@ -6,6 +6,8 @@ death: "1142-04-21"
 nationality: "France"
 occupation: ["Philosopher", "Theologian", "Logician", "Composer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Peter_Abelard.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APeter_Abelard.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_Abelard"
 lastUpdated: "2025-12-29"

@@ -6,6 +6,9 @@ occupation: ["Basketball Player", "Athlete", "Power Forward"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zion_Williamson"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Zion_Williamson_2020_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zion_Williamson_2020_(cropped).jpg"
+imageCredit: "Erik Drost, CC BY 2.0"
 ---
 
 ## Summary

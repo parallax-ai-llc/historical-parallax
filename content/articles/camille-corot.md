@@ -5,7 +5,9 @@ birth: "1796-07-16"
 death: "1875-02-22"
 nationality: "French"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Camille_Corot_by_%C3%89tienne_Carjat.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Camille_Corot_by_%C3%89tienne_Carjat.jpg"
+imageCredit: "Étienne Carjat, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Camille_Corot"
 lastUpdated: "2026-02-21"

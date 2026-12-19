@@ -6,6 +6,8 @@ death: "1918-10-31"
 nationality: "Austrian"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEgon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg"
+imageCredit: "Egon Schiele, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Egon_Schiele"
 lastUpdated: "2026-02-21"

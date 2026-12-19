@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Central African Republic"
 occupation: ["Warlord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/44/Michel_Djotodia_in_2020.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMichel_Djotodia_in_2020.jpg"
+imageCredit: "VOA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michel_Djotodia"
 lastUpdated: "2026-02-26"

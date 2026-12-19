@@ -6,6 +6,9 @@ occupation: ["Comedian", "Actor", "Playwright"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Steve_Martin"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Steve_Martin%2C_2017-08-11_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Steve_Martin%2C_2017-08-11_(cropped).jpg"
+imageCredit: "Davidwbaker, CC BY-SA 4.0"
 ---
 
 ## Summary

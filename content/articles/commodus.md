@@ -6,6 +6,8 @@ death: "0192-12-31"
 nationality: "Roman Empire"
 occupation: ["Roman Emperor", "Gladiator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Commodus_Musei_Capitolini_MC1120.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACommodus_Musei_Capitolini_MC1120.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Commodus"
 lastUpdated: "2025-12-20"

@@ -6,6 +6,8 @@ death: "362-07-04"
 nationality: "Greece"
 occupation: ["Military General", "Statesman", "Theban Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Epaminondas.jpg/220px-Epaminondas.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEpaminondas.jpg"
+imageCredit: "Published by Guillaume Rouille (1518?-1589), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Epaminondas"
 lastUpdated: "2025-12-25"

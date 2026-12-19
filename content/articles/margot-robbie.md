@@ -6,6 +6,9 @@ occupation: ["Actress", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Margot_Robbie"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/90/Margot_Robbie_Wuthering_Heights_premiere_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Margot_Robbie_Wuthering_Heights_premiere_(cropped).jpg"
+imageCredit: "Ondine Goat, CC0"
 ---
 
 ## Summary

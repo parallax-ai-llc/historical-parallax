@@ -5,7 +5,9 @@ birth: "1963-05-30"
 death: "Unknown"
 nationality: "Iran"
 occupation: ["Political Prisoner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c9/Nasrin_Sotoudeh.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nasrin_Sotoudeh.jpg"
+imageCredit: "Hosseinronaghi, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nasrin_Sotoudeh"
 lastUpdated: "2026-02-26"

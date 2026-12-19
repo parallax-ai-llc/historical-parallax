@@ -6,6 +6,8 @@ death: "2018-10-15"
 nationality: "United States"
 occupation: ["Business Magnate", "Investor", "Philanthropist", "Computer Scientist", "Researcher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/43/Paul_Allen_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaul_Allen_2011.jpg"
+imageCredit: "Jordanatvulcan, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Allen"
 lastUpdated: "2025-12-31"

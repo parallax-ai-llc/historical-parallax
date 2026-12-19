@@ -5,7 +5,9 @@ birth: "1885-02-15"
 death: "1935-11-13"
 nationality: "China"
 occupation: ["Historical Criminal", "Warlord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e5/Sun_Chuanfang.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sun_Chuanfang.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sun_Chuanfang"
 lastUpdated: "2026-02-26"

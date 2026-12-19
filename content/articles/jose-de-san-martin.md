@@ -6,6 +6,8 @@ death: "1850-08-17"
 nationality: "Argentina"
 occupation: ["Military General", "Revolutionary Leader", "Statesman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Jose_de_San_Martin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJose_de_San_Martin.jpg"
+imageCredit: "Unidentified photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/José_de_San_Martín"
 lastUpdated: "2025-12-20"

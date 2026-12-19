@@ -5,7 +5,9 @@ birth: "1888-07-10"
 death: "1978-11-20"
 nationality: "Italian-Greek"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Giorgio_de_Chirico_%28portrait%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Giorgio_de_Chirico_(portrait).jpg"
+imageCredit: "Carl Van Vechten, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giorgio_de_Chirico"
 lastUpdated: "2026-02-21"

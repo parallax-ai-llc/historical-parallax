@@ -6,6 +6,9 @@ occupation: ["Music Producer", "Rapper", "DJ"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Swizz_Beatz"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/91/SwizzBeatz-byPhilipRomano.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:SwizzBeatz-byPhilipRomano.jpg"
+imageCredit: "PhilipRomanoPhoto, CC BY 4.0"
 ---
 
 ## Summary

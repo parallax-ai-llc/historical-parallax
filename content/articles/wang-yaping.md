@@ -6,6 +6,8 @@ death: "living"
 nationality: "Chinese"
 occupation: ["Astronaut", "Pilot"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8b/Wang_Yaping_in_2021.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wang_Yaping_in_2021.jpg"
+imageCredit: "China News Service, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wang_Yaping"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,9 @@ occupation: ["Streamer", "Content Creator", "Esports Player"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ninja_(streamer)"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Krystalogy%2C_Jess%2C_Ninja%2C_and_Typical_Gamer_relaxing_in_the_State_Farm_Gamerhood_%2852899874282%29_%283x4_cropped_on_Ninja_and_rotated%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Krystalogy%2C_Jess%2C_Ninja%2C_and_Typical_Gamer_relaxing_in_the_State_Farm_Gamerhood_(52899874282)_(3x4_cropped_on_Ninja_and_rotated).jpg"
+imageCredit: "State Farm, CC BY 2.0"
 ---
 
 ## Summary

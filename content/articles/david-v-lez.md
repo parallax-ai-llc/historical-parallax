@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Colombian-Brazilian"
 occupation: ["Entrepreneur", "Fintech"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/75/SAM_5134_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASAM_5134_(cropped).jpg"
+imageCredit: "Web Summit Rio from Rio de Janeiro, Brazil, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_V%C3%A9lez"
 lastUpdated: "2026-02-21"

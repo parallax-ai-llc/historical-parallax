@@ -5,7 +5,9 @@ birth: "1958-07-02"
 death: "Unknown"
 nationality: "Indian"
 occupation: ["Aerospace engineer", "Satellite designer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Mylswamy_Annadurai.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mylswamy_Annadurai.jpg"
+imageCredit: "Ram 121, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mylswamy_Annadurai"
 lastUpdated: "2026-02-21"

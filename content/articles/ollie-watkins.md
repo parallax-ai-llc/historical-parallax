@@ -4,6 +4,8 @@ birth: "1995-12-30"
 nationality: "English"
 occupation: ["Footballer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Manchester_United_v_Aston_Villa%2C_25_September_2021_%2817%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AManchester_United_v_Aston_Villa%2C_25_September_2021_(17)_(cropped).jpg"
+imageCredit: "Ardfern, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ollie_Watkins"
 lastUpdated: "2026-03-12"

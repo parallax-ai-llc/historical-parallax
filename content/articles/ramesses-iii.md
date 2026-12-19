@@ -5,7 +5,9 @@ birth: "-1217-01-01"
 death: "-1155-01-01"
 nationality: "Ancient Egypt"
 occupation: ["Victim of Conspiracy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/KhonsuTemple-Karnak-RamessesIII-2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:KhonsuTemple-Karnak-RamessesIII-2.jpg"
+imageCredit: "Asavaa, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ramesses_III"
 lastUpdated: "2026-02-26"

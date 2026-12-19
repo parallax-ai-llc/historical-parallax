@@ -6,6 +6,8 @@ death: "2018-07-06"
 nationality: "Japanese"
 occupation: ["Immunologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Kimishige_Ishizaka_19971212.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKimishige_Ishizaka_19971212.jpg"
+imageCredit: "日本学士院, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kimishige_Ishizaka"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Singaporean"
 occupation: ["Banker", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/02/Wee_Cho_Yaw_signature.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWee_Cho_Yaw_signature.svg"
+imageCredit: "Original: Wee Cho Yaw Vector: BenTanXiaoMing, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wee_Cho_Yaw"
 lastUpdated: "2026-02-21"

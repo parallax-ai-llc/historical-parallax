@@ -5,6 +5,8 @@ death: "1481-05-03"
 nationality: "Ottoman"
 occupation: ["Military Leader", "Sultan"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Bellini%2C_Gentile_-_Sultan_Mehmet_II.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABellini%2C_Gentile_-_Sultan_Mehmet_II.jpg"
+imageCredit: "Gentile Bellini, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mehmed_the_Conqueror"
 lastUpdated: "2026-03-12"

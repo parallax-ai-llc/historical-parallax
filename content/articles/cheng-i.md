@@ -6,6 +6,8 @@ death: "1807-11-16"
 nationality: "China"
 occupation: ["Pirate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/19/%E9%84%AD%E4%B8%80%E5%AB%82.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%E9%84%AD%E4%B8%80%E5%AB%82.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cheng_I"
 lastUpdated: "2026-02-26"

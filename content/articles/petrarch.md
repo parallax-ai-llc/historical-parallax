@@ -7,6 +7,9 @@ occupation: ["Poet", "Scholar", "Humanist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Petrarch"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Portrait_of_Francesco_Petrarca_%28called_Petrarch%29_-_French_school%2C_17th_century.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portrait_of_Francesco_Petrarca_(called_Petrarch)_-_French_school%2C_17th_century.jpg"
+imageCredit: "Unknown author, Public domain"
 ---
 
 ## Summary

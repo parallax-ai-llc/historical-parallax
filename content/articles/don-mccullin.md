@@ -6,6 +6,9 @@ occupation: ["Photographer", "War Photographer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Don_McCullin"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/Don_McCullin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Don_McCullin.jpg"
+imageCredit: "TV Brasil, CC BY 3.0 br"
 ---
 
 ## Summary

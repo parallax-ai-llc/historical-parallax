@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Myanmar"
 occupation: ["Drug Lords"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Wei_Hsueh-Kang.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWei_Hsueh-Kang.jpg"
+imageCredit: "U.S. State Department, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wei_Hsueh-kang"
 lastUpdated: "2026-02-21"

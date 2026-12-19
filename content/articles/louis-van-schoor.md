@@ -5,7 +5,9 @@ birth: "1953-01-01"
 death: "Unknown"
 nationality: "South Africa"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Louis_Van_Schoor_in_2024_Image_sourced_from_BBC_News.webp"
+imageSource: "https://commons.wikimedia.org/wiki/File:Louis_Van_Schoor_in_2024_Image_sourced_from_BBC_News.webp"
+imageCredit: "Viggosway, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Louis_van_Schoor"
 lastUpdated: "2026-02-26"

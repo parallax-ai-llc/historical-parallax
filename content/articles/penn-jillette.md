@@ -6,6 +6,9 @@ occupation: ["Magician", "Comedian", "Television Personality"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Penn_Jillette"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Penn_Jillette_%2828429961810%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Penn_Jillette_(28429961810)_(cropped).jpg"
+imageCredit: "Gage Skidmore from Peoria, AZ, United States of America, CC BY-SA 2.0"
 ---
 
 ## Summary

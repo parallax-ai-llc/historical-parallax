@@ -6,6 +6,8 @@ death: "2002-11-19"
 nationality: "Italy"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Ciancimino.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACiancimino.jpg"
+imageCredit: "The original uploader was Razzairpina at Italian Wikipedia., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vito_Ciancimino"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1954-02-09"
 death: "Unknown"
 nationality: "Australian"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/21/Gina_Rinehart_June_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gina_Rinehart_June_2015.jpg"
+imageCredit: "Minister for Trade and Investment The Hon Andrew Robb AO MP, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gina_Rinehart"
 lastUpdated: "2026-02-21"

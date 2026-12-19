@@ -5,7 +5,9 @@ birth: "1926-03-13"
 death: "2004-04-21"
 nationality: "Japanese"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Den_Fujita.webp"
+imageSource: "https://commons.wikimedia.org/wiki/File:Den_Fujita.webp"
+imageCredit: "Den Fujita, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Den_Fujita"
 lastUpdated: "2026-02-21"

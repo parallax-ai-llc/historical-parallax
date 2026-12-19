@@ -5,7 +5,9 @@ birth: "1971-09-13"
 death: "Unknown"
 nationality: "British"
 occupation: ["Entrepreneur", "Fashion Designer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/08/Stella_McCartney_2014_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stella_McCartney_2014_(cropped).jpg"
+imageCredit: "Foreign and Commonwealth Office, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stella_McCartney"
 lastUpdated: "2026-02-21"

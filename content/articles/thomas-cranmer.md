@@ -5,7 +5,9 @@ birth: "1489-07-02"
 death: "1556-03-21"
 nationality: "English"
 occupation: ["Archbishop", "Reformer", "Martyr"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Thomas_Cranmer_by_Gerlach_Flicke.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Thomas_Cranmer_by_Gerlach_Flicke.jpg"
+imageCredit: "Gerlach Flicke, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thomas_Cranmer"
 lastUpdated: "2026-02-21"

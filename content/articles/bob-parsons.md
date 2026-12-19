@@ -5,7 +5,9 @@ birth: "1950-11-25"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b2/Bob_Parsons_by_Gage_Skidmore.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bob_Parsons_by_Gage_Skidmore.jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bob_Parsons"
 lastUpdated: "2026-02-21"

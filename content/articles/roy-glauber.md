@@ -6,6 +6,8 @@ death: "2018-12-26"
 nationality: "American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Roy_Glauber.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Roy_Glauber.jpg"
+imageCredit: "Markus Pössel (User name: Mapos), CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roy_Glauber"
 lastUpdated: "2026-02-26"

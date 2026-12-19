@@ -6,6 +6,9 @@ occupation: ["Singer", "Actress"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Googoosh"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Googoosh_at_the_Hollywood_Bowl%2C_May_2018_08.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Googoosh_at_the_Hollywood_Bowl%2C_May_2018_08.jpg"
+imageCredit: "BBC Persian, CC BY 3.0"
 ---
 
 ## Summary

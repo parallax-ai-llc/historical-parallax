@@ -5,7 +5,9 @@ birth: "1938-02-24"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/30/Phil_Knight_at_White_House_event_1996_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Phil_Knight_at_White_House_event_1996_(cropped).png"
+imageCredit: "Department of Defense. Defense Information Systems Agency. White House Communications Agency. (06/25/1991 - ), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Phil_Knight"
 lastUpdated: "2026-02-21"

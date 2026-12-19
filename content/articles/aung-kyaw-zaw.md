@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Myanmar"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d1/Min_Aun_Hlaing_at_Tianjin_%282025%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMin_Aun_Hlaing_at_Tianjin_(2025)_(cropped).jpg"
+imageCredit: "Prime Minister's Office, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aung_Kyaw_Zaw"
 lastUpdated: "2026-02-26"

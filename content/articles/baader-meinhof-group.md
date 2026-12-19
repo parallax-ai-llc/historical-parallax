@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Germany"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/RAF-Logo.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARAF-Logo.svg"
+imageCredit: "Ratatosk, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Baader-Meinhof_Group"
 lastUpdated: "2026-02-26"

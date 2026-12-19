@@ -7,6 +7,8 @@ death: "2015-11-22"
 nationality: "South Korea"
 occupation: ["Politician", "President", "Democracy Activist", "National Assembly Member"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Kim_Young-sam_presidential_portrait.jpg/800px-Kim_Young-sam_presidential_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKim_Young-sam_presidential_portrait.jpg"
+imageCredit: "대한민국 국가기록원, KOGL Type 1"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Young-sam"
 lastUpdated: "2026-12-19"

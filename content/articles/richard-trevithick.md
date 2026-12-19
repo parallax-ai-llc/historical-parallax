@@ -5,7 +5,9 @@ birth: "1771-04-13"
 death: "1833-04-22"
 nationality: "British"
 occupation: ["Inventor", "Mining Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Richard_Trevithick_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Richard_Trevithick_portrait.jpg"
+imageCredit: "John Linnell, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Trevithick"
 lastUpdated: "2026-02-21"

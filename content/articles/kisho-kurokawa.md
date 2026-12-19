@@ -6,6 +6,8 @@ death: "2007-10-12"
 nationality: "Japanese"
 occupation: ["Architect", "Urban designer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/be/%E9%BB%92%E5%B7%9D%E7%B4%80%E7%AB%A0.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E9%BB%92%E5%B7%9D%E7%B4%80%E7%AB%A0.jpg"
+imageCredit: "文部科学省大臣官房人事課栄典班, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kisho_Kurokawa"
 lastUpdated: "2026-02-21"

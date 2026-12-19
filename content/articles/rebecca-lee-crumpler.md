@@ -5,7 +5,9 @@ birth: "1831-02-08"
 death: "1895-03-09"
 nationality: "American"
 occupation: ["Physician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/98/Crumpler_A-Book-of-Medical-Discourses.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Crumpler_A-Book-of-Medical-Discourses.jpg"
+imageCredit: "Rebecca Lee Crumpler, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rebecca_Lee_Crumpler"
 lastUpdated: "2026-02-21"

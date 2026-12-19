@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Nigeria"
 occupation: ["Corrupt Official"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Treasury%27s_meeting_with_Nigerian_President_Muhammadu_Buhari_%2819918041535%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATreasury's_meeting_with_Nigerian_President_Muhammadu_Buhari_(19918041535)_(cropped).jpg"
+imageCredit: "U.S. Department of the Treasury, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emefiele_Godwin"
 lastUpdated: "2026-02-26"

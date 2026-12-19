@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "French"
 occupation: ["Banker", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Lagarde_ECB_Portrait_2019.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALagarde_ECB_Portrait_2019.jpg"
+imageCredit: "Lemrich / European Central Bank, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Christine_Lagarde"
 lastUpdated: "2026-02-21"

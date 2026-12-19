@@ -6,6 +6,8 @@ death: "1911-04-10"
 nationality: "Lithuanian"
 occupation: ["Painter", "Composer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c7/Mikalojus_Konstantinas_%C4%8Ciurlionis_photo_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMikalojus_Konstantinas_%C4%8Ciurlionis_photo_portrait.jpg"
+imageCredit: "S.Fleury, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mikalojus_Konstantinas_Ciurlionis"
 lastUpdated: "2026-02-21"

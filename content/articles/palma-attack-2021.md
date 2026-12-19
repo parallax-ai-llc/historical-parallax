@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mozambique"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Torched_building_in_Palma.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Torched_building_in_Palma.png"
+imageCredit: "VOA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Palma_Attack_2021"
 lastUpdated: "2026-02-26"

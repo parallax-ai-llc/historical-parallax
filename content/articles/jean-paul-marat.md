@@ -6,6 +6,8 @@ death: "1793-07-13"
 nationality: "France"
 occupation: ["Physician", "Journalist", "Revolutionary Leader", "Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Death_of_Marat_by_David.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Death_of_Marat_by_David.jpg"
+imageCredit: "Jacques-Louis David, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean-Paul_Marat"
 lastUpdated: "2025-12-21"

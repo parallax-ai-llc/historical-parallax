@@ -6,6 +6,8 @@ death: "1392-09-25"
 nationality: "Russian"
 occupation: ["Monk", "Abbot", "Saint"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/61/Sergius_of_Radonezh_vita_icon_%2817_c.%2C_Yaroslavl_museum%29_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASergius_of_Radonezh_vita_icon_(17_c.%2C_Yaroslavl_museum)_2.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sergius_of_Radonezh"
 lastUpdated: "2026-02-21"

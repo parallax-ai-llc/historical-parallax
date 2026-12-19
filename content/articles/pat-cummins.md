@@ -4,6 +4,8 @@ birth: "1993-05-08"
 nationality: "Australian"
 occupation: ["Cricketer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/69/Pat_Cummins_fielding_Ashes_2021_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APat_Cummins_fielding_Ashes_2021_(cropped).jpg"
+imageCredit: "SirWellsy99, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pat_Cummins"
 lastUpdated: "2026-03-12"

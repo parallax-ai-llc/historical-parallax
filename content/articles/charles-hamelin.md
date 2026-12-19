@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Canadian"
 occupation: ["Athlete", "Olympic Champion", "Short Track Speed Skater"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Charleshamelin.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharleshamelin.png"
+imageCredit: "The original uploader was Krazytea at English Wikipedia., CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Hamelin"
 lastUpdated: "2026-02-26"

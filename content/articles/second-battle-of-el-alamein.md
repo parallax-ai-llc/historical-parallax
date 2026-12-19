@@ -6,6 +6,8 @@ death: "1942-11-11"
 nationality: "Egypt"
 occupation: ["Historical Event", "Battle", "World War II"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b9/El_Alamein_1942_-_British_infantry.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEl_Alamein_1942_-_British_infantry.jpg"
+imageCredit: "Len Chetwyn, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Second_Battle_of_El_Alamein"
 lastUpdated: "2026-02-21"

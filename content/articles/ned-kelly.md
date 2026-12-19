@@ -5,7 +5,9 @@ birth: "1855-06-01"
 death: "1880-11-11"
 nationality: "Australia"
 occupation: ["Outlaw", "Bushranger"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/Ned_Kelly_in_1880.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ned_Kelly_in_1880.png"
+imageCredit: "Australian News and Information Bureau, Canberra, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ned_Kelly"
 lastUpdated: "2026-02-21"

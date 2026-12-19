@@ -6,6 +6,9 @@ occupation: ["Fashion Model"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gisele_B%C3%BCndchen"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/45/Gisele_Bundchen2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gisele_Bundchen2.jpg"
+imageCredit: "Tiago Chediak, CC BY 2.0"
 ---
 
 ## Summary

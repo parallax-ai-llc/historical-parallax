@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/08/Charlottesville_%27Unite_the_Right%27_Rally_%2835780274914%29_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharlottesville_'Unite_the_Right'_Rally_(35780274914)_crop.jpg"
+imageCredit: "Anthony Crider; cropped by Beyond My Ken 20:37, 9 April 2018 (UTC), CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charlottesville_Rally"
 lastUpdated: "2026-02-26"

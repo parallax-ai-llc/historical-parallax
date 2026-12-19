@@ -6,6 +6,8 @@ death: "527-01-01"
 nationality: "India"
 occupation: ["Spiritual Teacher", "Religious Leader", "Philosopher", "Ascetic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Mahavira.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMahavira.jpg"
+imageCredit: "unknown Indian sculptor, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mahavira"
 lastUpdated: "2025-12-30"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Algeria"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Islamic_State_flag.svg/1280px-Islamic_State_flag.svg.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIslamic_State_flag.svg"
+imageCredit: "Yo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Al-Qaeda_in_the_Islamic_Maghreb"
 lastUpdated: "2026-02-26"

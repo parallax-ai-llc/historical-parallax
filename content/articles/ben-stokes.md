@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "English/New Zealander"
 occupation: ["Athlete", "Cricket Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/58/3_14_Captain_Ben_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A3_14_Captain_Ben_(cropped).jpg"
+imageCredit: "Dave Morton, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ben_Stokes"
 lastUpdated: "2026-02-26"

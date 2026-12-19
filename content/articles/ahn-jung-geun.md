@@ -6,6 +6,8 @@ death: "1910-03-26"
 nationality: "Korea"
 occupation: ["Assassin", "Independence Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/An_Jung-geun.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAn_Jung-geun.JPG"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ahn_Jung-geun"
 lastUpdated: "2026-02-26"

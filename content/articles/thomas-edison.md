@@ -5,6 +5,8 @@ death: "1931-10-18"
 nationality: "American"
 occupation: ["Inventor", "Businessman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Thomas_Edison2-crop.jpg/800px-Thomas_Edison2-crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThomas_Edison2-crop.jpg"
+imageCredit: "Louis Bachrach, Bachrach Studios, restored by Michel Vuijlsteke, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thomas_Edison"
 lastUpdated: "2025-12-22"

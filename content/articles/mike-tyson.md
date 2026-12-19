@@ -5,6 +5,8 @@ birth: "1966-06-30"
 nationality: "United States"
 occupation: ["Professional Boxer", "Actor", "Entrepreneur", "Media Personality"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Mike_Tyson_2019_by_Glenn_Francis.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMike_Tyson_2019_by_Glenn_Francis.jpg"
+imageCredit: "Toglenn, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mike_Tyson"
 lastUpdated: "2025-12-31"

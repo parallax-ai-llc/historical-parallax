@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Spanish"
 occupation: ["Athlete", "Racing Driver"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Alonso-68_%2824710447098%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlonso-68_(24710447098).jpg"
+imageCredit: "United Autosports, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fernando_Alonso"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1820-01-01"
 death: "1892-01-01"
 nationality: "Tibetan"
 occupation: ["Buddhist Master", "Scholar", "Treasure Revealer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/92/Jamyang_Khyentse_Wangpo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jamyang_Khyentse_Wangpo.jpg"
+imageCredit: "www.treasuryoflives.org, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jamyang_Khyentse_Wangpo"
 lastUpdated: "2026-02-21"

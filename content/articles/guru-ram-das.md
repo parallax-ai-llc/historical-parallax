@@ -6,6 +6,8 @@ death: "1581-09-01"
 nationality: "Indian"
 occupation: ["Sikh Guru", "Founder of Amritsar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/70/Guru_Ram_Das_miniature_painting.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Guru_Ram_Das_miniature_painting.jpg"
+imageCredit: "Family workshop (or atelier) of Nainsukh of Guler, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guru_Ram_Das"
 lastUpdated: "2026-02-21"

@@ -3,6 +3,8 @@ title: Epstein's Death in Custody
 date: "2019-08-10"
 location: "New York, New York"
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Epstein_Final_Mugshot.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEpstein_Final_Mugshot.png"
+imageCredit: "Department of Justice, Public domain"
 lastUpdated: "2025-12-22"
 ---
 

@@ -6,6 +6,8 @@ death: "2022-04-08"
 nationality: "Taiwan"
 occupation: ["Political Scientist", "Legal Scholar", "Democracy Activist", "Taiwan Independence Advocate", "Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg/800px-%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg"
+imageCredit: "Information Bureau, Taichung City Government, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peng_Ming-min"
 lastUpdated: "2026-01-08"

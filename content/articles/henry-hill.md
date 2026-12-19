@@ -6,6 +6,8 @@ death: "2012-06-12"
 nationality: "United States"
 occupation: ["Mobster", "FBI Informant"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Henry_Hill_%281980%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHenry_Hill_(1980).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_Hill"
 lastUpdated: "2026-02-26"

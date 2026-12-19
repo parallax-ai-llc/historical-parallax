@@ -6,6 +6,8 @@ death: "1583-06-14"
 nationality: "Japan"
 occupation: ["Military Commander", "Samurai", "Daimyo"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Shibata_katsuie.png/249px-Shibata_katsuie.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShibata_katsuie.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shibata_Katsuie"
 lastUpdated: "2026-01-08"

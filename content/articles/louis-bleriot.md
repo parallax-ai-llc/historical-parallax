@@ -7,6 +7,9 @@ occupation: ["Aviator", "Inventor", "Engineer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Louis_Bl%C3%A9riot"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Louis_Bleriot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Louis_Bleriot.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 ---
 
 ## Summary

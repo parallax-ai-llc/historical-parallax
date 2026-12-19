@@ -5,7 +5,9 @@ birth: "1987-11-05"
 death: "Unknown"
 nationality: "Moldova"
 occupation: ["Fraudster"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/64/Ilan_%C8%98or.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ilan_%C8%98or.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ilan_Shor"
 lastUpdated: "2026-02-26"

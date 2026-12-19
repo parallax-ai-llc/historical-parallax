@@ -6,6 +6,9 @@ occupation: ["Streamer", "Content Creator", "YouTuber"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kai_Cenat"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/79/Kai_Cenat_July_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kai_Cenat_July_2025.jpg"
+imageCredit: "ImDavisss Live, CC BY 3.0"
 ---
 
 ## Summary

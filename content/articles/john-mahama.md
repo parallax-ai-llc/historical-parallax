@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ghana"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/68/John_Mahama_in_Yokohama_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Mahama_in_Yokohama_(cropped).jpg"
+imageCredit: "Cabinet Public Relations Office of the Cabinet Secretariat, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Mahama"
 lastUpdated: "2026-02-26"

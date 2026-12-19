@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mali"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Amadou_Koffa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAmadou_Koffa.jpg"
+imageCredit: "Unknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Amadou_Koufa"
 lastUpdated: "2026-02-26"

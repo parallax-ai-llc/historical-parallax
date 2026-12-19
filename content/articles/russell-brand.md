@@ -4,6 +4,8 @@ birth: "1975-06-04"
 nationality: "British"
 occupation: ["Comedian", "Actor", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Russell_Brand_in_2025_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARussell_Brand_in_2025_(cropped).jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Russell_Brand"
 lastUpdated: "2026-03-12"

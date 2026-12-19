@@ -5,7 +5,9 @@ birth: "1926-07-07"
 death: "2019-08-04"
 nationality: "Cambodia"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Nuon_Chea_on_31_October_2013.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nuon_Chea_on_31_October_2013.jpg"
+imageCredit: "ECCC Photo/Mark Peters, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nuon_Chea"
 lastUpdated: "2026-02-26"

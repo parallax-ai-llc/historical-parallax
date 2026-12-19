@@ -5,7 +5,9 @@ birth: "1945-01-04"
 death: "Unknown"
 nationality: "American"
 occupation: ["Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/R._Schrock_2012.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:R._Schrock_2012.jpg"
+imageCredit: "R._Schrock_-_IChO_2012_Opening_Ceremony.JPG: A.mela93 derivative work: Materialscientist, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Schrock"
 lastUpdated: "2026-02-21"

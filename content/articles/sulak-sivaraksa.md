@@ -5,7 +5,9 @@ birth: "1933-03-27"
 death: "N/A"
 nationality: "Thai"
 occupation: ["Author", "Activist", "Intellectual"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/28/Sulak_siwarak01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sulak_siwarak01.jpg"
+imageCredit: "A. Aruninta, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sulak_Sivaraksa"
 lastUpdated: "2026-02-21"

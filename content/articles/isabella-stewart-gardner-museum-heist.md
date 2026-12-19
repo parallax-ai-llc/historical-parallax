@@ -6,7 +6,9 @@ location: "Boston, United States"
 coordinates: [-71.1, 42.34]
 category: ["Crime", "United States"]
 outcome: "$500 million in art stolen; never recovered"
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Empty_Frames_at_Isabella_Stewart_Gardner_Museum.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Empty_Frames_at_Isabella_Stewart_Gardner_Museum.jpg"
+imageCredit: "Federal Bureau of Investigation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft"
 lastUpdated: "2026-02-26"

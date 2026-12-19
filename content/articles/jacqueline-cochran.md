@@ -7,6 +7,9 @@ occupation: ["Aviator"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jacqueline_Cochran"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Jacqueline_Cochran_342-C-K-1210A.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jacqueline_Cochran_342-C-K-1210A.jpg"
+imageCredit: "Unknown authorUnknown author or not provided, Public domain"
 ---
 
 ## Summary

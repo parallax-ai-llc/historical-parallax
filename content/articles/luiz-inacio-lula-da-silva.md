@@ -5,6 +5,8 @@ birth: "1945-10-27"
 nationality: "Brazil"
 occupation: ["Politician", "Trade Union Leader", "President of Brazil"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Luiz_In%C3%A1cio_Lula_da_Silva_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALuiz_In%C3%A1cio_Lula_da_Silva_2023.jpg"
+imageCredit: "Palácio do Planalto from Brasilia, Brasil, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luiz_In%C3%A1cio_Lula_da_Silva"
 lastUpdated: "2026-12-19"

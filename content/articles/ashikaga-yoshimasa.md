@@ -6,6 +6,8 @@ death: "1490-01-27"
 nationality: "Japan"
 occupation: ["Shogun", "Military Dictator", "Arts Patron", "Cultural Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Ashikaga_Yoshimasa.jpg/800px-Ashikaga_Yoshimasa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAshikaga_Yoshimasa.jpg"
+imageCredit: "Attributed to Tosa Mitsunobu, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ashikaga_Yoshimasa"
 lastUpdated: "2026-01-07"

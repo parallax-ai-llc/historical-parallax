@@ -6,6 +6,8 @@ death: "1938-04-27"
 nationality: "Germany"
 occupation: ["Philosopher", "Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Edmund_Husserl_1900.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Edmund_Husserl_1900.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edmund_Husserl"
 lastUpdated: "2025-12-29"

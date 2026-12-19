@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indian"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/26/Sachin_Bansal_SB.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASachin_Bansal_SB.jpg"
+imageCredit: "Shahanadg, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sachin_Bansal"
 lastUpdated: "2026-02-21"

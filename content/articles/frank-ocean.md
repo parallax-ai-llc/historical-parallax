@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Singer", "Songwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Frank_Ocean_2022_Blonded.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFrank_Ocean_2022_Blonded.jpg"
+imageCredit: "Andras Ladocsi, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frank_Ocean"
 lastUpdated: "2026-02-26"

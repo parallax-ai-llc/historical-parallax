@@ -6,6 +6,8 @@ death: "2014-08-21"
 nationality: "United States"
 occupation: ["Serial Killer", "Rapist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Robert_Hansen%27s_1983_mugshot_in_Alaska.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_Hansen's_1983_mugshot_in_Alaska.png"
+imageCredit: "Alaska State Troopers, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Hansen"
 lastUpdated: "2026-02-21"

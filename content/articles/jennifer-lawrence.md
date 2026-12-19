@@ -4,6 +4,8 @@ birth: "1990-08-15"
 nationality: "American"
 occupation: ["Actress"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Jennifer_Lawrence_at_the_83rd_Academy_Awards_crop.jpg/800px-Jennifer_Lawrence_at_the_83rd_Academy_Awards_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jennifer_Lawrence_at_the_83rd_Academy_Awards_crop.jpg"
+imageCredit: "Jennifer_Lawrence_at_the_83rd_Academy_Awards.jpg: Mingle MediaTV derivative work: Tabercil, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jennifer_Lawrence"
 lastUpdated: "2026-03-12"

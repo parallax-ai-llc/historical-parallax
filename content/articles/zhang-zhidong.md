@@ -5,7 +5,9 @@ birth: "1966-12-10"
 death: "Unknown"
 nationality: "Chinese"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/00/Zhang_Zhidong_1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zhang_Zhidong_1.jpg"
+imageCredit: "Jennymlrs, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhang_Zhidong"
 lastUpdated: "2026-02-21"

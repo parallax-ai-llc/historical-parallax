@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2d/Anjem_Choudary_hires.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnjem_Choudary_hires.jpg"
+imageCredit: "https://www.flickr.com/photos/snapperjack/, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anjem_Choudary"
 lastUpdated: "2026-02-26"

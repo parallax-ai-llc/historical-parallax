@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japan"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Tsukui_Yamayuri_En_2021-11-11.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATsukui_Yamayuri_En_2021-11-11.jpg"
+imageCredit: "Asanagi, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sagamihara_Stabbings"
 lastUpdated: "2026-02-26"

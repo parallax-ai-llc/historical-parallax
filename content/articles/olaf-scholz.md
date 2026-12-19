@@ -5,6 +5,8 @@ birth: "1958-06-14"
 nationality: "Germany"
 occupation: ["Politician", "Lawyer", "Chancellor of Germany"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/47/Olaf_Scholz_2024.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOlaf_Scholz_2024.jpg"
+imageCredit: "Nebojša Tejić, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Olaf_Scholz"
 lastUpdated: "2025-12-21"

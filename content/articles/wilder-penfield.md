@@ -6,6 +6,8 @@ death: "1976-04-05"
 nationality: "American-Canadian"
 occupation: ["Neurosurgeon", "Neuroscientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/65/Wilder_Graves_Penfield.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWilder_Graves_Penfield.jpg"
+imageCredit: "United States National Library of Medicine, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wilder_Penfield"
 lastUpdated: "2026-02-26"

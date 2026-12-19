@@ -6,6 +6,8 @@ death: "1626-06-03"
 nationality: "Spain"
 occupation: ["Colonial Criminal", "Mass Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Equestrian_statue_of_Juan_de_O%C3%B1ate.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEquestrian_statue_of_Juan_de_O%C3%B1ate.jpg"
+imageCredit: "A d v a n c e d S o u r c e P r o d u c t i o n s Advanced Source Productions, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Juan_de_O%C3%B1ate"
 lastUpdated: "2026-02-26"

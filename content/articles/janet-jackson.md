@@ -6,6 +6,9 @@ occupation: ["Musician", "Singer", "Actress"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Janet_Jackson"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9c/JanetJacksonUnbreakableTourSanFran2015_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:JanetJacksonUnbreakableTourSanFran2015_(cropped).jpg"
+imageCredit: "Rich Esteban, CC BY-SA 4.0"
 ---
 
 ## Summary

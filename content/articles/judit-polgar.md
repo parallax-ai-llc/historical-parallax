@@ -6,6 +6,9 @@ occupation: ["Chess Player"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Judit_Polg%C3%A1r"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/85/Judit_Polg%C3%A1r_2013.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Judit_Polg%C3%A1r_2013.jpg"
+imageCredit: "This photo was taken by Przemysław JahrAutorem zdjęcia jest Przemysław JahrWykorzystując zdjęcie proszę podać jako autor, CC BY-SA 3.0"
 ---
 
 ## Summary

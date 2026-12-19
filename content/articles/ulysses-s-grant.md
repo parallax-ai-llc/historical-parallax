@@ -6,6 +6,8 @@ death: "1885-07-23"
 nationality: "United States"
 occupation: ["Military General", "President", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Ulysses_S._Grant_1870-1880.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AUlysses_S._Grant_1870-1880.jpg"
+imageCredit: "Brady-Handy Photograph Collection, Library of Congress, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ulysses_S._Grant"
 lastUpdated: "2025-12-21"

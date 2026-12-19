@@ -6,6 +6,9 @@ occupation: ["American Football Player", "Linebacker", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Micah_Parsons"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/2025_Commanders_at_Packers_Micah_Parsons_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2025_Commanders_at_Packers_Micah_Parsons_(cropped).jpg"
+imageCredit: "All-Pro Reels, CC BY-SA 4.0"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "1948-05-23"
 nationality: "Japan"
 occupation: ["Constitutional Law Scholar", "Legal Theorist", "Statesman", "Professor", "Government Advisor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/93/Minobe_Tatsukichi_1943.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMinobe_Tatsukichi_1943.JPG"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tatsukichi_Minobe"
 lastUpdated: "2026-01-08"

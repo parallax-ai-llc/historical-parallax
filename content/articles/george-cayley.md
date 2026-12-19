@@ -5,7 +5,9 @@ birth: "1773-12-27"
 death: "1857-12-15"
 nationality: "English"
 occupation: ["Engineer", "Inventor", "Aviation Pioneer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d7/George_Cayley.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:George_Cayley.jpg"
+imageCredit: "Henry Perronet Briggs, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Cayley"
 lastUpdated: "2026-02-21"

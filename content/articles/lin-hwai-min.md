@@ -5,7 +5,9 @@ birth: "1947-02-19"
 death: "Unknown"
 nationality: "Taiwanese"
 occupation: ["Choreographer", "Novelist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/28/2008TIBE_Day5_Hall1_ThemeSquare_Hwai-min_Lin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2008TIBE_Day5_Hall1_ThemeSquare_Hwai-min_Lin.jpg"
+imageCredit: "Rico Shen, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lin_Hwai-min"
 lastUpdated: "2026-02-21"

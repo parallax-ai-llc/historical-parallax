@@ -5,7 +5,9 @@ birth: "1459-01-01"
 death: "1534-01-01"
 nationality: "Indian"
 occupation: ["Musician", "Companion"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Detail_of_Bhai_Mardana_from_a_Janamsakhi_series_of_painting.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Detail_of_Bhai_Mardana_from_a_Janamsakhi_series_of_painting.png"
+imageCredit: "Unknown artist. Published in sourced book. Page photographed by me (Wikimedia Commons user ThethPunjabi)., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bhai_Mardana"
 lastUpdated: "2026-02-21"

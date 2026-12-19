@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Investor", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/33/Chris_Sacca_at_Collision_2017_2017-05-02_%2833574491704%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChris_Sacca_at_Collision_2017_2017-05-02_(33574491704).jpg"
+imageCredit: "Collision Conf from New Orleans, Louisiana, USA, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chris_Sacca"
 lastUpdated: "2026-02-21"

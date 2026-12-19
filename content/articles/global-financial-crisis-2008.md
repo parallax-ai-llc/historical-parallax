@@ -8,6 +8,8 @@ category: ["Economic Crisis", "21st Century", "Global", "Finance"]
 duration: "2007-2009 (effects longer)"
 impact: "Worst recession since Great Depression; $12+ trillion bailouts"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Lehman_Brothers_Times_Square_by_David_Shankbone.jpg/800px-Lehman_Brothers_Times_Square_by_David_Shankbone.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALehman_Brothers_Times_Square_by_David_Shankbone.jpg"
+imageCredit: "David Shankbone, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Financial_crisis_of_2007%E2%80%932008"
 lastUpdated: "2025-12-22"

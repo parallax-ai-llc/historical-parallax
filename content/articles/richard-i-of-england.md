@@ -6,6 +6,8 @@ death: "1199-04-06"
 nationality: "England"
 occupation: ["King of England", "Duke of Normandy", "Duke of Aquitaine", "Count of Anjou", "Military Commander", "Crusader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Church_of_Fontevraud_Abbey_Richard_I_effigy.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChurch_of_Fontevraud_Abbey_Richard_I_effigy.jpg"
+imageCredit: "Adam Bishop, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_I_of_England"
 lastUpdated: "2025-12-25"

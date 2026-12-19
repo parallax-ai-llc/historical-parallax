@@ -5,7 +5,9 @@ birth: "1991-02-26"
 death: "Unknown"
 nationality: "Iraq"
 occupation: ["Controversial Incident"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Demolished_vehicles_line_Highway_80_on_18_Apr_1991.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Demolished_vehicles_line_Highway_80_on_18_Apr_1991.jpg"
+imageCredit: "TECH. SGT. JOE COLEMAN, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Highway_of_Death"
 lastUpdated: "2026-02-26"

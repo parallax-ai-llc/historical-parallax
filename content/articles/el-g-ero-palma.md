@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mexico"
 occupation: ["Drug Lord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Flag_of_the_United_States_Immigration_and_Customs_Enforcement.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFlag_of_the_United_States_Immigration_and_Customs_Enforcement.svg"
+imageCredit: "Original: United States Immigration and Customs Enforcement Vector: Abemos, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/El_G%C3%BCero_Palma"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1949-06-22"
 nationality: "Germany"
 occupation: ["Colonial Administrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Heinrich_Schnee.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHeinrich_Schnee.jpg"
+imageCredit: "NN, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Heinrich_Schnee"
 lastUpdated: "2026-02-26"

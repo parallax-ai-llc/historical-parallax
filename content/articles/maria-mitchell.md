@@ -5,7 +5,9 @@ birth: "1818-08-01"
 death: "1889-06-28"
 nationality: "American"
 occupation: ["Astronomer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/70/Maria_Mitchell_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Maria_Mitchell_portrait.jpg"
+imageCredit: "Nantucket Historical Association, No restrictions"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maria_Mitchell"
 lastUpdated: "2026-02-21"

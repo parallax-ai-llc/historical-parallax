@@ -5,7 +5,9 @@ birth: "1560-11-03"
 death: "1609-07-15"
 nationality: "Italian"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Annibale_Carracci%2C_Autoritratto_.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Annibale_Carracci%2C_Autoritratto_.jpg"
+imageCredit: "Annibale Carracci, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Annibale_Carracci"
 lastUpdated: "2026-02-21"

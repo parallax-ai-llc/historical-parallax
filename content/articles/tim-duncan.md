@@ -5,7 +5,9 @@ birth: "1976-04-25"
 death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Basketball Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Tim_Duncan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tim_Duncan.jpg"
+imageCredit: "Keith Allison from Owings Mills, USA, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tim_Duncan"
 lastUpdated: "2026-02-26"

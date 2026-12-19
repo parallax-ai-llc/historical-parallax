@@ -6,7 +6,9 @@ location: "Madrid, Spain"
 coordinates: [-3.69, 40.41]
 category: ["Terrorism", "Spain"]
 outcome: "193 killed, 2,000 injured"
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/19/Atentado_11M.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Atentado_11M.jpg"
+imageCredit: "Ramón Peco (desdetasmania), CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2004_Madrid_train_bombings"
 lastUpdated: "2026-02-26"

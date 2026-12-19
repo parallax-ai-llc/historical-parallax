@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Computer Scientist", "Entrepreneur", "Investor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Marc_Andreessen.jpg/800px-Marc_Andreessen.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMarc_Andreessen.jpg"
+imageCredit: "Brian Solis, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marc_Andreessen"
 lastUpdated: "2026-02-21"

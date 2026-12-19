@@ -6,6 +6,8 @@ death: "2008-07-11"
 nationality: "American"
 occupation: ["Cardiovascular Surgeon", "Medical Researcher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Michael_E._DeBakey.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMichael_E._DeBakey.jpeg"
+imageCredit: "University of Houston Digital Library, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michael_DeBakey"
 lastUpdated: "2026-02-21"

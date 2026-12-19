@@ -5,7 +5,9 @@ birth: "1979-11-04"
 death: "1981-01-20"
 nationality: "Iran"
 occupation: ["Historical Event", "Political", "Cold War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Iran_hostage_crisis_-_Iraninan_students_comes_up_U.S._embassy_in_Tehran.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Iran_hostage_crisis_-_Iraninan_students_comes_up_U.S._embassy_in_Tehran.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Iran_Hostage_Crisis"
 lastUpdated: "2026-02-21"

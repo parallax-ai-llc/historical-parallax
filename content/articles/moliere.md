@@ -6,6 +6,8 @@ death: "1673-02-17"
 nationality: "France"
 occupation: ["Playwright", "Actor", "Poet", "Theatre Director"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Moli%C3%A8re_-_Nicolas_Mignard_%281658%29.jpg/1200px-Moli%C3%A8re_-_Nicolas_Mignard_%281658%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMoli%C3%A8re_-_Nicolas_Mignard_(1658).jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Moli%C3%A8re"
 lastUpdated: "2025-12-29"

@@ -5,7 +5,9 @@ birth: "1750-03-16"
 death: "1848-01-09"
 nationality: "German-British"
 occupation: ["Astronomer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f1/1829_Melchior_Gommar_Tieleman%2C_%C3%96lgem%C3%A4lde_Caroline_Herschel_Hannover.tif"
+imageSource: "https://commons.wikimedia.org/wiki/File:1829_Melchior_Gommar_Tieleman%2C_%C3%96lgem%C3%A4lde_Caroline_Herschel_Hannover.tif"
+imageCredit: "Ölgemälde: Melchior Gommar Tieleman; Foto des gemeinfreien Gemäldes: unbekannt, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Caroline_Herschel"
 lastUpdated: "2026-02-21"

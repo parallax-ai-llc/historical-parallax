@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Nigeria"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Ali_Modu_Sherrff_crop_2007.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAli_Modu_Sherrff_crop_2007.jpg"
+imageCredit: "United States Depart of State, US Embassy to Nigeria, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ali_Modu_Sheriff"
 lastUpdated: "2026-02-26"

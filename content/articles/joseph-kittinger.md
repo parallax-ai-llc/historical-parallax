@@ -5,7 +5,9 @@ birth: "1928-07-27"
 death: "2022-12-09"
 nationality: "American"
 occupation: ["Pilot", "Balloonist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/12/Joseph_Kittinger%2C_Jr.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joseph_Kittinger%2C_Jr.jpg"
+imageCredit: "U.S. Air Force, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Kittinger"
 lastUpdated: "2026-02-21"

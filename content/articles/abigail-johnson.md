@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Financier"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/40/Abigail_Johnson_at_Village_Global_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Abigail_Johnson_at_Village_Global_(cropped).jpg"
+imageCredit: "Village Global, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abigail_Johnson"
 lastUpdated: "2026-02-21"

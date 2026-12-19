@@ -6,6 +6,8 @@ birth: "1960-12-18"
 nationality: "South Korea"
 occupation: ["Politician", "Attorney", "Prosecutor", "13th President of South Korea"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/South_Korea_President_Yoon_Suk_Yeol_portrait.jpg/800px-South_Korea_President_Yoon_Suk_Yeol_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASouth_Korea_President_Yoon_Suk_Yeol_portrait.jpg"
+imageCredit: "Office of the President of South Korea, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yoon_Suk_Yeol"
 lastUpdated: "2026-12-19"

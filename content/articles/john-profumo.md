@@ -5,7 +5,9 @@ birth: "1915-01-30"
 death: "2006-03-09"
 nationality: "United Kingdom"
 occupation: ["Corrupt Politician", "Spy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/John_Profumo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:John_Profumo.jpg"
+imageCredit: "Bassano Ltd, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Profumo"
 lastUpdated: "2026-02-26"

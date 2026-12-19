@@ -6,6 +6,8 @@ death: "1879-11-05"
 nationality: "Scotland"
 occupation: ["Physicist", "Mathematician", "Natural Philosopher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/57/James_Clerk_Maxwell.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJames_Clerk_Maxwell.png"
+imageCredit: "digitized from an engraving by G. J. Stodart from a photograph by Fergus of Greenock, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Clerk_Maxwell"
 lastUpdated: "2025-12-28"

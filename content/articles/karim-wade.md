@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Senegal"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/54/Portrait3_%28cropped%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait3_(cropped).JPG"
+imageCredit: "Karim wade, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Karim_Wade"
 lastUpdated: "2026-02-26"

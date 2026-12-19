@@ -6,6 +6,8 @@ death: "1557-09-01"
 nationality: "France"
 occupation: ["Explorer", "Navigator", "Maritime Captain"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Jacques_Cartier_1851-1852.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJacques_Cartier_1851-1852.png"
+imageCredit: "Théophile Hamel, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jacques_Cartier"
 lastUpdated: "2025-12-31"

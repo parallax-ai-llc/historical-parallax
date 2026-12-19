@@ -6,6 +6,8 @@ death: "2024-10-02"
 nationality: "Japanese"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Ryoji_Noyori_20021212.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARyoji_Noyori_20021212.jpg"
+imageCredit: "日本学士院, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ryoji_Noyori"
 lastUpdated: "2026-02-21"

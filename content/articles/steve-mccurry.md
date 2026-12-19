@@ -5,7 +5,9 @@ birth: "1950-04-23"
 death: "Unknown"
 nationality: "American"
 occupation: ["Photographer", "Photojournalist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Steve_McCurry_in_2024_03.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Steve_McCurry_in_2024_03.jpg"
+imageCredit: "Christopher Michel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Steve_McCurry"
 lastUpdated: "2026-02-21"

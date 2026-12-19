@@ -6,6 +6,9 @@ occupation: ["Comedian", "TV Host", "Author"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trevor_Noah"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/28/Trevor_Noah_%2853554114243%29_%28portrait_crop%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Trevor_Noah_(53554114243)_(portrait_crop).jpg"
+imageCredit: "Web Summit Qatar, CC BY 2.0"
 ---
 
 ## Summary

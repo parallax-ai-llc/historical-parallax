@@ -6,6 +6,8 @@ death: "2002-11-17"
 nationality: "South Korean"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/03/Hanjin_Group_Headquarters.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHanjin_Group_Headquarters.jpg"
+imageCredit: "Minseong Kim, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cho_Joong-hoon"
 lastUpdated: "2026-02-21"

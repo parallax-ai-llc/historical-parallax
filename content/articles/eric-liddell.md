@@ -6,6 +6,8 @@ death: "1945-02-21"
 nationality: "Scottish-Chinese"
 occupation: ["Missionary", "Olympic Athlete"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Eric_Liddell.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEric_Liddell.jpg"
+imageCredit: "unknown (Sports event handout)[1], Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eric_Liddell"
 lastUpdated: "2026-02-21"

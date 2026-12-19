@@ -6,6 +6,8 @@ death: "1855-06-29"
 nationality: "American"
 occupation: ["Physician", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Gorrie.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGorrie.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Gorrie"
 lastUpdated: "2026-02-21"

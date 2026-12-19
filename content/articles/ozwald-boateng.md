@@ -6,6 +6,9 @@ occupation: ["Fashion Designer", "Tailor", "Entrepreneur"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ozwald_Boateng"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Ozwald_Boateng%2C_2015%2C_London_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ozwald_Boateng%2C_2015%2C_London_(cropped).jpg"
+imageCredit: "https://www.flickr.com/photos/financialtimes/, CC BY 2.0"
 ---
 
 ## Summary

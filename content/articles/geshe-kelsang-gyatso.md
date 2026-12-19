@@ -5,7 +5,9 @@ birth: "1931-01-01"
 death: "2022-09-17"
 nationality: "Tibetan-British"
 occupation: ["Buddhist Teacher", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/Kadampa_Temple_for_World_Peace_Spain.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kadampa_Temple_for_World_Peace_Spain.jpg"
+imageCredit: "James Paul-W, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Geshe_Kelsang_Gyatso"
 lastUpdated: "2026-02-21"

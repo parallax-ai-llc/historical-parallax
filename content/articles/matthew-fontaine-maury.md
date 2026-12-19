@@ -5,7 +5,9 @@ birth: "1806-01-14"
 death: "1873-02-01"
 nationality: "American"
 occupation: ["Astronomer", "Oceanographer", "Meteorologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/06/Lt._Matthew_Maury.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lt._Matthew_Maury.jpg"
+imageCredit: "Brendann, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Matthew_Fontaine_Maury"
 lastUpdated: "2026-02-21"

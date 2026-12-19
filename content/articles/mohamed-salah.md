@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Egyptian"
 occupation: ["Athlete", "Football Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Mohamed_Salah_2018.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMohamed_Salah_2018.jpg"
+imageCredit: "Анна Нэсси, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mohamed_Salah"
 lastUpdated: "2026-02-26"

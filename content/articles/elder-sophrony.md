@@ -6,6 +6,8 @@ death: "1993-07-11"
 nationality: "Russian-British"
 occupation: ["Monk", "Author", "Icon Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/40/Eldersophrony.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEldersophrony.jpg"
+imageCredit: "Jack1956, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elder_Sophrony"
 lastUpdated: "2026-02-21"

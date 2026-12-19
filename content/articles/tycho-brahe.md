@@ -6,6 +6,8 @@ death: "1601-10-24"
 nationality: "Denmark"
 occupation: ["Astronomer", "Astrologer", "Alchemist", "Nobleman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/98/Tycho_Brahe.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATycho_Brahe.JPG"
+imageCredit: "Eduard Ender (1822-1883), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tycho_Brahe"
 lastUpdated: "2025-12-27"

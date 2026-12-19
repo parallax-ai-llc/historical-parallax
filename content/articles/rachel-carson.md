@@ -6,6 +6,8 @@ death: "1964-04-14"
 nationality: "United States"
 occupation: ["Marine Biologist", "Writer", "Conservationist", "Ecologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/RachelCarson.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARachelCarson.JPG"
+imageCredit: "LFSM, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rachel_Carson"
 lastUpdated: "2025-12-29"

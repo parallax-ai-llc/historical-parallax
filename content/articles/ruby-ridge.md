@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/VickiWeaverLastPhoto1992.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:VickiWeaverLastPhoto1992.jpg"
+imageCredit: "US Marshals Service, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ruby_Ridge"
 lastUpdated: "2026-02-26"

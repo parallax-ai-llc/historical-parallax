@@ -6,6 +6,8 @@ death: "1821-02-23"
 nationality: "England"
 occupation: ["Poet", "Romantic Writer", "Medical Student"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/08/John_Keats_by_William_Hilton.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Keats_by_William_Hilton.jpg"
+imageCredit: "William Hilton, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Keats"
 lastUpdated: "2025-12-30"

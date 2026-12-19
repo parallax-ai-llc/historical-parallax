@@ -6,6 +6,8 @@ death: "1965-10-29"
 nationality: "Morocco"
 occupation: ["Kidnapper"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Mehdi_Ben_Barka_Anefo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMehdi_Ben_Barka_Anefo.jpg"
+imageCredit: "Unknown authorUnknown author, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mehdi_Ben_Barka"
 lastUpdated: "2026-02-26"

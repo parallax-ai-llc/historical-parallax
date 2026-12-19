@@ -5,7 +5,9 @@ birth: "1895-07-19"
 death: "1953-09-26"
 nationality: "Chinese"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/XuBeihong.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:XuBeihong.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Xu_Beihong"
 lastUpdated: "2026-02-21"

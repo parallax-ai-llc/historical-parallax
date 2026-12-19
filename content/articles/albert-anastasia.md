@@ -6,6 +6,8 @@ death: "1957-10-25"
 nationality: "Italy / United States"
 occupation: ["Crime Boss", "Mafioso"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/58/AlbertAnastasia1950s.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlbertAnastasia1950s.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Albert_Anastasia"
 lastUpdated: "2026-02-26"

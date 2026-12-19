@@ -5,7 +5,9 @@ birth: "1919-07-26"
 death: "2022-07-26"
 nationality: "British"
 occupation: ["Chemist", "Environmentalist", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/James_Lovelock%2C_2005_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:James_Lovelock%2C_2005_(cropped).jpg"
+imageCredit: "Bruno Comby, CC BY-SA 1.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Lovelock"
 lastUpdated: "2026-02-21"

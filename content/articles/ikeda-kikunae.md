@@ -5,7 +5,9 @@ birth: "1864-10-08"
 death: "1936-05-03"
 nationality: "Japanese"
 occupation: ["Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fb/Kikunae_Ikeda.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kikunae_Ikeda.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ikeda_Kikunae"
 lastUpdated: "2026-02-21"

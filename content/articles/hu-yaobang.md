@@ -6,6 +6,8 @@ death: "1989-04-15"
 nationality: "China"
 occupation: ["Politician", "Communist Party Leader", "Revolutionary"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Hu_Yaobang_%28cropped%29.jpg/800px-Hu_Yaobang_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHu_Yaobang_(cropped).jpg"
+imageCredit: "Unknown author, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hu_Yaobang"
 lastUpdated: "2026-01-07"

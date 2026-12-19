@@ -5,7 +5,9 @@ birth: "1959-10-09"
 death: "2015-02-27"
 nationality: "Russia"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Boris_Nemtsov_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Boris_Nemtsov_2014.jpg"
+imageCredit: "Dhārmikatva, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Boris_Nemtsov"
 lastUpdated: "2026-02-26"

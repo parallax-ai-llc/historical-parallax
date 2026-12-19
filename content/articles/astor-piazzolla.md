@@ -6,6 +6,8 @@ death: "1992-07-04"
 nationality: "Argentine"
 occupation: ["Composer", "Bandoneón Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Astor_Piazzolla.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAstor_Piazzolla.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Astor_Piazzolla"
 lastUpdated: "2026-02-21"

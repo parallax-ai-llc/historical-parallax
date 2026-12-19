@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Palestine"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Abu_Zubaydah.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAbu_Zubaydah.jpg"
+imageCredit: "Department of Defense, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abu_Zubaydah"
 lastUpdated: "2026-02-26"

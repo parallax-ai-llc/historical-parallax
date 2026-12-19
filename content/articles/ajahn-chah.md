@@ -5,7 +5,9 @@ birth: "1918-06-17"
 death: "1992-01-16"
 nationality: "Thai"
 occupation: ["Monk", "Forest Tradition Master"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Statue_of_Luang_Poh_Chah_Subhaddo%2C_Thai_Human_Imagery_Museum_%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Statue_of_Luang_Poh_Chah_Subhaddo%2C_Thai_Human_Imagery_Museum_(2).jpg"
+imageCredit: "Xiengyod~commonswiki, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ajahn_Chah"
 lastUpdated: "2026-02-21"

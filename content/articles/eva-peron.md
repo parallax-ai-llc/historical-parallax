@@ -6,6 +6,8 @@ death: "1952-07-26"
 nationality: "Argentina"
 occupation: ["First Lady of Argentina", "Actress", "Political Leader", "Labor Rights Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/81/Evita_color.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEvita_color.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eva_Per%C3%B3n"
 lastUpdated: "2025-12-21"

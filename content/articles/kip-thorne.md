@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Kip_Thorne_by_Christopher_Michel_2022.jpg/3840px-Kip_Thorne_by_Christopher_Michel_2022.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kip_Thorne_by_Christopher_Michel_2022.jpg"
+imageCredit: "Christopher Michel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kip_Thorne"
 lastUpdated: "2026-02-21"

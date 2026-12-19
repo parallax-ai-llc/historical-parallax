@@ -6,6 +6,8 @@ death: "1656-01-16"
 nationality: "Italian"
 occupation: ["Missionary", "Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Roberto_de_Nobili_%281577-1656%29%2C_gravure.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARoberto_de_Nobili_(1577-1656)%2C_gravure.jpg"
+imageCredit: "Grentidez, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roberto_de_Nobili"
 lastUpdated: "2026-02-21"

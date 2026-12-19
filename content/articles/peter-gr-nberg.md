@@ -5,7 +5,9 @@ birth: "1939-05-18"
 death: "2018-04-07"
 nationality: "German"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Peter_Gruenberg_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Peter_Gruenberg_01.jpg"
+imageCredit: "Kuebi = Armin Kübelbeck, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_Gr%C3%BCnberg"
 lastUpdated: "2026-02-26"

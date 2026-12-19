@@ -6,6 +6,9 @@ occupation: ["Film Director", "Screenwriter", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ryan_Coogler"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5c/Ryan_Coogler_-_Sinners_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ryan_Coogler_-_Sinners_2025.jpg"
+imageCredit: "Kevin Paul, CC BY 4.0"
 ---
 
 ## Summary

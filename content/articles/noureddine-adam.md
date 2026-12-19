@@ -5,7 +5,9 @@ birth: "1970-01-01"
 death: "Unknown"
 nationality: "Central African Republic"
 occupation: ["Warlord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Noureddine_Adam.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Noureddine_Adam.jpg"
+imageCredit: "CorbeauNews, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Noureddine_Adam"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1884-03-24"
 death: "1966-11-02"
 nationality: "Dutch-American"
 occupation: ["Physicist", "Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/62/Debye100.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Debye100.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_Debye"
 lastUpdated: "2026-02-21"

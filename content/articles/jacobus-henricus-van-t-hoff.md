@@ -5,7 +5,9 @@ birth: "1852-08-30"
 death: "1911-03-01"
 nationality: "Dutch"
 occupation: ["Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/33/Jacobus_van_%27t_Hoff_by_Perscheid_1904.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jacobus_van_'t_Hoff_by_Perscheid_1904.jpg"
+imageCredit: "Nicola Perscheid, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jacobus_Henricus_van_'t_Hoff"
 lastUpdated: "2026-02-21"

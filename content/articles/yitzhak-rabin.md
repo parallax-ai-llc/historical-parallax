@@ -6,6 +6,8 @@ death: "1995-11-04"
 nationality: "Israel"
 occupation: ["Military Leader", "Prime Minister", "Politician", "Diplomat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Yitzhak_Rabin_%281986%29_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYitzhak_Rabin_(1986)_cropped.jpg"
+imageCredit: "Sgt. Robert G. Clambus, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yitzhak_Rabin"
 lastUpdated: "2025-12-23"

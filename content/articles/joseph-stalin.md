@@ -6,6 +6,8 @@ death: "1953-03-05"
 nationality: "Soviet Union"
 occupation: ["Revolutionary", "Politician", "Dictator", "General Secretary of the Communist Party"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Stalin_Full_Image.jpg/440px-Stalin_Full_Image.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AStalin_Full_Image.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Stalin"
 lastUpdated: "2026-12-19"

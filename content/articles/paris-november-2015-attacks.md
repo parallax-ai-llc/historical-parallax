@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "France"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a2/13_November_2015_Paris_attacks_-_montage.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A13_November_2015_Paris_attacks_-_montage.jpg"
+imageCredit: "ERIC SALARD, Chris93, Maya-Anaïs Yataghène, Mstyslav Chernov, Fugitron et intervenants sur la discussion associée (monta, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paris_November_2015_Attacks"
 lastUpdated: "2026-02-26"

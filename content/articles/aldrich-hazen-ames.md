@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Spy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Aldrich_Ames_mugshot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAldrich_Ames_mugshot.jpg"
+imageCredit: "staff, Federal Bureau of Investigation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aldrich_Hazen_Ames"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Colombia"
 occupation: ["Organized Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dc/Dario-Antonio-Usuga-David-1.webp"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADario-Antonio-Usuga-David-1.webp"
+imageCredit: "US Government work, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dairo_Antonio_%C3%9Asuga"
 lastUpdated: "2026-02-26"

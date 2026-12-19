@@ -5,7 +5,9 @@ birth: "1798-03-09"
 death: "1846-06-22"
 nationality: "Japanese"
 occupation: ["Scholar", "Chemist", "Botanist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/29/UtagawaYoan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:UtagawaYoan.jpg"
+imageCredit: "Unknown artistUnknown artist, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Udagawa_Yoan"
 lastUpdated: "2026-02-21"

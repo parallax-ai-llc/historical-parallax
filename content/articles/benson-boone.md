@@ -6,6 +6,9 @@ occupation: ["Singer", "Songwriter", "Musician"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Benson_Boone"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/11/Benson_Boone_Press_Copy_Warner_Records_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Benson_Boone_Press_Copy_Warner_Records_(cropped).png"
+imageCredit: "Warner Records, CC BY-SA 4.0"
 ---
 
 ## Summary

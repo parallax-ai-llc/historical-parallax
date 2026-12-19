@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Thailand"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Terminal_21_Asok_Bangkok_20202021.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATerminal_21_Asok_Bangkok_20202021.jpg"
+imageCredit: "Chainwit., CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thai_Terminal_21_Shooting"
 lastUpdated: "2026-02-26"

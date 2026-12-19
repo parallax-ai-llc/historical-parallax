@@ -5,7 +5,9 @@ birth: "1948-12-12"
 death: "Unknown"
 nationality: "Malaysia"
 occupation: ["Colonial Crime"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Daerah_Hulu_Selangor_Highlighted_in_the_State_of_Selangor%2C_Malaysia.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Daerah_Hulu_Selangor_Highlighted_in_the_State_of_Selangor%2C_Malaysia.svg"
+imageCredit: "Bukhrin, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Batang_Kali_Massacre"
 lastUpdated: "2026-02-26"

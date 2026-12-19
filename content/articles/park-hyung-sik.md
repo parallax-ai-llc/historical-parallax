@@ -4,6 +4,8 @@ birth: "1991-11-16"
 nationality: "South Korean"
 occupation: ["Actor", "Singer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/20230425_Park_Hyung-sik_%EB%B0%95%ED%98%95%EC%8B%9D.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A20230425_Park_Hyung-sik_%EB%B0%95%ED%98%95%EC%8B%9D.jpg"
+imageCredit: "무릎팍타짱 CJH, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Park_Hyung-sik"
 lastUpdated: "2026-03-12"

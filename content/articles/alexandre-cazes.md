@@ -6,6 +6,8 @@ death: "2017-07-12"
 nationality: "Canada"
 occupation: ["Cybercriminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8b/Alphabaylogin.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlphabaylogin.png"
+imageCredit: "Darkwebhistory, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alexandre_Cazes"
 lastUpdated: "2026-02-26"

@@ -7,6 +7,8 @@ keyFigures: ["Joseph Stalin", "Lavrentiy Beria", "Vasily Blokhin", "Mikhail Gorb
 casualties: "21,857 Polish POWs and prisoners"
 outcome: "Decades of Soviet blaming Nazis, 1990 Admission, 2010 Smolensk Air Disaster"
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Katyn_Massacre_-_Mass_Graves_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKatyn_Massacre_-_Mass_Graves_2.jpg"
+imageCredit: "unknown, probably Polish Red Cross delegation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Katyn_massacre"
 lastUpdated: "2026-12-19"

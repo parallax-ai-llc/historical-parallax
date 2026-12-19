@@ -5,6 +5,8 @@ birth: "2003-01-03"
 nationality: "Sweden"
 occupation: ["Climate Activist", "Environmental Advocate", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Greta_Thunberg_urges_MEPs_to_show_climate_leadership_%2849618310531%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGreta_Thunberg_urges_MEPs_to_show_climate_leadership_(49618310531)_(cropped).jpg"
+imageCredit: "European Parliament, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Greta_Thunberg"
 lastUpdated: "2025-12-31"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Explorer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/85/Lewis_and_Clark.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALewis_and_Clark.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lewis_and_Clark"
 lastUpdated: "2026-02-26"

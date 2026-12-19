@@ -7,6 +7,9 @@ occupation: ["Journalist", "Civil Rights Activist", "Anti-Lynching Crusader"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ida_B._Wells"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/Mary_Garrity_-_Ida_B._Wells-Barnett_-_Google_Art_Project_-_restoration_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mary_Garrity_-_Ida_B._Wells-Barnett_-_Google_Art_Project_-_restoration_crop.jpg"
+imageCredit: "Adam Cuerden, Public domain"
 ---
 
 ## Summary

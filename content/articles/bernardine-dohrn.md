@@ -5,7 +5,9 @@ birth: "1942-01-12"
 death: "N/A"
 nationality: "United States"
 occupation: ["Radical", "Weather Underground Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Bernardine_Dohrn_NLN_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bernardine_Dohrn_NLN_cropped.jpg"
+imageCredit: "Bernardine_Dohrn_NLN.jpg: Thomas Good derivative work: Gobonobo, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bernardine_Dohrn"
 lastUpdated: "2026-02-21"

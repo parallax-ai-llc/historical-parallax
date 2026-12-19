@@ -6,6 +6,9 @@ occupation: ["Astronaut", "Physician"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Story_Musgrave"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/StoryMusgrave.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:StoryMusgrave.jpg"
+imageCredit: "NASA, Public domain"
 ---
 
 ## Summary

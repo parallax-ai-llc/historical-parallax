@@ -6,6 +6,8 @@ death: "1636-06-27"
 nationality: "Japan"
 occupation: ["Daimyo", "Military Commander", "Regional Lord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Date_Masamune.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADate_Masamune.jpg"
+imageCredit: "Kano Yasunobu, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Date_Masamune"
 lastUpdated: "2026-01-07"

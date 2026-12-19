@@ -6,6 +6,9 @@ occupation: ["Film Director", "Screenwriter", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yorgos_Lanthimos"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/Yorgos_Lanthimos_at_82nd_Venice_International_Film_Festival-1_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yorgos_Lanthimos_at_82nd_Venice_International_Film_Festival-1_(cropped).jpg"
+imageCredit: "LucaFazPhoto, CC BY-SA 4.0"
 ---
 
 ## Summary

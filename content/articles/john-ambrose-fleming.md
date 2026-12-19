@@ -6,6 +6,8 @@ death: "1945-04-18"
 nationality: "English"
 occupation: ["Electrical Engineer", "Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/53/John_Ambrose_Fleming_1890.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Ambrose_Fleming_1890.png"
+imageCredit: "JDR, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Ambrose_Fleming"
 lastUpdated: "2026-02-21"

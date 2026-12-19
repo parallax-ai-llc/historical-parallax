@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "France"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Usine_AZF_Depuis_Pont_Neuf.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AUsine_AZF_Depuis_Pont_Neuf.jpg"
+imageCredit: "No machine-readable author provided. Mammique assumed (based on copyright claims)., CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/AZF_Chemical_Plant_Explosion"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,9 @@ occupation: ["Pianist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Evgeny_Kissin"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Evgeny_Kissin_in_2021.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Evgeny_Kissin_in_2021.jpg"
+imageCredit: "Gkobe, CC BY-SA 4.0"
 ---
 
 ## Summary

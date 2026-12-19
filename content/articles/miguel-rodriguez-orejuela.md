@@ -7,6 +7,8 @@ death: "Unknown"
 nationality: "Colombia"
 occupation: ["Drug Lord", "Cartel Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Traqueticomiguelrodriguez.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATraqueticomiguelrodriguez.png"
+imageCredit: "DEA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Miguel_Rodr%C3%ADguez_Orejuela"
 lastUpdated: "2026-12-19"

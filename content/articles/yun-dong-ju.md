@@ -6,6 +6,8 @@ death: "1945-02-16"
 nationality: "Korea"
 occupation: ["Poet", "Independence Activist", "Student"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Yun_Dong-ju.jpg/800px-Yun_Dong-ju.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYun_Dong-ju.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yun_Dong-ju"
 lastUpdated: "2025-12-31"

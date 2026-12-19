@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/59/JFK_Motorcade_GettyImages-517330536.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJFK_Motorcade_GettyImages-517330536.jpg"
+imageCredit: "Walt Cisco, Dallas Morning News, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/JFK_Assassination"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Egypt"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/85/AbdelFattah_Elsisi_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAbdelFattah_Elsisi_(cropped).jpg"
+imageCredit: "Ministry of Communications and Information Technology in Egypt, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdel_Fattah_al-Sisi"
 lastUpdated: "2026-02-26"

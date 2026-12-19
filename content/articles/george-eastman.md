@@ -5,7 +5,9 @@ birth: "1854-07-12"
 death: "1932-03-14"
 nationality: "American"
 occupation: ["Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/60/George_Eastman_7.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:George_Eastman_7.jpg"
+imageCredit: "Published by B. C. Forbes Publishing Company, New York, 1917, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Eastman"
 lastUpdated: "2026-02-26"

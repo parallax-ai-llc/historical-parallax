@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/30/Pat_Gelsinger_December_2025_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APat_Gelsinger_December_2025_(cropped).jpg"
+imageCredit: "TechCrunch, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pat_Gelsinger"
 lastUpdated: "2026-02-21"

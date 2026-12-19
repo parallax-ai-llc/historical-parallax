@@ -5,7 +5,9 @@ birth: "0450-01-01"
 death: "0510-01-01"
 nationality: "Indian"
 occupation: ["Grammarian", "Philosopher", "Poet"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d0/Painting_of_the_Indian_philosopher_and_grammarian_Bhart%E1%B9%9Bhari_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Painting_of_the_Indian_philosopher_and_grammarian_Bhart%E1%B9%9Bhari_(cropped).jpg"
+imageCredit: "Unknown artist, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bhartrhari"
 lastUpdated: "2026-02-26"

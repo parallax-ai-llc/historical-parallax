@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d0/Robinchase2008.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobinchase2008.jpg"
+imageCredit: "Paul Downey, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robin_Chase"
 lastUpdated: "2026-02-21"

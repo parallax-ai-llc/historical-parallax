@@ -6,6 +6,8 @@ death: "1167-01-01"
 nationality: "Spanish Jewish"
 occupation: ["Rabbi", "Poet", "Astronomer", "Commentator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Psalterium-Ibn-Ezra.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APsalterium-Ibn-Ezra.jpeg"
+imageCredit: "Unknown Miniaturist, French (active c. 1235), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abraham_ibn_Ezra"
 lastUpdated: "2026-02-21"

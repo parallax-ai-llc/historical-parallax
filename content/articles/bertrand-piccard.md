@@ -6,6 +6,9 @@ occupation: ["Psychiatrist", "Balloonist", "Adventurer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bertrand_Piccard"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Bertrand_Piccard_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bertrand_Piccard_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_01.jpg"
+imageCredit: "Quejaytee, CC BY 4.0"
 ---
 
 ## Summary

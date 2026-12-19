@@ -5,7 +5,9 @@ birth: "1816-09-11"
 death: "1888-12-03"
 nationality: "German"
 occupation: ["Optician", "Instrument Maker", "Entrepreneur"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/63/Carl_Zeiss_%286909161791%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carl_Zeiss_(6909161791).jpg"
+imageCredit: "ZEISS Microscopy from Germany, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carl_Zeiss"
 lastUpdated: "2026-02-21"

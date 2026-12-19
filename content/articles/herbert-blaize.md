@@ -5,7 +5,9 @@ birth: "1918-02-26"
 death: "1989-12-19"
 nationality: "Grenada"
 occupation: ["Controversial Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/Herbert_Blaize_1986_%28profile%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Herbert_Blaize_1986_(profile).jpg"
+imageCredit: "White House Photographic Office, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Herbert_Blaize"
 lastUpdated: "2026-02-26"

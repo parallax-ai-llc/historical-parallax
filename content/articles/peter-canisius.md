@@ -5,7 +5,9 @@ birth: "1521-05-08"
 death: "1597-12-21"
 nationality: "Dutch-German"
 occupation: ["Jesuit", "Theologian", "Doctor of the Church"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/28/Saint_Petrus_Canisius.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Saint_Petrus_Canisius.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_Canisius"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1968-09-23"
 nationality: "Italian"
 occupation: ["Friar", "Mystic", "Saint"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/87/Padre_Pio_portraitFXD.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Padre_Pio_portraitFXD.jpg"
+imageCredit: "File:Padre Pio portrait.jpg: The original uploader was Manfredonia at Italian Wikipedia. derivative work: MisterNox, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Padre_Pio"
 lastUpdated: "2026-02-21"

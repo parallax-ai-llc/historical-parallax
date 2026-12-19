@@ -6,6 +6,8 @@ keyFigures: ["Syngman Rhee", "USAMGIK", "Northwest Youth Association", "General 
 casualties: "14,000 - 30,000 deaths (10% of population)"
 outcome: "Suppression of leftist movement, mass civilian death, decades of silence under authoritarian rule"
 image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Jeju_Province_in_South_Korea.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jeju_Province_in_South_Korea.svg"
+imageCredit: "TUBS, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jeju_uprising"
 lastUpdated: "2025-12-23"

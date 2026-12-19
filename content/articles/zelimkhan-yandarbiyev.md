@@ -5,7 +5,9 @@ birth: "1952-09-12"
 death: "2004-02-13"
 nationality: "Russia"
 occupation: ["Assassination Victim"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/Zelimkhan_Yandarbiyev_in_2000.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zelimkhan_Yandarbiyev_in_2000.jpg"
+imageCredit: "Natalia Medvedeva, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zelimkhan_Yandarbiyev"
 lastUpdated: "2026-02-26"

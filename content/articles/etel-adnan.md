@@ -5,7 +5,9 @@ birth: "1925-02-24"
 death: "2021-11-14"
 nationality: "Lebanese-American"
 occupation: ["Painter", "Poet", "Writer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Etel_Adnan%2C_2008_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Etel_Adnan%2C_2008_(cropped).jpg"
+imageCredit: "Nanwieser, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Etel_Adnan"
 lastUpdated: "2026-02-21"

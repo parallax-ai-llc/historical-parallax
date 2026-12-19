@@ -6,6 +6,8 @@ death: "562-10-07"
 nationality: "Babylonian"
 occupation: ["King", "Military Commander", "Builder", "Empire Administrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b6/Nebukadnessar_II.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANebukadnessar_II.jpg"
+imageCredit: "User Hedning on sv.wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nebuchadnezzar_II"
 lastUpdated: "2025-12-20"

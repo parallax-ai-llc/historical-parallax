@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ethiopian"
 occupation: ["Athlete", "Olympic Champion", "Long-Distance Runner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a0/Kenenisabekele1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKenenisabekele1.jpg"
+imageCredit: "Ian Robertson, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kenenisa_Bekele"
 lastUpdated: "2026-02-26"

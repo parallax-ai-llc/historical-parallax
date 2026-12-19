@@ -5,7 +5,9 @@ birth: "1299-01-01"
 death: "1410-01-01"
 nationality: "Indian"
 occupation: ["Philosopher", "Saint", "Guru"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Ramanand.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ramanand.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ramananda"
 lastUpdated: "2026-02-21"

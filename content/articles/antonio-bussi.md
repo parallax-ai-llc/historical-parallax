@@ -5,7 +5,9 @@ birth: "1926-01-17"
 death: "2011-11-24"
 nationality: "Argentina"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Antoniobussi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Antoniobussi.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Antonio_Bussi"
 lastUpdated: "2026-02-26"

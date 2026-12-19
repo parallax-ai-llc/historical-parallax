@@ -6,6 +6,8 @@ death: "2023-06-05"
 nationality: "United States"
 occupation: ["Spy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Robert_Hanssen.jpg/3840px-Robert_Hanssen.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_Hanssen.jpg"
+imageCredit: "Federal Bureau of Investigation. The source gives no specific photo credit., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Hanssen"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1926-09-04"
 death: "2002-12-02"
 nationality: "Austrian-Croatian"
 occupation: ["Priest", "Philosopher", "Social Critic"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/43/1969_press_photo_of_Ivan_Illich.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:1969_press_photo_of_Ivan_Illich.jpg"
+imageCredit: "Associated Press, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ivan_Illich"
 lastUpdated: "2026-02-21"

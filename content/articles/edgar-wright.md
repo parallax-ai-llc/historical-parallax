@@ -6,6 +6,9 @@ occupation: ["Film Director", "Screenwriter", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edgar_Wright"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Edgar_Wright_GalaxyCon_Raleigh_July%2C_25%2C_2026_084.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Edgar_Wright_GalaxyCon_Raleigh_July%2C_25%2C_2026_084.jpg"
+imageCredit: "John Manard, CC BY-SA 4.0"
 ---
 
 ## Summary

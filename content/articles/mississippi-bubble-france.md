@@ -6,6 +6,8 @@ death: "1720-05-01"
 nationality: "France"
 occupation: ["Historical Event", "Economic Crisis", "Financial"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Armoiries_de_la_Compagnie_des_Indes_Orientales.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AArmoiries_de_la_Compagnie_des_Indes_Orientales.jpg"
+imageCredit: "Frank Schulenburg, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mississippi_Bubble_France"
 lastUpdated: "2026-02-21"

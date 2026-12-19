@@ -5,7 +5,9 @@ birth: "1954-09-02"
 death: "Unknown"
 nationality: "Czech Republic"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Cumbre_de_Madrid_8_de_Febrero_-_Andrej_Babi%C5%A1_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Cumbre_de_Madrid_8_de_Febrero_-_Andrej_Babi%C5%A1_(3x4_cropped).jpg"
+imageCredit: "Vox España, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andrej_Babi%C5%A1"
 lastUpdated: "2026-02-26"

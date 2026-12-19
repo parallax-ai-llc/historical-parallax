@@ -5,7 +5,9 @@ birth: "2014-08-03"
 death: "Unknown"
 nationality: "Iraq"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Persecution_of_Yazidis_by_the_Islamic_State.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Persecution_of_Yazidis_by_the_Islamic_State.jpg"
+imageCredit: "Zfigueroa, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yazidi_Genocide"
 lastUpdated: "2026-02-26"

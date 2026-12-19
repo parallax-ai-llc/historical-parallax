@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Belgium"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a6/Map_of_the_results_of_the_2011_Singaporean_general_election.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMap_of_the_results_of_the_2011_Singaporean_general_election.svg"
+imageCredit: "FelipeRev, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2011_Li%C3%A8ge_Attack"
 lastUpdated: "2026-02-26"

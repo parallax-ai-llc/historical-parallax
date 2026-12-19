@@ -5,7 +5,9 @@ birth: "1958-01-01"
 death: "Unknown"
 nationality: "Colombian"
 occupation: ["Sculptor", "Installation Artist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c9/GUGG_Doris_Salcedo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:GUGG_Doris_Salcedo.jpg"
+imageCredit: "David Heald, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Doris_Salcedo"
 lastUpdated: "2026-02-21"

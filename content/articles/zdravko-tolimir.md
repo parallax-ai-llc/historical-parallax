@@ -5,7 +5,9 @@ birth: "1948-11-27"
 death: "2016-02-08"
 nationality: "Bosnia and Herzegovina"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Tolimir_zdravko.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tolimir_zdravko.jpg"
+imageCredit: "US Departement of State, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zdravko_Tolimir"
 lastUpdated: "2026-02-21"

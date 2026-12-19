@@ -5,7 +5,9 @@ birth: "2021-06-08"
 death: "Unknown"
 nationality: "International"
 occupation: ["Law Enforcement Operation"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c9/Operation_Trojan_Shield_Seal.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Operation_Trojan_Shield_Seal.png"
+imageCredit: "Federal Bureau of Investigation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Operation_Trojan_Shield"
 lastUpdated: "2026-02-26"

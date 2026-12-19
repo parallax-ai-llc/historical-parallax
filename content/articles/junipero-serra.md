@@ -5,7 +5,9 @@ birth: "1713-11-24"
 death: "1784-08-28"
 nationality: "Spanish"
 occupation: ["Missionary", "Franciscan Friar"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/07/Engraving_of_Jun%C3%ADpero_Serra_%281787%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Engraving_of_Jun%C3%ADpero_Serra_(1787)_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Junipero_Serra"
 lastUpdated: "2026-02-21"

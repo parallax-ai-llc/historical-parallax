@@ -6,6 +6,9 @@ occupation: ["American Football Player", "Linebacker", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/T.J._Watt"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/T.J._Watt_%2851653079007%29_Cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:T.J._Watt_(51653079007)_Cropped.jpg"
+imageCredit: "Erik Drost, CC BY 2.0"
 ---
 
 ## Summary

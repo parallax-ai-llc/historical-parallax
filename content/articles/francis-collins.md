@@ -5,7 +5,9 @@ birth: "1950-04-14"
 death: "Unknown"
 nationality: "American"
 occupation: ["Geneticist", "Physician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Francis_Collins_in_2026_A.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Francis_Collins_in_2026_A.jpg"
+imageCredit: "Cmichel67, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Francis_Collins"
 lastUpdated: "2026-02-21"

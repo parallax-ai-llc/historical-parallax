@@ -6,6 +6,8 @@ death: "1582-07-02"
 nationality: "Japan"
 occupation: ["Samurai", "General", "Daimyo", "Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7f/Akechi_Mitsuhide.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAkechi_Mitsuhide.jpg"
+imageCredit: "不明。, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Akechi_Mitsuhide"
 lastUpdated: "2026-01-07"

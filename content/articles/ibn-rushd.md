@@ -5,7 +5,9 @@ birth: "1126-04-14"
 death: "1198-12-10"
 nationality: "Andalusian"
 occupation: ["Philosopher", "Physician", "Polymath"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/Andrea_di_bonaiuto%2C_apoteosi_di_san_tommaso_d%27aquino%2C_11_averro%C3%A8.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Andrea_di_bonaiuto%2C_apoteosi_di_san_tommaso_d'aquino%2C_11_averro%C3%A8.jpg"
+imageCredit: "Sailko, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ibn_Rushd"
 lastUpdated: "2026-02-21"

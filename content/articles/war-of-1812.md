@@ -6,6 +6,8 @@ death: "1815-02-17"
 nationality: "North America"
 occupation: ["Historical Event", "War", "Modern War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/War_of_1812_Montage.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:War_of_1812_Montage.jpg"
+imageCredit: "Clockwise, from top: George Munger, John David Kelly, Anton Otto Fischer, William Emmons, Edward Percy Moran, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/War_of_1812"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1848-02-23"
 nationality: "United States"
 occupation: ["Politician", "Diplomat", "Lawyer", "U.S. President", "U.S. Representative"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a3/John_Quincy_Adams_by_GPA_Healy%2C_1858.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Quincy_Adams_by_GPA_Healy%2C_1858.jpg"
+imageCredit: "George Peter Alexander Healy, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Quincy_Adams"
 lastUpdated: "2025-12-21"

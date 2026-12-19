@@ -5,7 +5,9 @@ birth: "1920-02-25"
 death: "2012-09-03"
 nationality: "South Korea"
 occupation: ["Cult Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Rev._Sun_Myung_Moon_speaks%2C_Las_Vegas%2C_NV%2C_USA_on_April_4%2C_2010.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rev._Sun_Myung_Moon_speaks%2C_Las_Vegas%2C_NV%2C_USA_on_April_4%2C_2010.png"
+imageCredit: "David Roberts, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sun_Myung_Moon"
 lastUpdated: "2026-02-26"

@@ -7,6 +7,9 @@ occupation: ["Civil Rights Activist", "Political Organizer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ella_Baker"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/11/Ella_J._Baker_1953_Edit_%28HQ%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ella_J._Baker_1953_Edit_(HQ).jpg"
+imageCredit: "Jewish Daily Forward, Public domain"
 ---
 
 ## Summary

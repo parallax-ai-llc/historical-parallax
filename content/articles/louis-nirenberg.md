@@ -6,6 +6,8 @@ death: "2020-01-26"
 nationality: "Canadian-American"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Louis_Nirenberg.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALouis_Nirenberg.jpeg"
+imageCredit: "Jacobs, Konrad, CC BY-SA 2.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Louis_Nirenberg"
 lastUpdated: "2026-02-21"

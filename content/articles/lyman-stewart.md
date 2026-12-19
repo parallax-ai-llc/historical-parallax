@@ -5,7 +5,9 @@ birth: "1960-01-01"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Arsonist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Lyman_Stewart%2C_American_Biography%2C_A_New_Cyclopedia%2C_Volume_20_%28page_65_crop%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lyman_Stewart%2C_American_Biography%2C_A_New_Cyclopedia%2C_Volume_20_(page_65_crop).jpg"
+imageCredit: "The American Historical Society, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lyman_Stewart"
 lastUpdated: "2026-02-26"

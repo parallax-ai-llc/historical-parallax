@@ -7,6 +7,9 @@ occupation: ["DJ", "Music Producer", "Godfather of House Music"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frankie_Knuckles"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/01/Frankie_Knuckles_at_The_Mighty_%28SF%29%2C_2012_-1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Frankie_Knuckles_at_The_Mighty_(SF)%2C_2012_-1.jpg"
+imageCredit: "HaeB, CC BY-SA 4.0"
 ---
 
 ## Summary

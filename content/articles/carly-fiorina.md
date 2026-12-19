@@ -5,7 +5,9 @@ birth: "1954-09-06"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Carly_Fiorina_2017_CPAC_by_Gage_Skidmore.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carly_Fiorina_2017_CPAC_by_Gage_Skidmore.jpg"
+imageCredit: "Gage Skidmore from Peoria, AZ, United States of America, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carly_Fiorina"
 lastUpdated: "2026-02-21"

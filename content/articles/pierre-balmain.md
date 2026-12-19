@@ -6,6 +6,9 @@ occupation: ["Fashion Designer", "Couturier", "Author"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pierre_Balmain"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Pierre_Balmain%2C_photographed_by_Carl_Van_Vechten%2C_November_9%2C_1947.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pierre_Balmain%2C_photographed_by_Carl_Van_Vechten%2C_November_9%2C_1947.jpg"
+imageCredit: "Carl Van Vechten, Public domain"
 ---
 
 ## Summary

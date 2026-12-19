@@ -6,6 +6,9 @@ occupation: ["Chef", "Restaurateur", "Vegetable Pioneer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alain_Passard"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Alain_Passard_de_l%27Arp%C3%A8ge.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alain_Passard_de_l'Arp%C3%A8ge.jpg"
+imageCredit: "nienfanhsun, CC BY-SA 2.0"
 ---
 
 ## Summary

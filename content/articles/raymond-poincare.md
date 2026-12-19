@@ -6,6 +6,8 @@ death: "1934-10-15"
 nationality: "France"
 occupation: ["Politician", "Lawyer", "Statesman", "President of France", "Prime Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Raymond_Poincar%C3%A9_1914.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARaymond_Poincar%C3%A9_1914.jpg"
+imageCredit: "Harris &amp; Ewing, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Raymond_Poincar%C3%A9"
 lastUpdated: "2025-12-21"

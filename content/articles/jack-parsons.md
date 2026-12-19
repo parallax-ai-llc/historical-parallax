@@ -6,6 +6,8 @@ death: "1952-06-17"
 nationality: "American"
 occupation: ["Rocket Engineer", "Chemist", "Occultist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Jack_Parsons_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJack_Parsons_2.jpg"
+imageCredit: "NASA/JPL, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jack_Parsons"
 lastUpdated: "2026-12-19"

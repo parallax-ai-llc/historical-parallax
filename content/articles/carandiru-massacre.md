@@ -5,7 +5,9 @@ birth: "1992-10-02"
 death: "Unknown"
 nationality: "Brazil"
 occupation: ["Criminal Incident"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/33/Ato_em_lembran%C3%A7a_aos_111_mortos_no_massacre_do_Carandiru.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ato_em_lembran%C3%A7a_aos_111_mortos_no_massacre_do_Carandiru.jpg"
+imageCredit: "Rovena Rosa/Agência Brasil, CC BY 3.0 br"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carandiru_Massacre"
 lastUpdated: "2026-02-26"

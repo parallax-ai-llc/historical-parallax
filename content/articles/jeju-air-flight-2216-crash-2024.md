@@ -6,6 +6,8 @@ death: "2024-12-29"
 nationality: "South Korea"
 occupation: ["Aviation Accident", "Plane Crash"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Jeju_Air_flight_2216%2C_Muan_Int%27l_Airport%2C_29_December_2024_16.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jeju_Air_flight_2216%2C_Muan_Int'l_Airport%2C_29_December_2024_16.png"
+imageCredit: "자연속으로 into nature, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jeju_Air_Flight_2216"
 lastUpdated: "2026-10-02"

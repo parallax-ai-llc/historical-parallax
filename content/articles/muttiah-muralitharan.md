@@ -5,7 +5,9 @@ birth: "1972-04-17"
 death: "Unknown"
 nationality: "Sri Lankan"
 occupation: ["Athlete", "Cricket Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c6/Photograph_of_Muttiah_Muralitharan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Photograph_of_Muttiah_Muralitharan.jpg"
+imageCredit: "Bollywood Hungama, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Muttiah_Muralitharan"
 lastUpdated: "2026-02-26"

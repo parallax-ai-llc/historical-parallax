@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Eswatini"
 occupation: ["Dictator", "Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/54/Mswati_III_in_Yokohama_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mswati_III_in_Yokohama_(cropped).jpg"
+imageCredit: "Cabinet Public Relations Office of the Cabinet Secretariat, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/King_Mswati_III"
 lastUpdated: "2026-02-26"

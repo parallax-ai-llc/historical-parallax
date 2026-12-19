@@ -6,6 +6,8 @@ death: "1760-10-25"
 nationality: "Great Britain"
 occupation: ["King of Great Britain", "Elector of Hanover", "Military Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/43/King_George_II_by_Sir_Godfrey_Kneller%2C_Bt.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKing_George_II_by_Sir_Godfrey_Kneller%2C_Bt.jpg"
+imageCredit: "After Godfrey Kneller, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_II_of_Great_Britain"
 lastUpdated: "2025-12-20"

@@ -6,6 +6,8 @@ death: "1997-11-25"
 nationality: "Malawi"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/66/Dr_HK_Banda%2C_first_president_of_Malawi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADr_HK_Banda%2C_first_president_of_Malawi.jpg"
+imageCredit: "National Archives of Malawi, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hastings_Kamuzu_Banda"
 lastUpdated: "2026-12-19"

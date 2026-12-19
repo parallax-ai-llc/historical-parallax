@@ -5,7 +5,9 @@ birth: "1985-07-22"
 death: "Unknown"
 nationality: "Chinese-American"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/TechCrunch_Disrupt_San_Francisco_2018_-_day_1_%2843784924924%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_San_Francisco_2018_-_day_1_(43784924924)_(cropped).jpg"
+imageCredit: "TechCrunch, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tony_Xu"
 lastUpdated: "2026-02-21"

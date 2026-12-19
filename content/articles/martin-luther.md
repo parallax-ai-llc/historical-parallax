@@ -6,6 +6,8 @@ death: "1546-02-18"
 nationality: "Germany"
 occupation: ["Theologian", "Professor", "Monk", "Religious Reformer", "Bible Translator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/90/Lucas_Cranach_d.%C3%84._-_Martin_Luther%2C_1528_%28Veste_Coburg%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Martin_Luther%2C_1528_(Veste_Coburg).jpg"
+imageCredit: "Lucas Cranach the Elder, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Martin_Luther"
 lastUpdated: "2025-12-30"

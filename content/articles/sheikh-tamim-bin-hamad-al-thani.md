@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Qatar"
 occupation: ["Controversial Ruler"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/49/Emir_of_Qatar_on_February_19%2C_2025_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmir_of_Qatar_on_February_19%2C_2025_(cropped).jpg"
+imageCredit: "Khamenei.ir, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sheikh_Tamim_bin_Hamad_Al_Thani"
 lastUpdated: "2026-02-26"

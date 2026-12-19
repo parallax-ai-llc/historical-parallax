@@ -7,6 +7,8 @@ death: "1974-02-04"
 nationality: "Indian"
 occupation: ["Physicist", "Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/SatyenBose1925.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASatyenBose1925.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Satyendra_Nath_Bose"
 lastUpdated: "2026-12-19"

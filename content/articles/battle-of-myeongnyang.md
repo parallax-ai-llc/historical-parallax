@@ -5,7 +5,9 @@ birth: "1597-10-26"
 death: "1597-10-26"
 nationality: "Korea"
 occupation: ["Historical Event", "Battle", "Naval Battle"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Navalzhugenu2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Navalzhugenu2.jpg"
+imageCredit: "太田天洋(1884～1946), CC BY 1.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Myeongnyang"
 lastUpdated: "2026-02-21"

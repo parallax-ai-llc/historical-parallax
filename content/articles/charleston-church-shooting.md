@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/12/Charleston_church_memorial_after_attack.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharleston_church_memorial_after_attack.jpg"
+imageCredit: "VOA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charleston_Church_Shooting"
 lastUpdated: "2026-02-26"

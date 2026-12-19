@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/56/Laurene_Powell_Jobs_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALaurene_Powell_Jobs_2025.jpg"
+imageCredit: "Craig McDean, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Laurene_Powell_Jobs"
 lastUpdated: "2026-02-21"

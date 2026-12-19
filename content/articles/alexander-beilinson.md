@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russian-American"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/51/Alexander_Beilinson_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlexander_Beilinson_(cropped).jpg"
+imageCredit: "Alexander Beilinson.jpg: deevrod; derivative work: Berita, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alexander_Beilinson"
 lastUpdated: "2026-02-26"

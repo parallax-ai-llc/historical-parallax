@@ -5,7 +5,9 @@ birth: "1632-10-31"
 death: "1675-12-15"
 nationality: "Dutch"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Cropped_version_of_Jan_Vermeer_van_Delft_002.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Cropped_version_of_Jan_Vermeer_van_Delft_002.jpg"
+imageCredit: "Johannes Vermeer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vermeer"
 lastUpdated: "2026-02-21"

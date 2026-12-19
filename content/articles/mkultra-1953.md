@@ -8,6 +8,9 @@ outcome: "Church Committee exposure (1975), Rockefeller Commission, Ford Apology
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/MKUltra"
 lastUpdated: "2025-12-23"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/DeclassifiedMKULTRA.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:DeclassifiedMKULTRA.jpg"
+imageCredit: "Central Intelligence Agency, Public domain"
 ---
 
 ## 1. Introduction: The Search for the Manchurian Candidate

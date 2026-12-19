@@ -5,7 +5,9 @@ birth: "1916-01-12"
 death: "2006-10-31"
 nationality: "South Africa"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/PW_Botha_1962.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:PW_Botha_1962.jpg"
+imageCredit: "Wie is wie in Suid-Afrika 1963, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/PW_Botha"
 lastUpdated: "2026-02-26"

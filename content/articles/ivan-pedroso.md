@@ -5,7 +5,9 @@ birth: "1972-12-17"
 death: "Unknown"
 nationality: "Cuban"
 occupation: ["Athlete", "Olympic Champion", "Long Jumper"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ac/Iv%C3%A1n_Pedroso_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Iv%C3%A1n_Pedroso_2.jpg"
+imageCredit: "gordmann, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ivan_Pedroso"
 lastUpdated: "2026-02-26"

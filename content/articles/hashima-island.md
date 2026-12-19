@@ -6,6 +6,8 @@ death: "1945-01-01"
 nationality: "Japan"
 occupation: ["Forced Labor Site"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Battle-Ship_Island_Nagasaki_Japan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABattle-Ship_Island_Nagasaki_Japan.jpg"
+imageCredit: "Flickr user: kntrty https://www.flickr.com/photos/kntrty/, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hashima_Island"
 lastUpdated: "2026-02-26"

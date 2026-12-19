@@ -5,7 +5,9 @@ birth: "1970-06-01"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Tim_Sweeney%2C_GDCA_2017_%28portrait_crop%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tim_Sweeney%2C_GDCA_2017_(portrait_crop).jpg"
+imageCredit: "Official GDC, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tim_Sweeney"
 lastUpdated: "2026-02-21"

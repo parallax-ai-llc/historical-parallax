@@ -6,6 +6,8 @@ death: "1871-03-18"
 nationality: "British-Indian"
 occupation: ["Mathematician", "Logician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/De_Morgan_Augustus.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADe_Morgan_Augustus.jpg"
+imageCredit: "Sophia Elizabeth De Morgan, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Augustus_De_Morgan"
 lastUpdated: "2026-02-21"

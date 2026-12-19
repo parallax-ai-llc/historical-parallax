@@ -5,7 +5,9 @@ birth: "1924-01-29"
 death: "2002-02-16"
 nationality: "American"
 occupation: ["Ceramicist", "Sculptor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/Voulkos_1996.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Voulkos_1996.jpg"
+imageCredit: "TolneGGG, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_Voulkos"
 lastUpdated: "2026-02-21"

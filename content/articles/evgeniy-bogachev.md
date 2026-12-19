@@ -5,7 +5,9 @@ birth: "1983-10-28"
 death: "N/A (Fugitive)"
 nationality: "Russia"
 occupation: ["Cybercriminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/GameOverZeus_FBI_graphic_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:GameOverZeus_FBI_graphic_(cropped).png"
+imageCredit: "FBI, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Evgeniy_Bogachev"
 lastUpdated: "2026-02-21"

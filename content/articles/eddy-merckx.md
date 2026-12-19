@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Belgian"
 occupation: ["Athlete", "Cyclist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Eddy_Merckx_en_1971.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Eddy_Merckx_en_1971.jpg"
+imageCredit: "Panini, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eddy_Merckx"
 lastUpdated: "2026-02-26"

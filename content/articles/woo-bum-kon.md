@@ -5,7 +5,9 @@ birth: "1955-02-24"
 death: "1982-04-27"
 nationality: "South Korea"
 occupation: ["Mass Murderer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Lost_families_1982-06-14.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lost_families_1982-06-14.png"
+imageCredit: "Photos taken by 전민조 and hosted by the National Museum of Contemporary Korean History., KOGL Type 1"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Woo_Bum-kon"
 lastUpdated: "2026-02-26"

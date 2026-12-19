@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Spy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/91/Ronald_Pelton.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARonald_Pelton.jpg"
+imageCredit: "NSA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ronald_Pelton"
 lastUpdated: "2026-02-26"

@@ -4,7 +4,9 @@ name: "The Disappearance of Frederick Valentich"
 date: "1978-10-21"
 location: "Australian Bass Strait"
 category: ["Pilot Disappearance", "Aerial Encounter", "Strange Metallic Noise", "UFO Game"]
-image: "https://upload.wikimedia.org/wikipedia/en/7/7c/Frederick_Valentich.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/63/Valentich_disappearance.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Valentich_disappearance.png"
+imageCredit: "Bass-Strasse.png: The original uploader was Ulfl at German Wikipedia. derivative work: TVJunkie, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Disappearance_of_Frederick_Valentich"
 lastUpdated: "2025-12-21"

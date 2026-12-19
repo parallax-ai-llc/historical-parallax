@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Environmental Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/45/Union_Carbide_pesticide_factory%2C_Bhopal%2C_India%2C_1985.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AUnion_Carbide_pesticide_factory%2C_Bhopal%2C_India%2C_1985.jpg"
+imageCredit: "Bhopal Medical Appeal, Martin Stott, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bhopal_disaster"
 lastUpdated: "2026-02-26"

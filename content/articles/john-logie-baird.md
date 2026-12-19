@@ -6,6 +6,8 @@ death: "1946-06-14"
 nationality: "Scottish"
 occupation: ["Inventor", "Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/80/John_Logie_Baird_in_1917.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Logie_Baird_in_1917.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Logie_Baird"
 lastUpdated: "2026-02-21"

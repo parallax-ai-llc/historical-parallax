@@ -6,6 +6,8 @@ death: null
 nationality: "United States"
 occupation: ["Film Director", "Producer", "Screenwriter", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/George_Lucas_cropped_2009.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGeorge_Lucas_cropped_2009.jpg"
+imageCredit: "nicolas genin, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Lucas"
 lastUpdated: "2025-12-31"

@@ -6,6 +6,9 @@ occupation: ["Composer", "Musician", "Singer", "Record Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/A._R._Rahman"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/10/AR_Rahman_at_Premier_Futsal_Press_Meet_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:AR_Rahman_at_Premier_Futsal_Press_Meet_(cropped).jpg"
+imageCredit: "Sriram Narasimhan, CC BY-SA 4.0"
 ---
 
 ## Summary

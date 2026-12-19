@@ -5,7 +5,9 @@ birth: "1261-01-01"
 death: "1331-12-30"
 nationality: "France"
 occupation: ["Inquisitor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/06/Jean_XXII_b%C3%A9nissant_Bernard_Gui.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jean_XXII_b%C3%A9nissant_Bernard_Gui.jpg"
+imageCredit: "Unknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bernard_Gui"
 lastUpdated: "2026-02-26"

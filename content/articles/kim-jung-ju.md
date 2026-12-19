@@ -6,6 +6,8 @@ death: "2022-02-25"
 nationality: "South Korean"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Kim_Jung-ju_presenting_in_2016_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKim_Jung-ju_presenting_in_2016_(cropped).jpg"
+imageCredit: "nexoncomputermuseum, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Jung-ju"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1937-08-24"
 death: "1998-07-07"
 nationality: "Nigeria"
 occupation: ["Political Prisoner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1e/MoshoodAbiola.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:MoshoodAbiola.jpg"
+imageCredit: "Unknown photographer, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/MKO_Abiola"
 lastUpdated: "2026-02-26"

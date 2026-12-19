@@ -6,6 +6,8 @@ death: "1100-07-18"
 nationality: "France"
 occupation: ["Crusader", "Duke", "Military Leader", "Ruler of Jerusalem"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Godefroy_de_Bouillon.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGodefroy_de_Bouillon.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Godfrey_of_Bouillon"
 lastUpdated: "2025-12-25"

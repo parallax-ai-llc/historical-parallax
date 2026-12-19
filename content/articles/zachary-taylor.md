@@ -6,6 +6,8 @@ death: "1850-07-09"
 nationality: "United States"
 occupation: ["Military Officer", "12th President of the United States", "Plantation Owner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Zachary_Taylor_restored_and_cropped.png/440px-Zachary_Taylor_restored_and_cropped.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AZachary_Taylor_restored_and_cropped.png"
+imageCredit: "Zachary_Taylor_half_plate_daguerreotype_c1843-45.png: unknown, possibly Maguire of New Orleans derivative work: Beao, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zachary_Taylor"
 lastUpdated: "2025-12-20"

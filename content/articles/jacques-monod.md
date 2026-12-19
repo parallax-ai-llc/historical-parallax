@@ -5,7 +5,9 @@ birth: "1910-02-09"
 death: "1976-05-31"
 nationality: "French"
 occupation: ["Biologist", "Biochemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/70/Jacques_Monod_nobel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jacques_Monod_nobel.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jacques_Monod"
 lastUpdated: "2026-02-21"

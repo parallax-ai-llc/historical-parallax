@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "British"
 occupation: ["Chemist", "Genomics pioneer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Shankar_Balasubramanian%2C_Herchel_Smith_Professor_of_Medicinal_Chemistry.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShankar_Balasubramanian%2C_Herchel_Smith_Professor_of_Medicinal_Chemistry.jpg"
+imageCredit: "University of Cambridge, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shankar_Balasubramanian"
 lastUpdated: "2026-02-21"

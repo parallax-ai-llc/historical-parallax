@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Egyptian-Israeli-American"
 occupation: ["Entrepreneur", "Media Mogul"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/43/Haim_Saban.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHaim_Saban.jpg"
+imageCredit: "U.S. Department of State from United States, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Haim_Saban"
 lastUpdated: "2026-02-21"

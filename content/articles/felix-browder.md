@@ -5,7 +5,9 @@ birth: "1927-07-31"
 death: "2016-12-10"
 nationality: "American"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Felix_Browder_Berkeley_1982.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Felix_Browder_Berkeley_1982.jpg"
+imageCredit: "George M. Bergman, GFDL 1.2"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Felix_Browder"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1259-01-01"
 death: "1259-01-01"
 nationality: "Egypt"
 occupation: ["Historical Event", "Treaty", "Ancient Diplomacy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Karnak_%C3%84gyptisch-Hethitischer_Friedensvertrag_06.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Karnak_%C3%84gyptisch-Hethitischer_Friedensvertrag_06.jpg"
+imageCredit: "Olaf Tausch, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treaty_of_Kadesh"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1935-06-01"
 death: "Unknown"
 nationality: "British"
 occupation: ["Architect"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a6/Norman_Foster_dresden_061110.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Norman_Foster_dresden_061110.jpg"
+imageCredit: "bigbug21, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Norman_Foster"
 lastUpdated: "2026-02-21"

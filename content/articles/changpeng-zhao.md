@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "China"
 occupation: ["Business Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Changpeng_Zhao_in_2022.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChangpeng_Zhao_in_2022.jpg"
+imageCredit: "Aevozer, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Changpeng_Zhao"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "2006-10-30"
 nationality: "United States"
 occupation: ["Anthropologist", "Professor", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Photo_of_Clifford_Geertz_on_dust_jacket_of_The_Interpretation_of_Cultures.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APhoto_of_Clifford_Geertz_on_dust_jacket_of_The_Interpretation_of_Cultures.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Clifford_Geertz"
 lastUpdated: "2026-12-19"

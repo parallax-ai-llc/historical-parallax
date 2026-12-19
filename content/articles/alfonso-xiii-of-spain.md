@@ -6,6 +6,8 @@ death: "1941-02-28"
 nationality: "Spain"
 occupation: ["King of Spain", "Monarch"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Rey_Alfonso_XIII_de_Espa%C3%B1a%2C_by_Kaulak.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARey_Alfonso_XIII_de_Espa%C3%B1a%2C_by_Kaulak.jpg"
+imageCredit: "Kaulak, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alfonso_XIII"
 lastUpdated: "2025-12-20"

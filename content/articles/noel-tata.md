@@ -5,7 +5,9 @@ birth: "1957-06-30"
 death: "Unknown"
 nationality: "Indian"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Mr._Noel_Tata_and_Mr._Philip_Clarke%2C_CEO%2C_Tesco_meeting_the_Union_Minister_for_Commerce_%26_Industry_and_Textiles%2C_Shri_Anand_Sharma%2C_in_New_Delhi_on_May_10%2C_2013_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mr._Noel_Tata_and_Mr._Philip_Clarke%2C_CEO%2C_Tesco_meeting_the_Union_Minister_for_Commerce_%26_Industry_and_Textiles%2C_Shri_Anand_Sharma%2C_in_New_Delhi_on_May_10%2C_2013_(cropped).jpg"
+imageCredit: "Ministry of Commerce and Industry (India), GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Noel_Tata"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1975-04-05"
 nationality: "China"
 occupation: ["Military Leader", "Political Leader", "President of the Republic of China"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Chiang_Kai-shek_in_1933.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChiang_Kai-shek_in_1933.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chiang_Kai-shek"
 lastUpdated: "2026-01-01"

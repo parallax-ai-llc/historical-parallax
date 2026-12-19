@@ -5,7 +5,9 @@ birth: "1529-08-03"
 death: "1529-08-03"
 nationality: "Europe"
 occupation: ["Historical Event", "Treaty", "Diplomacy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/03/Bernaerd_van_Orley_002.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bernaerd_van_Orley_002.jpg"
+imageCredit: "Bernard van Orley, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treaty_of_Cambrai"
 lastUpdated: "2026-02-21"

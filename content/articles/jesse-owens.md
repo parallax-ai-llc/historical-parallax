@@ -6,6 +6,8 @@ death: "1980-03-31"
 nationality: "United States"
 occupation: ["Olympic Athlete", "Track and Field Sprinter", "Long Jumper", "Motivational Speaker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Jesse_Owens_1936.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJesse_Owens_1936.jpg"
+imageCredit: "Acme News Photos, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jesse_Owens"
 lastUpdated: "2025-12-31"

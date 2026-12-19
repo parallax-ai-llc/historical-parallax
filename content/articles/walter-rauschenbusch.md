@@ -6,6 +6,8 @@ death: "1918-07-25"
 nationality: "American"
 occupation: ["Theologian", "Pastor", "Social Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Walter_Rauschenbusch.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Walter_Rauschenbusch.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Walter_Rauschenbusch"
 lastUpdated: "2026-02-21"

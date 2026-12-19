@@ -6,6 +6,8 @@ death: "2024-05-10"
 nationality: "American"
 occupation: ["Mathematician", "Financier"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7f/Jim_Simons_at_MSRI.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJim_Simons_at_MSRI.jpg"
+imageCredit: "Gleuschk, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jim_Simons"
 lastUpdated: "2026-02-21"

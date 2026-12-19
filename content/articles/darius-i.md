@@ -6,6 +6,8 @@ death: "486-10-01"
 nationality: "Persia"
 occupation: ["King of Kings", "Emperor", "Military Commander", "Administrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Darius_I_the_Great%27s_inscription.jpg/800px-Darius_I_the_Great%27s_inscription.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADarius_I_the_Great's_inscription.jpg"
+imageCredit: "Unknown artistUnknown artist ⧼for⧽ Darius I, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Darius_the_Great"
 lastUpdated: "2025-12-20"

@@ -4,6 +4,8 @@ birth: "1976-10-23"
 nationality: "Canadian-American"
 occupation: ["Actor", "Entrepreneur", "Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Deadpool_2_Japan_Premiere_Red_Carpet_Ryan_Reynolds_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADeadpool_2_Japan_Premiere_Red_Carpet_Ryan_Reynolds_(cropped).jpg"
+imageCredit: "Dick Thomas Johnson from Tokyo, Japan, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ryan_Reynolds"
 lastUpdated: "2026-03-12"

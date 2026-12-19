@@ -6,6 +6,9 @@ occupation: ["Actor", "Singer", "LGBTQ Activist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Billy_Porter"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/80/BillyPorter-byPhilipRomano.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:BillyPorter-byPhilipRomano.jpg"
+imageCredit: "PhilipRomano, CC BY-SA 4.0"
 ---
 
 ## Summary

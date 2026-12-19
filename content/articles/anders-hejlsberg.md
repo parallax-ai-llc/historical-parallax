@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Danish"
 occupation: ["Computer Scientist", "Software Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Anders_Hejlsberg.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnders_Hejlsberg.jpg"
+imageCredit: "DBegley, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anders_Hejlsberg"
 lastUpdated: "2026-02-21"

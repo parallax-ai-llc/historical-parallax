@@ -5,7 +5,9 @@ birth: "576-06-01"
 death: "656-06-17"
 nationality: "Arabia"
 occupation: ["Caliph", "Merchant", "Companion of the Prophet"]
-image: "https://commons.wikimedia.org/wiki/File:Rashidun_Caliph_Uthman_ibn_Affan_-_عثمان_بن_عفان_ثالث_الخلفاء_الراشدين.svg"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Ayasofya_13_%28cropped%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ayasofya_13_(cropped).JPG"
+imageCredit: "Vikiçizer, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Uthman"
 lastUpdated: "2025-12-31"

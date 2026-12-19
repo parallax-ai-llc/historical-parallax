@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ukraine"
 occupation: ["Controversial Official"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Andriy_Portnov_politician.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndriy_Portnov_politician.jpg"
+imageCredit: "News UTRАліна Кострубіцька, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andriy_Portnov"
 lastUpdated: "2026-02-26"

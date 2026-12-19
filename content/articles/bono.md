@@ -6,6 +6,9 @@ occupation: ["Musician", "Singer", "Activist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bono"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Bono_singing_in_Indianapolis_on_Joshua_Tree_Tour_2017_9-10-17.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bono_singing_in_Indianapolis_on_Joshua_Tree_Tour_2017_9-10-17.jpg"
+imageCredit: "Daniel Hazard, CC BY-SA 4.0"
 ---
 
 ## Summary

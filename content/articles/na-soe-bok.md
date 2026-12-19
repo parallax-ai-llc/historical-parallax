@@ -7,6 +7,8 @@ death: "1926-12-28"
 nationality: "Korea"
 occupation: ["Independence Activist", "Revolutionary", "Bodyguard"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/나석주.jpg/180px-나석주.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%EB%82%98%EC%84%9D%EC%A3%BC.jpg"
+imageCredit: "unkonown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Na_Seok-ju"
 lastUpdated: "2026-01-15"

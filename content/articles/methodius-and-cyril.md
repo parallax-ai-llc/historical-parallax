@@ -6,6 +6,8 @@ death: "0885-04-06"
 nationality: "Byzantine"
 occupation: ["Missionaries", "Linguists", "Saints"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Sv_Kiril_Metodij_Zahari_Zograf_Trojanski_mon_1848.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASv_Kiril_Metodij_Zahari_Zograf_Trojanski_mon_1848.jpg"
+imageCredit: "painted by Zahari Zograf (Захарий Христович Димитров), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Methodius_and_Cyril"
 lastUpdated: "2026-02-21"

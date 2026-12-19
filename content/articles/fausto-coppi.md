@@ -5,7 +5,9 @@ birth: "1919-09-15"
 death: "1960-01-02"
 nationality: "Italian"
 occupation: ["Athlete", "Cyclist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Fausto_Coppi%2C_Tour_de_France_1952_01_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fausto_Coppi%2C_Tour_de_France_1952_01_(cropped).jpg"
+imageCredit: "J.D. Noske (Anefo), CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fausto_Coppi"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1933-01-27"
 death: "Unknown"
 nationality: "Colombian"
 occupation: ["Entrepreneur", "Banker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Luis_carlos_sarmiento_angulo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Luis_carlos_sarmiento_angulo.jpg"
+imageCredit: "Yonatan Lds, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luis_Carlos_Sarmiento"
 lastUpdated: "2026-02-21"

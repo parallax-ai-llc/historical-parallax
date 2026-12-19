@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "British"
 occupation: ["Scholar", "Theologian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Dr_Timothy_Winter_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADr_Timothy_Winter_(3x4_cropped).jpg"
+imageCredit: "CMC, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdal_Hakim_Murad"
 lastUpdated: "2026-02-21"

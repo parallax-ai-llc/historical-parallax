@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Spy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Edward_Snowden_2013-10-9_%281%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Edward_Snowden_2013-10-9_(1)_(cropped).jpg"
+imageCredit: "https://www.youtube.com/user/TheWikiLeaksChannel, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edward_Snowden"
 lastUpdated: "2026-02-26"

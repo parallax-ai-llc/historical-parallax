@@ -5,7 +5,9 @@ birth: "1865-12-28"
 death: "1925-12-29"
 nationality: "Swiss-French"
 occupation: ["Painter", "Printmaker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Vallotton-Autoportrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vallotton-Autoportrait.jpg"
+imageCredit: "Félix Vallotton, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Felix_Vallotton"
 lastUpdated: "2026-02-21"

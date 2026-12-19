@@ -6,6 +6,8 @@ death: "2002-08-19"
 nationality: "Spanish"
 occupation: ["Sculptor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Eduardo_Txillida.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Eduardo_Txillida.jpg"
+imageCredit: "Fondo Marin. Paco Mari, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eduardo_Chillida"
 lastUpdated: "2026-02-21"

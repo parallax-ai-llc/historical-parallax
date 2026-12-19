@@ -5,7 +5,9 @@ birth: "0345-01-01"
 death: "0399-01-01"
 nationality: "Roman-Egyptian"
 occupation: ["Monk", "Theologian", "Writer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Evagrius.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Evagrius.jpg"
+imageCredit: "Davidfmurphy at English Wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Evagrius_Ponticus"
 lastUpdated: "2026-02-21"

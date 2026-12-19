@@ -6,6 +6,8 @@ death: "1928-11-06"
 nationality: "United States"
 occupation: ["Gangster", "Gambler"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/American_Gambler_Arnold_Rothstein_At_His_Desk.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:American_Gambler_Arnold_Rothstein_At_His_Desk.jpg"
+imageCredit: "Jack Benton, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arnold_Rothstein"
 lastUpdated: "2026-02-21"

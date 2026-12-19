@@ -6,6 +6,8 @@ death: "1962-08-09"
 nationality: "Germany"
 occupation: ["Novelist", "Poet", "Painter", "Essayist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Hermann_Hesse_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHermann_Hesse_2.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hermann_Hesse"
 lastUpdated: "2025-12-30"

@@ -6,6 +6,8 @@ death: "2006-12-21"
 nationality: "Turkmenistan"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Nyyazov_in_February_1998.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANyyazov_in_February_1998.jpg"
+imageCredit: "Danny Gys, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Saparmurat_Niyazov"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1725-06-29"
 nationality: "Japanese"
 occupation: ["Scholar", "Statesman", "Historian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Arai_Hakuseki_-_Japanischer_Gelehrter.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AArai_Hakuseki_-_Japanischer_Gelehrter.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arai_Hakuseki"
 lastUpdated: "2026-02-21"

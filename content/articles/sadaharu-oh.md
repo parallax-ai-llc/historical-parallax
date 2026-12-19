@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Athlete", "Baseball Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Sadaharu_Oh_2026.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASadaharu_Oh_2026.jpg"
+imageCredit: "總統府, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sadaharu_Oh"
 lastUpdated: "2026-02-26"

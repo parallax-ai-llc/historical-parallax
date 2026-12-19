@@ -5,7 +5,9 @@ birth: "1930-01-01"
 death: "Unknown"
 nationality: "Japanese"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Jun_Kondo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jun_Kondo.jpg"
+imageCredit: "日本学士院, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jun_Kondo"
 lastUpdated: "2026-02-21"

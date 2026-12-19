@@ -5,7 +5,9 @@ birth: "0800-01-01"
 death: "0873-01-01"
 nationality: "Arab"
 occupation: ["Engineers", "Mathematicians", "Inventors"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/01/Banu_musa_mechanical.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Banu_musa_mechanical.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Banu_Musa_brothers"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1912-01-30"
 death: "1984-05-15"
 nationality: "American"
 occupation: ["Theologian", "Philosopher", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Dr._Francis_Schaeffer%2C_L%27Abri_Conference%2C_Urbana%2C_1981_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dr._Francis_Schaeffer%2C_L'Abri_Conference%2C_Urbana%2C_1981_(cropped).jpg"
+imageCredit: "Gary Todd, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Francis_Schaeffer"
 lastUpdated: "2026-02-21"

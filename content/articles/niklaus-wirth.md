@@ -5,7 +5,9 @@ birth: "1934-02-15"
 death: "2024-01-01"
 nationality: "Swiss"
 occupation: ["Computer Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/49/Niklaus_Wirth%2C_UrGU.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Niklaus_Wirth%2C_UrGU.jpg"
+imageCredit: "Tyomitch, Copyrighted free use"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Niklaus_Wirth"
 lastUpdated: "2026-02-21"

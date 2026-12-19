@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Sex Trafficker", "Cult Member"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/43/Allison_Mack_%282018_crop%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAllison_Mack_(2018_crop).jpg"
+imageCredit: "greg2600 (Flickr user), CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Allison_Mack"
 lastUpdated: "2026-02-26"

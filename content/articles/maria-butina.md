@@ -5,7 +5,9 @@ birth: "1988-11-10"
 death: "Unknown"
 nationality: "Russia"
 occupation: ["Spy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a2/%D0%9C%D0%B0%D1%80%D0%B8%D1%8F_%D0%91%D1%83%D1%82%D0%B8%D0%BD%D0%B0_%2817-12-2025%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D0%B8%D1%8F_%D0%91%D1%83%D1%82%D0%B8%D0%BD%D0%B0_(17-12-2025)_(cropped).jpg"
+imageCredit: "Пресс-служба ЛДПР, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maria_Butina"
 lastUpdated: "2026-02-26"

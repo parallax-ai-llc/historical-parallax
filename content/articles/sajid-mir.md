@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Pakistan"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Image_of_the_terrorist_Sajid_Mir.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AImage_of_the_terrorist_Sajid_Mir.png"
+imageCredit: "Federal Bureau of Investigation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sajid_Mir"
 lastUpdated: "2026-02-26"

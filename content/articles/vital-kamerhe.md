@@ -5,7 +5,9 @@ birth: "1959-06-04"
 death: "Unknown"
 nationality: "Democratic Republic of the Congo"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Kamerhe.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kamerhe.png"
+imageCredit: "Alakumbe, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vital_Kamerhe"
 lastUpdated: "2026-02-26"

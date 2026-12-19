@@ -4,6 +4,8 @@ birth: "1985-10-08"
 nationality: "American"
 occupation: ["Singer", "Songwriter", "Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b0/BrunoMars24KMagicWorldTourLive_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABrunoMars24KMagicWorldTourLive_(cropped).jpg"
+imageCredit: "slgckgc, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bruno_Mars"
 lastUpdated: "2026-03-12"

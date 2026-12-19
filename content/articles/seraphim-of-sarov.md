@@ -6,6 +6,8 @@ death: "1833-01-02"
 nationality: "Russian"
 occupation: ["Monk", "Mystic", "Saint"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Seraphim_of_Sarov_%28after_1903%2C_priv.coll%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASeraphim_of_Sarov_(after_1903%2C_priv.coll).jpg"
+imageCredit: "Anonymous Russian icon painter (before 1917)Public domain image (according to PD-Russia-expired), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Seraphim_of_Sarov"
 lastUpdated: "2026-02-21"

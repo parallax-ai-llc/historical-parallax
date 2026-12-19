@@ -6,6 +6,8 @@ death: "1962-10-28"
 nationality: "Global"
 occupation: ["Historical Event", "Political", "Cold War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/PGM-19A_Jupiter_missile-02.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APGM-19A_Jupiter_missile-02.jpg"
+imageCredit: "USAF, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cuban_Missile_Crisis"
 lastUpdated: "2026-02-21"

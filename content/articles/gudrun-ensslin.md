@@ -6,6 +6,8 @@ death: "1977-10-18"
 nationality: "Germany"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/29/Das_Abonnement_-_A_film_by_Ali_Limonadi_1.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADas_Abonnement_-_A_film_by_Ali_Limonadi_1.png"
+imageCredit: "Ali Limonadi, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gudrun_Ensslin"
 lastUpdated: "2026-12-19"

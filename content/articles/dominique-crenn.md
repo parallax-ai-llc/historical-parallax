@@ -6,6 +6,9 @@ occupation: ["Chef", "Restaurateur", "Author"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dominique_Crenn"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/51/Dominique_Crenn_2013.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dominique_Crenn_2013.jpg"
+imageCredit: "City Foodsters, CC BY 2.0"
 ---
 
 ## Summary

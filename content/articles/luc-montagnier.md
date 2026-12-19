@@ -5,7 +5,9 @@ birth: "1932-08-18"
 death: "2022-02-08"
 nationality: "French"
 occupation: ["Virologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Luc_Montagnier-press_conference_Dec_06th%2C_2008-6.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Luc_Montagnier-press_conference_Dec_06th%2C_2008-6.jpg"
+imageCredit: "Prolineserver, GFDL 1.2"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luc_Montagnier"
 lastUpdated: "2026-02-26"

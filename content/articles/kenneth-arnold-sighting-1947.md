@@ -7,6 +7,8 @@ coordinates: [-121.7603, 46.8523]
 category: ["UFO", "First Contact", "Flying Saucer", "History"]
 outcome: "Birth of the modern UFO phenomenon; Coined the term 'Flying Saucer'; Preceded Roswell by 2 weeks"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Kenneth_Arnold.jpg/800px-Kenneth_Arnold.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKenneth_Arnold.jpg"
+imageCredit: "Associated Press, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kenneth_Arnold_UFO_sighting"
 lastUpdated: "2025-12-23"

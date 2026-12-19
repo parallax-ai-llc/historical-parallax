@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indian"
 occupation: ["Entrepreneur", "Technologist", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Azim_H._Premji_World_Economic_Forum_2013.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAzim_H._Premji_World_Economic_Forum_2013.jpg"
+imageCredit: "World Economic Forum, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Azim_Premji"
 lastUpdated: "2026-12-19"

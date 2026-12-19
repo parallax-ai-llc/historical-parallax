@@ -6,6 +6,8 @@ death: "1274-03-07"
 nationality: "Italy"
 occupation: ["Theologian", "Philosopher", "Dominican Friar", "Doctor of the Church"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/St-thomas-aquinas.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASt-thomas-aquinas.jpg"
+imageCredit: "Carlo Crivelli, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thomas_Aquinas"
 lastUpdated: "2025-12-29"

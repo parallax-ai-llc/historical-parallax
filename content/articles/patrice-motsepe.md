@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South African"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Patrice_Motsepe.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APatrice_Motsepe.jpg"
+imageCredit: "Copyright by World Economic Forum swiss-image.ch/Photo by Monika Flueckiger, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Patrice_Motsepe"
 lastUpdated: "2026-02-21"

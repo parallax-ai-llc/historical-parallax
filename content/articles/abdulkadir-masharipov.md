@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Uzbekistan"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Reina_restaurant_Istanbul.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Reina_restaurant_Istanbul.JPG"
+imageCredit: "Helge Høifødt, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdulkadir_Masharipov"
 lastUpdated: "2026-02-26"

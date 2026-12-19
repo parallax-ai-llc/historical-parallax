@@ -6,6 +6,8 @@ death: "1930-10-30"
 nationality: "Japanese"
 occupation: ["Entrepreneur", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Sakichi_Toyoda.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASakichi_Toyoda.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sakichi_Toyoda"
 lastUpdated: "2026-02-21"

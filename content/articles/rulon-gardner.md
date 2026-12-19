@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Wrestler"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/Rulon_Gardner_Athens_2004e.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rulon_Gardner_Athens_2004e.jpg"
+imageCredit: "U.S. Army, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rulon_Gardner"
 lastUpdated: "2026-02-26"

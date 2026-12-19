@@ -6,6 +6,9 @@ occupation: ["Chef", "Restaurateur", "Culinary Ambassador"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gast%C3%B3n_Acurio"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/59/Gast%C3%B3n_Acurio_realiz%C3%B3_conversatorio_en_la_ADP_sobre_la_proyecci%C3%B3n_externa_de_la_gastronom%C3%ADa_peruana.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gast%C3%B3n_Acurio_realiz%C3%B3_conversatorio_en_la_ADP_sobre_la_proyecci%C3%B3n_externa_de_la_gastronom%C3%ADa_peruana.jpg"
+imageCredit: "Ministerio de Relaciones Exteriores, CC BY-SA 2.0"
 ---
 
 ## Summary

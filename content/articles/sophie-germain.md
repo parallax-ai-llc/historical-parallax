@@ -5,7 +5,9 @@ birth: "1776-04-01"
 death: "1831-06-27"
 nationality: "French"
 occupation: ["Mathematician", "Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/15/Germain_-_%C5%92uvres_philosophiques%2C_1896_%28Illustration_page_4%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Germain_-_%C5%92uvres_philosophiques%2C_1896_(Illustration_page_4).jpg"
+imageCredit: "s:fr:Auteur:Sophie Germain, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sophie_Germain"
 lastUpdated: "2026-02-21"

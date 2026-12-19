@@ -5,7 +5,9 @@ birth: "0009-09-01"
 death: "0009-09-01"
 nationality: "Roman Empire"
 occupation: ["Historical Event", "Battle", "Ancient War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Epitaph_des_Marcus_Caelius.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Epitaph_des_Marcus_Caelius.JPG"
+imageCredit: "Agnete, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Teutoburg_Forest"
 lastUpdated: "2026-02-21"

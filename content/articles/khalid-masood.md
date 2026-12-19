@@ -6,6 +6,8 @@ death: "2017-03-22"
 nationality: "United Kingdom"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Parliament_at_Sunset.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AParliament_at_Sunset.JPG"
+imageCredit: "Mайкл Гиммельфарб (Mike Gimelfarb), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Khalid_Masood"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1910-08-26"
 nationality: "United States"
 occupation: ["Philosopher", "Psychologist", "Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/William_James_b1842c.jpg/800px-William_James_b1842c.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWilliam_James_b1842c.jpg"
+imageCredit: "Notman Studios (photographer), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_James"
 lastUpdated: "2025-12-29"

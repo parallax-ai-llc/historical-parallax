@@ -5,7 +5,9 @@ birth: "1841-01-14"
 death: "1895-03-02"
 nationality: "French"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/91/Morisot_berthe_photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Morisot_berthe_photo.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Berthe_Morisot"
 lastUpdated: "2026-02-21"

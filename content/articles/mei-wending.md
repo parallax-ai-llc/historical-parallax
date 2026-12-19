@@ -6,6 +6,8 @@ death: "1721-01-01"
 nationality: "Chinese"
 occupation: ["Mathematician", "Astronomer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Chinese_rocket.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChinese_rocket.png"
+imageCredit: "NASA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mei_Wending"
 lastUpdated: "2026-02-21"

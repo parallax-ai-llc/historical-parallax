@@ -7,6 +7,9 @@ type: "Royal estate, religious site"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Machu_Picchu"
 lastUpdated: "2025-12-22"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bb/Machu_Picchu%2C_2023_%28012%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Machu_Picchu%2C_2023_(012).jpg"
+imageCredit: "Draceane, CC BY-SA 4.0"
 ---
 
 ## Summary

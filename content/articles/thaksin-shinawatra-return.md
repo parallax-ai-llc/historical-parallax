@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Thailand"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/29/Thaksin_DOD_20050915.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThaksin_DOD_20050915.jpg"
+imageCredit: "DoD photo by Helene C. Stikkel, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thaksin_Shinawatra_Return"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1842-01-01"
 death: "1880-01-20"
 nationality: "Australia"
 occupation: ["Bushranger"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Andrew_George_Scott%2C_alias_Captain_Moonlite.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Andrew_George_Scott%2C_alias_Captain_Moonlite.jpg"
+imageCredit: "believed to be Charles Nettleton (1826-1902); Restored by Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Captain_Moonlite"
 lastUpdated: "2026-02-26"

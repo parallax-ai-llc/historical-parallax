@@ -6,6 +6,9 @@ occupation: ["Musician", "Singer", "Songwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maluma"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/2023-11-16_Gala_de_los_Latin_Grammy%2C_20_%28Maluma%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2023-11-16_Gala_de_los_Latin_Grammy%2C_20_(Maluma).jpg"
+imageCredit: "Junta de Andalucía, CC BY-SA 2.0"
 ---
 
 ## Summary

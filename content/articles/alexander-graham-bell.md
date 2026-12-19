@@ -6,6 +6,8 @@ death: "1922-08-02"
 nationality: "Scotland"
 occupation: ["Inventor", "Scientist", "Engineer", "Teacher of the Deaf"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/10/Alexander_Graham_Bell.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlexander_Graham_Bell.jpg"
+imageCredit: "Moffett Studio, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alexander_Graham_Bell"
 lastUpdated: "2025-12-28"

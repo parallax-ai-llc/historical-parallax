@@ -6,6 +6,8 @@ death: "1813-04-10"
 nationality: "France"
 occupation: ["Mathematician", "Physicist", "Astronomer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/65/Lagrange_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALagrange_portrait.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph-Louis_Lagrange"
 lastUpdated: "2025-12-28"

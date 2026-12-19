@@ -6,6 +6,8 @@ death: "1977-12-09"
 nationality: "Brazilian"
 occupation: ["Novelist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Clarice_Lispector_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AClarice_Lispector_(cropped).jpg"
+imageCredit: "Bisilliat, Maureen, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Clarice_Lispector"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Insurrectionist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/63/Aquilino_Gonell_5187688.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAquilino_Gonell_5187688.jpg"
+imageCredit: "Frypie, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kyle_Fitzsimons"
 lastUpdated: "2026-02-26"

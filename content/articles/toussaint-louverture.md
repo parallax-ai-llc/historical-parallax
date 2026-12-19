@@ -7,6 +7,9 @@ occupation: ["Revolutionary Leader", "General"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Toussaint_Louverture"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/23/Toussaint_Louverture_-_Girardin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Toussaint_Louverture_-_Girardin.jpg"
+imageCredit: "Alexandre-François-Louis, comte de Girardin, Public domain"
 ---
 
 ## Summary

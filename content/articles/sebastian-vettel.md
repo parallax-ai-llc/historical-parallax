@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "German"
 occupation: ["Athlete", "Racing Driver"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Sebastian_Vettel_-_2022236172324_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_0418_-_B70I2428_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASebastian_Vettel_-_2022236172324_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_0418_-_B70I2428_(cropped).jpg"
+imageCredit: "Sven Mandel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sebastian_Vettel"
 lastUpdated: "2026-02-26"

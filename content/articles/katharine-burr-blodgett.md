@@ -6,6 +6,8 @@ death: "1979-10-12"
 nationality: "American"
 occupation: ["Physicist", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Katharine_Burr_Blodgett_%281898-1979%29%2C_demonstrating_equipment_in_lab.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKatharine_Burr_Blodgett_(1898-1979)%2C_demonstrating_equipment_in_lab.jpg"
+imageCredit: "Smithsonian Institution from United States, No restrictions"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Katharine_Burr_Blodgett"
 lastUpdated: "2026-02-21"

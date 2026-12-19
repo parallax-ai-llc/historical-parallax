@@ -5,7 +5,9 @@ birth: "1967-12-16"
 death: "Unknown"
 nationality: "Canadian"
 occupation: ["Athlete", "Olympic Champion", "Sprinter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/51/Asv-koeln-1997-donovan-bailey.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Asv-koeln-1997-donovan-bailey.jpg"
+imageCredit: "No machine-readable author provided. Electroman~commonswiki assumed (based on copyright claims)., CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Donovan_Bailey"
 lastUpdated: "2026-02-26"

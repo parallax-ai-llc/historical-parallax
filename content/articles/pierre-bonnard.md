@@ -6,6 +6,8 @@ death: "1947-01-23"
 nationality: "French"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/39/T%C3%AAte_de_Bonnard_%28Portrait_photograph_of_Pierre_Bonnard%29%2C_c.1899%2C_Mus%C3%A9e_d%27Orsay%2C_restaur%C3%A9e.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AT%C3%AAte_de_Bonnard_(Portrait_photograph_of_Pierre_Bonnard)%2C_c.1899%2C_Mus%C3%A9e_d'Orsay%2C_restaur%C3%A9e.jpg"
+imageCredit: "Aréat, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pierre_Bonnard"
 lastUpdated: "2026-02-21"

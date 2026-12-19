@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "China"
 occupation: ["Corrupt Official"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/73/Meng_Hongwei.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMeng_Hongwei.jpg"
+imageCredit: "Diarmuid Greene / Web Summit / Sportsfile, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Meng_Hongwei"
 lastUpdated: "2026-02-26"

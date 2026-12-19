@@ -6,6 +6,8 @@ death: "1942-07-29"
 nationality: "United Kingdom"
 occupation: ["Egyptologist", "Archaeologist", "Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5a/Flinders_Petrie.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFlinders_Petrie.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Flinders_Petrie"
 lastUpdated: "2026-12-19"

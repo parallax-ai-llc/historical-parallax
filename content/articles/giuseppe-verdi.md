@@ -6,6 +6,8 @@ death: "1901-01-27"
 nationality: "Italy"
 occupation: ["Composer", "Opera Composer", "Conductor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Giuseppe_Verdi_by_Giovanni_Boldini.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGiuseppe_Verdi_by_Giovanni_Boldini.jpg"
+imageCredit: "Giovanni Boldini, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giuseppe_Verdi"
 lastUpdated: "2025-12-29"

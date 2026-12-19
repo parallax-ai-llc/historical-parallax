@@ -6,6 +6,8 @@ death: "1867-08-25"
 nationality: "England"
 occupation: ["Physicist", "Chemist", "Natural Philosopher", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/88/M_Faraday_Th_Phillips_oil_1842.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AM_Faraday_Th_Phillips_oil_1842.jpg"
+imageCredit: "Thomas Phillips, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michael_Faraday"
 lastUpdated: "2025-12-28"

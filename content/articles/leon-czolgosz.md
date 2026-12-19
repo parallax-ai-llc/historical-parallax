@@ -6,6 +6,8 @@ death: "1901-10-29"
 nationality: "United States"
 occupation: ["Assassin", "Anarchist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/43/P-Czolgosz%2C_Leon_F._3._Edit_Trim.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AP-Czolgosz%2C_Leon_F._3._Edit_Trim.jpg"
+imageCredit: "Wiendenthal Photo Company of Cleveland, Ohio, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leon_Czolgosz"
 lastUpdated: "2026-02-21"

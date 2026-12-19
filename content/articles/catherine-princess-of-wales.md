@@ -6,6 +6,9 @@ occupation: ["Princess of Wales", "Royal", "Patron"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Catherine,_Princess_of_Wales"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Princess_of_Wales_at_State_Banquet_2025-09-17_%280.75_crop%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Princess_of_Wales_at_State_Banquet_2025-09-17_(0.75_crop).jpg"
+imageCredit: "Daniel Torok/White House, Public domain"
 ---
 
 ## Summary

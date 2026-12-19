@@ -6,6 +6,9 @@ occupation: ["Cook", "Author", "TV Personality"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ina_Garten"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/MFF24_Ina_Garten_Grabowsky_TTL_3492_%2854135420705%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:MFF24_Ina_Garten_Grabowsky_TTL_3492_(54135420705)_(cropped).jpg"
+imageCredit: "Montclair Film, CC BY 2.0"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "1932-03-01"
 nationality: "United States"
 occupation: ["Kidnapping Victim"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Charles_Lindbergh_%28Harris_%26_Ewing_photo%2C_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_Lindbergh_(Harris_%26_Ewing_photo%2C_cropped).jpg"
+imageCredit: "Harris &amp; Ewing, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Lindbergh_Jr."
 lastUpdated: "2026-02-26"

@@ -5,6 +5,8 @@ death: "1946-07-13"
 nationality: "American"
 occupation: ["Photographer", "Art Promoter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/63/Stieglitz_1907c_autochrome_self-portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AStieglitz_1907c_autochrome_self-portrait.jpg"
+imageCredit: "Alfred Stieglitz, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alfred_Stieglitz"
 lastUpdated: "2026-03-12"

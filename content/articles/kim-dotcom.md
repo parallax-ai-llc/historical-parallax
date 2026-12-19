@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Germany / New Zealand"
 occupation: ["Cybercriminal", "Internet Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/03/Kim_Dotcom-2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKim_Dotcom-2.jpg"
+imageCredit: "Robert O'Neill, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Dotcom"
 lastUpdated: "2026-02-21"

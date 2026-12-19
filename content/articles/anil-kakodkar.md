@@ -5,7 +5,9 @@ birth: "1943-11-11"
 death: "Unknown"
 nationality: "Indian"
 occupation: ["Nuclear scientist", "Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/72/Anil_Kakodkar.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Anil_Kakodkar.JPG"
+imageCredit: "Sagarmarkal, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anil_Kakodkar"
 lastUpdated: "2026-02-21"

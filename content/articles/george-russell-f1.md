@@ -4,6 +4,8 @@ birth: "1998-02-15"
 nationality: "British"
 occupation: ["Racing Driver", "F1 Driver", "Athlete"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7f/KingsLeonSilverstne040724_%2828_of_112%29_%2853838006028%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKingsLeonSilverstne040724_(28_of_112)_(53838006028)_(cropped).jpg"
+imageCredit: "Raph_PH, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Russell_(racing_driver)"
 lastUpdated: "2026-03-12"

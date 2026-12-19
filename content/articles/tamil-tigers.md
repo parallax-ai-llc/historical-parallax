@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Sri Lanka"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9b/Tamil_Eelam_Flag.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATamil_Eelam_Flag.svg"
+imageCredit: "Tyiqnqnenq, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tamil_Tigers"
 lastUpdated: "2026-02-26"

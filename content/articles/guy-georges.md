@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "France"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c6/Guy_Georges.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Guy_Georges.jpg"
+imageCredit: "photo by Stéphane Ruet, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guy_Georges"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1979-01-14"
 nationality: "Korean"
 occupation: ["Industrialist", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Kim_Yeon-su.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKim_Yeon-su.jpg"
+imageCredit: "LTI Korea, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Yeon-su"
 lastUpdated: "2026-02-21"

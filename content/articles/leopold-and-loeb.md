@@ -6,6 +6,8 @@ death: "1971-08-29"
 nationality: "United States"
 occupation: ["Criminal Mastermind"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Bundesarchiv_Bild_102-00652%2C_Richard_Loeb_und_Nathan_Leopold.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_102-00652%2C_Richard_Loeb_und_Nathan_Leopold.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leopold_and_Loeb"
 lastUpdated: "2026-02-26"

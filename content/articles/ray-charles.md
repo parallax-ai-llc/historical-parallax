@@ -6,6 +6,8 @@ death: "2004-06-10"
 nationality: "United States"
 occupation: ["Musician", "Singer", "Composer", "Pianist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/88/Ray_Charles_classic_piano_pose.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARay_Charles_classic_piano_pose.jpg"
+imageCredit: "William Morris Agency (management)/Photo by Maurice Seymour, New York., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ray_Charles"
 lastUpdated: "2025-12-31"

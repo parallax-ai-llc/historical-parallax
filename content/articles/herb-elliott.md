@@ -5,7 +5,9 @@ birth: "1938-02-25"
 death: "Unknown"
 nationality: "Australian"
 occupation: ["Athlete", "Olympic Champion", "Middle-Distance Runner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Herb_Elliott_1960c.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Herb_Elliott_1960c.jpg"
+imageCredit: "Unknown (Mondadori Publishers), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Herb_Elliott"
 lastUpdated: "2026-02-26"

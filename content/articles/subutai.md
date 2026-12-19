@@ -7,6 +7,9 @@ occupation: ["Military Leader", "General"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Subutai"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Subudei.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Subudei.jpg"
+imageCredit: "неизвестен/unknown, Public domain"
 ---
 
 ## Summary

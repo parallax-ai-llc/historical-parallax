@@ -6,6 +6,8 @@ death: "2017-05-22"
 nationality: "United Kingdom"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2a/Manchester_Arena_exterior%2C_%282%29_May19.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AManchester_Arena_exterior%2C_(2)_May19.jpg"
+imageCredit: "G-13114, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Salman_Abedi"
 lastUpdated: "2026-02-26"

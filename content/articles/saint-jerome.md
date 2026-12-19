@@ -6,6 +6,8 @@ death: "0420-09-30"
 nationality: "Roman Empire"
 occupation: ["Priest", "Theologian", "Translator", "Biblical Scholar", "Monastic Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/89/Saint_Jerome_.PNG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASaint_Jerome_.PNG"
+imageCredit: "Maso da San Friano, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jerome"
 lastUpdated: "2025-12-30"

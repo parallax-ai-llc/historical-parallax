@@ -7,6 +7,9 @@ occupation: ["Economist", "Philosopher"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Friedrich_Hayek"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7f/Friedrich_Hayek_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Friedrich_Hayek_portrait.jpg"
+imageCredit: "The original uploader was DickClarkMises at English Wikipedia., CC BY-SA 3.0"
 ---
 
 ## Summary

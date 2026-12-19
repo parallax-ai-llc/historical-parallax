@@ -5,7 +5,9 @@ birth: "1898-12-31"
 death: "1975-02-03"
 nationality: "Egyptian"
 occupation: ["Singer", "Musician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Umm_Kulthum_as_Fatimah.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Umm_Kulthum_as_Fatimah.jpg"
+imageCredit: "Production company, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Umm_Kulthum"
 lastUpdated: "2026-02-21"

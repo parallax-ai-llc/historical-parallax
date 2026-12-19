@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Explorer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/54/AnnBancroft2006-02-06.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnnBancroft2006-02-06.JPG"
+imageCredit: "Jonathunder, GFDL 1.2"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ann_Bancroft"
 lastUpdated: "2026-02-26"

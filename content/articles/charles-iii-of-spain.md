@@ -6,6 +6,8 @@ death: "1788-12-14"
 nationality: "Spain"
 occupation: ["King", "Duke", "Monarch", "Enlightened Despot"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Carlos_III_de_Espa%C3%B1a.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACarlos_III_de_Espa%C3%B1a.jpg"
+imageCredit: "Engraving by E. Lemus in Libros de antaño nuevamente dados à luz por varios aficinados, v. 14., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_III_of_Spain"
 lastUpdated: "2025-12-20"

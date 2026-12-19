@@ -7,6 +7,8 @@ nationality: "United States"
 occupation:
   ["Founding Father", "Treasury Secretary", "Lawyer", "Military Officer", "Political Theorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Alexander_Hamilton_portrait_by_John_Trumbull_1806.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlexander_Hamilton_portrait_by_John_Trumbull_1806.jpg"
+imageCredit: "John Trumbull, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alexander_Hamilton"
 lastUpdated: "2025-12-21"

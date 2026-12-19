@@ -6,6 +6,8 @@ death: "1932-12-19"
 nationality: "Korean"
 occupation: ["Independence activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/46/%E5%B0%B9%E5%A5%89%E5%90%89.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%E5%B0%B9%E5%A5%89%E5%90%89.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yun_Bong-gil"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1897-11-24"
 death: "1962-01-26"
 nationality: "Italy / United States"
 occupation: ["Crime Boss", "Mafioso"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/LuckyLucianoSmaller_%28hq%29.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:LuckyLucianoSmaller_(hq).jpeg"
+imageCredit: "New York Police Department. Original uploader was Hephaestos at en.wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lucky_Luciano"
 lastUpdated: "2026-02-21"

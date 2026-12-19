@@ -5,7 +5,9 @@ birth: "1401-12-21"
 death: "1428-06-01"
 nationality: "Italian"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Masaccio_Self_Portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Masaccio_Self_Portrait.jpg"
+imageCredit: "Masaccio, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Masaccio"
 lastUpdated: "2026-02-21"

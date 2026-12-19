@@ -6,6 +6,8 @@ death: "1973-08-11"
 nationality: "German"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Karl_Ziegler_Nobel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKarl_Ziegler_Nobel.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Karl_Ziegler"
 lastUpdated: "2026-02-21"

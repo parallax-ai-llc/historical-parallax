@@ -5,7 +5,9 @@ birth: "1871-08-19"
 death: "1948-01-30"
 nationality: "American"
 occupation: ["Inventors", "Aviation Pioneers"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/af/Orville_Wright_1905-crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Orville_Wright_1905-crop.jpg"
+imageCredit: "Orville Wright and Wilbur Wright (credited as photographers) [1], [2], Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wright_Brothers"
 lastUpdated: "2026-02-21"

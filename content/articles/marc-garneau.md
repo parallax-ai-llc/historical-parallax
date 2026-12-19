@@ -5,7 +5,9 @@ birth: "1949-02-23"
 death: "living"
 nationality: "Canadian"
 occupation: ["Astronaut", "Naval Officer", "Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b6/Marc_Garneau_-_2018_%2842748534304%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marc_Garneau_-_2018_(42748534304)_(cropped).jpg"
+imageCredit: "International Maritime Organization, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marc_Garneau"
 lastUpdated: "2026-02-21"

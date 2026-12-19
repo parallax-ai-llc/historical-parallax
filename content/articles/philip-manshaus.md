@@ -5,7 +5,9 @@ birth: "1998-04-12"
 death: "Unknown"
 nationality: "Norway"
 occupation: ["Terrorist", "Murderer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/48/Al-Noor_Islamic_Centre_%286%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Al-Noor_Islamic_Centre_(6).jpg"
+imageCredit: "Kjetil Ree, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Philip_Manshaus"
 lastUpdated: "2026-02-26"

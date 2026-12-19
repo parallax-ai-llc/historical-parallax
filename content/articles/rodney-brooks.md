@@ -6,6 +6,8 @@ death: "living"
 nationality: "Australian-American"
 occupation: ["Roboticist", "Computer Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Rodney_Brooks_in_2021.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARodney_Brooks_in_2021.jpg"
+imageCredit: "Christopher Michel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rodney_Brooks"
 lastUpdated: "2026-02-21"

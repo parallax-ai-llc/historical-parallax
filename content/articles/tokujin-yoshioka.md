@@ -5,7 +5,9 @@ birth: "1967-01-20"
 death: "Unknown"
 nationality: "Japanese"
 occupation: ["Designer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/45/TokujinYoshioka2020.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:TokujinYoshioka2020.jpg"
+imageCredit: "Tokujin yoshioka inc., CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tokujin_Yoshioka"
 lastUpdated: "2026-02-21"

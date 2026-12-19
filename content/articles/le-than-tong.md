@@ -6,6 +6,8 @@ death: "1460-10-28"
 nationality: "Vietnam"
 occupation: ["Emperor", "Reformer", "Administrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/L%C3%AA_Th%C3%A1nh_T%C3%B4ng.jpg/800px-L%C3%AA_Th%C3%A1nh_T%C3%B4ng.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AL%C3%AA_Th%C3%A1nh_T%C3%B4ng.jpg"
+imageCredit: "Ngoisao.vn, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/L%C3%AA_Th%C3%A1nh_T%C3%B4ng"
 lastUpdated: "2026-01-08"

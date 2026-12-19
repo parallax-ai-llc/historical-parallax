@@ -6,6 +6,8 @@ death: "1830-06-26"
 nationality: "Great Britain"
 occupation: ["King", "Prince Regent", "Patron of the Arts"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/George_IV_1821_color.jpg/800px-George_IV_1821_color.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGeorge_IV_1821_color.jpg"
+imageCredit: "Thomas Lawrence, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_IV"
 lastUpdated: "2025-12-20"

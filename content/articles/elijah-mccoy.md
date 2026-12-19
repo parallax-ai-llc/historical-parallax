@@ -6,6 +6,8 @@ death: "1929-10-10"
 nationality: "Canadian-American"
 occupation: ["Inventor", "Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d1/Elijah_McCoy_c1895_retouched.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AElijah_McCoy_c1895_retouched.jpg"
+imageCredit: "Photographer unknown. Cabinet card from Sexton &amp; Maxwell (St. Louis), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elijah_McCoy"
 lastUpdated: "2026-02-21"

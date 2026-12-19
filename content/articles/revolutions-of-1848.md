@@ -5,7 +5,9 @@ birth: "1848-02-22"
 death: "1849-08-28"
 nationality: "Europe"
 occupation: ["Historical Event", "Revolution", "Political"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Horace_Vernet-Barricade_rue_Soufflot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Horace_Vernet-Barricade_rue_Soufflot.jpg"
+imageCredit: "Horace Vernet, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Revolutions_of_1848"
 lastUpdated: "2026-02-21"

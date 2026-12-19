@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Brazilian"
 occupation: ["Entrepreneur", "Legal Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/61/Ronaldo_Lemos_2020_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARonaldo_Lemos_2020_2.jpg"
+imageCredit: "Rls1234, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ronaldo_Lemos"
 lastUpdated: "2026-02-26"

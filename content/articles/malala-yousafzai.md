@@ -5,6 +5,8 @@ birth: "1997-07-12"
 nationality: "Pakistan"
 occupation: ["Activist", "Author", "Nobel Laureate", "Education Advocate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/87/Malala_Yousafzai_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMalala_Yousafzai_2015.jpg"
+imageCredit: "DFID - UK Department for International Development, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Malala_Yousafzai"
 lastUpdated: "2025-12-31"

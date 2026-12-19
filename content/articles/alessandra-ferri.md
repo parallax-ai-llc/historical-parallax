@@ -4,6 +4,8 @@ birth: "1963-05-06"
 nationality: "Italian"
 occupation: ["Ballet Dancer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Mikhail_Baryshnikov_and_Alessandra_Ferri.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMikhail_Baryshnikov_and_Alessandra_Ferri.jpg"
+imageCredit: "Gary Friedman, Los Angeles Times, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alessandra_Ferri"
 lastUpdated: "2026-03-12"

@@ -6,6 +6,9 @@ occupation: ["Content Creator", "Beauty Influencer", "TV Personality"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bretman_Rock"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d0/Bretman_Rock_2019.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bretman_Rock_2019.jpg"
+imageCredit: "Lone Fox, CC BY 3.0"
 ---
 
 ## Summary

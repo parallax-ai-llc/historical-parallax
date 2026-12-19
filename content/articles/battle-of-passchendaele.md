@@ -5,7 +5,9 @@ birth: "1917-07-31"
 death: "1917-11-10"
 nationality: "Belgium"
 occupation: ["Historical Event", "Battle", "World War I"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Chateauwood.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chateauwood.jpg"
+imageCredit: "Frank Hurley, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Passchendaele"
 lastUpdated: "2026-02-21"

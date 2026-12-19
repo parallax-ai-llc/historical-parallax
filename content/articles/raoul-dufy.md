@@ -5,7 +5,9 @@ birth: "1877-06-03"
 death: "1953-03-23"
 nationality: "French"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Raoul_Dufy%2C_portrait_photograph.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Raoul_Dufy%2C_portrait_photograph.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Raoul_Dufy"
 lastUpdated: "2026-02-21"

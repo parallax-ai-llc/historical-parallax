@@ -6,7 +6,9 @@ location: "Mogadishu, Somalia"
 coordinates: [45.32, 2.03]
 category: ["Terrorism", "Somalia"]
 outcome: "587 killed (deadliest terrorist attack in Africa)"
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/02/2017_10_15_VBIED-8_%2837666124646%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2017_10_15_VBIED-8_(37666124646).jpg"
+imageCredit: "AMISOM Public Information, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/14_October_2017_Mogadishu_bombings"
 lastUpdated: "2026-02-26"

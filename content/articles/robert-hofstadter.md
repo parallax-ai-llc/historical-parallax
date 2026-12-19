@@ -6,6 +6,8 @@ death: "1990-11-17"
 nationality: "American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Robert_Hofstadter.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_Hofstadter.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Hofstadter"
 lastUpdated: "2026-02-26"

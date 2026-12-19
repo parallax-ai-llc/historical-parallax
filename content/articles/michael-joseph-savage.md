@@ -6,6 +6,8 @@ death: "1940-03-27"
 nationality: "New Zealand"
 occupation: ["Prime Minister", "Trade Unionist", "Political Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Michael_Joseph_Savage_Portrait_%28cropped%29.jpg/800px-Michael_Joseph_Savage_Portrait_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMichael_Joseph_Savage_Portrait_(cropped).jpg"
+imageCredit: "Spencer Digby, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michael_Joseph_Savage"
 lastUpdated: "2025-12-25"

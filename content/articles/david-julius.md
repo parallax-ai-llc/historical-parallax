@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Physiologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Dr_David_Julius_by_christopher_michel_in_2022_04.jpg/3840px-Dr_David_Julius_by_christopher_michel_in_2022_04.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADr_David_Julius_by_christopher_michel_in_2022_04.jpg"
+imageCredit: "Christopher Michel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Julius"
 lastUpdated: "2026-02-21"

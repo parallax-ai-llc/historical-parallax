@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "British"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Richard_Borcherds.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARichard_Borcherds.jpg"
+imageCredit: "George Bergman, GFDL 1.2"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Borcherds"
 lastUpdated: "2026-02-21"

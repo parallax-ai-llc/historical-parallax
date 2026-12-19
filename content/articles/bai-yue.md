@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "China"
 occupation: ["Corrupt Official"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/99/Yue_statue.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYue_statue.jpg"
+imageCredit: "Discott, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bai_Yue"
 lastUpdated: "2026-02-26"

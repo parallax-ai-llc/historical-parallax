@@ -6,6 +6,8 @@ death: "1784-07-31"
 nationality: "France"
 occupation: ["Philosopher", "Writer", "Art Critic", "Encyclopedist", "Editor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9d/Denis_Diderot_111.PNG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADenis_Diderot_111.PNG"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Denis_Diderot"
 lastUpdated: "2025-12-29"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Materials scientist", "Nanotechnologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Park_Gyu-young_%EB%B0%95%EA%B7%9C%EC%98%81_in_September_2023.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APark_Gyu-young_%EB%B0%95%EA%B7%9C%EC%98%81_in_September_2023.png"
+imageCredit: "Marie Claire Korea, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Park_Moon-gyu"
 lastUpdated: "2026-02-21"

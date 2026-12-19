@@ -5,7 +5,9 @@ birth: "1973-09-18"
 death: "living"
 nationality: "South African"
 occupation: ["Entrepreneur", "Space Tourist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Markshuttleworth-dublin-20101116.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Markshuttleworth-dublin-20101116.jpg"
+imageCredit: "Jonnymccullagh, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mark_Shuttleworth"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Negligence"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Coast_Guard_Station_Maui_-_7964748.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Coast_Guard_Station_Maui_-_7964748.jpg"
+imageCredit: "Petty Officer 3rd Class David Graham, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maui_Wildfires_2023"
 lastUpdated: "2026-02-26"

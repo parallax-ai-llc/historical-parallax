@@ -6,6 +6,8 @@ death: "-0970-01-01"
 nationality: "Israelite"
 occupation: ["King", "Poet", "Prophet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/94/King_David%2C_the_King_of_Israel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKing_David%2C_the_King_of_Israel.jpg"
+imageCredit: "Gerard van Honthorst, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/King_David"
 lastUpdated: "2026-02-21"

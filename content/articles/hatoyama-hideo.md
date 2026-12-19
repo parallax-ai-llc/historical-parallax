@@ -6,6 +6,8 @@ death: "1938-01-01"
 nationality: "Japanese"
 occupation: ["Civil engineer", "Bridge builder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1e/Hatoyama_Hideo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHatoyama_Hideo.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hatoyama_Hideo"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "0335-01-01"
 death: "0395-01-01"
 nationality: "Cappadocian"
 occupation: ["Bishop", "Theologian", "Philosopher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/29/Gregory_of_Nyssa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gregory_of_Nyssa.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gregory_of_Nyssa"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1993-01-06"
 nationality: "Russian-Austrian"
 occupation: ["Ballet Dancer", "Choreographer", "Director"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/Nureyev_9_Allan_Warren.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nureyev_9_Allan_Warren.jpg"
+imageCredit: "Allan Warren, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rudolf_Nureyev"
 lastUpdated: "2026-02-21"

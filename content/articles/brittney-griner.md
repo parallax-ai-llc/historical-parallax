@@ -5,7 +5,9 @@ birth: "1990-10-18"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Political Prisoner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/92/260706_Lynx_Sun_JohnMc164_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:260706_Lynx_Sun_JohnMc164_(cropped).jpg"
+imageCredit: "John Mac, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brittney_Griner"
 lastUpdated: "2026-02-26"

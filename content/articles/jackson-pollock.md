@@ -6,6 +6,8 @@ death: "1956-08-11"
 nationality: "United States"
 occupation: ["Painter", "Abstract Expressionist Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Jackson_Pollock%27s_passport_%28cropped_2%29.jpg/800px-Jackson_Pollock%27s_passport_%28cropped_2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJackson_Pollock's_passport_(cropped_2).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jackson_Pollock"
 lastUpdated: "2025-12-29"

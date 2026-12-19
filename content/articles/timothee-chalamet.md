@@ -6,6 +6,9 @@ occupation: ["Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5c/Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Timoth%C3%A9e_Chalamet-63482_(cropped).jpg"
+imageCredit: "Harald Krichel, CC BY-SA 4.0"
 ---
 
 ## Summary

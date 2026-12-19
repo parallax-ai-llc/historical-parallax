@@ -6,6 +6,9 @@ occupation: ["Football Coach", "Manager", "Former Footballer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lionel_Scaloni"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5a/Lionel_Scaloni_Argentina_v_Spain_19_July_2026-239_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lionel_Scaloni_Argentina_v_Spain_19_July_2026-239_(cropped).jpg"
+imageCredit: "Bryan Berlin, CC BY-SA 4.0"
 ---
 
 ## Summary

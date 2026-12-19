@@ -6,6 +6,8 @@ death: "2002-08-06"
 nationality: "Dutch"
 occupation: ["Computer Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d9/Edsger_Wybe_Dijkstra.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Edsger_Wybe_Dijkstra.jpg"
+imageCredit: "Hamilton Richards, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edsger_Dijkstra"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "2014-03-08"
 death: "Unknown"
 nationality: "Malaysia"
 occupation: ["Criminal Incident"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/11/MAS_plane.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:MAS_plane.jpg"
+imageCredit: "The original uploader was Ohconfucius at English Wikipedia., CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Malaysian_Airlines_MH370"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1954-08-17"
 death: "living"
 nationality: "Belgian-American"
 occupation: ["Mathematician", "Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ingrid_Daubechies_ICM_2018_%2842687401960%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ingrid_Daubechies_ICM_2018_(42687401960)_(cropped).jpg"
+imageCredit: "ICM 2018, PDM-owner"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ingrid_Daubechies"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1889-02-11"
 nationality: "Japan"
 occupation: ["Historical Event", "Political", "Japanese History"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Meiji-Constitution-Empire-of-Japan.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMeiji-Constitution-Empire-of-Japan.png"
+imageCredit: "Kantei, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Meiji_Constitution"
 lastUpdated: "2026-02-21"

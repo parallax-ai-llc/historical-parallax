@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "French"
 occupation: ["Athlete", "Football Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Karim_Benzema_Pick.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKarim_Benzema_Pick.jpg"
+imageCredit: "Zack, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Karim_Benzema"
 lastUpdated: "2026-02-26"

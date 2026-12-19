@@ -4,6 +4,8 @@ birth: "1931-06-10"
 nationality: "Brazilian"
 occupation: ["Singer", "Guitarist", "Songwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Jo%C3%A3o_Gilberto.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJo%C3%A3o_Gilberto.jpg"
+imageCredit: "Tuca Vieira from São Paulo, Brazil, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jo%C3%A3o_Gilberto"
 lastUpdated: "2026-03-12"

@@ -5,7 +5,9 @@ birth: "1912-05-31"
 death: "1997-02-16"
 nationality: "Chinese"
 occupation: ["Physicist", "Nuclear physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Chien-shiung_Wu_%281912-1997%29_C.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chien-shiung_Wu_(1912-1997)_C.jpg"
+imageCredit: "Smithsonian Institution, No restrictions"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wu_Jianxiong"
 lastUpdated: "2026-02-21"

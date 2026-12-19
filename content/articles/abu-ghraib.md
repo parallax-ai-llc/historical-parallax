@@ -6,6 +6,8 @@ death: "2004-04-28"
 nationality: "Iraq"
 occupation: ["War Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Samarra_map.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASamarra_map.png"
+imageCredit: "HerbertReichart germany, cropped by Shihab20, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abu_Ghraib"
 lastUpdated: "2026-02-26"

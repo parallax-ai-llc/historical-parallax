@@ -5,7 +5,9 @@ birth: "1959-09-30"
 death: "Unknown"
 nationality: "Honduras"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2a/Xiomara_Castro_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Xiomara_Castro_2023.jpg"
+imageCredit: "Fotografía oficial de la Presidencia de Colombia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Xiomara_Castro"
 lastUpdated: "2026-02-26"

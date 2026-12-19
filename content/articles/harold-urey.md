@@ -6,6 +6,8 @@ death: "1981-01-05"
 nationality: "American"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Harold_Urey%2C_1934.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHarold_Urey%2C_1934.jpg"
+imageCredit: "Flickr: ENERGY.GOV - Unknown photographer. Restored by Creator:Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Harold_Urey"
 lastUpdated: "2026-02-21"

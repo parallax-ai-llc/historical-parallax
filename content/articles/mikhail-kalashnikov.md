@@ -6,6 +6,8 @@ death: "2013-12-23"
 nationality: "Russian"
 occupation: ["Inventor", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Kalashnikov_Mikhail_%281%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKalashnikov_Mikhail_(1).jpg"
+imageCredit: "Министерство обороны Российской Федерации, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mikhail_Kalashnikov"
 lastUpdated: "2026-02-21"

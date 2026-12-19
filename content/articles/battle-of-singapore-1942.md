@@ -7,6 +7,8 @@ coordinates: [103.8198, 1.3521]
 category: ["War", "WWII", "British Empire", "Disaster"]
 outcome: "Largest surrender in British history (80,000 troops); End of the myth of white supremacy in Asia"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Surrender_Singapore.jpg/800px-Surrender_Singapore.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASurrender_Singapore.jpg"
+imageCredit: "Photographer not identified. \"Official photograph\". Post-Work: User:W.wolny, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Singapore"
 lastUpdated: "2025-12-23"

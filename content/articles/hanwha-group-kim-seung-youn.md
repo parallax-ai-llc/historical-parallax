@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korea"
 occupation: ["Violent Businessman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Hanwha_logo.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHanwha_logo.svg"
+imageCredit: "Hanwha Group, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hanwha_Group_Kim_Seung-youn"
 lastUpdated: "2026-02-26"

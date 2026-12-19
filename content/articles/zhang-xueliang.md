@@ -6,6 +6,8 @@ death: "2001-10-15"
 nationality: "China"
 occupation: ["Military General", "Warlord", "Political Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Zhang_Xueliang2.jpg/800px-Zhang_Xueliang2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AZhang_Xueliang2.jpg"
+imageCredit: "Unknown; scanned by 天竺鼠 16:27, 25 December 2010 (UTC), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhang_Xueliang"
 lastUpdated: "2025-12-20"

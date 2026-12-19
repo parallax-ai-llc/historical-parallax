@@ -5,7 +5,9 @@ birth: "2022-03-14"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/85/BreachForums_logo.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:BreachForums_logo.png"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/BreachForums"
 lastUpdated: "2026-02-26"

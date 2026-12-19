@@ -6,6 +6,8 @@ death: "2014-11-13"
 nationality: "German-French"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Alexander_Grothendieck_-_face.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlexander_Grothendieck_-_face.jpg"
+imageCredit: "Konrad Jacobs, Erlangen, Copyright by MFO / Original uploader was AEDP at it.wikipedia, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alexander_Grothendieck"
 lastUpdated: "2026-02-21"

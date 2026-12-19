@@ -5,7 +5,9 @@ birth: "1901-02-20"
 death: "1974-03-17"
 nationality: "American"
 occupation: ["Architect"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/LouisKahn.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:LouisKahn.jpg"
+imageCredit: "Francalb89, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Louis_Kahn"
 lastUpdated: "2026-02-21"

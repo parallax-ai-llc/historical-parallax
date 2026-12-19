@@ -5,7 +5,9 @@ birth: "1970-01-01"
 death: "Unknown"
 nationality: "India"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9b/Koodathai.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Koodathai.jpg"
+imageCredit: "Binosh, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jolly_Joseph"
 lastUpdated: "2026-02-26"

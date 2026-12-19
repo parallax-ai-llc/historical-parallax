@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "American"
 occupation: ["Author", "Meditation Teacher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Sharon_Salzberg_%2849614105351%29.jpg/3840px-Sharon_Salzberg_%2849614105351%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASharon_Salzberg_(49614105351).jpg"
+imageCredit: "Christopher Michel from San Francisco, USA, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sharon_Salzberg"
 lastUpdated: "2026-02-21"

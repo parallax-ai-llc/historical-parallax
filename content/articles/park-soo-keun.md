@@ -6,6 +6,8 @@ death: "1965-05-06"
 nationality: "Korean"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/%EB%B0%95%EC%88%98%EA%B7%BC_%ED%99%94%EB%B0%B1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%EB%B0%95%EC%88%98%EA%B7%BC_%ED%99%94%EB%B0%B1.jpg"
+imageCredit: "동아일보, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Park_Soo-keun"
 lastUpdated: "2026-02-21"

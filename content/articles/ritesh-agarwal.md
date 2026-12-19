@@ -5,7 +5,9 @@ birth: "1993-11-16"
 death: "Unknown"
 nationality: "Indian"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Ritesh_Agrawal_OYO_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ritesh_Agrawal_OYO_(cropped).jpg"
+imageCredit: "Steve Jurvetson, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ritesh_Agarwal"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "0770-01-01"
 death: "0850-01-01"
 nationality: "Chinese"
 occupation: ["Chan Master"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/HuangboXiyun.gif"
+imageSource: "https://commons.wikimedia.org/wiki/File:HuangboXiyun.gif"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Huangbo_Xiyun"
 lastUpdated: "2026-02-21"

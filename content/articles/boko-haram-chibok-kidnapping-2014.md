@@ -6,7 +6,9 @@ location: "Chibok, Nigeria"
 coordinates: [12.82, 10.94]
 category: ["Terrorism", "Kidnapping", "Nigeria"]
 outcome: "276 schoolgirls abducted"
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Parents_of_Chibok_kidnapping_victims.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Parents_of_Chibok_kidnapping_victims.png"
+imageCredit: "VOA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chibok_schoolgirls_kidnapping"
 lastUpdated: "2026-02-26"

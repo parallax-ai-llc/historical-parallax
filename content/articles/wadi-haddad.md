@@ -6,6 +6,8 @@ death: "1978-03-28"
 nationality: "Palestine"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c4/Wadie_Addad2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWadie_Addad2.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wadi_Haddad"
 lastUpdated: "2026-02-26"

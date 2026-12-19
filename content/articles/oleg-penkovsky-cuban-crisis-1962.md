@@ -6,7 +6,9 @@ location: "Moscow, USSR"
 coordinates: [37.6173, 55.7558]
 category: ["Espionage", "Cold War", "Cuban Missile Crisis", "Hero"]
 outcome: "Provided technical details on Soviet missiles; Allowed JFK to identity missiles in Cuba; Executed by USSR"
-image: "https://upload.wikimedia.org/wikipedia/en/2/2b/Oleg_Penkovsky.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Oleg_Penkovsky_CIA.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Oleg_Penkovsky_CIA.png"
+imageCredit: "Central Intelligence Agency, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oleg_Penkovsky"
 lastUpdated: "2025-12-23"

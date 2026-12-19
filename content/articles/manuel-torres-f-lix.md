@@ -5,7 +5,9 @@ birth: "1966-08-14"
 death: "2012-10-13"
 nationality: "Mexico"
 occupation: ["Drug Lord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d1/Manuel_Torres_Felix.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Manuel_Torres_Felix.jpg"
+imageCredit: "Jupasoto, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Manuel_Torres_F%C3%A9lix"
 lastUpdated: "2026-02-26"

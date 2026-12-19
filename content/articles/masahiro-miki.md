@@ -5,7 +5,9 @@ birth: "1965-01-01"
 death: "Unknown"
 nationality: "Japanese"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Masahiro_Miki_2024_Japanese_Derby.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Masahiro_Miki_2024_Japanese_Derby.jpg"
+imageCredit: "nakashi, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Masahiro_Miki"
 lastUpdated: "2026-02-21"

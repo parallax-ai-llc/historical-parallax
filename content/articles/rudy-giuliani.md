@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Disbarred Lawyer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Rudy_Giuliani_%2849279859833%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rudy_Giuliani_(49279859833)_(cropped).jpg"
+imageCredit: "Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rudy_Giuliani"
 lastUpdated: "2026-02-26"

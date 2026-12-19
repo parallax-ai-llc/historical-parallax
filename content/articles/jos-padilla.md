@@ -5,7 +5,9 @@ birth: "1970-10-18"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9e/Jos%C3%A9_Padilla_%28prisoner%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Padilla_(prisoner).jpg"
+imageCredit: "Federal Government of the United States, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jos%C3%A9_Padilla_(criminal)"
 lastUpdated: "2026-02-26"

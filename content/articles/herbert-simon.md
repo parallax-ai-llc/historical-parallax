@@ -7,6 +7,9 @@ occupation: ["Economist", "Political Scientist", "Cognitive Psychologist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Herbert_A._Simon"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Herbert_Simon%2C_RIT_NandE_Vol13Num11_1981_Mar19_Complete.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Herbert_Simon%2C_RIT_NandE_Vol13Num11_1981_Mar19_Complete.jpg"
+imageCredit: "Rochester Institute of Technology, Public domain"
 ---
 
 ## Summary

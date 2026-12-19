@@ -5,7 +5,9 @@ birth: "1971-01-01"
 death: "Unknown"
 nationality: "Democratic Republic of the Congo"
 occupation: ["Warlord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Sultani_Makenga%2C_M23%2C_2013_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sultani_Makenga%2C_M23%2C_2013_(cropped).jpg"
+imageCredit: "Nicolas Pinault (VOA), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sultani_Makenga"
 lastUpdated: "2026-02-26"

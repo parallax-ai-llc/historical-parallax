@@ -5,7 +5,9 @@ birth: "1964-01-01"
 death: "Unknown"
 nationality: "Guinea"
 occupation: ["Dictator", "War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/11/Dadis_Camara_portrait.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dadis_Camara_portrait.JPG"
+imageCredit: "Diplomatica, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Moussa_Dadis_Camara"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1370-11-05"
 nationality: "Poland"
 occupation: ["King", "Statesman", "Legal Reformer", "Builder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Kazimierz_Wielki.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKazimierz_Wielki.jpg"
+imageCredit: "Mathiasrex, CC BY 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Casimir_III_the_Great"
 lastUpdated: "2025-12-25"

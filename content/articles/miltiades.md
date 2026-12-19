@@ -6,6 +6,8 @@ death: "489 BC"
 nationality: "Greece"
 occupation: ["General", "Statesman", "Tyrant"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Miltiades.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMiltiades.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Miltiades"
 lastUpdated: "2025-12-25"

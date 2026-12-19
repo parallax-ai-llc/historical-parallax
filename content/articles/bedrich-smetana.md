@@ -5,7 +5,9 @@ birth: "1824-03-02"
 death: "1884-05-12"
 nationality: "Czech"
 occupation: ["Composer", "Pianist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/13/Smetana_LCCN2014716851_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Smetana_LCCN2014716851_(cropped).jpg"
+imageCredit: "Bain News Service, publisher, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bedrich_Smetana"
 lastUpdated: "2026-02-21"

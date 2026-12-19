@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "British"
 occupation: ["Athlete", "Paralympic Champion", "Wheelchair Racer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Official_portrait_of_Baroness_Grey-Thompson_crop_2%2C_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOfficial_portrait_of_Baroness_Grey-Thompson_crop_2%2C_2025.jpg"
+imageCredit: "©House of Lords / photography by Roger Harris, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tanni_Grey-Thompson"
 lastUpdated: "2026-02-26"

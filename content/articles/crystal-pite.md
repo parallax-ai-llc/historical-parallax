@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Canadian"
 occupation: ["Dancer", "Choreographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Crystal_Pite.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACrystal_Pite.jpg"
+imageCredit: "Kat Baulu, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Crystal_Pite"
 lastUpdated: "2026-02-21"

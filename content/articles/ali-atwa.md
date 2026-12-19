@@ -5,7 +5,9 @@ birth: "1960-01-01"
 death: "2024-10-04"
 nationality: "Lebanon"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Ali_Atwa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ali_Atwa.jpg"
+imageCredit: "FBI, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ali_Atwa"
 lastUpdated: "2026-02-26"

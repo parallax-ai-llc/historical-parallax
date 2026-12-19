@@ -5,7 +5,9 @@ birth: "1917-06-16"
 death: "2009-10-07"
 nationality: "American"
 occupation: ["Photographer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5a/Irving_Penn_%28c._1958%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Irving_Penn_(c._1958).jpg"
+imageCredit: "Harvey Shaman, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Irving_Penn"
 lastUpdated: "2026-02-21"

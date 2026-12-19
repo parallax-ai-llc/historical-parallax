@@ -6,6 +6,8 @@ death: "1930-11-02"
 nationality: "German"
 occupation: ["Meteorologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/65/Alfred_Wegener_ca.1924-30.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlfred_Wegener_ca.1924-30.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alfred_Lothar_Wegener"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "United States"
 occupation: ["Mafioso", "Hitman", "Informant"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f7/Sammy_Gravano_%28arrest_photo_-_1990%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASammy_Gravano_(arrest_photo_-_1990).jpg"
+imageCredit: "FBI, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sammy_Gravano"
 lastUpdated: "2026-02-21"

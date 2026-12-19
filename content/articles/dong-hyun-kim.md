@@ -5,7 +5,9 @@ birth: "1988-09-12"
 death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Olympic Medalist", "Archer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/29/Kim_Dong-Hyun_%28fighter%29_from_acrofan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kim_Dong-Hyun_(fighter)_from_acrofan.jpg"
+imageCredit: "[1], CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dong_Hyun_Kim"
 lastUpdated: "2026-02-26"

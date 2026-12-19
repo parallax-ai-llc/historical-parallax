@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Biomedical scientist", "Cancer researcher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f1/Park_Jin-joo_in_April_2024.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APark_Jin-joo_in_April_2024.png"
+imageCredit: "K-POPIT 케이팝잇, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Park_Se-joo"
 lastUpdated: "2026-02-21"

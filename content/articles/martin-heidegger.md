@@ -6,6 +6,8 @@ death: "1976-05-26"
 nationality: "Germany"
 occupation: ["Philosopher", "Professor", "Phenomenologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Heidegger_1_%281960%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Heidegger_1_(1960).jpg"
+imageCredit: "Willy Pragher, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Martin_Heidegger"
 lastUpdated: "2025-12-29"

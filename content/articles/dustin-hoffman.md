@@ -5,6 +5,8 @@ birth: "1937-08-08"
 nationality: "United States"
 occupation: ["Actor", "Director", "Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/23/Dustin_Hoffman_Cannes_2017.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADustin_Hoffman_Cannes_2017.jpg"
+imageCredit: "Georges Biard, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dustin_Hoffman"
 lastUpdated: "2025-12-31"

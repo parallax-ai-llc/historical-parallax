@@ -5,7 +5,9 @@ birth: "1240-01-01"
 death: "1305-01-01"
 nationality: "Spanish Jewish"
 occupation: ["Rabbi", "Mystic", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Mose_ben_Sem_Tob.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mose_ben_Sem_Tob.jpg"
+imageCredit: "Sonsaz, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Moses_de_Leon"
 lastUpdated: "2026-02-21"

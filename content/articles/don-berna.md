@@ -5,7 +5,9 @@ birth: "1961-05-15"
 death: "Unknown"
 nationality: "Colombia"
 occupation: ["Paramilitary Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/56/Berna1-2-3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Berna1-2-3.jpg"
+imageCredit: "DEA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Don_Berna"
 lastUpdated: "2026-02-26"

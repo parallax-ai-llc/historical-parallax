@@ -5,7 +5,9 @@ birth: "1969-02-12"
 death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Football Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/62/Hong_Myung-Bo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hong_Myung-Bo.jpg"
+imageCredit: "Republic of Korea, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hong_Myung-bo"
 lastUpdated: "2026-02-26"

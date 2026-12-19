@@ -6,6 +6,9 @@ occupation: ["Chef", "Restaurateur", "Media Personality"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Chang"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/10/David_Chang_David_Shankbone_2010_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:David_Chang_David_Shankbone_2010_(3x4_cropped).jpg"
+imageCredit: "David Shankbone, CC BY 3.0"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korea"
 occupation: ["Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6f/181001_%EC%8A%B9%EB%A6%AC_02.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A181001_%EC%8A%B9%EB%A6%AC_02.png"
+imageCredit: "NINE STARS, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Seungri"
 lastUpdated: "2026-02-26"

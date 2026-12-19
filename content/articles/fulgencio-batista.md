@@ -6,6 +6,8 @@ death: "1973-08-06"
 nationality: "Cuba"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Fulgencio_Batista%2C_1938.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFulgencio_Batista%2C_1938.jpg"
+imageCredit: "Harris &amp; Ewing, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fulgencio_Batista"
 lastUpdated: "2026-12-19"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Netherlands"
 occupation: ["Kidnapping"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Freddy_Heineken_en_Ab_Doderer_%281983%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFreddy_Heineken_en_Ab_Doderer_(1983).jpg"
+imageCredit: "Rob Croes for Anefo, CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Heineken_Kidnapping"
 lastUpdated: "2026-02-26"

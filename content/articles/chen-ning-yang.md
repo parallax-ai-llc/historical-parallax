@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Chinese-American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/HD.3F.010_%2811086446676%29%28Chen_Ning_Yang%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHD.3F.010_(11086446676)(Chen_Ning_Yang).jpg"
+imageCredit: "ENERGY.GOV, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chen-Ning_Yang"
 lastUpdated: "2026-02-21"

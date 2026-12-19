@@ -5,6 +5,8 @@ date: "2011-01-25"
 location: "Cairo, Egypt"
 category: ["Historical Event", "Arab Spring", "Pro-Democracy Movement", "Revolution"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Tahrir_Square_on_February11.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATahrir_Square_on_February11.png"
+imageCredit: "Jonathan Rashad, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Egyptian_revolution_of_2011"
 lastUpdated: "2025-12-21"

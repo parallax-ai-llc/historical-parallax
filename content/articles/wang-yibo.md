@@ -4,6 +4,8 @@ birth: "1997-08-05"
 nationality: "Chinese"
 occupation: ["Actor", "Singer", "Dancer", "Motorcycle Racer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/75/20200111%E7%8E%8B%E4%B8%80%E5%8D%9A.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:20200111%E7%8E%8B%E4%B8%80%E5%8D%9A.jpg"
+imageCredit: "晴心向云深, CC BY 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wang_Yibo"
 lastUpdated: "2026-03-12"

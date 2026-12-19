@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "France / Vietnam"
 occupation: ["Serial Killer", "Con Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/12/Charles_Sobhraj_statue_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_Sobhraj_statue_(cropped).jpg"
+imageCredit: "Frederick Noronha fredericknoronha1@gmail.com, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Sobhraj"
 lastUpdated: "2026-02-21"

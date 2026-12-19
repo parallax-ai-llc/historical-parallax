@@ -7,6 +7,9 @@ occupation: ["Linguist", "Anthropologist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edward_Sapir"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Edward_Sapir.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Edward_Sapir.jpg"
+imageCredit: "unnkown, Public domain"
 ---
 
 ## Summary

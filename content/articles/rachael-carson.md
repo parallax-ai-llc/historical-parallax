@@ -5,7 +5,9 @@ birth: "1907-05-27"
 death: "1964-04-14"
 nationality: "American"
 occupation: ["Marine biologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Rachel-Carson.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rachel-Carson.jpg"
+imageCredit: "U.S. Fish and Wildlife Service, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rachael_Carson"
 lastUpdated: "2026-02-26"

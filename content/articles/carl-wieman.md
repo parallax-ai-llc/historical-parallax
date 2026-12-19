@@ -5,7 +5,9 @@ birth: "1951-03-26"
 death: "Unknown"
 nationality: "American"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/89/Carl_Wieman_in_2024_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carl_Wieman_in_2024_01.jpg"
+imageCredit: "Christopher Michel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carl_Wieman"
 lastUpdated: "2026-02-26"

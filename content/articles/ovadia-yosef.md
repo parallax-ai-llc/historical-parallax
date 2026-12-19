@@ -6,6 +6,8 @@ death: "2013-10-07"
 nationality: "Iraqi-Israeli Jewish"
 occupation: ["Rabbi", "Chief Rabbi", "Legal Authority"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Harav_Ovadia_Yosef.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHarav_Ovadia_Yosef.JPG"
+imageCredit: "Alloni, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ovadia_Yosef"
 lastUpdated: "2026-02-21"

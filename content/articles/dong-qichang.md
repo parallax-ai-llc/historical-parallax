@@ -5,7 +5,9 @@ birth: "1555-02-10"
 death: "1636-10-26"
 nationality: "Chinese"
 occupation: ["Painter", "Calligrapher", "Art Theorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%91%A3%E5%85%B6%E6%98%8C.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E8%91%A3%E5%85%B6%E6%98%8C.jpg"
+imageCredit: "清 徐璋, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dong_Qichang"
 lastUpdated: "2026-02-21"

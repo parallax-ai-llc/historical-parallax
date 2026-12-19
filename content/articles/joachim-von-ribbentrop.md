@@ -6,6 +6,8 @@ death: "1946-10-16"
 nationality: "Germany"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Bundesarchiv_Bild_183-H04810%2C_Joachim_von_Ribbentrop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_183-H04810%2C_Joachim_von_Ribbentrop.jpg"
+imageCredit: "UnknownUnknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joachim_von_Ribbentrop"
 lastUpdated: "2026-02-26"

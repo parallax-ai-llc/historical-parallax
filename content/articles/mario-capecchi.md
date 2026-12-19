@@ -5,7 +5,9 @@ birth: "1937-10-06"
 death: "Unknown"
 nationality: "Italian-American"
 occupation: ["Geneticist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/47/MarioCapecchiFotoThalerTamas.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:MarioCapecchiFotoThalerTamas.JPG"
+imageCredit: "Thaler Tamás, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mario_Capecchi"
 lastUpdated: "2026-02-21"

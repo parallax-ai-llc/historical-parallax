@@ -6,6 +6,9 @@ occupation: ["Fashion Designer", "Founder of Undercover", "Artist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jun_Takahashi"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Jun_Takahashi_dress_for_Undercover_%2851492%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jun_Takahashi_dress_for_Undercover_(51492).jpg"
+imageCredit: "Rhododendrites, CC BY-SA 4.0"
 ---
 
 ## Summary

@@ -5,7 +5,9 @@ birth: "2000-05-21"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Mass Murderer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Club_Q_shooting_CCTV_still_2.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Club_Q_shooting_CCTV_still_2.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anderson_Lee_Aldrich"
 lastUpdated: "2026-02-26"

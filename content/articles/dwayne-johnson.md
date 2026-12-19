@@ -4,6 +4,8 @@ birth: "1972-05-02"
 nationality: "American"
 occupation: ["Actor", "Wrestler", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d0/Dwayne_Johnson-1764_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADwayne_Johnson-1764_(cropped).jpg"
+imageCredit: "Harald Krichel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dwayne_Johnson"
 lastUpdated: "2026-03-12"

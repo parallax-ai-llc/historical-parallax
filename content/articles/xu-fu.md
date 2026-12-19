@@ -5,7 +5,9 @@ birth: "0255-01-01"
 death: "0195-01-01"
 nationality: "Chinese"
 occupation: ["Explorer", "Court Sorcerer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/83/X%C3%BC_Fu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:X%C3%BC_Fu.jpg"
+imageCredit: "Fanghong, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Xu_Fu"
 lastUpdated: "2026-02-26"

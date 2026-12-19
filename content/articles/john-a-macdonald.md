@@ -6,6 +6,8 @@ death: "1891-06-06"
 nationality: "Canada"
 occupation: ["Prime Minister", "Lawyer", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/67/JaMAC.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJaMAC.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_A._Macdonald"
 lastUpdated: "2025-12-21"

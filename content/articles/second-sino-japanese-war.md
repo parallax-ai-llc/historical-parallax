@@ -6,6 +6,8 @@ death: "1945-09-02"
 nationality: "East Asia"
 occupation: ["Historical Event", "War", "World War II"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/39/Japanese_Special_Naval_Landing_Forces_in_Battle_of_Shanghai_1937.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJapanese_Special_Naval_Landing_Forces_in_Battle_of_Shanghai_1937.jpg"
+imageCredit: "Unknown photographer, Ministry of the Navy, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
 lastUpdated: "2026-02-21"

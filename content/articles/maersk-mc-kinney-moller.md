@@ -5,7 +5,9 @@ birth: "1913-07-13"
 death: "2012-04-16"
 nationality: "Danish"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/M%C3%A6rsk-McKinney-M%C3%B8ller_m.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:M%C3%A6rsk-McKinney-M%C3%B8ller_m.jpg"
+imageCredit: "Per Morten Abrahamsen, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maersk_Mc-Kinney_Moller"
 lastUpdated: "2026-02-21"

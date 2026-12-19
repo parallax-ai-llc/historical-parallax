@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Environmental Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1e/Cecil_the_lion_at_Hwange_National_Park_%284516560206%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACecil_the_lion_at_Hwange_National_Park_(4516560206).jpg"
+imageCredit: "Daughter#3, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cecil_the_lion_poacher"
 lastUpdated: "2026-02-26"

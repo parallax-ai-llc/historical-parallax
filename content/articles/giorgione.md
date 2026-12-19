@@ -5,7 +5,9 @@ birth: "1477-01-01"
 death: "1510-01-01"
 nationality: "Italian"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a2/Self_portrait%2C_by_Giorgio_da_Castelfranco.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Self_portrait%2C_by_Giorgio_da_Castelfranco.jpg"
+imageCredit: "Giorgione, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giorgione"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1948-12-23"
 nationality: "Japan"
 occupation: ["War Criminal", "Spy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f1/General_Kenji_Doihara_IJA.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGeneral_Kenji_Doihara_IJA.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kenji_Doihara"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1954-01-01"
 death: "Unknown"
 nationality: "China"
 occupation: ["Political Prisoner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Sun_Dawu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sun_Dawu.jpg"
+imageCredit: "VOA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sun_Dawu"
 lastUpdated: "2026-02-26"

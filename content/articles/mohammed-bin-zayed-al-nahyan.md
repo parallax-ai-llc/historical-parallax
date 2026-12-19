@@ -5,7 +5,9 @@ birth: "1961-03-11"
 death: "Unknown"
 nationality: "UAE"
 occupation: ["Authoritarian Ruler"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/10/Mohamed_bin_Zayed_Al_Nahyan_-_2024_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mohamed_bin_Zayed_Al_Nahyan_-_2024_(cropped).jpg"
+imageCredit: "Press Service of the President of the Republic of Azerbaijan, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mohammed_bin_Zayed_Al_Nahyan"
 lastUpdated: "2026-02-26"

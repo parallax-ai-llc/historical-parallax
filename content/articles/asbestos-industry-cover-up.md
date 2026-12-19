@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "International"
 occupation: ["Corporate Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5a/Asbestos_with_muscovite.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Asbestos_with_muscovite.png"
+imageCredit: "Aramgutang, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Asbestos_Industry_Cover-up"
 lastUpdated: "2026-02-26"

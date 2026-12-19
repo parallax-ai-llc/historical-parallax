@@ -6,6 +6,8 @@ death: "2011-04-24"
 nationality: "Indian"
 occupation: ["Guru", "Spiritual Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8b/Sri_Sathya_Sai_Baba_at_Brindavan_Ashram.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASri_Sathya_Sai_Baba_at_Brindavan_Ashram.jpg"
+imageCredit: "Sri Sathya Sai Media Centre, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sathya_Sai_Baba"
 lastUpdated: "2026-02-21"

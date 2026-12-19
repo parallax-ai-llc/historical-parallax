@@ -6,6 +6,8 @@ death: "1997-03-29"
 nationality: "American"
 occupation: ["Geneticist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/42/Ruth_Sager_yearbook.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARuth_Sager_yearbook.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ruth_Sager"
 lastUpdated: "2026-02-21"

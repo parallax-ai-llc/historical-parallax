@@ -6,6 +6,9 @@ occupation: ["Esports Player", "League of Legends Pro", "Coach"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bjergsen"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/Bjergsen_at_2015_Worlds.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bjergsen_at_2015_Worlds.jpeg"
+imageCredit: "Bruce Liu, CC BY-SA 3.0"
 ---
 
 ## Summary

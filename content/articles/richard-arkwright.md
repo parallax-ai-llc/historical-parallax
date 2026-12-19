@@ -6,6 +6,8 @@ death: "1792-08-03"
 nationality: "English"
 occupation: ["Inventor", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Sir_Richard_Arkwright_by_Mather_Brown_1790.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASir_Richard_Arkwright_by_Mather_Brown_1790.jpeg"
+imageCredit: "Mather Brown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Arkwright"
 lastUpdated: "2026-02-21"

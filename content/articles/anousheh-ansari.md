@@ -5,7 +5,9 @@ birth: "1966-09-12"
 death: "living"
 nationality: "Iranian-American"
 occupation: ["Engineer", "Entrepreneur", "Space Tourist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/AnoushehAnsari.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:AnoushehAnsari.jpg"
+imageCredit: "NASA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anousheh_Ansari"
 lastUpdated: "2026-02-21"

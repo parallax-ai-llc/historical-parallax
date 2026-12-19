@@ -6,6 +6,9 @@ occupation: ["Stand-up Comedian", "Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nate_Bargatze"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Nate_Bargatze.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nate_Bargatze.jpg"
+imageCredit: "Lisa Gansky from New York, NY, USA, CC BY-SA 2.0"
 ---
 
 ## Summary

@@ -5,7 +5,9 @@ birth: "1987-08-06"
 death: "Unknown"
 nationality: "Netherlands"
 occupation: ["Murderer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fb/Joran_Van_Der_Sloot_2023_Mugshot_%283x4_cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joran_Van_Der_Sloot_2023_Mugshot_(3x4_cropped).png"
+imageCredit: "Shelby County, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joran_van_der_Sloot"
 lastUpdated: "2026-02-26"

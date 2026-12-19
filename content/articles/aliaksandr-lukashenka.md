@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Belarus"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Alexander_Lukashenko_%2814-03-2025%29_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlexander_Lukashenko_(14-03-2025)_(3x4_cropped).jpg"
+imageCredit: "Пресс-служба Совета Федерации РФ, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aliaksandr_Lukashenka"
 lastUpdated: "2026-02-26"

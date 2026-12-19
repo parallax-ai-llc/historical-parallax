@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Software engineer", "Game developer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/25/T.J._Kim_%28the_CEO_of_NC_Soft%29_from_acrofan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AT.J._Kim_(the_CEO_of_NC_Soft)_from_acrofan.jpg"
+imageCredit: "acrofan.com, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Taek-jin"
 lastUpdated: "2026-02-21"

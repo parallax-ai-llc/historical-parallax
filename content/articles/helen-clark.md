@@ -5,6 +5,8 @@ birth: "1950-02-26"
 nationality: "New Zealand"
 occupation: ["Politician", "Prime Minister", "UN Administrator", "Academic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Helen_Clark_2016.jpg/800px-Helen_Clark_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHelen_Clark_2016.jpg"
+imageCredit: "Вени Марковски | Veni Markovski, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Helen_Clark"
 lastUpdated: "2025-12-25"

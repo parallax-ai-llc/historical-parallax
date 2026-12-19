@@ -6,6 +6,8 @@ death: "1985-12-16"
 nationality: "United States"
 occupation: ["Crime Boss", "Mafioso"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/NYPICHPDPICT000059241377_%28cropped%29_%28b%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANYPICHPDPICT000059241377_(cropped)_(b).jpg"
+imageCredit: "Unknown, dedicated to Bettman Archive, a mugshot taken on July 1st, 1975 presumably by a federal government employee as, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Castellano"
 lastUpdated: "2026-02-21"

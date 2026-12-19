@@ -5,7 +5,9 @@ birth: "1944-03-29"
 death: "Unknown"
 nationality: "Ghana"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Nana_Akufo-Addo_at_European_Development_Days_2017.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nana_Akufo-Addo_at_European_Development_Days_2017.jpg"
+imageCredit: "Mission of Norway to the EU, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nana_Akufo-Addo"
 lastUpdated: "2026-02-26"

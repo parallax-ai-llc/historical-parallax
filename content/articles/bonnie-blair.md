@@ -5,7 +5,9 @@ birth: "1964-03-18"
 death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Speed Skater"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9d/Bonnie_Blair_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bonnie_Blair_(cropped).jpg"
+imageCredit: "http://www.VancityAllie.com, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bonnie_Blair"
 lastUpdated: "2026-02-26"

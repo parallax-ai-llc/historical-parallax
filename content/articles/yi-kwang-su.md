@@ -7,6 +7,8 @@ death: "1950-10-25"
 nationality: "Korea"
 occupation: ["Writer", "Novelist", "Independence Activist", "Editor", "Journalist", "Essayist", "Poet", "Intellectual"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Yi_Kwang-su_2.JPG/220px-Yi_Kwang-su_2.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYi_Kwang-su_2.JPG"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yi_Kwangsu"
 lastUpdated: "2026-12-19"

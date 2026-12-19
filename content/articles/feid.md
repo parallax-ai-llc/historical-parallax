@@ -6,6 +6,9 @@ occupation: ["Singer", "Songwriter", "Reggaeton Artist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Feid"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/06/Feid_2022_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Feid_2022_(cropped).jpg"
+imageCredit: "Tribal Wiki Writer, CC BY-SA 4.0"
 ---
 
 ## Summary

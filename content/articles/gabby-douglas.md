@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Gymnast"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Gabby_Douglas_2016_Summer_Olympics_Gold_Medal.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGabby_Douglas_2016_Summer_Olympics_Gold_Medal.jpg"
+imageCredit: "Agência Brasil Fotografias, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gabby_Douglas"
 lastUpdated: "2026-02-26"

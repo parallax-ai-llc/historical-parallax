@@ -6,6 +6,8 @@ death: "1961-06-30"
 nationality: "American"
 occupation: ["Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/65/Lee_De_Forest.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALee_De_Forest.jpg"
+imageCredit: "The original uploader was Thbusch at English Wikipedia. Later versions were uploaded by Neutrality at en.wikipedia., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_De_Forest"
 lastUpdated: "2026-02-21"

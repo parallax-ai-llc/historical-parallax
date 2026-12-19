@@ -5,6 +5,8 @@ birth: "1965-03-16"
 nationality: "Canada"
 occupation: ["Prime Minister of Canada", "Economist", "Central Banker", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Mark_Carney_Argentina_v_Spain_19_July_2026-303_%283x4_close_up_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mark_Carney_Argentina_v_Spain_19_July_2026-303_(3x4_close_up_cropped).jpg"
+imageCredit: "Bryan Berlin, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mark_Carney"
 lastUpdated: "2026-12-19"

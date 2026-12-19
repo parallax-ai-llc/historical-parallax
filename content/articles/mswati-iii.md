@@ -5,7 +5,9 @@ birth: "1968-04-19"
 death: "Unknown"
 nationality: "Eswatini"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/51/Mswati_III_20261010.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mswati_III_20261010.jpg"
+imageCredit: "總統府, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mswati_III"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1906-01-01"
 death: "1989-05-06"
 nationality: "Myanmar"
 occupation: ["Revolutionary", "Communist Leader", "Political Theorist", "Writer"]
-image: "https://picryl.com/media/thakin-kodaw-hmaing-and-thakin-soe-bb9780"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/Thakin_Soe_in_1952.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Thakin_Soe_in_1952.jpg"
+imageCredit: "Communist Party of Burma, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thakin_Soe"
 lastUpdated: "2026-01-08"

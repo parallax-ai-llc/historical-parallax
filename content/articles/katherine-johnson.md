@@ -6,6 +6,8 @@ death: "2020-02-24"
 nationality: "American"
 occupation: ["Mathematician", "Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Katherine_Johnson_1983.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKatherine_Johnson_1983.jpg"
+imageCredit: "NASA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Katherine_Johnson"
 lastUpdated: "2026-02-21"

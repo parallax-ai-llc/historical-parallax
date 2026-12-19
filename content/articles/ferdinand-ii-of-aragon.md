@@ -6,6 +6,8 @@ death: "1516-01-23"
 nationality: "Spain"
 occupation: ["King", "Military Commander", "Diplomat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Michel_Sittow_004.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMichel_Sittow_004.jpg"
+imageCredit: "Michael Sittow, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ferdinand_II_of_Aragon"
 lastUpdated: "2025-12-21"

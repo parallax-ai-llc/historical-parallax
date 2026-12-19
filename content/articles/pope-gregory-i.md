@@ -6,6 +6,8 @@ death: "604-03-12"
 nationality: "Italy"
 occupation: ["Pope", "Saint", "Theologian", "Church Father", "Administrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Pope_Gregory_I_illustration.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APope_Gregory_I_illustration.jpg"
+imageCredit: "anonymous, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pope_Gregory_I"
 lastUpdated: "2025-12-31"

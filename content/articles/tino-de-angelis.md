@@ -5,7 +5,9 @@ birth: "1915-01-01"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Financial Criminal", "Fraudster"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/Anthony_%22Tino%22_De_Angelis.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Anthony_%22Tino%22_De_Angelis.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tino_De_Angelis"
 lastUpdated: "2026-02-26"

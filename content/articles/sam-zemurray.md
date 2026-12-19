@@ -6,6 +6,8 @@ death: "1961-11-30"
 nationality: "United States"
 occupation: ["Corporate Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c9/Sam_Zemurray%2C_1934.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASam_Zemurray%2C_1934.jpg"
+imageCredit: "Los Angeles Times, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sam_Zemurray"
 lastUpdated: "2026-02-26"

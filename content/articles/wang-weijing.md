@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "China"
 occupation: ["Spy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/X-ray_of_infant_respiratory_distress_syndrome_%28IRDS%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:X-ray_of_infant_respiratory_distress_syndrome_(IRDS).png"
+imageCredit: "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None Mikael Häggström, M.D.Consent note: Wri, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wang_Weijing"
 lastUpdated: "2026-02-26"

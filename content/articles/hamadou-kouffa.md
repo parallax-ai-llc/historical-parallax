@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mali"
 occupation: ["Terrorist Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/86/AQMI_Flag.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAQMI_Flag.svg"
+imageCredit: "Yo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hamadou_Kouffa"
 lastUpdated: "2026-02-26"

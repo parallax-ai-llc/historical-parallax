@@ -6,6 +6,8 @@ death: "1982-10-22"
 nationality: "France"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Savitri_Devi%2C_circa_1937_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASavitri_Devi%2C_circa_1937_(3x4_cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Savitri_Devi"
 lastUpdated: "2026-02-26"

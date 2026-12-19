@@ -4,6 +4,8 @@ birth: "1986-03-23"
 nationality: "Italian"
 occupation: ["Racing Driver", "MotoGP Rider", "Athlete"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/Andrea_Dovizioso_talks_to_media.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndrea_Dovizioso_talks_to_media.jpg"
+imageCredit: "Simon Patterson, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andrea_Dovizioso"
 lastUpdated: "2026-03-12"

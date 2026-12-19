@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ethiopian"
 occupation: ["Plant Pathologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/de/Segenet_Kelemu_meeting_2010_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASegenet_Kelemu_meeting_2010_(cropped).jpg"
+imageCredit: "ILRI from Nairobi, Kenya, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Segenet_Kelemu"
 lastUpdated: "2026-02-26"

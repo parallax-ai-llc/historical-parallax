@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Football Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/%EC%9D%B4%EB%8F%99%EA%B5%AD_2020%EB%85%84.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%EC%9D%B4%EB%8F%99%EA%B5%AD_2020%EB%85%84.jpg"
+imageCredit: "GOAL TV, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Dong-gook"
 lastUpdated: "2026-02-26"

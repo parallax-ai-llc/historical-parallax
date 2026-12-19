@@ -6,6 +6,8 @@ death: "2013-05-22"
 nationality: "Russia"
 occupation: ["Murder Suspect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Ibrahim_Todashev_Orange_County_booking_photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIbrahim_Todashev_Orange_County_booking_photo.jpg"
+imageCredit: "Orange County Corrections Department, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ibragim_Todashev"
 lastUpdated: "2026-02-26"

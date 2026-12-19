@@ -6,6 +6,8 @@ death: "1916-11-21"
 nationality: "Austria-Hungary"
 occupation: ["Emperor of Austria", "King of Hungary", "King of Bohemia", "Military Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Franz_Joseph_of_Austria_1910_old.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFranz_Joseph_of_Austria_1910_old.jpg"
+imageCredit: "Unidentified painter, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria"
 lastUpdated: "2025-12-21"

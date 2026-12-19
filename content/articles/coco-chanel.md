@@ -6,6 +6,8 @@ death: "1971-01-10"
 nationality: "French"
 occupation: ["Fashion Designer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Coco_Chanel_in_Los_Angeles%2C_1931_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACoco_Chanel_in_Los_Angeles%2C_1931_(cropped).jpg"
+imageCredit: "Los Angeles Times, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Coco_Chanel"
 lastUpdated: "2026-02-21"

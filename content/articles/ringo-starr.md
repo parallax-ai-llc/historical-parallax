@@ -6,6 +6,9 @@ occupation: ["Musician", "Drummer", "Singer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ringo_Starr"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/ARTIST_INTERVIEW_-_Ringo_Starr_%28Former_the_Beatles%29_exclusive_interview_0-14_screenshot_%28portrait_crop%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:ARTIST_INTERVIEW_-_Ringo_Starr_(Former_the_Beatles)_exclusive_interview_0-14_screenshot_(portrait_crop).jpg"
+imageCredit: "dearMoon, CC BY 3.0"
 ---
 
 ## Summary

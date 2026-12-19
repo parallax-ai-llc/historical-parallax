@@ -6,6 +6,8 @@ death: "1398-06-24"
 nationality: "China"
 occupation: ["Emperor", "Military Commander", "Founder of Ming Dynasty"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/66/明太祖.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%E6%98%8E%E5%A4%AA%E7%A5%96.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hongwu_Emperor"
 lastUpdated: "2025-12-21"

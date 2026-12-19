@@ -5,7 +5,9 @@ birth: "1982-11-07"
 death: "Unknown"
 nationality: "United States"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/81/PFCEngland.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:PFCEngland.jpg"
+imageCredit: "United States Army photo., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lynndie_England"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Swiss"
 occupation: ["Architect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dc/Peter_Zumthor.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APeter_Zumthor.jpg"
+imageCredit: "KovacsDaniel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_Zumthor"
 lastUpdated: "2026-02-21"

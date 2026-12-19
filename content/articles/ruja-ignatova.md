@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Bulgaria"
 occupation: ["Fraudster"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Ruja_Ignatova_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ruja_Ignatova_(cropped).jpg"
+imageCredit: "OneCoin Coporation, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ruja_Ignatova"
 lastUpdated: "2026-02-26"

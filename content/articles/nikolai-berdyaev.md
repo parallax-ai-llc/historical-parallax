@@ -5,7 +5,9 @@ birth: "1874-03-18"
 death: "1948-03-24"
 nationality: "Russian"
 occupation: ["Philosopher", "Theologian"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/NBerdyaev.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:NBerdyaev.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nikolai_Berdyaev"
 lastUpdated: "2026-02-21"

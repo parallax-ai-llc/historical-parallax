@@ -6,6 +6,8 @@ death: "1518-01-01"
 nationality: "Ottoman Empire"
 occupation: ["Pirate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/55/Arolsen_Klebeband_01_465_4.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AArolsen_Klebeband_01_465_4.jpg"
+imageCredit: "Johann Theodor de Bry, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oru%C3%A7_Reis"
 lastUpdated: "2026-02-26"

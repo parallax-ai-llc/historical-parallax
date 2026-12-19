@@ -6,6 +6,8 @@ death: "1864-05-19"
 nationality: "United States"
 occupation: ["Novelist", "Short Story Writer", "Diplomat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Nathaniel_Hawthorne_by_Brady%2C_1860-64.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANathaniel_Hawthorne_by_Brady%2C_1860-64.jpg"
+imageCredit: "Mathew Benjamin Brady, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nathaniel_Hawthorne"
 lastUpdated: "2025-12-30"

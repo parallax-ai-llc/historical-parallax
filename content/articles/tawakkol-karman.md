@@ -5,6 +5,8 @@ birth: "1979-02-07"
 nationality: "Yemen, Turkey"
 occupation: ["Journalist", "Politician", "Human Rights Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9e/Tawakkol_Karman_Photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATawakkol_Karman_Photo.jpg"
+imageCredit: "Salam4yemen, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tawakkol_Karman"
 lastUpdated: "2026-12-19"

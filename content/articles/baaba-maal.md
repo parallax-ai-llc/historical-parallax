@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Senegalese"
 occupation: ["Singer", "Guitarist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/10/Baaba_Maal_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABaaba_Maal_2011.jpg"
+imageCredit: "Tom Beetz, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Baaba_Maal"
 lastUpdated: "2026-02-21"

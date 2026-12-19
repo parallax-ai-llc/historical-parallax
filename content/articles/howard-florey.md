@@ -5,7 +5,9 @@ birth: "1898-09-24"
 death: "1968-02-21"
 nationality: "Australian-British"
 occupation: ["Pharmacologist", "Pathologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Sir_Howard_Florey.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sir_Howard_Florey.jpg"
+imageCredit: "Julian Smith, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Howard_Florey"
 lastUpdated: "2026-02-21"

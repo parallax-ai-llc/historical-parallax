@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "French"
 occupation: ["Athlete", "Olympic Champion", "Alpine Skier"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Jean-Claude_Killy_in_Moscow.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJean-Claude_Killy_in_Moscow.jpg"
+imageCredit: "Vladimir Putin, Jean-Claude Killy and Gerhard Schroder (2012-05-07).jpg: Presidential Press and Information Office deriv, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean-Claude_Killy"
 lastUpdated: "2026-02-26"

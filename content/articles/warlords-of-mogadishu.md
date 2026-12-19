@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Somalia"
 occupation: ["Criminal Phenomenon"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c4/Black_Hawk_Down_Super64_over_Mogadishu_coast.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Black_Hawk_Down_Super64_over_Mogadishu_coast.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Warlords_of_Mogadishu"
 lastUpdated: "2026-02-26"

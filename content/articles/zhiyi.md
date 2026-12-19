@@ -5,7 +5,9 @@ birth: "0538-01-01"
 death: "0597-01-01"
 nationality: "Chinese"
 occupation: ["Monk", "Philosopher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Sanjusangendo_Thousand-armed_Kannon.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sanjusangendo_Thousand-armed_Kannon.JPG"
+imageCredit: "Bamse, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhiyi"
 lastUpdated: "2026-02-21"

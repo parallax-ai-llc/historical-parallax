@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "El Salvador"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/Presidente_Nayib_Bukele_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APresidente_Nayib_Bukele_(cropped).jpg"
+imageCredit: "AndreX, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nayib_Bukele"
 lastUpdated: "2026-02-26"

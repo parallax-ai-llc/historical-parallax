@@ -6,6 +6,8 @@ death: "1886-11-18"
 nationality: "United States"
 occupation: ["Lawyer", "Politician", "21st President of the United States"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/79/Chester_A._Arthur.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chester_A._Arthur.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chester_A._Arthur"
 lastUpdated: "2025-12-21"

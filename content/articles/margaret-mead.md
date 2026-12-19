@@ -7,6 +7,9 @@ occupation: ["Anthropologist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Margaret_Mead"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/99/Margaret_Mead_%281901-1978%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Margaret_Mead_(1901-1978).jpg"
+imageCredit: "Smithsonian Institution from United States, No restrictions"
 ---
 
 ## Summary

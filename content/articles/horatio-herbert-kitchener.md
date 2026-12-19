@@ -5,7 +5,9 @@ birth: "1850-06-24"
 death: "1916-06-05"
 nationality: "United Kingdom"
 occupation: ["Military Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/55/Lord_Kitchener_AWM_A03547.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lord_Kitchener_AWM_A03547.jpg"
+imageCredit: "Elliott &amp; Fry, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Horatio_Herbert_Kitchener"
 lastUpdated: "2026-02-26"

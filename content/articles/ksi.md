@@ -4,6 +4,8 @@ birth: "1993-06-19"
 nationality: "British"
 occupation: ["YouTuber", "Boxer", "Musician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8b/KSI_in_2024.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKSI_in_2024.png"
+imageCredit: "MILLION DOLLAZ WORTH OF GAME - YouTube, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/KSI"
 lastUpdated: "2026-03-11"

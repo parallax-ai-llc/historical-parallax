@@ -5,7 +5,9 @@ birth: "1948-04-27"
 death: "N/A"
 nationality: "United States"
 occupation: ["Con Artist", "Forger"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/78/Frank_W._Abagnale_in_2008_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Frank_W._Abagnale_in_2008_(cropped).jpg"
+imageCredit: "Abagnale &amp; Associates (Work for Hire), CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frank_Abagnale"
 lastUpdated: "2026-02-21"

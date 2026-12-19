@@ -6,6 +6,8 @@ death: "1937-03-06"
 nationality: "German"
 occupation: ["Theologian", "Philosopher of Religion"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/RudolfOtto.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:RudolfOtto.jpg"
+imageCredit: "Contemporary photograph, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rudolf_Otto"
 lastUpdated: "2026-02-21"

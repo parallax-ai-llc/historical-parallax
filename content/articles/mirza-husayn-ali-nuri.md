@@ -6,6 +6,8 @@ death: "1892-05-29"
 nationality: "Persian"
 occupation: ["Religious Founder", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Bah%C3%A1%27u%27ll%C3%A1h_%28M%C3%ADrz%C3%A1_%E1%B8%A4usayn-%60Al%C3%AD_N%C3%BAr%C3%AD%29_in_1868.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABah%C3%A1'u'll%C3%A1h_(M%C3%ADrz%C3%A1_%E1%B8%A4usayn-%60Al%C3%AD_N%C3%BAr%C3%AD)_in_1868.jpg"
+imageCredit: "passport photo taken in Adrianople (present day-Edirne) when He was under house arrest, published in William Miller’s Ba, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mirza_Husayn_Ali_Nuri"
 lastUpdated: "2026-02-21"

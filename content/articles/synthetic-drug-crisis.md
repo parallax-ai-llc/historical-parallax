@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "International"
 occupation: ["Ongoing Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/87/US_timeline._Opioid_deaths.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AUS_timeline._Opioid_deaths.jpg"
+imageCredit: "National Institute on Drug Abuse. On some versions of the chart freeware IrfanView was used to crop out the outer white, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Synthetic_Drug_Crisis"
 lastUpdated: "2026-02-26"

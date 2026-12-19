@@ -5,7 +5,9 @@ birth: "1940-07-10"
 death: "1940-10-31"
 nationality: "United Kingdom"
 occupation: ["Historical Event", "Battle", "World War II"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/Spitfire_and_He_111_during_Battle_of_Britain_1940.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Spitfire_and_He_111_during_Battle_of_Britain_1940.jpg"
+imageCredit: "Australian armed forces, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Britain"
 lastUpdated: "2026-02-21"

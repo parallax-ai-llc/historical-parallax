@@ -7,6 +7,8 @@ nationality: "Austria"
 occupation:
   ["Holy Roman Emperor", "Archduke of Austria", "King of the Romans", "Military Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Albrecht_D%C3%BCrer_080.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlbrecht_D%C3%BCrer_080.jpg"
+imageCredit: "Albrecht Dürer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maximilian_I,_Holy_Roman_Emperor"
 lastUpdated: "2025-12-21"

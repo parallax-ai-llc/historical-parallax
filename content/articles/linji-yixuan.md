@@ -5,7 +5,9 @@ birth: "0810-01-01"
 death: "0866-01-01"
 nationality: "Chinese"
 occupation: ["Chan Master"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/RinzaiGigen.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:RinzaiGigen.jpg"
+imageCredit: "曾我蛇足 Soga Jasoku (fl. c. 1300), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Linji_Yixuan"
 lastUpdated: "2026-02-21"

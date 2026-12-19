@@ -5,7 +5,9 @@ birth: "1937-01-26"
 death: "2003-03-03"
 nationality: "Sierra Leone"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Joseph_Saidu_Momoh_1988_%28cropped%29.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joseph_Saidu_Momoh_1988_(cropped).jpeg"
+imageCredit: "White House Television Office, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Momoh"
 lastUpdated: "2026-02-26"

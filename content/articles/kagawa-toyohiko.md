@@ -5,7 +5,9 @@ birth: "1888-07-10"
 death: "1960-04-23"
 nationality: "Japanese"
 occupation: ["Pastor", "Labor Organizer", "Pacifist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/KAGAWA_Toyohiko_young.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:KAGAWA_Toyohiko_young.JPG"
+imageCredit: "賀川豊彦記念・松沢資料館, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kagawa_Toyohiko"
 lastUpdated: "2026-02-21"

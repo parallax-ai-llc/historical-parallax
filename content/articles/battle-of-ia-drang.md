@@ -5,7 +5,9 @@ birth: "1965-11-14"
 death: "1965-11-18"
 nationality: "Vietnam"
 occupation: ["Historical Event", "Battle", "Vietnam War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Bruce_Crandall%27s_UH-1D.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bruce_Crandall's_UH-1D.jpg"
+imageCredit: "United States Army, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Ia_Drang"
 lastUpdated: "2026-02-21"

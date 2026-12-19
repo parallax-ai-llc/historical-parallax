@@ -5,7 +5,9 @@ birth: "1891-01-10"
 death: "1956-03-01"
 nationality: "Argentina"
 occupation: ["Assassin"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d1/Sim%C3%B3n_Radowitzky.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sim%C3%B3n_Radowitzky.jpeg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sim%C3%B3n_Radowitzky"
 lastUpdated: "2026-02-26"

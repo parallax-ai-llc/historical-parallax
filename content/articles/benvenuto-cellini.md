@@ -7,6 +7,9 @@ occupation: ["Sculptor", "Goldsmith", "Writer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Benvenuto_Cellini"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/CelliniBust.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:CelliniBust.jpg"
+imageCredit: "Thermos, CC BY-SA 2.5"
 ---
 
 ## Summary

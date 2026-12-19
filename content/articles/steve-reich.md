@@ -5,7 +5,9 @@ birth: "1936-10-03"
 death: "Unknown"
 nationality: "American"
 occupation: ["Composer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Holland_Festival_componist_Steve_Reich_kop%2C_Bestanddeelnr_928-6490.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Holland_Festival_componist_Steve_Reich_kop%2C_Bestanddeelnr_928-6490.jpg"
+imageCredit: "Hans Peters for Anefo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Steve_Reich"
 lastUpdated: "2026-02-21"

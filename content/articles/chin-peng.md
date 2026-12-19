@@ -6,6 +6,8 @@ death: "2013-09-16"
 nationality: "Malaysia"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9e/Chin_Peng_%28portrait%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chin_Peng_(portrait).jpg"
+imageCredit: "Unknown photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chin_Peng"
 lastUpdated: "2026-02-26"

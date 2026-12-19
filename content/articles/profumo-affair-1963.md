@@ -6,7 +6,9 @@ location: "London, UK"
 coordinates: [-0.1276, 51.5074]
 category: ["Scandals", "Cold War", "UK", "Sex"]
 outcome: "Resignation of John Profumo; Fall of Macmillan's government; Illustrated the decay of the British establishment"
-image: "https://upload.wikimedia.org/wikipedia/en/9/94/Christine_Keeler.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/John_Profumo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:John_Profumo.jpg"
+imageCredit: "Bassano Ltd, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Profumo_affair"
 lastUpdated: "2026-02-26"

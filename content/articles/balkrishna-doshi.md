@@ -6,6 +6,8 @@ death: "2023-01-24"
 nationality: "Indian"
 occupation: ["Architect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Balkrishna_Doshi.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABalkrishna_Doshi.JPG"
+imageCredit: "Sanyam Bahga, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Balkrishna_Doshi"
 lastUpdated: "2026-02-21"

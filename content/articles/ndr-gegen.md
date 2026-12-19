@@ -7,6 +7,8 @@ death: "1723-02-18"
 nationality: "Mongolia"
 occupation: ["Buddhist Leader", "Sculptor", "Artist", "Scholar", "Linguist", "Architect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Zanabazar.jpg/800px-Zanabazar.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AZanabazar.jpg"
+imageCredit: "FunkMonk, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zanabazar"
 lastUpdated: "2025-12-20"

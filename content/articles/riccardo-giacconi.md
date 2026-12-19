@@ -5,7 +5,9 @@ birth: "1931-10-06"
 death: "2018-12-09"
 nationality: "Italian-American"
 occupation: ["Astrophysicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Giacconi_lg1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Giacconi_lg1.jpg"
+imageCredit: "NASA/MSFC, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Riccardo_Giacconi"
 lastUpdated: "2026-02-26"

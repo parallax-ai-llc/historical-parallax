@@ -4,7 +4,9 @@ name: "Voronezh UFO Incident"
 date: "1989-09-27"
 location: "Voronezh, Soviet Union (Russia)"
 category: ["UFO Landing", "Humanoid Sighting", "TASS Report", "Soviet Ufology"]
-image: "https://upload.wikimedia.org/wikipedia/en/2/23/Voronezh_sketch.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Voronezh_from_space.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Voronezh_from_space.jpg"
+imageCredit: "Cкриншот сделал Insider, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Voronezh_UFO_incident"
 lastUpdated: "2025-12-21"

@@ -6,6 +6,8 @@ death: "2025-04-26"
 nationality: "Russia"
 occupation: ["Military Operation", "Russo-Ukrainian War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Kursk_front_of_the_Russo-Ukrainian_War.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKursk_front_of_the_Russo-Ukrainian_War.svg"
+imageCredit: "SaintPaulOfTarsus, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kursk_campaign"
 lastUpdated: "2026-10-02"

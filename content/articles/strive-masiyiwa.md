@@ -5,7 +5,9 @@ birth: "1961-01-29"
 death: "Unknown"
 nationality: "Zimbabwean"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Strive_Masiyawa%2C_Africa_Leadership_Academy%2C_Nairobi%2C_Kenya%2C_2019_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Strive_Masiyawa%2C_Africa_Leadership_Academy%2C_Nairobi%2C_Kenya%2C_2019_(cropped).jpg"
+imageCredit: "Kathi Walther Bouma, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Strive_Masiyiwa"
 lastUpdated: "2026-12-19"

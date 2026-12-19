@@ -8,6 +8,8 @@ category: ["Trial", "Science", "Religion", "20th Century"]
 duration: "July 10-21, 1925"
 outcome: "Scopes found guilty (overturned on technicality); evolution debate transformed"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Scopes_trial.jpg/800px-Scopes_trial.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AScopes_trial.jpg"
+imageCredit: "Brown Brothers, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Scopes_Trial"
 lastUpdated: "2025-12-22"

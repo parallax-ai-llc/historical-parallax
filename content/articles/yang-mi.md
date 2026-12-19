@@ -6,6 +6,9 @@ occupation: ["Actress", "Singer", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yang_Mi"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f7/%E6%9D%A8%E5%B9%82_ELLE30%E5%91%A8%E5%B9%B4%E9%A3%8E%E5%B0%9A%E5%A4%A7%E5%85%B8_%EF%BC%884%EF%BC%89.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E6%9D%A8%E5%B9%82_ELLE30%E5%91%A8%E5%B9%B4%E9%A3%8E%E5%B0%9A%E5%A4%A7%E5%85%B8_%EF%BC%884%EF%BC%89.jpg"
+imageCredit: "Mercury水星記·杨幂, CC BY 2.5"
 ---
 
 ## Summary

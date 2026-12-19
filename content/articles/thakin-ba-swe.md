@@ -5,7 +5,9 @@ birth: "1915-10-17"
 death: "1987-12-06"
 nationality: "Myanmar"
 occupation: ["Politician", "Student Leader", "Socialist Leader", "Prime Minister"]
-image: "https://upload.wikimedia.org/wikipedia/en/4/4d/Ba_Swe.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Ba_Swe.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ba_Swe.jpg"
+imageCredit: "Prime Minister U Nu, Marshal Georgy Zhukov, and Ba Swe.jpg: Telegraph Agency of the Soviet Union derivative work: Supaki, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ba_Swe"
 lastUpdated: "2026-01-08"

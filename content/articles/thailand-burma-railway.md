@@ -6,6 +6,8 @@ death: "1943-10-25"
 nationality: "Japan"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Bridge_on_the_River_Kwai_-_tourist_plaza.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABridge_on_the_River_Kwai_-_tourist_plaza.JPG"
+imageCredit: "PumpkinSky, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thailand-Burma_Railway"
 lastUpdated: "2026-02-26"

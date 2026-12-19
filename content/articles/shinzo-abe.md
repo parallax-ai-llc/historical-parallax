@@ -6,6 +6,8 @@ death: "2022-07-08"
 nationality: "Japan"
 occupation: ["Politician", "Prime Minister", "Statesman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/23/Shinz%C5%8D_Abe_20200101.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShinz%C5%8D_Abe_20200101.jpg"
+imageCredit: "首相官邸, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shinzo_Abe"
 lastUpdated: "2025-12-21"

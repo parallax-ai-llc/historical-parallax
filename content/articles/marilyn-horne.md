@@ -4,6 +4,8 @@ birth: "1934-01-16"
 nationality: "American"
 occupation: ["Opera Singer", "Mezzo-soprano"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/Marilyn_Horne_1961.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marilyn_Horne_1961.jpg"
+imageCredit: "Carl Van Vechten, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marilyn_Horne"
 lastUpdated: "2026-03-12"

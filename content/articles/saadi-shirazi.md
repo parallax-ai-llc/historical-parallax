@@ -6,6 +6,8 @@ death: "1291-12-09"
 nationality: "Persian"
 occupation: ["Poet", "Moralist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/42/Saadi_by_Hossein_Behzad_%28Inverted%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASaadi_by_Hossein_Behzad_(Inverted).jpg"
+imageCredit: "Hossein Behzad, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Saadi_Shirazi"
 lastUpdated: "2026-02-21"

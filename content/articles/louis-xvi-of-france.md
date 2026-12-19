@@ -6,6 +6,8 @@ death: "1793-01-21"
 nationality: "France"
 occupation: ["King of France", "Monarch"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Louis_XVI_of_France.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALouis_XVI_of_France.jpg"
+imageCredit: "Joseph-Siffred Duplessis, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Louis_XVI"
 lastUpdated: "2025-12-21"

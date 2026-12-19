@@ -4,6 +4,8 @@ birth: "1956-12-05"
 nationality: "Polish"
 occupation: ["Pianist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/81/Krystian_Zimerman_2018.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKrystian_Zimerman_2018.jpg"
+imageCredit: "Bartłomiej Barczyk, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Krystian_Zimerman"
 lastUpdated: "2026-03-12"

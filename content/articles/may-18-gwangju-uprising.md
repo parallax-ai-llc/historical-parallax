@@ -6,6 +6,8 @@ death: "1980-05-27"
 nationality: "South Korea"
 occupation: ["Historical Event", "Revolution", "Democratic Movement"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/45/Gwangju5.18FriedhofFotos.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGwangju5.18FriedhofFotos.JPG"
+imageCredit: "Schlarpi, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/May_18_Gwangju_Uprising"
 lastUpdated: "2026-02-21"

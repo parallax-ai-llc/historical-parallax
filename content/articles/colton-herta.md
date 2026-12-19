@@ -4,6 +4,8 @@ birth: "2000-03-30"
 nationality: "American"
 occupation: ["Racing Driver", "IndyCar Driver", "Athlete"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Colton_Herta_%282021%29.jpg/3840px-Colton_Herta_%282021%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AColton_Herta_(2021).jpg"
+imageCredit: "Wolkenjaeger, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Colton_Herta"
 lastUpdated: "2026-03-12"

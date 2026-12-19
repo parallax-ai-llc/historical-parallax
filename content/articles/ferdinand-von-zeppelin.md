@@ -5,7 +5,9 @@ birth: "1838-07-08"
 death: "1917-03-08"
 nationality: "German"
 occupation: ["Inventor", "Engineer", "General"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/33/Bildnis_Ferdinand_von_Zeppelin.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bildnis_Ferdinand_von_Zeppelin.png"
+imageCredit: "Nicola Perscheid, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ferdinand_von_Zeppelin"
 lastUpdated: "2026-02-21"

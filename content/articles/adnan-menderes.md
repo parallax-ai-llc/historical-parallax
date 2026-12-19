@@ -6,6 +6,8 @@ death: "1961-09-17"
 nationality: "Turkey"
 occupation: ["Prime Minister", "Politician", "Lawyer", "Landowner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Adnan_Menderes_VI._Yasama_D%C3%B6nemi_%28cropped%29.jpg/800px-Adnan_Menderes_VI._Yasama_D%C3%B6nemi_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAdnan_Menderes_VI._Yasama_D%C3%B6nemi_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adnan_Menderes"
 lastUpdated: "2025-12-20"

@@ -6,6 +6,8 @@ death: "2023-05-18"
 nationality: "United States"
 occupation: ["Professional Football Player", "Actor", "Civil Rights Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d0/Jbrown.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJbrown.JPG"
+imageCredit: "Timothy Monaghan, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jim_Brown"
 lastUpdated: "2025-12-31"

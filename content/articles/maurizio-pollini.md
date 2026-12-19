@@ -5,6 +5,8 @@ death: "2024-03-23"
 nationality: "Italian"
 occupation: ["Pianist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Maurizio_Pollini01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMaurizio_Pollini01.jpg"
+imageCredit: "User:Dundak, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maurizio_Pollini"
 lastUpdated: "2026-03-12"

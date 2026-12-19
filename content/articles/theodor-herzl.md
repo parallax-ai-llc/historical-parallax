@@ -6,6 +6,8 @@ death: "1904-07-03"
 nationality: "Austria"
 occupation: ["Journalist", "Playwright", "Writer", "Political Activist", "Lawyer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Theodor_Herzl_portrait.jpg/800px-Theodor_Herzl_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATheodor_Herzl_portrait.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theodor_Herzl"
 lastUpdated: "2025-12-31"

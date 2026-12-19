@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Singer", "Songwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/KendrickSZASPurs230725-19_-_54683179509_%28cropped%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKendrickSZASPurs230725-19_-_54683179509_(cropped)_(cropped).jpg"
+imageCredit: "Raph_PH, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/SZA"
 lastUpdated: "2026-02-21"

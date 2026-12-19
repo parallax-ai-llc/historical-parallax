@@ -6,6 +6,8 @@ death: "1991-02-28"
 nationality: "Iraq"
 occupation: ["Historical Event", "War", "Modern War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/04/USAF_F-16A_F-15C_F-15E_Desert_Storm_edit2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:USAF_F-16A_F-15C_F-15E_Desert_Storm_edit2.jpg"
+imageCredit: "US Air Force, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gulf_War_Operation_Desert_Storm"
 lastUpdated: "2026-02-21"

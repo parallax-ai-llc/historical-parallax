@@ -5,7 +5,9 @@ birth: "1809-07-05"
 death: "1809-07-06"
 nationality: "Austria"
 occupation: ["Historical Event", "Battle", "Napoleonic War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9d/Napoleon_Wagram.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Napoleon_Wagram.jpg"
+imageCredit: "Horace Vernet, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Wagram"
 lastUpdated: "2026-02-21"

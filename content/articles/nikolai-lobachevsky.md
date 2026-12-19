@@ -5,7 +5,9 @@ birth: "1792-12-01"
 death: "1856-02-24"
 nationality: "Russian"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Lobachevsky_03_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lobachevsky_03_crop.jpg"
+imageCredit: "Lev Kryukov, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nikolai_Lobachevsky"
 lastUpdated: "2026-02-21"

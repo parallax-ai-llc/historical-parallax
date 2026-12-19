@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "United States"
 occupation: ["Sex Trafficker", "Singer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/R._Kelly_in_2017.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AR._Kelly_in_2017.png"
+imageCredit: "comechatwidmi, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/R._Kelly"
 lastUpdated: "2026-02-21"

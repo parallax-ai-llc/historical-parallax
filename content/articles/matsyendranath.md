@@ -5,7 +5,9 @@ birth: "0900-01-01"
 death: "1000-01-01"
 nationality: "Indian"
 occupation: ["Yogi", "Sage"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Bunga_dyah_statue.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bunga_dyah_statue.jpg"
+imageCredit: "Kamal Ratna Tuladhar, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Matsyendranath"
 lastUpdated: "2026-02-21"

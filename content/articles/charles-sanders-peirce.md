@@ -6,6 +6,8 @@ death: "1914-04-19"
 nationality: "United States"
 occupation: ["Philosopher", "Logician", "Mathematician", "Scientist", "Semiotician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/58/Charles_Sanders_Peirce_theb3558.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_Sanders_Peirce_theb3558.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Sanders_Peirce"
 lastUpdated: "2025-12-29"

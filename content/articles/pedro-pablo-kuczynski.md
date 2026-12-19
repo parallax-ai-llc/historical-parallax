@@ -5,7 +5,9 @@ birth: "1938-10-03"
 death: "Unknown"
 nationality: "Peru"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/PPK_en_2017_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:PPK_en_2017_(cropped).jpg"
+imageCredit: "Galería del Ministerio de Defensa del Perú, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pedro_Pablo_Kuczynski"
 lastUpdated: "2026-02-26"

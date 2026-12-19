@@ -6,6 +6,8 @@ death: "1994-04-22"
 nationality: "United States"
 occupation: ["Politician", "Lawyer", "37th President of the United States"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/20/Richard_Nixon_presidential_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARichard_Nixon_presidential_portrait.jpg"
+imageCredit: "Department of Defense. Department of the Army. Office of the Deputy Chief of Staff for Operations. U.S. Army Audiovisual, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Nixon"
 lastUpdated: "2025-12-21"

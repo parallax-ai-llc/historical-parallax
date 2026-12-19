@@ -6,6 +6,9 @@ occupation: ["YouTuber", "Content Creator", "Philanthropist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jacksepticeye"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Jacksepticeye_by_Gage_Skidmore_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jacksepticeye_by_Gage_Skidmore_(3x4_cropped).jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 3.0"
 ---
 
 ## Summary

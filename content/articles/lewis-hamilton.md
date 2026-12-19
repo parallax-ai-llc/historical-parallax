@@ -5,6 +5,8 @@ birth: "1985-01-07"
 nationality: "England"
 occupation: ["Formula One Racing Driver", "Activist", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Lewis_Hamilton_2016_Malaysia_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALewis_Hamilton_2016_Malaysia_2.jpg"
+imageCredit: "Morio, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lewis_Hamilton"
 lastUpdated: "2025-12-31"

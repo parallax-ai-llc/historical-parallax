@@ -5,7 +5,9 @@ birth: "1950-07-09"
 death: "N/A"
 nationality: "Ukraine"
 occupation: ["Corrupt Politician", "President"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/84/Viktor_Yanukovych_official_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Viktor_Yanukovych_official_portrait.jpg"
+imageCredit: "Administration of the President of Ukraine, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Viktor_Yanukovych"
 lastUpdated: "2026-02-21"

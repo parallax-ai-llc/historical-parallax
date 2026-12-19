@@ -7,6 +7,9 @@ occupation: ["Painter", "Architect", "Art Historian"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giorgio_Vasari"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b2/Zucchi%2C_Jacopo_-_Vasari%2C_Giorgio_-_Uffizi_ICCD.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zucchi%2C_Jacopo_-_Vasari%2C_Giorgio_-_Uffizi_ICCD.jpg"
+imageCredit: "Attributed to Jacopo Zucchi, Public domain"
 ---
 
 ## Summary

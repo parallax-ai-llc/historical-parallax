@@ -5,7 +5,9 @@ birth: "1532-01-01"
 death: "1623-01-01"
 nationality: "Indian"
 occupation: ["Poet", "Saint", "Philosopher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Tulusidas_17th_century.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tulusidas_17th_century.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tulsidas"
 lastUpdated: "2026-02-21"

@@ -7,6 +7,8 @@ death: "1965-01-24"
 nationality: "United Kingdom"
 occupation: ["Prime Minister", "Statesman", "Military Officer", "Writer", "Historian", "Orator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/Sir_Winston_Churchill_-_19086236948.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASir_Winston_Churchill_-_19086236948.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Winston_Churchill"
 lastUpdated: "2026-12-19"

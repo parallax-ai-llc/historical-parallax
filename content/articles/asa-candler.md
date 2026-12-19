@@ -7,6 +7,8 @@ death: "1929-03-12"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Asa_G._C..jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Asa_G._C..jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Asa_Candler"
 lastUpdated: "2026-02-21"

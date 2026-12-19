@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/de/Columbine_Shooting_Security_Camera.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AColumbine_Shooting_Security_Camera.jpg"
+imageCredit: "Columbine High School, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Columbine_Massacre"
 lastUpdated: "2026-02-26"

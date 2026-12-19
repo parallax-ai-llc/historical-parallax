@@ -5,7 +5,9 @@ birth: "1946-11-10"
 death: "Unknown"
 nationality: "Mexico"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/59/Raul_Salinas_de_Gortari_.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Raul_Salinas_de_Gortari_.jpg"
+imageCredit: "1995egv, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ra%C3%BAl_Salinas_de_Gortari"
 lastUpdated: "2026-02-26"

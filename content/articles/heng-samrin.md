@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Cambodia"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d1/Samdech_Heng_Samrin_2018_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASamdech_Heng_Samrin_2018_cropped.jpg"
+imageCredit: "Tum Malis/VOA Khmer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Heng_Samrin"
 lastUpdated: "2026-02-26"

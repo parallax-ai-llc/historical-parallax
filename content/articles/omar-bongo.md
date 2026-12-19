@@ -5,7 +5,9 @@ birth: "1935-12-30"
 death: "2009-06-08"
 nationality: "Gabon"
 occupation: ["Dictator", "Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Omar_Bongo%2C_the_President_of_Gabon_in_Brussels_on_February_20%2C_1993_%281%2C_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Omar_Bongo%2C_the_President_of_Gabon_in_Brussels_on_February_20%2C_1993_(1%2C_cropped).jpg"
+imageCredit: "© European Union 2015 - Source : EP, European Parliament"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Omar_Bongo"
 lastUpdated: "2026-02-26"

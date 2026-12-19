@@ -5,7 +5,9 @@ birth: "1941-07-23"
 death: "Unknown"
 nationality: "French"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/52/Photograph_of_Professor_Pierre_Agostini_at_Swinburne_University_Sarawak_Campus%2C_sitting_on_his_designated_audience_seat.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Photograph_of_Professor_Pierre_Agostini_at_Swinburne_University_Sarawak_Campus%2C_sitting_on_his_designated_audience_seat.jpg"
+imageCredit: "Psychicfiresong, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pierre_Agostini"
 lastUpdated: "2026-02-21"

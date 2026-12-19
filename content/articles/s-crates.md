@@ -6,6 +6,8 @@ death: "2011-12-04"
 nationality: "Brazilian"
 occupation: ["Athlete", "Football Player", "Physician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Socrates87660.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASocrates87660.jpg"
+imageCredit: "Foto U. Dettmar/ABr., CC BY 3.0 br"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/S%C3%B3crates"
 lastUpdated: "2026-02-26"

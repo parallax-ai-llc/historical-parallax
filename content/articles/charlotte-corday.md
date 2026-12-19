@@ -6,6 +6,8 @@ death: "1793-07-17"
 nationality: "France"
 occupation: ["Assassin"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/68/Charlotte_Corday.PNG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharlotte_Corday.PNG"
+imageCredit: "Jean-Jacques Hauer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charlotte_Corday"
 lastUpdated: "2026-02-21"

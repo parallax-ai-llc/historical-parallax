@@ -6,7 +6,9 @@ birth: "1943-01-01"
 death: "1996-03-05"
 nationality: "Colombia"
 occupation: ["Drug Lord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/79/Chepe_1977.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chepe_1977.jpg"
+imageCredit: "Drug Enforcement Administration, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jos%C3%A9_Santacruz_Londo%C3%B1o"
 lastUpdated: "2026-12-19"

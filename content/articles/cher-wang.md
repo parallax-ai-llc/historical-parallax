@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Taiwanese"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/db/Cher_Wang_in_WEF.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACher_Wang_in_WEF.jpg"
+imageCredit: "Robert Scoble from Half Moon Bay, USA, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cher_Wang"
 lastUpdated: "2026-02-21"

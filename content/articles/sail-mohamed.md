@@ -6,6 +6,8 @@ death: "1953-01-01"
 nationality: "Algeria"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Mohamed_Sa%C3%AFl_%28d%C3%A9tail%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMohamed_Sa%C3%AFl_(d%C3%A9tail).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sail_Mohamed"
 lastUpdated: "2026-02-26"

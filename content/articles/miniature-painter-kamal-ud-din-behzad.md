@@ -6,6 +6,8 @@ death: "1535-01-01"
 nationality: "Persian"
 occupation: ["Painter", "Miniaturist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/11/Picture_of_the_master_Behzad_unknow_artist.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APicture_of_the_master_Behzad_unknow_artist.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Miniature_Painter_Kamal_ud-Din_Behzad"
 lastUpdated: "2026-02-21"

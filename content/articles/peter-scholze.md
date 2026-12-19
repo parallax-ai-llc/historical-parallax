@@ -5,7 +5,9 @@ birth: "1987-12-11"
 death: "Unknown"
 nationality: "German"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Peter_Scholze_2014_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Peter_Scholze_2014_cropped.jpg"
+imageCredit: "George Bergman, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_Scholze"
 lastUpdated: "2026-02-21"

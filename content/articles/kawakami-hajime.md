@@ -5,7 +5,9 @@ birth: "1879-10-20"
 death: "1946-01-30"
 nationality: "Japan"
 occupation: ["Economist", "Journalist", "University Professor", "Political Activist", "Poet", "Writer"]
-image: "https://commons.wikimedia.org/wiki/Category:Hajime_Kawakami"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/%E6%B2%B3%E4%B8%8A_%E8%82%87.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E6%B2%B3%E4%B8%8A_%E8%82%87.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hajime_Kawakami"
 lastUpdated: "2025-01-08"

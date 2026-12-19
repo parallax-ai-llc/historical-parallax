@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Financier"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Web_Summit_2018_-_Forum_-_Day_2%2C_November_7_HM1_7481_%2844858045925%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWeb_Summit_2018_-_Forum_-_Day_2%2C_November_7_HM1_7481_(44858045925).jpg"
+imageCredit: "Web Summit, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ray_Dalio"
 lastUpdated: "2026-02-21"

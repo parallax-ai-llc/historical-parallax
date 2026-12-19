@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Papua New Guinea"
 occupation: ["Military Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Jerry_Singirok_for_Red_Cross_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJerry_Singirok_for_Red_Cross_(cropped).png"
+imageCredit: "International Committee of the Red Cross (ICRC), CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jerry_Singirok"
 lastUpdated: "2026-02-26"

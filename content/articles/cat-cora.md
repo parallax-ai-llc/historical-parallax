@@ -6,6 +6,9 @@ occupation: ["Chef", "Author", "TV Personality"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cat_Cora"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/CatCoraApr10.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:CatCoraApr10.jpg"
+imageCredit: "Greg Hernandez at https://www.flickr.com/photos/greginhollywood/, CC BY 2.0"
 ---
 
 ## Summary

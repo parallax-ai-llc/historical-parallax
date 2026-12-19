@@ -6,6 +6,8 @@ death: "2015-03-24"
 nationality: "Germany"
 occupation: ["Mass Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/98/320_GERMANWINGS_D-AIPX_147_09_06_14_BCN_RIP.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A320_GERMANWINGS_D-AIPX_147_09_06_14_BCN_RIP.jpg"
+imageCredit: "SEBASTIEN MORTIER, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andreas_Lubitz"
 lastUpdated: "2026-02-26"

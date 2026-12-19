@@ -6,6 +6,8 @@ death: "2019-08-27"
 nationality: "Gambia"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c4/Dawda_Jawara_%281979%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADawda_Jawara_(1979).jpg"
+imageCredit: "Fernando Pereira / Anefo, CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dawda_Jawara"
 lastUpdated: "2026-02-26"

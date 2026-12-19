@@ -5,7 +5,9 @@ birth: "1953-12-28"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/TripHawkins2019.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:TripHawkins2019.jpg"
+imageCredit: "AmazonWings, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trip_Hawkins"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1914-01-01"
 nationality: "Korea"
 occupation: ["Diplomat", "Politician", "Scholar", "Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Min_yeong_ik.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMin_yeong_ik.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Min_Yeong-ik"
 lastUpdated: "2025-12-31"

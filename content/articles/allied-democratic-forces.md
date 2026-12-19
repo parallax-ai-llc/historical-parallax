@@ -5,7 +5,9 @@ birth: "1995-01-01"
 death: "Unknown"
 nationality: "Uganda"
 occupation: ["Terrorist Organization"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/58/Islamic_State_flag.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Islamic_State_flag.svg"
+imageCredit: "Yo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Allied_Democratic_Forces"
 lastUpdated: "2026-02-26"

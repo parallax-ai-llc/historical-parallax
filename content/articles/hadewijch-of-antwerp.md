@@ -6,6 +6,8 @@ death: "1260-01-01"
 nationality: "Flemish"
 occupation: ["Mystic", "Poet", "Beguine"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Hadewijch_gedicht1_HsGent_f49r.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHadewijch_gedicht1_HsGent_f49r.jpg"
+imageCredit: "Hadewijch (afschrift), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hadewijch_of_Antwerp"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1997-07-18"
 death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Sprinter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a0/Noah_Lyles_Olympic_Games_03.08.2024.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Noah_Lyles_Olympic_Games_03.08.2024.jpg"
+imageCredit: "Aeltegop, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Noah_Lyles"
 lastUpdated: "2026-02-26"

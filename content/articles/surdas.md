@@ -5,7 +5,9 @@ birth: "1478-01-01"
 death: "1573-01-01"
 nationality: "Indian"
 occupation: ["Poet", "Saint", "Musician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Surdas%2C_detail_of_a_painting_of_Surdas_with_a_devoted_Brahmin%2C_Kishangarh_style%2C_Rajasthan%2C_circa_18th_century_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Surdas%2C_detail_of_a_painting_of_Surdas_with_a_devoted_Brahmin%2C_Kishangarh_style%2C_Rajasthan%2C_circa_18th_century_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Surdas"
 lastUpdated: "2026-02-21"

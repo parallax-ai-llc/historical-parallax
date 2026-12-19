@@ -6,6 +6,9 @@ occupation: ["Fashion Designer", "Entrepreneur", "DJ"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Virgil_Abloh"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Virgil_Abloh_Paris_Fashion_Week_Autumn_Winter_2019_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Virgil_Abloh_Paris_Fashion_Week_Autumn_Winter_2019_(cropped).jpg"
+imageCredit: "Myles Kalus Anak Jihem, CC BY-SA 4.0"
 ---
 
 ## Summary

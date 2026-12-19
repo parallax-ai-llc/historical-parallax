@@ -6,6 +6,8 @@ death: "2022-07-03"
 nationality: "American"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Robert_Curl_crop_2009_CHAO.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_Curl_crop_2009_CHAO.jpg"
+imageCredit: "Douglas A. Lockard, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Curl"
 lastUpdated: "2026-02-21"

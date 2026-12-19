@@ -6,6 +6,8 @@ death: "2012-06-04"
 nationality: "Libya"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/df/Abu_Yahya_al-Libi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAbu_Yahya_al-Libi.jpg"
+imageCredit: "American GIs, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abu_Yahya_al-Libi"
 lastUpdated: "2026-02-26"

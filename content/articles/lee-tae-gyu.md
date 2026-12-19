@@ -6,6 +6,8 @@ death: "1992-10-26"
 nationality: "Korean"
 occupation: ["Chemist", "Physical chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Bong_Tae-gyu_in_2020.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABong_Tae-gyu_in_2020.jpg"
+imageCredit: "SBS Radio 에라오, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Tae-gyu"
 lastUpdated: "2026-02-21"

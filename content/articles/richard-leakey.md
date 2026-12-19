@@ -5,7 +5,9 @@ birth: "1944-12-19"
 death: "2022-01-02"
 nationality: "Kenyan"
 occupation: ["Paleoanthropologist", "Conservationist", "Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Richard_Leakey_%281986%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Richard_Leakey_(1986).jpg"
+imageCredit: "Rob Bogaerts / Anefo, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Leakey"
 lastUpdated: "2026-02-21"

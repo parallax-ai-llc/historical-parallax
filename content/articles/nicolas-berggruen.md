@@ -5,7 +5,9 @@ birth: "1961-08-10"
 death: "Unknown"
 nationality: "German-American"
 occupation: ["Investor", "Philanthropist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Nicolas_Berggruen_in_2017.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nicolas_Berggruen_in_2017.jpg"
+imageCredit: "Financial Times, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nicolas_Berggruen"
 lastUpdated: "2026-02-21"

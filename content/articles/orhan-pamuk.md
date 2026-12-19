@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Turkish"
 occupation: ["Novelist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/93/Orhan_Pamuk_2009_Shankbone.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOrhan_Pamuk_2009_Shankbone.jpg"
+imageCredit: "David Shankbone, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Orhan_Pamuk"
 lastUpdated: "2026-02-21"

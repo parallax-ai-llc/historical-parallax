@@ -6,6 +6,8 @@ death: "1960-03-23"
 nationality: "Turkish"
 occupation: ["Scholar", "Theologian", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Said_Nursi_passport_photo_1918.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASaid_Nursi_passport_photo_1918.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Said_Nursi"
 lastUpdated: "2026-02-21"

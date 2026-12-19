@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/Minneapolis_05-28-20_%2849947863357%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMinneapolis_05-28-20_(49947863357).jpg"
+imageCredit: "Dan Aasland, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2020_George_Floyd_Protests"
 lastUpdated: "2026-02-26"

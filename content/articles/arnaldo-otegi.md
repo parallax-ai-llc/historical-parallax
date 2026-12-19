@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Spain"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f7/Arnaldo_Otegi_2016_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Arnaldo_Otegi_2016_(cropped).jpg"
+imageCredit: "Sinn Féin, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arnaldo_Otegi"
 lastUpdated: "2026-02-26"

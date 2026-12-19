@@ -6,6 +6,8 @@ birth: "1949-03-05"
 nationality: "France"
 occupation: ["Business Magnate", "CEO of LVMH", "Investor", "Art Collector"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2d/Bernard_Arnault_%283%29_-_2017_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABernard_Arnault_(3)_-_2017_(cropped).jpg"
+imageCredit: "Jérémy Barande, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bernard_Arnault"
 lastUpdated: "2026-12-19"

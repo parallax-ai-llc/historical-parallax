@@ -6,6 +6,8 @@ death: "2019-05-30"
 nationality: "American"
 occupation: ["Ophthalmologist", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/08/Patriciabath.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APatriciabath.jpg"
+imageCredit: "National Library of Medicine, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Patricia_Bath"
 lastUpdated: "2026-02-21"

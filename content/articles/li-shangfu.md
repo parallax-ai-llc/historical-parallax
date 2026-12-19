@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "China"
 occupation: ["Purged Official"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Li_Shangfu_%282023%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALi_Shangfu_(2023)_(cropped).jpg"
+imageCredit: "Photographer: Danial Hakim, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Li_Shangfu"
 lastUpdated: "2026-02-26"

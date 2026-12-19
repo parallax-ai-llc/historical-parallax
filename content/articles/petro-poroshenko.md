@@ -5,7 +5,9 @@ birth: "1965-09-26"
 death: "Unknown"
 nationality: "Ukraine"
 occupation: ["Investigated Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Official_portrait_of_Petro_Poroshenko.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Petro_Poroshenko.jpg"
+imageCredit: "http://www.president.gov.ua/, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Petro_Poroshenko"
 lastUpdated: "2026-02-26"

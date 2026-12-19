@@ -6,6 +6,8 @@ death: "1555-09-25"
 nationality: "Holy Roman Empire"
 occupation: ["Historical Event", "Treaty", "Religious Settlement"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Druck_Augsburger_Reichsfrieden.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADruck_Augsburger_Reichsfrieden.jpg"
+imageCredit: "User:Michail, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peace_of_Augsburg"
 lastUpdated: "2026-02-21"

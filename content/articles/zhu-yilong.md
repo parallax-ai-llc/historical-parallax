@@ -6,6 +6,9 @@ occupation: ["Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhu_Yilong"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/40/Zhu_Yilong_%28%E6%9C%B1%E4%B8%80%E9%BE%99%29_at_the_36th_Hundred_Flowers_Awards_on_30_July_2022.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zhu_Yilong_(%E6%9C%B1%E4%B8%80%E9%BE%99)_at_the_36th_Hundred_Flowers_Awards_on_30_July_2022.png"
+imageCredit: "China News Service 中国新闻网, CC BY 3.0"
 ---
 
 ## Summary

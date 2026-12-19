@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japan"
 occupation: ["Natural Disaster", "Earthquake"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/88/R6_noto_earthquake_wajima_burned-out-asaichi-area_2024-02-17_10.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AR6_noto_earthquake_wajima_burned-out-asaichi-area_2024-02-17_10.jpg"
+imageCredit: "Hurohukidaikon, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2024_Noto_earthquake"
 lastUpdated: "2026-10-02"

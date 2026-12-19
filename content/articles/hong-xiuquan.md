@@ -6,6 +6,8 @@ death: "1864-06-01"
 nationality: "China"
 occupation: ["Religious Leader", "Revolutionary", "Self-Proclaimed Heavenly King"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Alleged_engraving_of_Hong_Xiuquan.jpg/800px-Alleged_engraving_of_Hong_Xiuquan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlleged_engraving_of_Hong_Xiuquan.jpg"
+imageCredit: "Ford &amp; West Lith., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hong_Xiuquan"
 lastUpdated: "2025-12-20"

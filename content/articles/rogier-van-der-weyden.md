@@ -6,6 +6,8 @@ death: "1464-06-18"
 nationality: "Flemish"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8b/Rogier_Lamp_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARogier_Lamp_(cropped).jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rogier_van_der_Weyden"
 lastUpdated: "2026-02-21"

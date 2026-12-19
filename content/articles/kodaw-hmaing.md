@@ -5,7 +5,9 @@ birth: "1876-03-23"
 death: "1964-07-23"
 nationality: "Myanmar"
 occupation: ["Poet", "Writer", "Journalist", "Political Leader", "Peace Activist"]
-image: "https://commons.wikimedia.org/wiki/Category:Thakin_Kodaw_Hmaing"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/54/Kodawmhine.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kodawmhine.jpg"
+imageCredit: "Wikimerge, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thakin_Kodaw_Hmaing"
 lastUpdated: "2026-01-08"

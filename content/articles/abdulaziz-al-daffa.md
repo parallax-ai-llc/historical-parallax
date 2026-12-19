@@ -6,6 +6,8 @@ death: "2008-01-01"
 nationality: "Saudi"
 occupation: ["Mathematician", "Historian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Banu_Sa%27d_ibn_Zayd_Manat_Flag_%2834%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Banu_Sa'd_ibn_Zayd_Manat_Flag_(34).png"
+imageCredit: "MWahaiibii, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdulaziz_al-Daffa"
 lastUpdated: "2026-02-26"

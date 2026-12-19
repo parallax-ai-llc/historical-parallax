@@ -6,6 +6,8 @@ death: "1941-06-04"
 nationality: "Germany"
 occupation: ["Emperor of Germany", "King of Prussia", "Military Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Kaiser_Wilhelm_II_of_Germany_-_1902.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKaiser_Wilhelm_II_of_Germany_-_1902.jpg"
+imageCredit: "Studio of Thomas Heinrich Voigt, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wilhelm_II"
 lastUpdated: "2025-12-20"

@@ -6,7 +6,9 @@ birth: "1959-06-13"
 death: "Unknown"
 nationality: "Bulgaria"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/EPP_Congress_2025_Valencia_Day_1_%2854484217152%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:EPP_Congress_2025_Valencia_Day_1_(54484217152)_(cropped).jpg"
+imageCredit: "European People's Party, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Boyko_Borisov"
 lastUpdated: "2026-02-26"

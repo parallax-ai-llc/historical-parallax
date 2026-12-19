@@ -7,6 +7,9 @@ occupation: ["General", "Military Strategist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hannibal"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Hannibal_Barca_bust_from_Capua_photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hannibal_Barca_bust_from_Capua_photo.jpg"
+imageCredit: "Fratelli Alinari, Public domain"
 ---
 
 ## Summary

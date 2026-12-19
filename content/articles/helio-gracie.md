@@ -6,6 +6,8 @@ death: "2009-01-29"
 nationality: "Brazilian"
 occupation: ["Martial Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Helio_Gracie.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHelio_Gracie.jpg"
+imageCredit: "Helio Gracie, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Helio_Gracie"
 lastUpdated: "2026-02-26"

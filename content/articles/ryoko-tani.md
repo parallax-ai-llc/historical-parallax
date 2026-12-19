@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Athlete", "Olympic Champion", "Judoka"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Ryoko_Tani.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARyoko_Tani.jpg"
+imageCredit: "首相官邸, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ryoko_Tani"
 lastUpdated: "2026-02-26"

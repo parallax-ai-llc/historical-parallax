@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Saudi Arabia"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/92/The_way_to_Jamarat_Bridge_3.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThe_way_to_Jamarat_Bridge_3.JPG"
+imageCredit: "Aiman titi, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mecca_Stampede_2015"
 lastUpdated: "2026-02-26"

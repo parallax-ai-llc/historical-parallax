@@ -5,7 +5,9 @@ birth: "1970-12-21"
 death: "Unknown"
 nationality: "Mauritania"
 occupation: ["Guantanamo Detainee"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c9/Mohammedou_Ould_Salahi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mohammedou_Ould_Salahi.jpg"
+imageCredit: "International Committee of the Red Cross, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mohamedou_Ould_Slahi"
 lastUpdated: "2026-02-26"

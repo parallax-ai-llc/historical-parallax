@@ -5,6 +5,8 @@ birth: "1986-10-24"
 nationality: "Canada"
 occupation: ["Rapper", "Singer", "Songwriter", "Actor", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/28/Drake_July_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADrake_July_2016.jpg"
+imageCredit: "The Come Up Show, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Drake_(musician)"
 lastUpdated: "2025-12-31"

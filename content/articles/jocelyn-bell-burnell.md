@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "British-Irish"
 occupation: ["Astrophysicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c4/Launch_of_IYA_2009%2C_Paris_-_Grygar%2C_Bell_Burnell_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALaunch_of_IYA_2009%2C_Paris_-_Grygar%2C_Bell_Burnell_cropped.jpg"
+imageCredit: "Launch_of_IYA_2009,_Paris_-_Grygar,_Bell_Burnell.jpg: Astronomical Institute, Academy of Sciences of the Czech Republic, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jocelyn_Bell_Burnell"
 lastUpdated: "2026-02-21"

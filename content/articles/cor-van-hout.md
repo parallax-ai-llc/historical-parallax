@@ -6,6 +6,8 @@ death: "2003-01-24"
 nationality: "Netherlands"
 occupation: ["Kidnapper"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Cor_van_Hout_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACor_van_Hout_(cropped).jpg"
+imageCredit: "Rob Bogaerts for Anefo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cor_van_Hout"
 lastUpdated: "2026-02-26"

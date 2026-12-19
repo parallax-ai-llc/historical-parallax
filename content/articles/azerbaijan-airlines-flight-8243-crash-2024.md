@@ -6,6 +6,8 @@ death: "2024-12-25"
 nationality: "Kazakhstan"
 occupation: ["Aviation Accident", "Airliner Shootdown"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Azerbaijan_Airlines_-_Embraer_190AR_%28ERJ-190-100IGW%29_4K-AZ65_Antalya_Airport_June_18%2C_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAzerbaijan_Airlines_-_Embraer_190AR_(ERJ-190-100IGW)_4K-AZ65_Antalya_Airport_June_18%2C_2016.jpg"
+imageCredit: "Mehmet Mustafa Celik, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Azerbaijan_Airlines_Flight_8243"
 lastUpdated: "2026-10-02"

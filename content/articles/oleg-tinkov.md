@@ -5,7 +5,9 @@ birth: "1967-12-25"
 death: "Unknown"
 nationality: "Russian"
 occupation: ["Entrepreneur", "Banker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/%D0%9E%D0%BB%D0%B5%D0%B3_%D0%A2%D0%B8%D0%BD%D1%8C%D0%BA%D0%BE%D0%B2_%D0%BD%D0%B0_%D0%9F%D0%9C%D0%AD%D0%A4_2019_-_2_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%BB%D0%B5%D0%B3_%D0%A2%D0%B8%D0%BD%D1%8C%D0%BA%D0%BE%D0%B2_%D0%BD%D0%B0_%D0%9F%D0%9C%D0%AD%D0%A4_2019_-_2_(cropped).jpg"
+imageCredit: "Сергей Карпухин / ТАСС, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oleg_Tinkov"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,9 @@ occupation: ["Fashion Designer", "Creative Director", "Feminist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maria_Grazia_Chiuri"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/17/New_Junon_evening_dress_%2851580%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:New_Junon_evening_dress_(51580).jpg"
+imageCredit: "Rhododendrites, CC BY-SA 4.0"
 ---
 
 ## Summary

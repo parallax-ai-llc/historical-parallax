@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Election Conspirator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/65/Scotthall2010.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AScotthall2010.jpg"
+imageCredit: "Temptintemp1, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Scott_Hall"
 lastUpdated: "2026-02-26"

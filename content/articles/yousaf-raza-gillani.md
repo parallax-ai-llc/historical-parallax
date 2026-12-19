@@ -5,7 +5,9 @@ birth: "1952-06-09"
 death: "Unknown"
 nationality: "Pakistan"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Delegation_from_the_Islamic_Republic_of_Pakistan_-_28_January_%2854291952937%29_%28cropped%29_%28b%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Delegation_from_the_Islamic_Republic_of_Pakistan_-_28_January_(54291952937)_(cropped)_(b).jpg"
+imageCredit: "Houses of the Oireachtas from Ireland, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yousaf_Raza_Gillani"
 lastUpdated: "2026-02-26"

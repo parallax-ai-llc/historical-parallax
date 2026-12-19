@@ -6,6 +6,8 @@ death: "2006-12-26"
 nationality: "United States"
 occupation: ["38th President of the United States", "Vice President", "U.S. Congressman", "Lawyer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Gerald_Ford_presidential_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGerald_Ford_presidential_portrait.jpg"
+imageCredit: "David Hume Kennerly, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gerald_Ford"
 lastUpdated: "2025-12-21"

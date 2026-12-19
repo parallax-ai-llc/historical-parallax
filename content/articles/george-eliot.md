@@ -6,6 +6,8 @@ death: "1880-12-22"
 nationality: "England"
 occupation: ["Novelist", "Poet", "Journalist", "Translator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/George_Eliot%2C_por_Fran%C3%A7ois_D%27Albert_Durade.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGeorge_Eliot%2C_por_Fran%C3%A7ois_D'Albert_Durade.jpg"
+imageCredit: "replica by François D’Albert Durade (1804–1886), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Eliot"
 lastUpdated: "2025-12-30"

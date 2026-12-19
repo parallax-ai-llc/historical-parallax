@@ -6,6 +6,8 @@ death: "1650-06-05"
 nationality: "Japan"
 occupation: ["Daimyo", "Feudal Lord", "Founder of Owari Tokugawa Clan"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Tokugawa_Yoshinao.jpg/220px-Tokugawa_Yoshinao.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATokugawa_Yoshinao.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tokugawa_Yoshinao"
 lastUpdated: "2026-01-08"

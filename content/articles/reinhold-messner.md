@@ -5,7 +5,9 @@ birth: "1944-09-17"
 death: "Unknown"
 nationality: "Italian (South Tyrolean)"
 occupation: ["Explorer", "Mountaineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/2024-02-26-Reinhold_Messner-Hart_aber_fair-2539.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2024-02-26-Reinhold_Messner-Hart_aber_fair-2539.jpg"
+imageCredit: "Superbass, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Reinhold_Messner"
 lastUpdated: "2026-02-26"

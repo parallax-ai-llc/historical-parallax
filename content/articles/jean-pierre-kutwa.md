@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ivory Coast"
 occupation: ["Controversial Figure"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/02/Jean_Pierre_Kutwa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jean_Pierre_Kutwa.jpg"
+imageCredit: "Radiodiffusion Télévision Ivoirienne, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean-Pierre_Kutwa"
 lastUpdated: "2026-02-26"

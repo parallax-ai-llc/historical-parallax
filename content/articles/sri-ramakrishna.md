@@ -5,7 +5,9 @@ birth: "1836-02-18"
 death: "1886-08-16"
 nationality: "Indian"
 occupation: ["Mystic", "Saint", "Teacher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Ramakrishna.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ramakrishna.jpg"
+imageCredit: "Abinash Chandra Dna, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sri_Ramakrishna"
 lastUpdated: "2026-02-21"

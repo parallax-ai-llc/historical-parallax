@@ -5,7 +5,9 @@ birth: "1100-01-01"
 death: "1165-01-01"
 nationality: "Moroccan"
 occupation: ["Geographer", "Scholar", "Cartographer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Al-Idrisi%2C_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Al-Idrisi%2C_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Muhammad_al-Idrisi"
 lastUpdated: "2026-02-21"

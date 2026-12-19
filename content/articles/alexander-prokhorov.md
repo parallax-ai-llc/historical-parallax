@@ -6,6 +6,8 @@ death: "2002-01-08"
 nationality: "Soviet"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Aleksandr_Prokhorov.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAleksandr_Prokhorov.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alexander_Prokhorov"
 lastUpdated: "2026-02-21"

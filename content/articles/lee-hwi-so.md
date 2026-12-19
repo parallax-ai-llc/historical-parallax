@@ -6,6 +6,8 @@ death: "1977-06-01"
 nationality: "Korean-American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/14/160217_%EC%9D%B4%EB%8F%99%ED%9C%98.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A160217_%EC%9D%B4%EB%8F%99%ED%9C%98.jpg"
+imageCredit: "shaq32, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Hwi-so"
 lastUpdated: "2026-02-26"

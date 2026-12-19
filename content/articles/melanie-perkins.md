@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Australian"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/34/M_Perkins.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AM_Perkins.jpg"
+imageCredit: "Melanie Perkins, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Melanie_Perkins"
 lastUpdated: "2026-02-21"

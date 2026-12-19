@@ -6,6 +6,8 @@ death: "2007-05-15"
 nationality: "American"
 occupation: ["Pastor", "Political Activist", "Televangelist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/11/Jerry_Falwell_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJerry_Falwell_portrait.jpg"
+imageCredit: "Liberty University, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jerry_Falwell"
 lastUpdated: "2026-02-21"

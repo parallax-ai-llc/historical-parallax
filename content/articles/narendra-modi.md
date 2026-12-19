@@ -6,6 +6,8 @@ death: null
 nationality: "India"
 occupation: ["Politician", "Prime Minister", "Former Chief Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/49/Narendra_Modi_2022.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANarendra_Modi_2022.jpg"
+imageCredit: "Prime Minister Office, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Narendra_Modi"
 lastUpdated: "2026-12-19"

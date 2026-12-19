@@ -5,7 +5,9 @@ birth: "1959-09-29"
 death: "Unknown"
 nationality: "Norwegian"
 occupation: ["Playwright", "Novelist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Writer_Jon_Fosse_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Writer_Jon_Fosse_(cropped).jpg"
+imageCredit: "Tom A. Kolstad/Det norske samlaget., CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jon_Fosse"
 lastUpdated: "2026-02-21"

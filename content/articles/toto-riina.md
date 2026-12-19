@@ -6,7 +6,9 @@ birth: "1930-11-16"
 death: "2017-11-17"
 nationality: "Italy"
 occupation: ["Mafia Boss"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Tot%C3%B2_Riina_il_capo_dei_capi_sorride.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tot%C3%B2_Riina_il_capo_dei_capi_sorride.jpg"
+imageCredit: "Shirto, CC BY-SA 4.0"
 socialLinks:
   wikipedia: ""
 lastUpdated: "2026-12-19"

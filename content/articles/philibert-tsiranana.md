@@ -5,7 +5,9 @@ birth: "1912-10-18"
 death: "1978-04-16"
 nationality: "Madagascar"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/60/Philibert_Tsiranana_in_August_27th%2C_1961.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Philibert_Tsiranana_in_August_27th%2C_1961.jpg"
+imageCredit: "State of Israel Press Office, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Philibert_Tsiranana"
 lastUpdated: "2026-02-26"

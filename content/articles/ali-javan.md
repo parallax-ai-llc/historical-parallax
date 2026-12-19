@@ -5,7 +5,9 @@ birth: "1926-12-26"
 death: "2016-09-12"
 nationality: "Iranian-American"
 occupation: ["Physicist", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/26/Javan_ali.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Javan_ali.jpg"
+imageCredit: "Samaksasanian, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ali_Javan"
 lastUpdated: "2026-02-21"

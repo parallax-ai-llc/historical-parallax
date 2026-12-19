@@ -6,6 +6,8 @@ death: "1963-10-17"
 nationality: "French"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Hadamard2_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHadamard2_cropped.jpg"
+imageCredit: "Cropped by Off-shell, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jacques_Hadamard"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1903-05-29"
 death: "2003-07-27"
 nationality: "British-American"
 occupation: ["Entertainer", "Entrepreneur"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Bob_Hope_1969_Publicity_Photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bob_Hope_1969_Publicity_Photo.jpg"
+imageCredit: "NBC Television, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bob_Hope"
 lastUpdated: "2026-02-26"

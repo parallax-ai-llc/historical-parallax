@@ -5,7 +5,9 @@ birth: "1940-04-26"
 death: "Unknown"
 nationality: "German"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Dietmar_Hopp_-_2019103002739_2019-04-12_Radio_Regenbogen_Award_2019_-_Sven_-_1D_X_MK_II_-_0891_-_B70I7089_b.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dietmar_Hopp_-_2019103002739_2019-04-12_Radio_Regenbogen_Award_2019_-_Sven_-_1D_X_MK_II_-_0891_-_B70I7089_b.jpg"
+imageCredit: "File:Dietmar Hopp - 2019103002739 2019-04-12 Radio Regenbogen Award 2019 - Sven - 1D X MK II - 0891 - B70I7089.jpg: Sven, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dietmar_Hopp"
 lastUpdated: "2026-12-19"

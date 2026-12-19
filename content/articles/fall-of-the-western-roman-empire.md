@@ -6,6 +6,8 @@ death: "0476-09-04"
 nationality: "Italy"
 occupation: ["Historical Event", "Empire", "Ancient History"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Roman_Republic_Empire_map.gif"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARoman_Republic_Empire_map.gif"
+imageCredit: "Roke (d), CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire"
 lastUpdated: "2026-02-21"

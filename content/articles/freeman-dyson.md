@@ -5,7 +5,9 @@ birth: "1923-12-15"
 death: "2020-02-28"
 nationality: "British-American"
 occupation: ["Physicist", "Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/03/Freeman_Dyson_%282005%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Freeman_Dyson_(2005).jpg"
+imageCredit: "ioerror, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freeman_Dyson"
 lastUpdated: "2026-02-21"

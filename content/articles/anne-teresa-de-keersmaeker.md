@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Belgian"
 occupation: ["Dancer", "Choreographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Anne_Teresa_De_Keersmaeker_2016.jpg/3840px-Anne_Teresa_De_Keersmaeker_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnne_Teresa_De_Keersmaeker_2016.jpg"
+imageCredit: "Hugo Glendinning, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anne_Teresa_De_Keersmaeker"
 lastUpdated: "2026-02-21"

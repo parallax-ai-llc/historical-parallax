@@ -5,7 +5,9 @@ birth: "1136-01-01"
 death: "1206-01-01"
 nationality: "Mesopotamian"
 occupation: ["Engineer", "Inventor", "Polymath"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Al-jazari_elephant_clock.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Al-jazari_elephant_clock.png"
+imageCredit: "Al-Jazari, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Al-Jazari"
 lastUpdated: "2026-02-21"

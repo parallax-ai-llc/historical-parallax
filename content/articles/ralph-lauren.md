@@ -5,7 +5,9 @@ birth: "1939-10-14"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Fashion Designer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Ralph_Lauren_2013.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ralph_Lauren_2013.jpg"
+imageCredit: "Arnaldo Anaya-Lucca, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ralph_Lauren"
 lastUpdated: "2026-02-21"

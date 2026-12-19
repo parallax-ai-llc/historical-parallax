@@ -5,7 +5,9 @@ birth: "1924-11-13"
 death: "1994-11-13"
 nationality: "Japanese"
 occupation: ["Geneticist", "Evolutionary Biologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Motoo_Kimura_%281986%29_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Motoo_Kimura_(1986)_(cropped).png"
+imageCredit: "Unknown authorUnknown author, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Motoo_Kimura"
 lastUpdated: "2026-02-21"

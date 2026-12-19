@@ -6,6 +6,8 @@ death: "1933-09-08"
 nationality: "Iraq"
 occupation: ["King of Iraq", "Military Leader", "Statesman", "Arab Nationalist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Faisal_I%2C_King_of_Syria_and_King_of_Iraq_cropped-colored.jpg/800px-Faisal_I%2C_King_of_Syria_and_King_of_Iraq_cropped-colored.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFaisal_I%2C_King_of_Syria_and_King_of_Iraq_cropped-colored.jpg"
+imageCredit: "Vandyk photographic studio, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Faisal_I_of_Iraq"
 lastUpdated: "2025-12-23"

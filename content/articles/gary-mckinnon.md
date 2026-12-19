@@ -5,7 +5,9 @@ birth: "1966-02-10"
 death: "N/A"
 nationality: "United Kingdom"
 occupation: ["Hacker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/85/Gary_McKinnon.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gary_McKinnon.jpg"
+imageCredit: "en:User:Wilsha, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gary_McKinnon"
 lastUpdated: "2026-02-21"

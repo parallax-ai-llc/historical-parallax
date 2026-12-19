@@ -6,6 +6,8 @@ death: "1724-01-01"
 nationality: "Japanese"
 occupation: ["Inventor", "Artisan"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Itcho_Hanabusa%2C_The_Falling_Thunder_God.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AItcho_Hanabusa%2C_The_Falling_Thunder_God.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hanabusa_Itcho"
 lastUpdated: "2026-02-21"

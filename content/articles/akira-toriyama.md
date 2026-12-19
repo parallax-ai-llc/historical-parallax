@@ -3,7 +3,9 @@ name: "Akira Toriyama"
 birth: "1955-04-05"
 nationality: "Japanese"
 occupation: ["Manga Artist", "Character Designer"]
-image: "https://upload.wikimedia.org/wikipedia/en/1/15/Akira_Toriyama_in_1982.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/58/Signature_of_Akira_Toriyama.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Signature_of_Akira_Toriyama.svg"
+imageCredit: "A. Toriyama, vectorization by Rachmat04, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Akira_Toriyama"
 lastUpdated: "2026-03-12"

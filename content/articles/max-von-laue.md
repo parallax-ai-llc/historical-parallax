@@ -6,6 +6,8 @@ death: "1960-04-24"
 nationality: "German"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/07/Max_von_Laue_1914.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMax_von_Laue_1914.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Max_von_Laue"
 lastUpdated: "2026-02-21"

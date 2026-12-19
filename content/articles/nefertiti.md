@@ -6,6 +6,8 @@ death: "1330-01-01"
 nationality: "Egypt"
 occupation: ["Queen Consort", "Co-Regent", "High Priestess", "Possible Pharaoh"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Nofretete_Neues_Museum.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANofretete_Neues_Museum.jpg"
+imageCredit: "Philip Pikart, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nefertiti"
 lastUpdated: "2025-12-20"

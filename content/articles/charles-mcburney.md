@@ -6,6 +6,8 @@ death: "1913-11-07"
 nationality: "American"
 occupation: ["Surgeon"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/89/Charles_McBurney_%28surgeon%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_McBurney_(surgeon).jpg"
+imageCredit: "Peck, Charles H., CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_McBurney"
 lastUpdated: "2026-02-21"

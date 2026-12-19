@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "China"
 occupation: ["Cult Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Portrait_photo_of_Li_Hongzhi.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_photo_of_Li_Hongzhi.png"
+imageCredit: "Falun Dafa Information Center, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Li_Hongzhi"
 lastUpdated: "2026-02-26"

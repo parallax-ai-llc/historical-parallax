@@ -6,6 +6,8 @@ death: "2015-05-23"
 nationality: "United States"
 occupation: ["Mathematician", "Economist", "Nobel Laureate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/42/John_Forbes_Nash%2C_Jr._by_Peter_Badge.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Forbes_Nash%2C_Jr._by_Peter_Badge.jpg"
+imageCredit: "Peter Badge / Typos1, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Forbes_Nash_Jr."
 lastUpdated: "2025-12-29"

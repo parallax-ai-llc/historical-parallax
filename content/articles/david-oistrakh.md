@@ -5,6 +5,8 @@ death: "1974-10-24"
 nationality: "Soviet"
 occupation: ["Violinist", "Conductor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/61/David_Oistrach_1956.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavid_Oistrach_1956.jpg"
+imageCredit: "Harry Pot for Anefo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Oistrakh"
 lastUpdated: "2026-03-12"

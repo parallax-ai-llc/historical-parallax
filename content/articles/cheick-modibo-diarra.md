@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Malian"
 occupation: ["Astrophysicist", "Space scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Cheick_Modibo_Diarra_2010-09.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACheick_Modibo_Diarra_2010-09.jpg"
+imageCredit: "DwayneSamuels, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cheick_Modibo_Diarra"
 lastUpdated: "2026-02-21"

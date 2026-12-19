@@ -6,6 +6,8 @@ death: "2024-04-14"
 nationality: "Israel"
 occupation: ["Military Attack", "Missile and Drone Strike"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/db/IDF_2024-04-14_08-02.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIDF_2024-04-14_08-02.jpg"
+imageCredit: "IDF Spokesperson's Unit photographer, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/April_2024_Iranian_strikes_on_Israel"
 lastUpdated: "2026-10-02"

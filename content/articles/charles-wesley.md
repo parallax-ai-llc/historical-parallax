@@ -6,6 +6,8 @@ death: "1788-03-29"
 nationality: "English"
 occupation: ["Hymn Writer", "Theologian", "Evangelist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Charles_Wesley.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_Wesley.jpg"
+imageCredit: "User Magnus Manske on en.wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Wesley"
 lastUpdated: "2026-02-21"

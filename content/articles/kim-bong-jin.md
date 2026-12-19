@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Kim_Bong-jin.jpg/1920px-Kim_Bong-jin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKim_Bong-jin.jpg"
+imageCredit: "Dltl2010, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Bong-jin"
 lastUpdated: "2026-02-21"

@@ -5,6 +5,8 @@ birth: "1949-09-09"
 nationality: "Indonesia"
 occupation: ["Politician", "Military Officer", "President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Presiden_Susilo_Bambang_Yudhoyono.png/800px-Presiden_Susilo_Bambang_Yudhoyono.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APresiden_Susilo_Bambang_Yudhoyono.png"
+imageCredit: "Government of Indonesia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Susilo_Bambang_Yudhoyono"
 lastUpdated: "2026-01-15"

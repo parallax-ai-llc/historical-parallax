@@ -6,6 +6,8 @@ death: "1615-06-03"
 nationality: "Japan"
 occupation: ["Samurai", "Military Commander", "Daimyo"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Sanada_Yukimura.jpg/800px-Sanada_Yukimura.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASanada_Yukimura.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sanada_Yukimura"
 lastUpdated: "2026-01-07"

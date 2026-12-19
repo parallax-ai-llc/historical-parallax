@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Chinese"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c2/Mr_Tianqiao_Chen_.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMr_Tianqiao_Chen_.jpg"
+imageCredit: "Comms88, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chen_Tianqiao"
 lastUpdated: "2026-02-21"

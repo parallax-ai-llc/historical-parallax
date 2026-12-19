@@ -6,6 +6,9 @@ occupation: ["Journalist", "Author"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bob_Woodward"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Bob_Woodward_Oct23_%2853297480588%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bob_Woodward_Oct23_(53297480588).jpg"
+imageCredit: "Maryland GovPics, CC BY 2.0"
 ---
 
 ## Summary

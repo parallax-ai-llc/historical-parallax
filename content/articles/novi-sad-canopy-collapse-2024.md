@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Serbia"
 occupation: ["Structural Failure", "Anti-Corruption Protests"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/73/Novi_Sad_railway_station_canopy_collapse.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANovi_Sad_railway_station_canopy_collapse.jpg"
+imageCredit: "Mishyac, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Novi_Sad_railway_station_canopy_collapse"
 lastUpdated: "2026-10-02"

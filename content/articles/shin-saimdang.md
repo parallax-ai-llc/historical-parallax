@@ -6,6 +6,8 @@ death: "1551-01-01"
 nationality: "Korean"
 occupation: ["Artist", "Scholar", "Calligrapher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/41/50000_won_banknote_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A50000_won_banknote_(cropped).jpg"
+imageCredit: "Bank of Korea, South Korean currency"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shin_Saimdang"
 lastUpdated: "2026-02-21"

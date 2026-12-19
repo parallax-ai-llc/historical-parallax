@@ -6,6 +6,8 @@ death: "1964-02-18"
 nationality: "Canadian"
 occupation: ["Inventor", "Entrepreneur", "Mechanic", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Armand_Bombardier.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AArmand_Bombardier.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph-Armand_Bombardier"
 lastUpdated: "2026-12-19"

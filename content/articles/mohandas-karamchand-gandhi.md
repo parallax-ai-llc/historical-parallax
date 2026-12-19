@@ -6,6 +6,8 @@ death: "1948-01-30"
 nationality: "India"
 occupation: ["Politician", "Independence activist", "Lawyer", "Philosopher", "Political Leader", "Spiritual Teacher", "Social Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Mahatma-Gandhi%2C_studio%2C_1931.jpg/440px-Mahatma-Gandhi%2C_studio%2C_1931.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMahatma-Gandhi%2C_studio%2C_1931.jpg"
+imageCredit: "Elliott &amp; Fry, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mahatma_Gandhi"
 lastUpdated: "2026-12-19"

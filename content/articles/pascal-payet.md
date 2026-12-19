@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "France"
 occupation: ["Robber", "Escape Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/91/Pascal_payet._BWjpg.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APascal_payet._BWjpg.jpg"
+imageCredit: "Terry Nguyen, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pascal_Payet"
 lastUpdated: "2026-02-26"

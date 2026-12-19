@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Crowd_panicking_after_the_2025_New_Orleans_truck_attack.webm"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACrowd_panicking_after_the_2025_New_Orleans_truck_attack.webm"
+imageCredit: "CCTV, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2024_New_Orleans_New_Year_Attack"
 lastUpdated: "2026-02-26"

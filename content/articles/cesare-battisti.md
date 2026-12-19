@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "Italy"
 occupation: ["Terrorist", "Fugitive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/Cesare_Battisti_2009-11-17.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACesare_Battisti_2009-11-17.jpg"
+imageCredit: "José Cruz/ABr, CC BY 3.0 br"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cesare_Battisti_(militant)"
 lastUpdated: "2026-02-26"

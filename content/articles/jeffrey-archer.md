@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Corrupt Politician", "Fraudster"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Jeffrey_Archer_20241127.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jeffrey_Archer_20241127.jpg"
+imageCredit: "Edwardx, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jeffrey_Archer"
 lastUpdated: "2026-02-26"

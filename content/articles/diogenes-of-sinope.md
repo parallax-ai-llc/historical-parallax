@@ -6,6 +6,8 @@ death: "0323-00-00"
 nationality: "Greece"
 occupation: ["Philosopher", "Cynic Sage", "Social Critic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Diogenes_-_Walters_37131.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Diogenes_-_Walters_37131.jpg"
+imageCredit: "Jean-Léon Gérôme, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diogenes"
 lastUpdated: "2025-12-29"

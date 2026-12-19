@@ -6,6 +6,8 @@ death: "87-03-29"
 nationality: "China"
 occupation: ["Emperor", "Military Commander", "Statesman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Emperor_Wu_of_Han.jpg/800px-Emperor_Wu_of_Han.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmperor_Wu_of_Han.jpg"
+imageCredit: "Hu Bing, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emperor_Wu_of_Han"
 lastUpdated: "2025-12-20"

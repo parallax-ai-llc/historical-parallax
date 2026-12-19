@@ -6,6 +6,9 @@ occupation: ["Chef", "Restaurateur", "Author"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daniel_Boulud"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dc/DanielBoulud.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:DanielBoulud.jpg"
+imageCredit: "Lwundrock, CC BY-SA 4.0"
 ---
 
 ## Summary

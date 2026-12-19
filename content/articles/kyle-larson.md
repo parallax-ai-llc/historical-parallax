@@ -4,6 +4,8 @@ birth: "1992-07-31"
 nationality: "American"
 occupation: ["Racing Driver", "NASCAR Driver", "Athlete"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Kyle_Larson_Las_Vegas_2026.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKyle_Larson_Las_Vegas_2026.jpg"
+imageCredit: "TaurusEmerald, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kyle_Larson"
 lastUpdated: "2026-03-12"

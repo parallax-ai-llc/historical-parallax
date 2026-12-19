@@ -6,6 +6,8 @@ death: "1931-09-10"
 nationality: "Italy / United States"
 occupation: ["Crime Boss", "Mafioso"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Salvatore_Maranzano_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASalvatore_Maranzano_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Salvatore_Maranzano"
 lastUpdated: "2026-02-21"

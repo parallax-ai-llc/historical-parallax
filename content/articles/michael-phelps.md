@@ -5,6 +5,8 @@ birth: "1985-06-30"
 nationality: "United States"
 occupation: ["Olympic Swimmer", "Athlete", "Mental Health Advocate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Michael_Phelps_Rio_Olympics_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMichael_Phelps_Rio_Olympics_2016.jpg"
+imageCredit: "Agência Brasil Fotografias, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michael_Phelps"
 lastUpdated: "2025-12-31"

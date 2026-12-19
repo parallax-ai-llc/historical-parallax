@@ -6,6 +6,8 @@ death: "1455-01-01"
 nationality: "Germany"
 occupation: ["Historical Event", "Discovery", "Technology"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b6/Gutenberg_Bible%2C_Lenox_Copy%2C_New_York_Public_Library%2C_2009._Pic_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible%2C_Lenox_Copy%2C_New_York_Public_Library%2C_2009._Pic_01.jpg"
+imageCredit: "NYC Wanderer (Kevin Eng), CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gutenberg_Bible_Printed"
 lastUpdated: "2026-02-21"

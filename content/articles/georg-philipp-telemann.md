@@ -5,7 +5,9 @@ birth: "1681-03-14"
 death: "1767-06-25"
 nationality: "German"
 occupation: ["Composer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Telemann.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Telemann.jpg"
+imageCredit: "Valentin Daniel Preisler, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Georg_Philipp_Telemann"
 lastUpdated: "2026-02-21"

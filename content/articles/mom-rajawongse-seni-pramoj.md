@@ -5,7 +5,9 @@ birth: "1905-05-26"
 death: "1997-07-28"
 nationality: "Thailand (Siam)"
 occupation: ["Prime Minister", "Diplomat", "Lawyer", "Professor", "Resistance Leader"]
-image: "https://commons.wikimedia.org/wiki/File:Seni_Pramoj_in_1945.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/21/Seni_Pramot_1961_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Seni_Pramot_1961_cropped.jpg"
+imageCredit: "Joop van Bilsen for Anefo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Seni_Pramoj"
 lastUpdated: "2026-01-08"

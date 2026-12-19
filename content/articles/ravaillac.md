@@ -5,7 +5,9 @@ birth: "1578-01-01"
 death: "1610-05-27"
 nationality: "France"
 occupation: ["Assassin"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/Fran%C3%A7ois_Ravaillac.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Ravaillac.jpg"
+imageCredit: "Crispin de Passe (1564 ?-1637), graveur., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Ravaillac"
 lastUpdated: "2026-02-21"

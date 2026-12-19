@@ -7,6 +7,9 @@ occupation: ["Photographer", "Sculptor", "Writer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brassa%C3%AF"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Brassai-1681052842.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Brassai-1681052842.JPG"
+imageCredit: "Emiel van Moerkerken, CC BY-SA 4.0"
 ---
 
 ## Summary

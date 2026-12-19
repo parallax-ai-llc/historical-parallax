@@ -5,7 +5,9 @@ birth: "1949-07-15"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Convicted Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1a/Peter_Navarro_official_photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Peter_Navarro_official_photo.jpg"
+imageCredit: "White House under the Donald Trump administration, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_Navarro"
 lastUpdated: "2026-02-26"

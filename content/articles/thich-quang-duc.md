@@ -6,6 +6,8 @@ death: "1963-06-11"
 nationality: "Vietnam"
 occupation: ["Buddhist Monk", "Religious Leader", "Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Th%C3%ADch_Qu%E1%BA%A3ng_%C4%90%E1%BB%A9c_self-immolation.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATh%C3%ADch_Qu%E1%BA%A3ng_%C4%90%E1%BB%A9c_self-immolation.jpg"
+imageCredit: "Malcolm Browne for the Associated Press, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Th%C3%ADch_Qu%E1%BA%A3ng_%C4%90%E1%BB%A9c"
 lastUpdated: "2026-01-08"

@@ -5,7 +5,9 @@ birth: "1864-04-12"
 death: "1952-08-06"
 nationality: "Peru"
 occupation: ["Slaver", "Mass Murderer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Julio_C._Arana.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Julio_C._Arana.jpg"
+imageCredit: "Estudio Courret. Lima, c. 1912, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Julio_C%C3%A9sar_Arana"
 lastUpdated: "2026-02-26"

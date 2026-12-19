@@ -6,6 +6,8 @@ death: "1958-01-27"
 nationality: "Japanese"
 occupation: ["Geophysicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/79/Motonori_Matuyama.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Motonori_Matuyama.png"
+imageCredit: "Uploaded by Fama Clamosa, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Matuyama_Motonori"
 lastUpdated: "2026-02-21"

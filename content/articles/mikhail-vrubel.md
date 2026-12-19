@@ -6,6 +6,8 @@ death: "1910-04-14"
 nationality: "Russian"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/60/Vrubel_1900.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVrubel_1900.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mikhail_Vrubel"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1973-10-06"
 death: "1973-10-25"
 nationality: "Middle East"
 occupation: ["Historical Event", "War", "Modern War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/07/Yom_Kippur_War_map.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yom_Kippur_War_map.svg"
+imageCredit: "Raul654, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yom_Kippur_War"
 lastUpdated: "2026-02-21"

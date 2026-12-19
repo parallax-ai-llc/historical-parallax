@@ -5,6 +5,8 @@ birth: "1997-01-01"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Alexandr_Wang%2C_Chief_A.I._Officer%2C_Meta.jpg/3840px-Alexandr_Wang%2C_Chief_A.I._Officer%2C_Meta.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlexandr_Wang%2C_Chief_A.I._Officer%2C_Meta.jpg"
+imageCredit: "Meta Platforms, Inc., CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alexandr_Wang"
 lastUpdated: "2026-12-19"

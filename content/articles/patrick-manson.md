@@ -6,6 +6,8 @@ death: "1922-04-09"
 nationality: "Scottish"
 occupation: ["Physician", "Parasitologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Patrick_Manson.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APatrick_Manson.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Patrick_Manson"
 lastUpdated: "2026-02-21"

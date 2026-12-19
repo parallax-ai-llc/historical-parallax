@@ -5,7 +5,9 @@ birth: "1953-07-19"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/21/Howard_Schultz_by_Gage_Skidmore.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Howard_Schultz_by_Gage_Skidmore.jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Howard_Schultz"
 lastUpdated: "2026-12-19"

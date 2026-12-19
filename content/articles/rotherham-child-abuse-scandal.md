@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d8/Rotherham_town_centre%2C_May_2010.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rotherham_town_centre%2C_May_2010.jpg"
+imageCredit: "Ben Sutherland, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rotherham_Child_Abuse_Scandal"
 lastUpdated: "2026-02-26"

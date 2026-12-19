@@ -6,6 +6,8 @@ death: "1998-05-28"
 nationality: "Chinese"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/%E8%B6%99%E5%BF%A0%E5%A0%AF.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%E8%B6%99%E5%BF%A0%E5%A0%AF.jpg"
+imageCredit: "不詳, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chung-Yao_Chao"
 lastUpdated: "2026-02-21"

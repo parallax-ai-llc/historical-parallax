@@ -5,7 +5,9 @@ birth: "1720-01-01"
 death: "1720-09-01"
 nationality: "England"
 occupation: ["Historical Event", "Economic Crisis", "Financial"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Arms_of_the_South_Sea_Company.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Arms_of_the_South_Sea_Company.svg"
+imageCredit: "MostEpic, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/South_Sea_Bubble"
 lastUpdated: "2026-02-21"

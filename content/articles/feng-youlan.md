@@ -5,7 +5,9 @@ birth: "1895-12-04"
 death: "1990-11-26"
 nationality: "Chinese"
 occupation: ["Philosopher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/Feng_Youlan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Feng_Youlan.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Feng_Youlan"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1869-03-08"
 nationality: "French"
 occupation: ["Composer", "Conductor", "Critic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/Hector-Berlioz-1845.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHector-Berlioz-1845.png"
+imageCredit: "w:August Prinzhofer (1816–1885), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hector_Berlioz"
 lastUpdated: "2026-02-21"

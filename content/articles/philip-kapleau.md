@@ -5,7 +5,9 @@ birth: "1912-08-20"
 death: "2004-05-06"
 nationality: "American"
 occupation: ["Zen Teacher", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Phillip_Kapleau.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Phillip_Kapleau.jpg"
+imageCredit: "No machine-readable author provided. Mind meal~commonswiki assumed (based on copyright claims)., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Philip_Kapleau"
 lastUpdated: "2026-02-21"

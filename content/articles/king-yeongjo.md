@@ -6,6 +6,8 @@ death: "1776-04-22"
 nationality: "Joseon (Korea)"
 occupation: ["King", "Reformer", "Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/01/Portrait_of_King_Yeongjo_-_Chae_Yong_Shin_%28%E8%94%A1%E9%BE%8D%E8%87%A3_1850-1941%29_Cho_Seok-jin_%28%E8%B6%99%E9%8C%AB%E6%99%89_1853-1920%29_et_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portrait_of_King_Yeongjo_-_Chae_Yong_Shin_(%E8%94%A1%E9%BE%8D%E8%87%A3_1850-1941)_Cho_Seok-jin_(%E8%B6%99%E9%8C%AB%E6%99%89_1853-1920)_et_(cropped).jpg"
+imageCredit: "Chae Yong-sin / Jo Seokjin, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yeongjo_of_Joseon"
 lastUpdated: "2025-12-31"

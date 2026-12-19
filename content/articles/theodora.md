@@ -6,6 +6,8 @@ death: "548-06-28"
 nationality: "Byzantine Empire"
 occupation: ["Empress", "Political Leader", "Social Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Meister_von_San_Vitale_in_Ravenna_004.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMeister_von_San_Vitale_in_Ravenna_004.jpg"
+imageCredit: "Meister von San Vitale in Ravenna, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theodora_(wife_of_Justinian_I)"
 lastUpdated: "2025-12-20"

@@ -6,6 +6,8 @@ death: "2023-06-25"
 nationality: "American"
 occupation: ["Physicist", "Materials Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/49/Nobel_9_Dec_2019_029_copy_%2849204051647%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANobel_9_Dec_2019_029_copy_(49204051647)_(cropped).jpg"
+imageCredit: "US Embassy Sweden, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Goodenough"
 lastUpdated: "2026-02-21"

@@ -4,6 +4,8 @@ birth: "1991-08-16"
 nationality: "American"
 occupation: ["Rapper", "Singer", "Songwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Young_Thug_in_2021.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYoung_Thug_in_2021.png"
+imageCredit: "MILLION DOLLAZ WORTH OF GAME, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Young_Thug"
 lastUpdated: "2026-03-12"

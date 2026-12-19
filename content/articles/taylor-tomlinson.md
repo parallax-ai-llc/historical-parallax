@@ -4,6 +4,8 @@ birth: "1993-11-04"
 nationality: "American"
 occupation: ["Stand-up Comedian", "Actress"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Taylor_Tomlinson_on_The_Blocks_Podcast.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATaylor_Tomlinson_on_The_Blocks_Podcast.png"
+imageCredit: "Neal Brennan, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Taylor_Tomlinson"
 lastUpdated: "2026-03-12"

@@ -7,6 +7,8 @@ coordinates: [0.1218, 52.2053]
 category: ["Science", "Biology", "20th Century", "Nobel Prize"]
 outcome: "Double Helix model identified; revolution in genetics"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/DNA_orbit_animated.gif/800px-DNA_orbit_animated.gif"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADNA_orbit_animated.gif"
+imageCredit: "Original uploader was Richard Wheeler (Zephyris) at en.wikipedia, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/DNA"
 lastUpdated: "2025-12-22"

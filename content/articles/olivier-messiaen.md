@@ -5,7 +5,9 @@ birth: "1908-12-10"
 death: "1992-04-27"
 nationality: "French"
 occupation: ["Composer", "Organist", "Ornithologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Messiaen_Harcourt_1937_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Messiaen_Harcourt_1937_2.jpg"
+imageCredit: "Studio Harcourt, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Olivier_Messiaen"
 lastUpdated: "2026-02-21"

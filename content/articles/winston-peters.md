@@ -5,7 +5,9 @@ birth: "1960-01-01"
 death: "Unknown"
 nationality: "New Zealand"
 occupation: ["Controversial Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5c/Winston_Peters_2024_US_Deputy_Secretary_visit_%28further_crop%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Winston_Peters_2024_US_Deputy_Secretary_visit_(further_crop).jpg"
+imageCredit: "US Embassy from New Zealand, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Winston_Peters"
 lastUpdated: "2026-02-26"

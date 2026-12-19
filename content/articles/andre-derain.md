@@ -6,6 +6,8 @@ death: "1954-09-08"
 nationality: "French"
 occupation: ["Painter", "Sculptor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/81/Andr%C3%A9_Derain%2C_circa_1903.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndr%C3%A9_Derain%2C_circa_1903.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andre_Derain"
 lastUpdated: "2026-02-21"

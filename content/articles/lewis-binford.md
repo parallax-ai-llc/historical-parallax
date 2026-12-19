@@ -6,6 +6,8 @@ death: "2011-04-11"
 nationality: "American"
 occupation: ["Archaeologist", "Anthropologist", "Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/Lewis_Binford_1955_1_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALewis_Binford_1955_1_(cropped).jpg"
+imageCredit: "James E. Mays for Virginian-Pilot, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lewis_Binford"
 lastUpdated: "2026-12-19"

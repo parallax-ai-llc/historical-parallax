@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Con Artist", "Cybercriminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Sam_Bankman-Fried_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASam_Bankman-Fried_(cropped).png"
+imageCredit: "Cointelegraph, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sam_Bankman-Fried_FTX"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1956-10-07"
 nationality: "American"
 occupation: ["Entrepreneur", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/Clarence_Birdseye_1930.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AClarence_Birdseye_1930.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Clarence_Birdseye"
 lastUpdated: "2026-02-21"

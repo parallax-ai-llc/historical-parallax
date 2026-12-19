@@ -4,6 +4,8 @@ birth: "1973-04-04"
 nationality: "American"
 occupation: ["Magician", "Illusionist", "Endurance Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/31/David_Blaine_by_David_Shankbone.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavid_Blaine_by_David_Shankbone.jpg"
+imageCredit: "David Shankbone, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Blaine"
 lastUpdated: "2026-03-12"

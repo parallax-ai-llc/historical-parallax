@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Afghanistan"
 occupation: ["War", "Border Conflict"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Pakistan_Afghanistan_locator.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APakistan_Afghanistan_locator.svg"
+imageCredit: "Hogweard, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2026_Afghanistan%E2%80%93Pakistan_war"
 lastUpdated: "2026-10-02"

@@ -5,7 +5,9 @@ birth: "1954-06-03"
 death: "Unknown"
 nationality: "Cambodia"
 occupation: ["Political Dissident"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Mu_Sochua_Oslo_Freedom_Forum_2018_%28120257%29_%281%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mu_Sochua_Oslo_Freedom_Forum_2018_(120257)_(1).jpg"
+imageCredit: "Tore Sætre, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mu_Sochua"
 lastUpdated: "2026-02-26"

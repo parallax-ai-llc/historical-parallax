@@ -5,7 +5,9 @@ birth: "1992-06-01"
 death: "Unknown"
 nationality: "Italian"
 occupation: ["Athlete", "Olympic Champion", "High Jumper"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d1/Gimbo_Tamberi_%28Roma_2024%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gimbo_Tamberi_(Roma_2024).jpg"
+imageCredit: "Erik van Leeuwen, GFDL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gianmarco_Tamberi"
 lastUpdated: "2026-02-26"

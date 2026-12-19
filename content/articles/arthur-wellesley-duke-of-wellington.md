@@ -6,6 +6,8 @@ death: "1852-09-14"
 nationality: "Great Britain"
 occupation: ["Military Commander", "Prime Minister", "Diplomat", "Field Marshal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Sir_Arthur_Wellesley%2C_1st_Duke_of_Wellington.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sir_Arthur_Wellesley%2C_1st_Duke_of_Wellington.png"
+imageCredit: "Thomas Lawrence, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arthur_Wellesley,_1st_Duke_of_Wellington"
 lastUpdated: "2025-12-25"

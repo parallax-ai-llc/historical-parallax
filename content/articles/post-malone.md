@@ -4,6 +4,8 @@ birth: "1995-07-04"
 nationality: "American"
 occupation: ["Singer", "Rapper", "Songwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/Post_Malone_July_2021_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APost_Malone_July_2021_(cropped).jpg"
+imageCredit: "Chrisallmeid, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Post_Malone"
 lastUpdated: "2026-03-12"

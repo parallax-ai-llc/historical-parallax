@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "India"
 occupation: ["Suspected Fraud"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/70/17.03.16_mh_Simec_Newport_263.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A17.03.16_mh_Simec_Newport_263.jpg"
+imageCredit: "Liberty2017, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sanjeev_Gupta"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "-72-01-01"
 death: "-4-01-01"
 nationality: "Judea"
 occupation: ["Tyrant", "Mass Murderer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/HerodtheGreat2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:HerodtheGreat2.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Herod_the_Great"
 lastUpdated: "2026-02-26"

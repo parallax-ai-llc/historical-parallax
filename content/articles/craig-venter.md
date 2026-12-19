@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Biologist", "Geneticist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Craigventer2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACraigventer2.jpg"
+imageCredit: "Article by Liza Gross, but no photo credit given, CC BY 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Craig_Venter"
 lastUpdated: "2026-02-21"

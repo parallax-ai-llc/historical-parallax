@@ -5,7 +5,9 @@ birth: "1095-01-01"
 death: "1138-01-01"
 nationality: "Andalusian"
 occupation: ["Philosopher", "Physician", "Physicist", "Astronomer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/20/Ibn_B%C4%81jja%2C_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ibn_B%C4%81jja%2C_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ibn_Bajjah"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Australian"
 occupation: ["Pathologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c0/Robin_Warren.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobin_Warren.jpg"
+imageCredit: "A friend of Akshay Sharma, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robin_Warren"
 lastUpdated: "2026-02-26"

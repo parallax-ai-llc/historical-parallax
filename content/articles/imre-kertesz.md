@@ -6,6 +6,8 @@ death: "2016-03-31"
 nationality: "Hungarian"
 occupation: ["Novelist", "Translator", "Journalist", "Nobel Laureate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Oliver_Mark_-_Imre_Kert%C3%A9sz%2C_Berlin_2005.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOliver_Mark_-_Imre_Kert%C3%A9sz%2C_Berlin_2005.jpg"
+imageCredit: "Unknown author, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Imre_Kert%C3%A9sz"
 lastUpdated: "2026-12-19"

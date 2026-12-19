@@ -5,6 +5,8 @@ birth: "1957-11-04"
 nationality: "Australia"
 occupation: ["Politician", "Prime Minister", "Author", "Journalist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Hon._Tony_Abbott_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHon._Tony_Abbott_portrait.jpg"
+imageCredit: "U.S. Department of State, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tony_Abbott"
 lastUpdated: "2025-12-25"

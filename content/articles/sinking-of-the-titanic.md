@@ -5,7 +5,9 @@ birth: "1912-04-14"
 death: "1912-04-15"
 nationality: "Atlantic Ocean"
 occupation: ["Historical Event", "Disaster", "Maritime Disaster"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/St%C3%B6wer_Titanic.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:St%C3%B6wer_Titanic.jpg"
+imageCredit: "Willy Stöwer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic"
 lastUpdated: "2026-02-21"

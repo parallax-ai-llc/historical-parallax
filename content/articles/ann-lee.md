@@ -6,6 +6,8 @@ death: "1784-09-08"
 nationality: "British"
 occupation: ["Religious Leader", "Preacher", "Founder of the Shakers"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Ann_Lee.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnn_Lee.png"
+imageCredit: "\"one Milleson, of New York\", Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ann_Lee"
 lastUpdated: "2026-12-19"

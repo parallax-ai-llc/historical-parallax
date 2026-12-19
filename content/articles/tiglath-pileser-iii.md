@@ -5,7 +5,9 @@ birth: "-770-01-01"
 death: "-727-01-01"
 nationality: "Assyria"
 occupation: ["Conqueror"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/88/Tilglath_pileser_iii.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tilglath_pileser_iii.jpg"
+imageCredit: "Unknown artistUnknown artist, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tiglath-Pileser_III"
 lastUpdated: "2026-02-26"

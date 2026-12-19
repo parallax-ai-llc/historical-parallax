@@ -6,6 +6,8 @@ death: "0041-01-24"
 nationality: "Roman Empire"
 occupation: ["Roman Emperor", "Military Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/41/Marble_portrait_bust_of_the_emperor_Gaius%2C_known_as_Caligula_MET_DP337262.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMarble_portrait_bust_of_the_emperor_Gaius%2C_known_as_Caligula_MET_DP337262.jpg"
+imageCredit: "Unknown author, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Caligula"
 lastUpdated: "2025-12-20"

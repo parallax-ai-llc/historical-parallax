@@ -6,6 +6,8 @@ death: "1936-01-20"
 nationality: "Great Britain"
 occupation: ["King", "Emperor", "Naval Officer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/35/King_George_1923_LCCN2014715558_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKing_George_1923_LCCN2014715558_(cropped).jpg"
+imageCredit: "Bassano Ltd, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_V"
 lastUpdated: "2025-12-21"

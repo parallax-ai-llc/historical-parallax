@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Mexico"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/ArellanoFelix.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:ArellanoFelix.png"
+imageCredit: "José Manuel EW, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tijuana_Cartel"
 lastUpdated: "2026-02-26"

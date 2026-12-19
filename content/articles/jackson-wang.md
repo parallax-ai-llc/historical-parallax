@@ -6,6 +6,9 @@ occupation: ["Singer", "Rapper", "Dancer", "Entrepreneur"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jackson_Wang"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a3/Jackson_Wang_interviewed_for_POVJOV_02.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jackson_Wang_interviewed_for_POVJOV_02.png"
+imageCredit: "Narasi, CC BY 3.0"
 ---
 
 ## Summary

@@ -7,6 +7,9 @@ occupation: ["Sociologist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Erving_Goffman"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/78/Erving_Goffman_circa_1940.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Erving_Goffman_circa_1940.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 ---
 
 ## Summary

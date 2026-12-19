@@ -6,6 +6,9 @@ occupation: ["Golfer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jordan_Spieth"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Jordan_Spieth_Travelers-092_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jordan_Spieth_Travelers-092_(cropped).jpg"
+imageCredit: "Bryan Berlin, CC BY-SA 4.0"
 ---
 
 ## Summary

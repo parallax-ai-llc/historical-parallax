@@ -5,7 +5,9 @@ birth: "1946-07-20"
 death: "Unknown"
 nationality: "Myanmar"
 occupation: ["Controversial Figure"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/da/President_Htin_Kyaw.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:President_Htin_Kyaw.jpg"
+imageCredit: "Russia-ASEAN, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Htin_Kyaw"
 lastUpdated: "2026-02-26"

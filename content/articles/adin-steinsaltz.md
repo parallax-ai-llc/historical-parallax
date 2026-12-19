@@ -6,6 +6,8 @@ death: "2020-08-07"
 nationality: "Israeli"
 occupation: ["Rabbi", "Scholar", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/17/Rabbi_Adin_Even-Israel_%28Steinsaltz%29_%28cropped%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARabbi_Adin_Even-Israel_(Steinsaltz)_(cropped).JPG"
+imageCredit: "Director5772, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adin_Steinsaltz"
 lastUpdated: "2026-02-21"

@@ -5,6 +5,8 @@ birth: "1953-02-04"
 nationality: "United States"
 occupation: ["Central Banker", "Lawyer", "Investment Banker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Jerome_H._Powell%2C_Federal_Reserve_Chair_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJerome_H._Powell%2C_Federal_Reserve_Chair_(cropped).jpg"
+imageCredit: "Federalreserve, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jerome_Powell"
 lastUpdated: "2026-12-19"

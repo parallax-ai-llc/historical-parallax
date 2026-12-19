@@ -5,7 +5,9 @@ birth: "1813-03-15"
 death: "1858-06-16"
 nationality: "English"
 occupation: ["Physician", "Epidemiologist", "Anesthesiologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/John_Snow.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:John_Snow.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Snow"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Basketball Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/89/1_charles_barkley_2019_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A1_charles_barkley_2019_(cropped).jpg"
+imageCredit: "Chensiyuan, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Barkley"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Wireless communications engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/251230_Hong_Min-gi.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A251230_Hong_Min-gi.png"
+imageCredit: "티비텐 TV10, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jeong_Min-gi"
 lastUpdated: "2026-02-21"

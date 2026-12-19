@@ -5,7 +5,9 @@ birth: "1896-01-09"
 death: "1989-11-12"
 nationality: "Chinese"
 occupation: ["Bridge engineer", "Structural engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Mao_Yisheng.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mao_Yisheng.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mao_Yisheng"
 lastUpdated: "2026-02-21"

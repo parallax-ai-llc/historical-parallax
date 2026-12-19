@@ -6,6 +6,8 @@ death: "2012-07-23"
 nationality: "American"
 occupation: ["Astronaut", "Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Sally_Ride_%281984%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASally_Ride_(1984).jpg"
+imageCredit: "NASA; retouched by Coffeeandcrumbs, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sally_Ride"
 lastUpdated: "2026-02-21"

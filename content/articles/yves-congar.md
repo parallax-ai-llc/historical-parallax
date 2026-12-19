@@ -5,7 +5,9 @@ birth: "1904-04-13"
 death: "1995-06-22"
 nationality: "French"
 occupation: ["Theologian", "Cardinal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Coat_of_arms_of_Yves_Congar.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Yves_Congar.svg"
+imageCredit: "Collona, elements by SajoR, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yves_Congar"
 lastUpdated: "2026-02-21"

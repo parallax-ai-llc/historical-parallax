@@ -6,6 +6,8 @@ death: "2011-10-12"
 nationality: "United States"
 occupation: ["Computer Scientist", "Software Engineer", "Programming Language Designer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/23/Dennis_Ritchie_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADennis_Ritchie_2011.jpg"
+imageCredit: "Denise Panyik-Dale, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dennis_Ritchie"
 lastUpdated: "2025-12-29"

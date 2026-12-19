@@ -5,7 +5,9 @@ birth: "1017-01-01"
 death: "1073-07-14"
 nationality: "Chinese"
 occupation: ["Philosopher", "Cosmologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/Zhou_Dunyi.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zhou_Dunyi.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhou_Dunyi"
 lastUpdated: "2026-02-21"

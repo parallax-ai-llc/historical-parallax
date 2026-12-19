@@ -5,7 +5,9 @@ birth: "1956-05-24"
 death: "N/A"
 nationality: "American"
 occupation: ["Scholar", "Educator", "Activist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/Z._Shakir.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Z._Shakir.png"
+imageCredit: "Global News, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Imam_Zaid_Shakir"
 lastUpdated: "2026-02-21"

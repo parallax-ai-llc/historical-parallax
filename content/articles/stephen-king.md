@@ -5,6 +5,8 @@ birth: "1947-09-21"
 nationality: "United States"
 occupation: ["Author", "Novelist", "Screenwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Stephen_King%2C_Comicon.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AStephen_King%2C_Comicon.jpg"
+imageCredit: "Pinguino Kolb, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stephen_King"
 lastUpdated: "2025-12-30"

@@ -6,6 +6,9 @@ occupation: ["Esports Player", "CS Pro", "Rifler"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/F0rest"
 lastUpdated: "2026-03-18"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b9/IEM_Katowice_2019_f0rest_IMG_1297_%2847347471282%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:IEM_Katowice_2019_f0rest_IMG_1297_(47347471282)_(cropped).jpg"
+imageCredit: "Esports Kingdom, CC BY 2.0"
 ---
 
 ## Summary

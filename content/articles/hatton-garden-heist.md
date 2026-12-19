@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Bank Robber"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/88-90_Hatton_Garden%2C_front_door_TQ3181_U23_%28perspective%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A88-90_Hatton_Garden%2C_front_door_TQ3181_U23_(perspective).jpg"
+imageCredit: "RHaworth, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hatton_Garden_heist"
 lastUpdated: "2026-02-26"

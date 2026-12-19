@@ -6,6 +6,8 @@ death: "1324-01-01"
 nationality: "Ottoman Empire"
 occupation: ["Sultan", "Military Leader", "Empire Founder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6f/I_Osman.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AI_Osman.jpg"
+imageCredit: "Ottoman miniature painting, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Osman_I"
 lastUpdated: "2025-12-21"

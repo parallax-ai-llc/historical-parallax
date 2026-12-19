@@ -6,6 +6,8 @@ death: "1937-12-20"
 nationality: "Germany"
 occupation: ["Military General", "Politician", "Military Theorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Erich_Ludendorff.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AErich_Ludendorff.jpg"
+imageCredit: "Alexander Binder, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Erich_Ludendorff"
 lastUpdated: "2025-12-27"

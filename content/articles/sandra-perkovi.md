@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Croatian"
 occupation: ["Athlete", "Olympic Champion", "Discus Thrower"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/2018_European_Athletics_Championships_Day_6_%2839%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2018_European_Athletics_Championships_Day_6_(39).jpg"
+imageCredit: "Erik van Leeuwen, attribution: Erik van Leeuwen (bron: Wikipedia)., GFDL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sandra_Perkovi%C4%87"
 lastUpdated: "2026-02-26"

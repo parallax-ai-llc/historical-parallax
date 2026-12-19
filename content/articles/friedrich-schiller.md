@@ -6,6 +6,8 @@ death: "1805-05-09"
 nationality: "Germany"
 occupation: ["Poet", "Playwright", "Historian", "Philosopher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Friedrich_Schiller_by_Ludovike_Simanowiz.jpg/800px-Friedrich_Schiller_by_Ludovike_Simanowiz.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFriedrich_Schiller_by_Ludovike_Simanowiz.jpg"
+imageCredit: "Ludovike Simanowiz, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Friedrich_Schiller"
 lastUpdated: "2025-12-30"

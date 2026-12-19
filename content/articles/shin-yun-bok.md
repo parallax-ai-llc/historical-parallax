@@ -6,6 +6,8 @@ death: "1813-01-01"
 nationality: "Korean"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Hyewon-Wolha.jeongin-3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHyewon-Wolha.jeongin-3.jpg"
+imageCredit: "Shin Yun-bok, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shin_Yun-bok"
 lastUpdated: "2026-02-21"

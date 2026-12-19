@@ -5,7 +5,9 @@ birth: "2003-06-20"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Payton_Gendron_following_his_arrest_after_the_2022_Buffalo_shooting.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Payton_Gendron_following_his_arrest_after_the_2022_Buffalo_shooting.png"
+imageCredit: "News 360 Tv, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peyton_Gendron"
 lastUpdated: "2026-02-26"

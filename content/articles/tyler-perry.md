@@ -5,7 +5,9 @@ birth: "1969-09-13"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Entertainment Mogul"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/TylerPerry-byPhilipRomano.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:TylerPerry-byPhilipRomano.jpg"
+imageCredit: "PhilipRomanoPhoto, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tyler_Perry"
 lastUpdated: "2026-02-21"

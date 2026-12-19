@@ -5,7 +5,9 @@ birth: "1567-08-21"
 death: "1622-12-28"
 nationality: "French-Savoyard"
 occupation: ["Bishop", "Author", "Doctor of the Church"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/73/Ch%C3%A2teau_de_Bussy-Rabutin_-_Saint_Fran%C3%A7ois_de_Sales%2C_%C3%A9v%C3%AAque_de_Gen%C3%A8ve_%28bgw19_0375%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Bussy-Rabutin_-_Saint_Fran%C3%A7ois_de_Sales%2C_%C3%A9v%C3%AAque_de_Gen%C3%A8ve_(bgw19_0375)_(cropped).jpg"
+imageCredit: "Benjamin Gavaudo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Francis_de_Sales"
 lastUpdated: "2026-02-21"

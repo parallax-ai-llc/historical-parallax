@@ -6,6 +6,8 @@ death: "809-03-24"
 nationality: "Abbasid Caliphate"
 occupation: ["Caliph", "Military Commander", "Patron of Arts and Sciences"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Harun_al-rashid.svg/800px-Harun_al-rashid.svg.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHarun_al-rashid.svg"
+imageCredit: "محک (The judgment), CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Harun_al-Rashid"
 lastUpdated: "2025-12-23"

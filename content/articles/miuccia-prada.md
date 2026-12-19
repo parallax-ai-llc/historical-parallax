@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Italian"
 occupation: ["Entrepreneur", "Fashion Designer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Miuccia_Prada_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMiuccia_Prada_(cropped).jpg"
+imageCredit: "Cory M. Grenier, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Miuccia_Prada"
 lastUpdated: "2026-02-21"

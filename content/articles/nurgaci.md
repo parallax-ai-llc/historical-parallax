@@ -7,6 +7,8 @@ death: "1626-09-30"
 nationality: "China"
 occupation: ["Military Leader", "Founder of the Qing Dynasty", "Khan"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Nurhaci.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANurhaci.jpg"
+imageCredit: "UnknownComposed by:Šolon, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nurhaci"
 lastUpdated: "2026-01-01"

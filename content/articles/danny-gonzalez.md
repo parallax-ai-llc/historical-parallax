@@ -4,6 +4,8 @@ birth: "1994-06-12"
 nationality: "American"
 occupation: ["YouTuber", "Singer", "Comedian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Danny_Gonzalez_-_I_Exposed_the_World%27s_Most_EVIL_Babysitter%21_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADanny_Gonzalez_-_I_Exposed_the_World's_Most_EVIL_Babysitter!_(cropped).jpg"
+imageCredit: "Danny Gonzalez, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Danny_Gonzalez_(YouTuber)"
 lastUpdated: "2026-03-12"

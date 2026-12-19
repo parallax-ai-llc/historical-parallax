@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Chinese"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/db/Wang_Wei.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wang_Wei.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wang_Wei"
 lastUpdated: "2026-02-21"

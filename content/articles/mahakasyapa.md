@@ -5,7 +5,9 @@ birth: "0550-01-01"
 death: "0470-01-01"
 nationality: "Indian"
 occupation: ["Buddhist Monk", "Disciple"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/54/China%2C_Hebei_province%2C_Southern_Xiangtangshan_caves%2C_Northern_Qi_dynasty_-_Standing_Disciple_Mahakasyapa_Holding_a_Cylindrical_Reliquary_-_1972.166_-_Cleveland_Museum_of_Art.tif"
+imageSource: "https://commons.wikimedia.org/wiki/File:China%2C_Hebei_province%2C_Southern_Xiangtangshan_caves%2C_Northern_Qi_dynasty_-_Standing_Disciple_Mahakasyapa_Holding_a_Cylindrical_Reliquary_-_1972.166_-_Cleveland_Museum_of_Art.tif"
+imageCredit: "Unknown author, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mahakasyapa"
 lastUpdated: "2026-02-21"

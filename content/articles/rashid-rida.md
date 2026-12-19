@@ -5,7 +5,9 @@ birth: "1865-09-23"
 death: "1935-08-22"
 nationality: "Syrian-Egyptian"
 occupation: ["Scholar", "Journalist", "Reformer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/MuhammadRashidRida.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:MuhammadRashidRida.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rashid_Rida"
 lastUpdated: "2026-02-21"

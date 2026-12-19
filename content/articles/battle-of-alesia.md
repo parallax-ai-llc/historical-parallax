@@ -5,7 +5,9 @@ birth: "0052-09-01"
 death: "0052-10-01"
 nationality: "Gaul"
 occupation: ["Historical Event", "Battle", "Siege"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/df/Alise-Sainte-Reine_-_Contrevallation.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alise-Sainte-Reine_-_Contrevallation.jpg"
+imageCredit: "Benjamin Smith, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Alesia"
 lastUpdated: "2026-02-21"

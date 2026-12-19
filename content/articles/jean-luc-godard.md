@@ -6,6 +6,8 @@ death: "2022-09-13"
 nationality: "French-Swiss"
 occupation: ["Film Director", "Screenwriter", "Critic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Jean-Luc_Godard_at_Berkeley%2C_1968.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJean-Luc_Godard_at_Berkeley%2C_1968.jpg"
+imageCredit: "Gary Stevens, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean-Luc_Godard"
 lastUpdated: "2026-02-21"

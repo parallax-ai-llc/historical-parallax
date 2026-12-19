@@ -5,7 +5,9 @@ birth: "1868-11-10"
 death: "1957-04-26"
 nationality: "Japanese"
 occupation: ["Martial Artist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/EVD-kumite-002.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:EVD-kumite-002.jpg"
+imageCredit: "User:Evdcoldeportes, CC BY-SA 2.5 co"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gichin_Funakoshi"
 lastUpdated: "2026-02-26"

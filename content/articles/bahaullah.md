@@ -6,6 +6,8 @@ death: "1892-05-29"
 nationality: "Persia"
 occupation: ["Religious Leader", "Founder of the Bahá'í Faith", "Philosopher", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Bah%C3%A1%27u%27ll%C3%A1h.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABah%C3%A1'u'll%C3%A1h.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Baháʼu'lláh"
 lastUpdated: "2025-12-30"

@@ -5,7 +5,9 @@ birth: "1194-01-01"
 death: "1270-01-01"
 nationality: "Spanish Jewish"
 occupation: ["Rabbi", "Scholar", "Kabbalist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Nahmanides_painting.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nahmanides_painting.jpg"
+imageCredit: "Chesdovi, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nachmanides"
 lastUpdated: "2026-02-21"

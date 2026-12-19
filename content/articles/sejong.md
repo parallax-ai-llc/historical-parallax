@@ -5,6 +5,8 @@ birth: "1397-05-15"
 nationality: "Joseon Dynasty"
 occupation: ["King of Joseon", "Inventor", "Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/King_Sejong_the_Great.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKing_Sejong_the_Great.jpg"
+imageCredit: "Ewong17, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sejong_the_Great"
 lastUpdated: "2025-12-21"

@@ -6,6 +6,8 @@ death: "1855-03-31"
 nationality: "England"
 occupation: ["Novelist", "Poet", "Governess", "Teacher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/89/Charlotte_Bront%C3%AB.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharlotte_Bront%C3%AB.jpg"
+imageCredit: "Painted by Evert A. Duyckinick, based on a drawing by George Richmond, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charlotte_Bront%C3%AB"
 lastUpdated: "2025-12-30"

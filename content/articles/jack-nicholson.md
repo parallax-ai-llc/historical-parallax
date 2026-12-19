@@ -5,6 +5,8 @@ birth: "1937-04-22"
 nationality: "United States"
 occupation: ["Actor", "Filmmaker", "Director"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Jack_Nicholson_2001.jpg/800px-Jack_Nicholson_2001.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJack_Nicholson_2001.jpg"
+imageCredit: "Kingkongphoto &amp; www.celebrity-photos.com from Laurel Maryland, USA, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jack_Nicholson"
 lastUpdated: "2025-12-31"

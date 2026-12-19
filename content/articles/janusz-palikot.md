@@ -5,7 +5,9 @@ birth: "1964-07-20"
 death: "Unknown"
 nationality: "Poland"
 occupation: ["Controversial Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Janusz_Palikot_Sejm_2015_02.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Janusz_Palikot_Sejm_2015_02.JPG"
+imageCredit: "Adrian Grycuk, CC BY-SA 3.0 pl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Janusz_Palikot"
 lastUpdated: "2026-02-26"

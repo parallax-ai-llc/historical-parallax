@@ -6,6 +6,8 @@ death: "1949-01-01"
 nationality: "South Korea"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Jeju_Province_in_South_Korea.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jeju_Province_in_South_Korea.svg"
+imageCredit: "TUBS, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jeju_Massacre"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,9 @@ occupation: ["Singer", "Rapper", "Flutist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lizzo"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Lizzo_September_2025.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lizzo_September_2025.png"
+imageCredit: "MILLION DOLLAZ WORTH OF GAME, CC BY 3.0"
 ---
 
 ## Summary

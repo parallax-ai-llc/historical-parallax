@@ -6,6 +6,9 @@ occupation: ["Rapper", "Singer", "Songwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ice_Spice"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Ice_Spice_at_Vetements_SS26_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ice_Spice_at_Vetements_SS26_(cropped).jpg"
+imageCredit: "Tristanstlws, CC BY 4.0"
 ---
 
 ## Summary

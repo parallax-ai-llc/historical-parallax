@@ -6,6 +6,8 @@ death: "1978-05-09"
 nationality: "Italy"
 occupation: ["Kidnapping Victim"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Aldo_Moro.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAldo_Moro.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aldo_Moro"
 lastUpdated: "2026-02-26"

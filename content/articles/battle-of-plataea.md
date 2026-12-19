@@ -5,7 +5,9 @@ birth: "0479-08-01"
 death: "0479-08-01"
 nationality: "Greece"
 occupation: ["Historical Event", "Battle", "Ancient War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Scene_of_the_Battle_of_Plataea.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Scene_of_the_Battle_of_Plataea.jpg"
+imageCredit: "John Steeple Davis, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Plataea"
 lastUpdated: "2026-02-21"

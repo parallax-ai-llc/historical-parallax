@@ -6,6 +6,8 @@ death: "2010-01-25"
 nationality: "Iraq"
 occupation: ["War Criminal", "Mass Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Detail_Ali_Hassan_al-Majid.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADetail_Ali_Hassan_al-Majid.jpg"
+imageCredit: "U.S. Air Force, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chemical_Ali"
 lastUpdated: "2026-02-26"

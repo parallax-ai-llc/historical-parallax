@@ -6,6 +6,8 @@ death: "1896-07-01"
 nationality: "United States"
 occupation: ["Author", "Abolitionist", "Social Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c7/Harriet_Beecher_Stowe_c1852.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHarriet_Beecher_Stowe_c1852.jpg"
+imageCredit: "Gurney &amp; Sons, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Harriet_Beecher_Stowe"
 lastUpdated: "2025-12-31"

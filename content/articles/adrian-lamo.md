@@ -6,6 +6,8 @@ death: "2018-03-14"
 nationality: "United States"
 occupation: ["Hacker", "Informant"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/40/Adrian_Lamo.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAdrian_Lamo.png"
+imageCredit: "Lamo-Mitnick-Poulsen.png: Photo by Matthew Griffiths; rights assigned to Adrian Lamo, subsequently freely released to th, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adrian_Lamo"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1973-12-02"
 death: "Unknown"
 nationality: "German"
 occupation: ["Athlete", "Cyclist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Jan_Ullrich_2016_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jan_Ullrich_2016_01.jpg"
+imageCredit: "Nicola, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jan_Ullrich"
 lastUpdated: "2026-02-26"

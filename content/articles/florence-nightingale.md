@@ -5,7 +5,9 @@ birth: "1820-05-12"
 death: "1910-08-13"
 nationality: "British"
 occupation: ["Nurse", "Statistician", "Social Reformer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Florence_Nightingale_%28H_Hering_NPG_x82368%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Florence_Nightingale_(H_Hering_NPG_x82368).jpg"
+imageCredit: "Henry Hering (1814-1893), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Florence_Nightingale"
 lastUpdated: "2026-02-21"

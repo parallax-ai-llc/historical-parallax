@@ -6,6 +6,9 @@ occupation: ["Footballer", "Midfielder", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Phil_Foden"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/53/2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2613%2C_Phil_Foden.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2613%2C_Phil_Foden.jpg"
+imageCredit: "Steffen Prößdorf, CC BY-SA 4.0"
 ---
 
 ## Summary

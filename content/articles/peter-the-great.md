@@ -6,6 +6,8 @@ death: "1725-02-08"
 nationality: "Russia"
 occupation: ["Tsar", "Emperor", "Military Leader", "Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/72/Peter_der-Grosse_1838.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APeter_der-Grosse_1838.jpg"
+imageCredit: "Paul Delaroche, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_the_Great"
 lastUpdated: "2025-12-21"

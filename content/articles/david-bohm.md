@@ -6,6 +6,8 @@ death: "1992-10-27"
 nationality: "American-Brazilian-British"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/69/David_Bohm.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavid_Bohm.jpg"
+imageCredit: "Unknown photographer, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Bohm"
 lastUpdated: "2026-02-26"

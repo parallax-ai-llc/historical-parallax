@@ -6,6 +6,9 @@ occupation: ["Chef", "Restaurateur", "TV Personality"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jamie_Oliver"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Jamie_Oliver_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jamie_Oliver_(cropped).jpg"
+imageCredit: "Karl Gabor, CC BY 3.0"
 ---
 
 ## Summary

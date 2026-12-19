@@ -6,6 +6,8 @@ death: "2001-06-11"
 nationality: "United States"
 occupation: ["Domestic Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Timothy_McVeigh_FBI_mugshot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATimothy_McVeigh_FBI_mugshot.jpg"
+imageCredit: "Federal Bureau of Investigation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Timothy_McVeigh"
 lastUpdated: "2026-02-21"

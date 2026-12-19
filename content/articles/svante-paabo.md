@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Swedish"
 occupation: ["Geneticist", "Evolutionary Biologist", "Nobel laureate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/90/Professor_Svante_Paabo_ForMemRS_%28cropped%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AProfessor_Svante_Paabo_ForMemRS_(cropped)_(cropped).jpg"
+imageCredit: "Duncan.Hull, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Svante_P%C3%A4%C3%A4bo"
 lastUpdated: "2026-12-19"

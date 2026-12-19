@@ -6,6 +6,8 @@ death: "1640-05-30"
 nationality: "Flemish (Spanish Netherlands)"
 occupation: ["Painter", "Diplomat", "Art Collector", "Humanist Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Sir_Peter_Paul_Rubens_-_Portrait_of_the_Artist_-_Google_Art_Project.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASir_Peter_Paul_Rubens_-_Portrait_of_the_Artist_-_Google_Art_Project.jpg"
+imageCredit: "Peter Paul Rubens, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_Paul_Rubens"
 lastUpdated: "2025-12-29"

@@ -6,6 +6,9 @@ occupation: ["Novelist", "Journalist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Amin_Maalouf"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/39/Amin_Maalouf_05.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Amin_Maalouf_05.jpg"
+imageCredit: "Miranda R Wolf, CC BY-SA 4.0"
 ---
 
 ## Summary

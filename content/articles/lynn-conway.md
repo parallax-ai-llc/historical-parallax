@@ -5,7 +5,9 @@ birth: "1938-01-02"
 death: "2024-06-09"
 nationality: "American"
 occupation: ["Computer Scientist", "Electrical Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Lynn_Conway_July_2006.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lynn_Conway_July_2006.jpg"
+imageCredit: "Charles Rogers, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lynn_Conway"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1963-11-02"
 nationality: "Vietnam"
 occupation: ["President", "Politician", "Government Official"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Ngo_Dinh_Diem_-_Thumbnail_-_ARC_542189.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANgo_Dinh_Diem_-_Thumbnail_-_ARC_542189.png"
+imageCredit: "Department of Defense. Department of the Air Force. NAIL Control Number: NWDNS-342-AF-18302USAFCropping by User:PFHLai, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ngo_Dinh_Diem"
 lastUpdated: "2025-12-23"

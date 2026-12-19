@@ -6,6 +6,8 @@ death: "1896-01-08"
 nationality: "Japanese"
 occupation: ["Seismologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b6/Sekiya_Seikei.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASekiya_Seikei.jpg"
+imageCredit: "Seismological Society of Japan, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sekiya_Seikei"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1975-08-09"
 nationality: "Russia"
 occupation: ["Composer", "Pianist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Dmitri_Shostakovich_credit_Deutsche_Fotothek_adjusted.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADmitri_Shostakovich_credit_Deutsche_Fotothek_adjusted.jpg"
+imageCredit: "Fotothek_df_roe-neg_0002792_002_Portrait_Dmitri_Dmitrijewitsch_Schostakowitchs_im_Publikum_der_Bachfeier.jpg: Roger &amp, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dmitri_Shostakovich"
 lastUpdated: "2025-12-29"

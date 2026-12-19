@@ -6,6 +6,8 @@ death: "1900-11-30"
 nationality: "Ireland"
 occupation: ["Author", "Playwright", "Poet", "Essayist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Oscar_Wilde_Sarony.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOscar_Wilde_Sarony.jpg"
+imageCredit: "Napoleon Sarony, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oscar_Wilde"
 lastUpdated: "2025-12-30"

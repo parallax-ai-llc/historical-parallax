@@ -6,6 +6,8 @@ death: "-323-06-13"
 nationality: "Macedonia"
 occupation: ["King of Macedonia", "Military Commander", "Pharaoh of Egypt", "King of Asia", "Shah of Persia"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Alexander_the_Great_mosaic.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlexander_the_Great_mosaic.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alexander_the_Great"
 lastUpdated: "2026-12-19"

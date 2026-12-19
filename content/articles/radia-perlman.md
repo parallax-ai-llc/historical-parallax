@@ -5,7 +5,9 @@ birth: "1951-12-18"
 death: "living"
 nationality: "American"
 occupation: ["Computer Scientist", "Network Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/af/Radia_Perlman_2009.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Radia_Perlman_2009.jpg"
+imageCredit: "Scientist-100 at English Wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Radia_Perlman"
 lastUpdated: "2026-02-21"

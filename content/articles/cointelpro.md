@@ -6,6 +6,8 @@ death: "1971-01-01"
 nationality: "United States"
 occupation: ["Government Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d8/COINTELPRO_-_Jean_Seberg.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACOINTELPRO_-_Jean_Seberg.jpg"
+imageCredit: "Richard W. Held, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/COINTELPRO"
 lastUpdated: "2026-02-26"

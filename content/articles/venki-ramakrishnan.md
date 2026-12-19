@@ -5,6 +5,8 @@ birth: "1952"
 nationality: "British, American (born in India)"
 occupation: ["Structural Biologist", "Biochemist", "Nobel Laureate", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/45/Nobel_Prize_2009-Press_Conference_KVA-08.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANobel_Prize_2009-Press_Conference_KVA-08.jpg"
+imageCredit: "Prolineserver, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Venki_Ramakrishnan"
 lastUpdated: "2026-12-19"

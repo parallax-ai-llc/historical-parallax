@@ -4,6 +4,8 @@ birth: "1987-02-08"
 nationality: "American"
 occupation: ["Drag Queen", "Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6f/Sasha_Velour_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASasha_Velour_(cropped).jpg"
+imageCredit: "Patrick Finnegan from Lafayette, IN, USA, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sasha_Velour"
 lastUpdated: "2026-03-12"

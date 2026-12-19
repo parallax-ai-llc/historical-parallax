@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Colombia"
 occupation: ["Paramilitary Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/MancusoDEA.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMancusoDEA.jpg"
+imageCredit: "DEA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Salvatore_Mancuso"
 lastUpdated: "2026-02-26"

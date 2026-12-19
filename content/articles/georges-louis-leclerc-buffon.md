@@ -5,7 +5,9 @@ birth: "1707-09-07"
 death: "1788-04-16"
 nationality: "French"
 occupation: ["Naturalist", "Mathematician", "Cosmologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a3/Fran%C3%A7ois_Hubert_Drouais_-_Portrait_of_Buffon.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Hubert_Drouais_-_Portrait_of_Buffon.jpg"
+imageCredit: "François-Hubert Drouais, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Georges-Louis_Leclerc_Buffon"
 lastUpdated: "2026-02-21"

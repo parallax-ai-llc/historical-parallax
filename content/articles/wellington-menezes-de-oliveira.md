@@ -6,6 +6,8 @@ death: "2011-04-07"
 nationality: "Brazil"
 occupation: ["Mass Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Escola_Tasso_da_Silveira.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEscola_Tasso_da_Silveira.jpg"
+imageCredit: "Shana Reis/ Governo do Estado do Rio de Janeiro, CC BY 3.0 br"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wellington_Menezes_de_Oliveira"
 lastUpdated: "2026-02-26"

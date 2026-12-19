@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Chinese"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/db/Li_Shufu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALi_Shufu.jpg"
+imageCredit: "中国新闻网, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Li_Shufu"
 lastUpdated: "2026-12-19"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Zodiac-Killer.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AZodiac-Killer.jpg"
+imageCredit: "San Francisco Police Department, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zodiac_Killer"
 lastUpdated: "2026-02-21"

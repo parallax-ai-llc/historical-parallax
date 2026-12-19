@@ -5,7 +5,9 @@ birth: "1962-03-13"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Conspiracy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/NorthwoodsMemorandum.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:NorthwoodsMemorandum.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Operation_Northwoods"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1990-07-01"
 death: "Unknown"
 nationality: "American"
 occupation: ["Painter", "Sculptor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9d/TschabalalaSelf.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:TschabalalaSelf.jpg"
+imageCredit: "Katie McCurdy, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tschabalala_Self"
 lastUpdated: "2026-02-21"

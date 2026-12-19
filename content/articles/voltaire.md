@@ -6,6 +6,8 @@ death: "1778-05-30"
 nationality: "France"
 occupation: ["Philosopher", "Writer", "Historian", "Satirist", "Playwright"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Atelier_de_Nicolas_de_Largilli%C3%A8re%2C_portrait_de_Voltaire%2C_d%C3%A9tail_%28mus%C3%A9e_Carnavalet%29_-002.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAtelier_de_Nicolas_de_Largilli%C3%A8re%2C_portrait_de_Voltaire%2C_d%C3%A9tail_(mus%C3%A9e_Carnavalet)_-002.jpg"
+imageCredit: "Nicolas de Largillière, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Voltaire"
 lastUpdated: "2025-12-29"

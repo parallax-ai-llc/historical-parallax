@@ -5,7 +5,9 @@ birth: "1944-03-19"
 death: "N/A (Imprisoned)"
 nationality: "Palestine / Jordan / United States"
 occupation: ["Assassin"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Sirhan_Sirhan.gif"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sirhan_Sirhan.gif"
+imageCredit: "California Department of Corrections, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sirhan_Sirhan"
 lastUpdated: "2026-02-21"

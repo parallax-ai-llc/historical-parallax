@@ -5,7 +5,9 @@ birth: "1948-01-01"
 death: "1994-01-01"
 nationality: "South Africa"
 occupation: ["Criminal System"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a0/Apartheid-signs-trainstation.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Apartheid-signs-trainstation.jpg"
+imageCredit: "Ernest Cole, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Apartheid_South_Africa"
 lastUpdated: "2026-02-26"

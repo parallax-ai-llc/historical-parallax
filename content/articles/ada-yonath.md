@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Israeli"
 occupation: ["Chemist", "Crystallographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cf/Ada_Yonath_2013_January_CHF.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAda_Yonath_2013_January_CHF.jpg"
+imageCredit: "Staff photographer, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ada_Yonath"
 lastUpdated: "2026-02-26"

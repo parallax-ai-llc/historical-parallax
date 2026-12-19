@@ -5,7 +5,9 @@ birth: "1981-01-01"
 death: "2015-07-08"
 nationality: "Kuwait"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/U.S_State_Department_photo_of_Muhsin_al-Fadhli.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:U.S_State_Department_photo_of_Muhsin_al-Fadhli.png"
+imageCredit: "U.S State Department, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mohsin_al-Fadhli"
 lastUpdated: "2026-02-26"

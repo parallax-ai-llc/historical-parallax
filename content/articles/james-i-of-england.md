@@ -6,6 +6,8 @@ death: "1625-03-27"
 nationality: "England"
 occupation: ["King of England", "King of Scotland", "Theologian", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/JamesIEngland.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJamesIEngland.jpg"
+imageCredit: "Attributed to John de Critz, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_VI_and_I"
 lastUpdated: "2025-12-21"

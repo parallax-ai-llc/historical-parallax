@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Central African Republic"
 occupation: ["Warlord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/58/Islamic_State_flag.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Islamic_State_flag.svg"
+imageCredit: "Yo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdoulaye_Iss%C3%A8ne"
 lastUpdated: "2026-02-26"

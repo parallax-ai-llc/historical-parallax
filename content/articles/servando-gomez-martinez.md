@@ -7,6 +7,8 @@ death: "Unknown"
 nationality: "Mexico"
 occupation: ["Drug Trafficker", "Cult Leader", "Drug Lord", "Teacher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Servando_G%C3%B3mez_Mart%C3%ADnez.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AServando_G%C3%B3mez_Mart%C3%ADnez.jpg"
+imageCredit: "cuasartv, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Servando_G%C3%B3mez_Mart%C3%ADnez"
 lastUpdated: "2026-12-19"

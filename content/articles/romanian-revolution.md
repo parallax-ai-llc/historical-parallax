@@ -6,6 +6,8 @@ death: "1989-12-25"
 nationality: "Romania"
 occupation: ["Historical Event", "Revolution", "Political"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Revolutia_Bucuresti_1989_000.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARevolutia_Bucuresti_1989_000.JPG"
+imageCredit: "Not credited, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Romanian_Revolution"
 lastUpdated: "2026-02-21"

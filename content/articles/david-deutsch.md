@@ -6,6 +6,8 @@ death: "living"
 nationality: "British-Israeli"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/04/David_Deutsch.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavid_Deutsch.jpg"
+imageCredit: "Simon Benjamin, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Deutsch"
 lastUpdated: "2026-02-21"

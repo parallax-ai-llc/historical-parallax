@@ -4,6 +4,8 @@ birth: "1990-09-27"
 nationality: "American (Japanese-born)"
 occupation: ["Singer", "Songwriter", "Multi-instrumentalist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ac/MitskiUnionChap111023_%2813_of_30%29_%2853252051563%29_%28cropped%29_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMitskiUnionChap111023_(13_of_30)_(53252051563)_(cropped)_2.jpg"
+imageCredit: "Raph_PH, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mitski"
 lastUpdated: "2026-03-12"

@@ -5,7 +5,9 @@ birth: "1917-07-14"
 death: "1994-02-05"
 nationality: "Nigerian"
 occupation: ["Painter", "Sculptor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Ben_Enonwu_working_on_a_sculpture_of_Ann_Gerrard_%281957%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ben_Enonwu_working_on_a_sculpture_of_Ann_Gerrard_(1957)_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ben_Enwonwu"
 lastUpdated: "2026-02-21"

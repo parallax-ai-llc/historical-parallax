@@ -13,6 +13,8 @@ occupation:
     "Plantation Owner",
   ]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/James_Madison.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJames_Madison.jpg"
+imageCredit: "John Vanderlyn, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Madison"
 lastUpdated: "2025-12-20"

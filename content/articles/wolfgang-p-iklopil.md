@@ -6,6 +6,8 @@ death: "2006-08-23"
 nationality: "Austria"
 occupation: ["Kidnapper"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7f/Natascha_Kampusch_-_Buchmesse_Wien_2019.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANatascha_Kampusch_-_Buchmesse_Wien_2019.JPG"
+imageCredit: "C.Stadler/Bwag, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wolfgang_P%C5%99iklopil"
 lastUpdated: "2026-02-26"

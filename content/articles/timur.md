@@ -5,7 +5,9 @@ birth: "1336-04-09"
 death: "1405-02-18"
 nationality: "Uzbekistan"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/00/Timur_reconstruction03.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Timur_reconstruction03.jpg"
+imageCredit: "user:shakko, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Timur"
 lastUpdated: "2026-02-26"

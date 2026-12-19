@@ -5,7 +5,9 @@ birth: "1742-01-01"
 death: "1775-01-21"
 nationality: "Russia"
 occupation: ["Rebel Leader", "Impostor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Yemelyan_Pugachev_%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yemelyan_Pugachev_(2).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yemelyan_Pugachev"
 lastUpdated: "2026-02-26"

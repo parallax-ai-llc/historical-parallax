@@ -6,6 +6,8 @@ birth: "1981-10-03"
 nationality: "Swedish"
 occupation: ["Footballer", "Athlete", "Executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Zlatan_Ibrahimovi%C4%87_June_2018.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AZlatan_Ibrahimovi%C4%87_June_2018.jpg"
+imageCredit: "Meghdad Madadi, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zlatan_Ibrahimovi%C4%87"
 lastUpdated: "2026-12-19"

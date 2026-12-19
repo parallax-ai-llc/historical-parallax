@@ -5,7 +5,9 @@ birth: "1938-01-13"
 death: "N/A (Imprisoned)"
 nationality: "Italy"
 occupation: ["Mafia Boss"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/29/Nitto_Santapaola.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nitto_Santapaola.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Benedetto_Santapaola"
 lastUpdated: "2026-02-21"

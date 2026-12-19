@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japan"
 occupation: ["Corporate Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Takata_%28Unternehmen%29_logo.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATakata_(Unternehmen)_logo.svg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Takata_Airbag_Scandal"
 lastUpdated: "2026-02-26"

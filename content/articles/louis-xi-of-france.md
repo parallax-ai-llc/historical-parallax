@@ -6,6 +6,8 @@ death: "1483-08-30"
 nationality: "France"
 occupation: ["King of France", "Political Reformer", "Military Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/39/Louis_XI_of_France.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALouis_XI_of_France.jpg"
+imageCredit: "After Jean Fouquet, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Louis_XI"
 lastUpdated: "2025-12-20"

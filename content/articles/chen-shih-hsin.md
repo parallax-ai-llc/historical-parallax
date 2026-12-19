@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Taiwanese"
 occupation: ["Athlete", "Olympic Champion", "Taekwondo"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/2006TaiwanSportEliteAwards_SSChen.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2006TaiwanSportEliteAwards_SSChen.jpg"
+imageCredit: "Rico Shen, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chen_Shih-hsin"
 lastUpdated: "2026-02-26"

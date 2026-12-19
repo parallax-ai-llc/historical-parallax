@@ -5,7 +5,9 @@ birth: "1914-11-09"
 death: "2009-06-01"
 nationality: "American"
 occupation: ["Priest", "Eco-Theologian", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c9/Thomas_Berry.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Thomas_Berry.jpg"
+imageCredit: "Caroline Webb, http://caroline-webb.com/, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thomas_Berry"
 lastUpdated: "2026-02-21"

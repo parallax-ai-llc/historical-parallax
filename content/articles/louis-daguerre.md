@@ -5,7 +5,9 @@ birth: "1787-11-18"
 death: "1851-07-10"
 nationality: "French"
 occupation: ["Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Louis_Daguerre_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Louis_Daguerre_2.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Louis_Daguerre"
 lastUpdated: "2026-02-26"

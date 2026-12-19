@@ -6,6 +6,8 @@ death: "1894-02-06"
 nationality: "Austrian"
 occupation: ["Surgeon", "Educator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Theodor-Billroth-crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATheodor-Billroth-crop.jpg"
+imageCredit: "Theodor-Billroth.jpg: Fotograf Erich Conrad derivative work: Materialscientist, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theodor_Billroth"
 lastUpdated: "2026-02-21"

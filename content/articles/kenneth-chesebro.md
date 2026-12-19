@@ -5,7 +5,9 @@ birth: "1962-01-01"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Election Conspirator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Kenneth_Chesebro_mugshot.webp"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kenneth_Chesebro_mugshot.webp"
+imageCredit: "Fulton County Sheriff's Office, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kenneth_Chesebro"
 lastUpdated: "2026-02-26"

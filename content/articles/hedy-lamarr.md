@@ -6,6 +6,8 @@ death: "2000-01-19"
 nationality: "Austrian-American"
 occupation: ["Inventor", "Actress"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Hedy_Lamarr_Publicity_Photo_for_The_Heavenly_Body_1944.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHedy_Lamarr_Publicity_Photo_for_The_Heavenly_Body_1944.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hedy_Lamarr"
 lastUpdated: "2026-02-21"

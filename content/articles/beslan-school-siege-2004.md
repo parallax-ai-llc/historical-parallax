@@ -6,7 +6,9 @@ location: "Beslan, North Ossetia, Russia"
 coordinates: [44.5369, 43.1843]
 category: ["Terrorism", "Russia", "Chechnya", "School"]
 casualties: "334 killed (186 children); 783 injured"
-image: "https://upload.wikimedia.org/wikipedia/en/thumb/8/87/Beslan_school_No1_after_assault.jpg/800px-Beslan_school_No1_after_assault.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/Beslan_foto_pogibshih.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Beslan_foto_pogibshih.jpg"
+imageCredit: "Leon, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Beslan_school_siege"
 lastUpdated: "2025-12-22"

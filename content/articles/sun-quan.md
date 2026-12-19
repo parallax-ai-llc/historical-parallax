@@ -6,6 +6,8 @@ death: "252-05-21"
 nationality: "China"
 occupation: ["Emperor", "Military Commander", "State Founder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Sun_Quan_Tang.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASun_Quan_Tang.jpg"
+imageCredit: "Yan Liben, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sun_Quan"
 lastUpdated: "2025-12-21"

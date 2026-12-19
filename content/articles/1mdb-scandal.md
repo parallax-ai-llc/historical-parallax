@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Malaysia"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/%28139_of_160%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A(139_of_160)_(cropped).jpg"
+imageCredit: "Sanson, Nicolas (1600-1667). Cartographe Idrīsī, Muḥammad ibn Muḥammad al-Šarīf Abū ʿAbd Allâh al- (1100?-1165?). Auteur, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/1MDB_Scandal"
 lastUpdated: "2026-02-26"

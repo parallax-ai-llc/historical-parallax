@@ -6,6 +6,8 @@ death: "1993-09-13"
 nationality: "United States"
 occupation: ["Historical Event", "Treaty", "Peace Agreement"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Bill_Clinton%2C_Yitzhak_Rabin%2C_Yasser_Arafat_at_the_White_House_1993-09-13.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABill_Clinton%2C_Yitzhak_Rabin%2C_Yasser_Arafat_at_the_White_House_1993-09-13.jpg"
+imageCredit: "Vince Musi / The White House, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oslo_Accords"
 lastUpdated: "2026-02-21"

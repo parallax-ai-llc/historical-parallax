@@ -5,7 +5,9 @@ birth: "1090-01-01"
 death: "1153-08-20"
 nationality: "French"
 occupation: ["Abbot", "Theologian", "Mystic"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/San_Bernardo%2C_de_Juan_Correa_de_Vivar_%28Museo_del_Prado%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:San_Bernardo%2C_de_Juan_Correa_de_Vivar_(Museo_del_Prado).jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bernard_of_Clairvaux"
 lastUpdated: "2026-02-21"

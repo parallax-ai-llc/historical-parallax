@@ -4,6 +4,8 @@ birth: "1986-05-28"
 nationality: "American"
 occupation: ["Professional Wrestler"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Seth_Rollins_July_2019.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASeth_Rollins_July_2019.jpg"
+imageCredit: "Super Festivals, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Seth_Rollins"
 lastUpdated: "2026-03-12"

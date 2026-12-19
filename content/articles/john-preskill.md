@@ -5,7 +5,9 @@ birth: "1953-01-14"
 death: "Unknown"
 nationality: "American"
 occupation: ["Physicist", "Quantum information scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/29/John_preskill_in_2026.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:John_preskill_in_2026.jpg"
+imageCredit: "Cmichel67, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Preskill"
 lastUpdated: "2026-02-21"

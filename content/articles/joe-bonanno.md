@@ -6,6 +6,8 @@ death: "2002-05-11"
 nationality: "Italy / United States"
 occupation: ["Mafia Boss"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Joseph_Bonanno_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJoseph_Bonanno_(cropped).jpg"
+imageCredit: "U.S. Federal Government, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Bonanno"
 lastUpdated: "2026-02-26"

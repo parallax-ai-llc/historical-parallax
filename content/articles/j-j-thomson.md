@@ -6,6 +6,8 @@ death: "1940-08-30"
 nationality: "United Kingdom"
 occupation: ["Physicist", "Cavendish Professor of Experimental Physics", "Master of Trinity College, Cambridge"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/J.J_Thomson.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJ.J_Thomson.jpg"
+imageCredit: "Not Mentioned, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/J._J._Thomson"
 lastUpdated: "2026-12-19"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Painter", "Sculptor", "Installation Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Kara_Walker_Interview_Camden_Arts_Centre_01.47_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKara_Walker_Interview_Camden_Arts_Centre_01.47_(cropped).jpg"
+imageCredit: "studio international, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kara_Walker"
 lastUpdated: "2026-02-21"

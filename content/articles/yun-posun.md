@@ -5,6 +5,8 @@ birth: "1897-08-26"
 nationality: "South Korea"
 occupation: ["Politician", "Independence Activist", "2nd President of South Korea"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Yun_Bo-seon.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYun_Bo-seon.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yun_Posun"
 lastUpdated: "2025-12-21"

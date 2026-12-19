@@ -6,6 +6,8 @@ death: "0397-01-01"
 nationality: "Roman"
 occupation: ["Bishop", "Theologian", "Church Father"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/74/AmbroseOfMilan_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAmbroseOfMilan_(cropped).jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ambrose_of_Milan"
 lastUpdated: "2026-02-21"

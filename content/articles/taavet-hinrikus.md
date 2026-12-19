@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Estonian"
 occupation: ["Entrepreneur", "Fintech"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Wise_logo_light-on-dark.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWise_logo_light-on-dark.png"
+imageCredit: "Wise PLC, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Taavet_Hinrikus"
 lastUpdated: "2026-02-21"

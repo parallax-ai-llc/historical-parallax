@@ -6,6 +6,8 @@ death: "1969-09-08"
 nationality: "French"
 occupation: ["Explorer", "Writer", "Buddhist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Alexandra_David-Neels.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlexandra_David-Neels.jpg"
+imageCredit: "Preus museum, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alexandra_David-N%C3%A9el"
 lastUpdated: "2026-02-26"

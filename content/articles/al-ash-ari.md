@@ -5,7 +5,9 @@ birth: "0874-01-01"
 death: "0936-01-01"
 nationality: "Iraqi"
 occupation: ["Theologian"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Imam_Ab%C5%AB_al-%E1%B8%A4asan_al-Ash%CA%BFar%C4%AB%2C_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Imam_Ab%C5%AB_al-%E1%B8%A4asan_al-Ash%CA%BFar%C4%AB%2C_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Al-Ash'ari"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1193-03-04"
 nationality: "Kurdistan"
 occupation: ["Historical Figure"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fa/ISN_00015_Zia_Ul_Shaq.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AISN_00015_Zia_Ul_Shaq.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Salahuddin_Ayubi"
 lastUpdated: "2026-02-26"

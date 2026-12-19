@@ -5,7 +5,9 @@ birth: "1990-10-16"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Naser_Jason_Abdo_-_U.S._Army_photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Naser_Jason_Abdo_-_U.S._Army_photo.jpg"
+imageCredit: "U.S. Army, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Naser_Jason_Abdo"
 lastUpdated: "2026-02-26"

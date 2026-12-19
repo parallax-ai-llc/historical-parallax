@@ -6,6 +6,9 @@ occupation: ["Actress"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Priyamani"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/20/Priyamani_at_Filmfare_Awards_South_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Priyamani_at_Filmfare_Awards_South_(cropped).jpg"
+imageCredit: "Bollywood Hungama, CC BY 3.0"
 ---
 
 ## Summary

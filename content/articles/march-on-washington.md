@@ -5,7 +5,9 @@ birth: "1963-08-28"
 death: "1963-08-28"
 nationality: "United States"
 occupation: ["Historical Event", "Social Movement", "Civil Rights"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Civil_rights_march_on_Washington%2C_D.C._from_Lincoln_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Civil_rights_march_on_Washington%2C_D.C._from_Lincoln_(cropped).jpg"
+imageCredit: "This photograph was made by Rowland Scherman at the March on Washington. The negatives are in the custody of the Nationa, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/March_on_Washington"
 lastUpdated: "2026-02-21"

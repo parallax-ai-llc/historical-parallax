@@ -5,7 +5,9 @@ birth: "1961-06-01"
 death: "2023-08-23"
 nationality: "Russia"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7f/%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D0%B9_%D0%9F%D1%80%D0%B8%D0%B3%D0%BE%D0%B6%D0%B8%D0%BD_%2809-08-2016%29_%28cropped_2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D0%B9_%D0%9F%D1%80%D0%B8%D0%B3%D0%BE%D0%B6%D0%B8%D0%BD_(09-08-2016)_(cropped_2).jpg"
+imageCredit: "Михаил Метцель / ТАСС, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yevgeny_Prigozhin"
 lastUpdated: "2026-02-21"

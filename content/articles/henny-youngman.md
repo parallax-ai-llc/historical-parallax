@@ -5,6 +5,8 @@ death: "1998-02-24"
 nationality: "British-American"
 occupation: ["Comedian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/23/Henny_Youngman.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHenny_Youngman.jpg"
+imageCredit: "GAC-General Artists Corporation-management, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henny_Youngman"
 lastUpdated: "2026-03-12"

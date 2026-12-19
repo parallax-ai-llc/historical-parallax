@@ -6,6 +6,8 @@ death: "1830-06-25"
 nationality: "American"
 occupation: ["Surgeon"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Ephraim_McDowell.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEphraim_McDowell.jpg"
+imageCredit: "P. H. Davenport, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ephraim_McDowell"
 lastUpdated: "2026-02-21"

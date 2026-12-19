@@ -6,6 +6,8 @@ death: "1942-05-27"
 nationality: "China"
 occupation: ["Intellectual", "Revolutionary", "Educator", "Political Activist", "Writer", "Editor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Chen_Duxiu4.jpg/485px-Chen_Duxiu4.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChen_Duxiu4.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chen_Duxiu"
 lastUpdated: "2025-12-20"

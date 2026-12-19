@@ -6,6 +6,8 @@ death: "46-09-26"
 nationality: "Gaul"
 occupation: ["Chieftain", "Military Commander", "King of the Arverni"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Statue_Vercingetorix_Alesia.jpg/800px-Statue_Vercingetorix_Alesia.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AStatue_Vercingetorix_Alesia.jpg"
+imageCredit: "Unknown author, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vercingetorix"
 lastUpdated: "2025-12-25"

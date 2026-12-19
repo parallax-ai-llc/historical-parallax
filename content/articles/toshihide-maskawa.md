@@ -5,7 +5,9 @@ birth: "1940-02-07"
 death: "2021-07-23"
 nationality: "Japanese"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/27/Toshihide_Masukawa-press_conference_Dec_07th%2C_2008-2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Toshihide_Masukawa-press_conference_Dec_07th%2C_2008-2.jpg"
+imageCredit: "Prolineserver, GFDL 1.2"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Toshihide_Maskawa"
 lastUpdated: "2026-02-21"

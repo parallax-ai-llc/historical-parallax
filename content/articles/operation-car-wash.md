@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Brazil"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Montagem_Lava_Jato.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Montagem_Lava_Jato.jpg"
+imageCredit: "Bageense, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Operation_Car_Wash"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "2012-09-03"
 nationality: "Colombia"
 occupation: ["Drug Lord", "Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Griselda_Blanco_Medellin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGriselda_Blanco_Medellin.jpg"
+imageCredit: "Metro Dade Police Department, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Griselda_Blanco"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Brazil"
 occupation: ["Corrupt Businessman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/88/Joesley_Batista_presta_depoimento_na_Pol%C3%ADcia_Federal_em_SP_4_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJoesley_Batista_presta_depoimento_na_Pol%C3%ADcia_Federal_em_SP_4_(cropped).jpg"
+imageCredit: "Agência Brasil Fotografias, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joesley_Batista"
 lastUpdated: "2026-02-26"

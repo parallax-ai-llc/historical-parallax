@@ -5,7 +5,9 @@ birth: "1992-04-11"
 death: "2018-03-23"
 nationality: "France"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Aude-Position.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Aude-Position.svg"
+imageCredit: "Marmelad, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Redouane_Lakdim"
 lastUpdated: "2026-02-26"

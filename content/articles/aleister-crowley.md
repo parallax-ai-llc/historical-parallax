@@ -5,7 +5,9 @@ birth: "1875-10-12"
 death: "1947-12-01"
 nationality: "British"
 occupation: ["Occultist", "Author", "Mystic"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/40/Aleister_Crowley%2C_thinker.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Aleister_Crowley%2C_thinker.jpg"
+imageCredit: "Aleister Crowley, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aleister_Crowley"
 lastUpdated: "2026-02-21"

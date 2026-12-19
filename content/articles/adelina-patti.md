@@ -5,6 +5,8 @@ death: "1919-09-27"
 nationality: "Italian"
 occupation: ["Opera Singer", "Soprano"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/19/Adelina_Patti_%28carte_de_visite%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAdelina_Patti_(carte_de_visite).jpg"
+imageCredit: "Unidentified photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adelina_Patti"
 lastUpdated: "2026-03-12"

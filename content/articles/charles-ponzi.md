@@ -6,6 +6,8 @@ death: "1949-01-18"
 nationality: "Italy / United States"
 occupation: ["Fraudster", "Con Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Ponzi1920.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APonzi1920.jpg"
+imageCredit: "The original uploader was Mgreason at English Wikipedia., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Ponzi"
 lastUpdated: "2026-02-21"

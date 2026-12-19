@@ -6,6 +6,8 @@ birth: "1985-09-09"
 nationality: "Croatian"
 occupation: ["Footballer", "Midfielder", "Athlete", "Football Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Ofrenda_de_la_Liga_y_la_Champions-57-L.Mill%C3%A1n_%2852109310843%29_%28Luka_Modri%C4%87%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOfrenda_de_la_Liga_y_la_Champions-57-L.Mill%C3%A1n_(52109310843)_(Luka_Modri%C4%87).jpg"
+imageCredit: "Fotografías Archimadrid.es, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luka_Modri%C4%87"
 lastUpdated: "2026-12-19"

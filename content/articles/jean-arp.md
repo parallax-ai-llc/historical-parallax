@@ -6,6 +6,8 @@ death: "1966-06-07"
 nationality: "French-German"
 occupation: ["Sculptor", "Painter", "Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Hans_Arp.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHans_Arp.JPG"
+imageCredit: "Original uploader was Vincent Steenberg at nl.wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean_Arp"
 lastUpdated: "2026-02-21"

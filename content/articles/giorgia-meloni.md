@@ -5,6 +5,8 @@ birth: "1977-01-15"
 nationality: "Italy"
 occupation: ["Politician", "Prime Minister", "Journalist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Giorgia_Meloni_Official_2024_%28cropped%29.jpg/800px-Giorgia_Meloni_Official_2024_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGiorgia_Meloni_Official_2024_(cropped).jpg"
+imageCredit: "Governo Italiano, CC BY 3.0 it"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giorgia_Meloni"
 lastUpdated: "2025-12-20"

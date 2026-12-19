@@ -5,7 +5,9 @@ birth: "1923-03-14"
 death: "1971-07-26"
 nationality: "American"
 occupation: ["Photographer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/af/Diane_Nemerov_circa_1941.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Diane_Nemerov_circa_1941.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diane_Arbus"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Burundi"
 occupation: ["Rebel Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/Agathon_Rwasa.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAgathon_Rwasa.png"
+imageCredit: "RTNB Burundi, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Agathon_Rwasa"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1926-04-08"
 death: "2024-06-03"
 nationality: "German"
 occupation: ["Theologian", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/59/J%C3%BCrgen_Moltmann_im_Hospitalhof_Stuttgart._M%C3%A4rz_2016_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:J%C3%BCrgen_Moltmann_im_Hospitalhof_Stuttgart._M%C3%A4rz_2016_(cropped).jpg"
+imageCredit: "Maeterlinck, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/J%C3%BCrgen_Moltmann"
 lastUpdated: "2026-02-21"

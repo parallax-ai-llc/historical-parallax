@@ -5,7 +5,9 @@ birth: "1954-08-30"
 death: "Unknown"
 nationality: "Indian"
 occupation: ["Politician", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/78/Ravi_Shankar_Prasad_At_Office.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ravi_Shankar_Prasad_At_Office.jpg"
+imageCredit: "Vamdevtewari, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ravi_Shankar_Prasad"
 lastUpdated: "2026-02-26"

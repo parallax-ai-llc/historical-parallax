@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indonesia"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Abu_Bakar_Ba%27asyir_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAbu_Bakar_Ba'asyir_2011.jpg"
+imageCredit: "South Jakarta District Attorney Service, Indonesia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abu_Bakar_Bashir"
 lastUpdated: "2026-02-26"

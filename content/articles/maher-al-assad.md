@@ -5,7 +5,9 @@ birth: "1967-12-08"
 death: "Unknown"
 nationality: "Syria"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/Maher_al-Assad.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Maher_al-Assad.jpg"
+imageCredit: "M.naddaf at English Wikipedia, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maher_al-Assad"
 lastUpdated: "2026-02-26"

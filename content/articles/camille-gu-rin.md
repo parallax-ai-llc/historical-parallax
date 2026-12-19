@@ -5,7 +5,9 @@ birth: "1872-12-22"
 death: "1961-06-09"
 nationality: "French"
 occupation: ["Veterinarian", "Biologist", "Microbiologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Gu%C3%A9rin%2C_Jean_Marie_Camille_CIPB1912_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gu%C3%A9rin%2C_Jean_Marie_Camille_CIPB1912_(cropped).jpg"
+imageCredit: "Unknown author, Licence Ouverte"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Camille_Gu%C3%A9rin"
 lastUpdated: "2026-02-21"

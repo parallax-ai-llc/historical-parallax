@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Cybercriminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/LAPSUS%24.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALAPSUS%24.jpg"
+imageCredit: "JohnHartTech, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arion_Kurtaj"
 lastUpdated: "2026-02-26"

@@ -5,6 +5,8 @@ birth: "1971-10-20"
 nationality: "United States"
 occupation: ["Rapper", "Singer", "Songwriter", "Actor", "Media Personality", "Entrepreneur", "Record Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Snoop_Dogg_2019_by_Glenn_Francis.jpg/1200px-Snoop_Dogg_2019_by_Glenn_Francis.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASnoop_Dogg_2019_by_Glenn_Francis.jpg"
+imageCredit: "Toglenn, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Snoop_Dogg"
 lastUpdated: "2025-12-31"

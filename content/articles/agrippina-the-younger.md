@@ -5,7 +5,9 @@ birth: "0015-11-06"
 death: "0059-03-23"
 nationality: "Roman Empire"
 occupation: ["Historical Criminal", "Poisoner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/db/Rome_Agrippina_Minor.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rome_Agrippina_Minor.jpg"
+imageCredit: "Anonymous (Rome)Unknown author, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Agrippina_the_Younger"
 lastUpdated: "2026-02-26"

@@ -4,6 +4,8 @@ birth: "1991-07-25"
 nationality: "American (Turkish-born)"
 occupation: ["Streamer", "Political Commentator", "Content Creator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Hasan_Piker_10.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHasan_Piker_10.png"
+imageCredit: "Esfand, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hasan_Piker"
 lastUpdated: "2026-03-11"

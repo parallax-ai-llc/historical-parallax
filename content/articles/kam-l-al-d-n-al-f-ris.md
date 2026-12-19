@@ -5,7 +5,9 @@ birth: "1267-01-01"
 death: "1319-01-01"
 nationality: "Persian"
 occupation: ["Physicist", "Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Kamal-1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kamal-1.jpg"
+imageCredit: "Kamal al-Din al-Hasan ibn Ali ibn al-Hasan al-Farisi (1267-1318) Photo: Kamal al-Din al-Hasan ibn Ali ibn al-Hasan al-Fa, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kam%C4%81l_al-D%C4%ABn_al-F%C4%81ris%C4%AB"
 lastUpdated: "2026-02-21"

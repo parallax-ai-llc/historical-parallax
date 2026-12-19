@@ -5,7 +5,9 @@ birth: "1917-10-15"
 death: "1998-11-04"
 nationality: "American"
 occupation: ["Inventor", "Entrepreneur"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/US_4169534_garment_hanger.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:US_4169534_garment_hanger.jpg"
+imageCredit: "Marion Donovan, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marion_Donovan"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1934-07-17"
 death: "2023-10-01"
 nationality: "Filipino-Chinese"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/66/Lucio_Tan_-_2018_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lucio_Tan_-_2018_(cropped).jpg"
+imageCredit: "U.S. Embassy in the Philipines, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lucio_Tan"
 lastUpdated: "2026-02-21"

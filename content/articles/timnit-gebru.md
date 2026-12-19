@@ -5,7 +5,9 @@ birth: "1983-01-01"
 death: "living"
 nationality: "Ethiopian-American"
 occupation: ["Computer Scientist", "AI Ethics Researcher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Timnit_Gebru_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Timnit_Gebru_crop.jpg"
+imageCredit: "TechCrunch, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Timnit_Gebru"
 lastUpdated: "2026-02-21"

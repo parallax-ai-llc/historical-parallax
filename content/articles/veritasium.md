@@ -6,6 +6,9 @@ occupation: ["YouTuber", "Science Communicator", "Filmmaker"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Veritasium"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/98/Veritasium_square_logo.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Veritasium_square_logo.png"
+imageCredit: "Derek Muller, Public domain"
 ---
 
 ## Summary

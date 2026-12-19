@@ -6,6 +6,8 @@ death: "1883-04-30"
 nationality: "France"
 occupation: ["Painter", "Artist", "Printmaker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Edouard_Manet_037.jpg/440px-Edouard_Manet_037.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Edouard_Manet_037.jpg"
+imageCredit: "Édouard Manet, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Édouard_Manet"
 lastUpdated: "2025-12-29"

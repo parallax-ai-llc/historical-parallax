@@ -5,7 +5,9 @@ birth: "1954-01-29"
 death: "N/A"
 nationality: "Jamaican-British"
 occupation: ["Spiritual Teacher", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Mooji_Wikipedia_Photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mooji_Wikipedia_Photo.jpg"
+imageCredit: "Florentinawn, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mooji"
 lastUpdated: "2026-02-21"

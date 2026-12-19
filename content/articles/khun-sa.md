@@ -5,7 +5,9 @@ birth: "1934-02-17"
 death: "2007-10-26"
 nationality: "Myanmar"
 occupation: ["Drug Lord", "Warlord", "Insurgent Leader"]
-image: "https://upload.wikimedia.org/wikipedia/en/9/9c/Khun_Sa.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9e/Khun_Sa_%289to12%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Khun_Sa_(9to12).jpg"
+imageCredit: "Stephen Rice, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Khun_Sa"
 lastUpdated: "2026-01-08"

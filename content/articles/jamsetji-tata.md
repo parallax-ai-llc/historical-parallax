@@ -5,7 +5,9 @@ birth: "1839-03-03"
 death: "1904-05-19"
 nationality: "Indian"
 occupation: ["Industrialist", "Philanthropist", "Entrepreneur"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/Sir_J._N._Tata_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sir_J._N._Tata_(cropped).jpg"
+imageCredit: "Unknown Publisher, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jamsetji_Tata"
 lastUpdated: "2026-12-19"

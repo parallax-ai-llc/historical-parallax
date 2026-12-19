@@ -5,7 +5,9 @@ birth: "1960-11-02"
 death: "Unknown"
 nationality: "Bosnia and Herzegovina"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a3/Tihomir_Bla%C5%A1ki%C4%87.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tihomir_Bla%C5%A1ki%C4%87.jpg"
+imageCredit: "ICTY, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tihomir_Bla%C5%A1ki%C4%87"
 lastUpdated: "2026-02-26"

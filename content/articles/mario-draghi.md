@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Italian"
 occupation: ["Banker", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Mario_Draghi_2021_cropped.jpg/800px-Mario_Draghi_2021_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mario_Draghi_2021_cropped.jpg"
+imageCredit: "Presidenza della Repubblica, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mario_Draghi"
 lastUpdated: "2026-02-21"

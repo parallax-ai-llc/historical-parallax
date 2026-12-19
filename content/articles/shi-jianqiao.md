@@ -6,6 +6,8 @@ death: "1979-01-01"
 nationality: "China"
 occupation: ["Assassin", "Historical Figure"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c7/Shijianqiao.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShijianqiao.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shi_Jianqiao"
 lastUpdated: "2026-02-26"

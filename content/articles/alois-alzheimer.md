@@ -6,6 +6,8 @@ death: "1915-12-19"
 nationality: "German"
 occupation: ["Psychiatrist", "Neuropathologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fb/Alois_Alzheimer_002.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlois_Alzheimer_002.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alois_Alzheimer"
 lastUpdated: "2026-02-21"

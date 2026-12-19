@@ -6,6 +6,8 @@ death: "2024-03-26"
 nationality: "United States"
 occupation: ["Infrastructure Disaster", "Ship Collision"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Francis_Scott_Key_Bridge_and_Cargo_Ship_Dali_NTSB_view_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFrancis_Scott_Key_Bridge_and_Cargo_Ship_Dali_NTSB_view_(cropped).jpg"
+imageCredit: "NTSBgov, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Francis_Scott_Key_Bridge_collapse"
 lastUpdated: "2026-10-02"

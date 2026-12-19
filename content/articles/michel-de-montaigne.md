@@ -6,6 +6,8 @@ death: "1592-09-13"
 nationality: "France"
 occupation: ["Philosopher", "Essayist", "Statesman", "Jurist", "Mayor of Bordeaux"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5a/Portrait_of_Michel_de_Montaigne%2C_circa_unknown.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_Michel_de_Montaigne%2C_circa_unknown.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michel_de_Montaigne"
 lastUpdated: "2025-12-29"

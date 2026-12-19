@@ -5,6 +5,8 @@ date: "1995-07-11"
 location: "Srebrenica and surrounding areas, Bosnia and Herzegovina"
 category: ["Historical Event", "Genocide", "Ethnic Cleansing", "Balkan Wars"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Srebrenica_massacre_memorial_gravestones_2009_1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Srebrenica_massacre_memorial_gravestones_2009_1.jpg"
+imageCredit: "Michael Büker, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Srebrenica_massacre"
 lastUpdated: "2025-12-21"

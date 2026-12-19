@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Libya"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Ahmed_Abu_Khattala_2014_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAhmed_Abu_Khattala_2014_(cropped).jpg"
+imageCredit: "U.S. Special Operations forces, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ahmed_Abu_Khattala"
 lastUpdated: "2026-02-26"

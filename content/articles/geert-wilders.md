@@ -5,7 +5,9 @@ birth: "1963-09-06"
 death: "Unknown"
 nationality: "Netherlands"
 occupation: ["Convicted Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Cumbre_de_Madrid_8_de_Febrero_-_54314677909_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Cumbre_de_Madrid_8_de_Febrero_-_54314677909_(cropped).jpg"
+imageCredit: "Vox España, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Geert_Wilders"
 lastUpdated: "2026-02-26"

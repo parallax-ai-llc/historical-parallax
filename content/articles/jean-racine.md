@@ -6,6 +6,8 @@ death: "1699-04-21"
 nationality: "France"
 occupation: ["Playwright", "Poet", "Royal Historiographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Jean-Baptiste_Racine.PNG/586px-Jean-Baptiste_Racine.PNG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Racine.PNG"
+imageCredit: "After Jean-Baptiste Santerre, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean_Racine"
 lastUpdated: "2025-12-29"

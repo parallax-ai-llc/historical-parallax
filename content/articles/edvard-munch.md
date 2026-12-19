@@ -6,6 +6,8 @@ death: "1944-01-23"
 nationality: "Norway"
 occupation: ["Painter", "Printmaker", "Expressionist Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Edvard_Munch_1921.jpg/800px-Edvard_Munch_1921.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Edvard_Munch_1921.jpg"
+imageCredit: "Anders Beer Wilse, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edvard_Munch"
 lastUpdated: "2025-12-29"

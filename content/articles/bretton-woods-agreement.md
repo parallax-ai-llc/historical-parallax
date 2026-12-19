@@ -5,7 +5,9 @@ birth: "1944-07-22"
 death: "1944-07-22"
 nationality: "United States"
 occupation: ["Historical Event", "Treaty", "Economic Agreement"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5c/Great_Seal_of_the_United_States_%28obverse%29.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Great_Seal_of_the_United_States_(obverse).svg"
+imageCredit: "U.S. Government, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bretton_Woods_Agreement"
 lastUpdated: "2026-02-21"

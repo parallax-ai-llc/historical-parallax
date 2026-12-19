@@ -5,7 +5,9 @@ birth: "1952-01-01"
 death: "Unknown"
 nationality: "South Sudan"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Riek_Machar_VOA_photo_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Riek_Machar_VOA_photo_(cropped).jpg"
+imageCredit: "Hannah McNeish, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Riek_Machar"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1956-06-27"
 death: "living"
 nationality: "Saudi"
 occupation: ["Astronaut", "Pilot"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/HRH_Prince_Sultan_bin_Salman_bin_Abdulaziz_Al-Saud%2C_the_Chairman_%26_President_of_the_Saudi_Commission_for_Tourism_and_National_Heritage_%2826006959140%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:HRH_Prince_Sultan_bin_Salman_bin_Abdulaziz_Al-Saud%2C_the_Chairman_%26_President_of_the_Saudi_Commission_for_Tourism_and_National_Heritage_(26006959140).jpg"
+imageCredit: "World Travel &amp; Tourism Council, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sultan_bin_Salman"
 lastUpdated: "2026-02-26"

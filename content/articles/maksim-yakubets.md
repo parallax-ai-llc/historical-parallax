@@ -5,7 +5,9 @@ birth: "1987-05-15"
 death: "Unknown"
 nationality: "Russia"
 occupation: ["Cybercriminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/58/Maksim_Yakubets.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Maksim_Yakubets.jpg"
+imageCredit: "U.S. Department of Justice, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maksim_Yakubets"
 lastUpdated: "2026-02-26"

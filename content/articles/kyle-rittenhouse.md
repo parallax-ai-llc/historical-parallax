@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Controversial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/Kyle_Rittenhouse_by_Gage_Skidmore.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKyle_Rittenhouse_by_Gage_Skidmore.jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kyle_Rittenhouse"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1098-01-01"
 death: "1179-09-17"
 nationality: "German"
 occupation: ["Polymath", "Physician", "Naturalist", "Abbess"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Hildegard_von_Bingen.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hildegard_of_Bingen"
 lastUpdated: "2026-02-21"

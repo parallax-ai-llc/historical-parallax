@@ -6,6 +6,8 @@ death: "1993-04-19"
 nationality: "United States"
 occupation: ["Cult Leader", "Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/18/David_koresh.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavid_koresh.jpg"
+imageCredit: "McLennan County Sheriff's Office., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Koresh"
 lastUpdated: "2026-02-26"

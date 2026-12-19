@@ -6,6 +6,9 @@ occupation: ["Film Director", "Screenwriter", "Actress"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emerald_Fennell"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Emerald_Fennell%2C_2023_%281%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Emerald_Fennell%2C_2023_(1).jpg"
+imageCredit: "Margaret Gardiner, CC BY 3.0"
 ---
 
 ## Summary

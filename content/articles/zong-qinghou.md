@@ -5,7 +5,9 @@ birth: "1945-12-01"
 death: "2024-02-25"
 nationality: "Chinese"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Zong_Qinghou.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zong_Qinghou.png"
+imageCredit: "中国新闻社, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zong_Qinghou"
 lastUpdated: "2026-02-21"

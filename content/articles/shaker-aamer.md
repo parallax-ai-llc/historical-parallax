@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Saudi Arabia"
 occupation: ["Guantanamo Detainee"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/ISN_00239%2C_Shaker_Aamer.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AISN_00239%2C_Shaker_Aamer.jpg"
+imageCredit: "JTF-GTMO, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shaker_Aamer"
 lastUpdated: "2026-02-26"

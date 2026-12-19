@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Afghanistan"
 occupation: ["War Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Kunduz_MSF_Trauma_Center_-_location_map_-_01.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKunduz_MSF_Trauma_Center_-_location_map_-_01.png"
+imageCredit: "© OpenStreetMap contributors, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kunduz_Hospital_Strike"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1899-09-23"
 death: "1988-04-17"
 nationality: "American"
 occupation: ["Sculptor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Louise_Nevelson_1976.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Louise_Nevelson_1976.jpg"
+imageCredit: "Lynn Gilbert, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Louise_Nevelson"
 lastUpdated: "2026-02-21"

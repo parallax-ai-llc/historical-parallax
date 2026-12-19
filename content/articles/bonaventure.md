@@ -5,7 +5,9 @@ birth: "1221-01-01"
 death: "1274-07-15"
 nationality: "Italian"
 occupation: ["Cardinal", "Theologian", "Philosopher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Fran%C3%A7ois%2C_Claude_%28dit_Fr%C3%A8re_Luc%29_-_Saint_Bonaventure.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois%2C_Claude_(dit_Fr%C3%A8re_Luc)_-_Saint_Bonaventure.jpg"
+imageCredit: "Claude François, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bonaventure"
 lastUpdated: "2026-02-21"

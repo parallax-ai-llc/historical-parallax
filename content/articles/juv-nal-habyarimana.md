@@ -6,6 +6,8 @@ death: "1994-04-06"
 nationality: "Rwanda"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Juv%C3%A9nal_Habyarimana_%281980%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJuv%C3%A9nal_Habyarimana_(1980).jpg"
+imageCredit: "DF-SC-83-02204.jpg: Templeton derivative work: César, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Juv%C3%A9nal_Habyarimana"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1972-12-07"
 death: "Unknown"
 nationality: "Austrian"
 occupation: ["Athlete", "Olympic Champion", "Alpine Skier"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/Hermann_Maier_%28Gala-Nacht_des_Sports_2009%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hermann_Maier_(Gala-Nacht_des_Sports_2009).jpg"
+imageCredit: "Manfred Werner / Tsui, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hermann_Maier"
 lastUpdated: "2026-02-26"

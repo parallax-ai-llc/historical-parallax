@@ -7,6 +7,9 @@ occupation: ["Comedian", "Actor", "Director", "Writer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carl_Reiner"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Carl_Reiner_with_toupee_1964.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carl_Reiner_with_toupee_1964.jpg"
+imageCredit: "CBS Television, Public domain"
 ---
 
 ## Summary

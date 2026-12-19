@@ -5,7 +5,9 @@ birth: "1928-04-19"
 death: "Unknown"
 nationality: "American"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/86/Richard_Garwin_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Richard_Garwin_2011.jpg"
+imageCredit: "The Official CTBTO Photostream, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Garwin"
 lastUpdated: "2026-02-21"

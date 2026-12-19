@@ -5,7 +5,9 @@ birth: "1390-01-01"
 death: "1450-01-01"
 nationality: "Korean"
 occupation: ["Inventor", "Engineer", "Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Jang_Youngsil_3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jang_Youngsil_3.jpg"
+imageCredit: "Himasaram, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jang_Yeong-sil"
 lastUpdated: "2026-02-21"

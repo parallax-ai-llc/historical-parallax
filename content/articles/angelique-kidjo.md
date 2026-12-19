@@ -5,7 +5,9 @@ birth: "1960-07-14"
 death: "Unknown"
 nationality: "Beninese"
 occupation: ["Singer", "Songwriter", "Activist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Ang%C3%A9lique_Kidjo_Gershwin_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ang%C3%A9lique_Kidjo_Gershwin_2023.jpg"
+imageCredit: "Library of Congress Life, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Angelique_Kidjo"
 lastUpdated: "2026-02-21"

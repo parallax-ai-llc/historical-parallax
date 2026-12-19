@@ -6,6 +6,8 @@ death: "1440-01-01"
 nationality: "Germany"
 occupation: ["Historical Event", "Discovery", "Technology"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/PrintMus_038.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:PrintMus_038.jpg"
+imageCredit: "[International Printing Museum], CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gutenberg_Printing_Press"
 lastUpdated: "2026-02-21"

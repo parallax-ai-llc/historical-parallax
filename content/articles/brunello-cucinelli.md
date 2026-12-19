@@ -5,7 +5,9 @@ birth: "1953-09-03"
 death: "Unknown"
 nationality: "Italian"
 occupation: ["Entrepreneur", "Fashion Designer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Brunello_Cucinelli_LQ_2026.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Brunello_Cucinelli_LQ_2026.jpg"
+imageCredit: "US Embassy Italy, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brunello_Cucinelli"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Anne_Wojcicki_%2836938473750%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnne_Wojcicki_(36938473750)_(cropped).jpg"
+imageCredit: "TechCrunch, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anne_Wojcicki"
 lastUpdated: "2026-02-21"

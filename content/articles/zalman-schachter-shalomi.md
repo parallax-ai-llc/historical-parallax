@@ -5,7 +5,9 @@ birth: "1924-08-28"
 death: "2014-07-03"
 nationality: "Polish-American Jewish"
 occupation: ["Rabbi", "Mystic", "Educator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Zalman_Schachter-Shalomi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zalman_Schachter-Shalomi.jpg"
+imageCredit: "Joan Halifax (Santa Fe, New Mexico). Cropped by Spinoziano, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zalman_Schachter-Shalomi"
 lastUpdated: "2026-02-21"

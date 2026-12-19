@@ -5,7 +5,9 @@ birth: "2010-12-13"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Case"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Ocean_Parkway_Road_on_Long_Island_2021.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ocean_Parkway_Road_on_Long_Island_2021.jpg"
+imageCredit: "jphillipobrien2006, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Long_Island_Serial_Killer"
 lastUpdated: "2026-02-26"

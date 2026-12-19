@@ -5,7 +5,9 @@ birth: "1688-01-01"
 death: "1730-07-07"
 nationality: "France"
 occupation: ["Pirate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Vasseur-tombstone.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vasseur-tombstone.jpg"
+imageCredit: "Tonton Bernardo, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Olivier_Levasseur"
 lastUpdated: "2026-02-26"

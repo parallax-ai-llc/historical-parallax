@@ -6,7 +6,9 @@ location: "Aden, Yemen"
 coordinates: [45.03, 12.79]
 category: ["Terrorism", "Yemen"]
 outcome: "17 US sailors killed, 37 injured"
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f1/USS_Cole_%28DDG-67%29_Departs.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:USS_Cole_(DDG-67)_Departs.jpg"
+imageCredit: "DoD photo by Sgt. Don L. Maes, U.S. Marine Corps. (Released), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/USS_Cole_bombing"
 lastUpdated: "2026-02-26"

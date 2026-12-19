@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Rwanda"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/Flag_of_the_Rwandan_Democratic_Movement.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Flag_of_the_Rwandan_Democratic_Movement.svg"
+imageCredit: "Thommy, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Interahamwe"
 lastUpdated: "2026-02-26"

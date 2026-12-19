@@ -5,7 +5,9 @@ birth: "1903-08-07"
 death: "1972-10-01"
 nationality: "Kenyan-British"
 occupation: ["Paleoanthropologist", "Archaeologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/%28left_to_right%29_Mary_Douglas_Nicol_Leakey_%281913-1996%29_and_her_husband_Louis_Seymour_Bazett_Leakey_%281903-1972%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:(left_to_right)_Mary_Douglas_Nicol_Leakey_(1913-1996)_and_her_husband_Louis_Seymour_Bazett_Leakey_(1903-1972).jpg"
+imageCredit: "Smithsonian Institution from United States, No restrictions"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Louis_Leakey"
 lastUpdated: "2026-02-21"

@@ -5,6 +5,8 @@ death: "1917-11-15"
 nationality: "French"
 occupation: ["Sociologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Emile_Durkheim.jpg/800px-Emile_Durkheim.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmile_Durkheim.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/%C3%89mile_Durkheim"
 lastUpdated: "2026-03-12"

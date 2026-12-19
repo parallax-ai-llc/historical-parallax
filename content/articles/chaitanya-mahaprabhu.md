@@ -6,6 +6,8 @@ death: "1534-06-14"
 nationality: "Indian"
 occupation: ["Saint", "Mystic", "Religious Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Chaitanya_Mahaprabhu_in_Dhameswar_Mahaprabhu_temple_6.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChaitanya_Mahaprabhu_in_Dhameswar_Mahaprabhu_temple_6.jpg"
+imageCredit: "বাক্যবাগীশ, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chaitanya_Mahaprabhu"
 lastUpdated: "2026-02-21"

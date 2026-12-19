@@ -6,6 +6,8 @@ death: "2022-03-11"
 nationality: "Zambia"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Rupiah_Banda.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARupiah_Banda.jpg"
+imageCredit: "Antonio Cruz/ABr, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rupiah_Banda"
 lastUpdated: "2026-02-26"

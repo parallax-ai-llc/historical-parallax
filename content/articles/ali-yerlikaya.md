@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Turkey"
 occupation: ["Controversial Official"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/%C4%B0%C3%A7i%C5%9Fleri_Bakan%C4%B1_Ali_Yerlikaya.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%C4%B0%C3%A7i%C5%9Fleri_Bakan%C4%B1_Ali_Yerlikaya.jpg"
+imageCredit: "burak demir, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ali_Yerlikaya"
 lastUpdated: "2026-02-26"

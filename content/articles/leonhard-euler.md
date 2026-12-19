@@ -6,6 +6,8 @@ death: "1783-09-18"
 nationality: "Switzerland"
 occupation: ["Mathematician", "Physicist", "Astronomer", "Logician", "Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Leonhard_Euler.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALeonhard_Euler.jpg"
+imageCredit: "Jakob Emanuel Handmann, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leonhard_Euler"
 lastUpdated: "2025-12-28"

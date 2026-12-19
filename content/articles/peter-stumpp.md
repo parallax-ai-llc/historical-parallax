@@ -5,7 +5,9 @@ birth: "1535-01-01"
 death: "1589-10-31"
 nationality: "Germany"
 occupation: ["Serial Killer", "Cannibal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Peter_Stump_execution.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Peter_Stump_execution.jpg"
+imageCredit: "Unknown authorUnknown author; cropped by Beyond My Ken 00:33, 18 July 2020 (UTC), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_Stumpp"
 lastUpdated: "2026-02-26"

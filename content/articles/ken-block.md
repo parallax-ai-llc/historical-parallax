@@ -4,6 +4,8 @@ birth: "1967-11-21"
 nationality: "American"
 occupation: ["Rally Driver", "Stunt Driver", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Ken_Block_2016-04-12_001.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKen_Block_2016-04-12_001.jpg"
+imageCredit: "Hoonigan Racing Division, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ken_Block"
 lastUpdated: "2026-03-12"

@@ -7,6 +7,9 @@ occupation: ["Comedian"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bill_Hicks"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Bill_Hicks_at_the_Laff_Stop_in_Austin%2C_Texas%2C_1991.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bill_Hicks_at_the_Laff_Stop_in_Austin%2C_Texas%2C_1991.jpg"
+imageCredit: "Angela Davis (Angela D.) from Austin, TX, USA, CC BY 2.0"
 ---
 
 ## Summary

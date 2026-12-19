@@ -7,6 +7,8 @@ coordinates: [105.4233, -6.1021]
 category: ["Disasters", "Volcano", "Tsunami", "Climate"]
 outcome: "Loudest sound in recorded history; 36,000+ deaths; Global temperatures dropped 1.2°C; Island vaporized"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Krakatoa_eruption_lithograph.jpg/800px-Krakatoa_eruption_lithograph.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKrakatoa_eruption_lithograph.jpg"
+imageCredit: "Lithograph: Parker &amp; Coward, Britain;, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
 lastUpdated: "2025-12-23"

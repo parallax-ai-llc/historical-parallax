@@ -5,7 +5,9 @@ birth: "0400-01-01"
 death: "0500-01-01"
 nationality: "Chinese"
 occupation: ["Legendary Warrior"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/%E7%95%AB%E9%BA%97%E7%8F%A0%E8%90%83%E7%A7%80_Gathering_Gems_of_Beauty_%28%E6%A2%81%E6%9C%A8%E8%98%AD%29_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E7%95%AB%E9%BA%97%E7%8F%A0%E8%90%83%E7%A7%80_Gathering_Gems_of_Beauty_(%E6%A2%81%E6%9C%A8%E8%98%AD)_2.jpg"
+imageCredit: "Identified as He Dazi (赫達資), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hua_Mulan"
 lastUpdated: "2026-02-26"

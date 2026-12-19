@@ -6,6 +6,8 @@ death: "2015-01-27"
 nationality: "American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/54/Charles_Townes.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_Townes.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Townes"
 lastUpdated: "2026-02-21"

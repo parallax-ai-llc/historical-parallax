@@ -6,6 +6,8 @@ death: "1757-12-05"
 nationality: "Prussia"
 occupation: ["Historical Event", "Battle", "Seven Years War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d8/Battle_of_Leuthen_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABattle_of_Leuthen_2.jpg"
+imageCredit: "Carl Röchling, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Leuthen"
 lastUpdated: "2026-02-21"

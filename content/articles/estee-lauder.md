@@ -6,6 +6,8 @@ death: "2004-04-24"
 nationality: "United States"
 occupation: ["Businesswoman", "Entrepreneur", "Cosmetics Executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Estee_Lauder_NYWTS_%28cropped%29.jpg/948px-Estee_Lauder_NYWTS_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEstee_Lauder_NYWTS_(cropped).jpg"
+imageCredit: "New York World-Telegram and the Sun staff photographer: Sauro, Bill, photographer., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Est%C3%A9e_Lauder_(businesswoman)"
 lastUpdated: "2025-12-31"

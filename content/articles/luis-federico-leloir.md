@@ -5,7 +5,9 @@ birth: "1906-09-06"
 death: "1987-12-02"
 nationality: "Argentine"
 occupation: ["Biochemist", "Physician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Luis_Federico_Leloir_-_young.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Luis_Federico_Leloir_-_young.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luis_Federico_Leloir"
 lastUpdated: "2026-02-21"

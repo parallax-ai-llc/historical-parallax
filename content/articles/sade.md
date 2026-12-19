@@ -4,6 +4,8 @@ birth: "1959-01-16"
 nationality: "British"
 occupation: ["Singer", "Songwriter", "Actress"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dc/Sade_Adu_1_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASade_Adu_1_(cropped).jpg"
+imageCredit: "Thilo Parg, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sade_(singer)"
 lastUpdated: "2026-03-12"

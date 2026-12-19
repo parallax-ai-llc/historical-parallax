@@ -5,7 +5,9 @@ birth: "1943-01-10"
 death: "N/A"
 nationality: "United States"
 occupation: ["Crime Boss", "Mafioso", "Informant"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7f/Joeymassinocrop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joeymassinocrop.jpg"
+imageCredit: "Federal Bureau of Investigation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Massino"
 lastUpdated: "2026-02-21"

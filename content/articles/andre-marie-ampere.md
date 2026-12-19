@@ -5,7 +5,9 @@ birth: "1775-01-20"
 death: "1836-06-10"
 nationality: "French"
 occupation: ["Physicist", "Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c0/Ampere_Andre_1825.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ampere_Andre_1825.jpg"
+imageCredit: "Ambroise Tardieu, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andre-Marie_Ampere"
 lastUpdated: "2026-02-26"

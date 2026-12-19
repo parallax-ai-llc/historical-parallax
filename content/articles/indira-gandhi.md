@@ -6,6 +6,8 @@ death: "1984-10-31"
 nationality: "India"
 occupation: ["Prime Minister", "Politician", "Stateswoman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Indira_Gandhi_1966.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIndira_Gandhi_1966.jpg"
+imageCredit: "U.S. News &amp; World Report photographer Warren K. Leffler, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Indira_Gandhi"
 lastUpdated: "2025-12-21"

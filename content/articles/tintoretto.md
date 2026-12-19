@@ -5,7 +5,9 @@ birth: "1518-09-29"
 death: "1594-05-31"
 nationality: "Italian"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/73/Tintoretto-selfport.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tintoretto-selfport.jpg"
+imageCredit: "Jim.kovic, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tintoretto"
 lastUpdated: "2026-02-21"

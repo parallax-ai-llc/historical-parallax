@@ -5,7 +5,9 @@ birth: "1945-02-03"
 death: "Unknown"
 nationality: "Philippines"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Japanese_atrocities._Philippines%2C_China%2C_Burma%2C_Japan_-_NARA_-_292598.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Japanese_atrocities._Philippines%2C_China%2C_Burma%2C_Japan_-_NARA_-_292598.jpg"
+imageCredit: "Unknown authorUnknown author or not provided, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Manila_Massacre"
 lastUpdated: "2026-02-26"

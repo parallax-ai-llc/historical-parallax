@@ -5,7 +5,9 @@ birth: "1990-03-03"
 death: "Unknown"
 nationality: "Iran"
 occupation: ["Political Prisoner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Toomaj_Salehi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Toomaj_Salehi.jpg"
+imageCredit: "Hosseinronaghi, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Toomaj_Salehi"
 lastUpdated: "2026-02-26"

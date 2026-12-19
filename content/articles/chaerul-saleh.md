@@ -6,6 +6,8 @@ death: "1967-02-08"
 nationality: "Indonesia"
 occupation: ["Politician", "Independence Fighter", "Deputy Prime Minister", "Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Chairul_Saleh_at_Djuanda_Cabinet%2C_Mimbar_Penerangan_April_1957_p208.jpg/800px-Chairul_Saleh_at_Djuanda_Cabinet%2C_Mimbar_Penerangan_April_1957_p208.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChairul_Saleh_at_Djuanda_Cabinet%2C_Mimbar_Penerangan_April_1957_p208.jpg"
+imageCredit: "Government of Indonesia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chairul_Saleh"
 lastUpdated: "2026-01-08"

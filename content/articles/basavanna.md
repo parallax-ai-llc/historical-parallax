@@ -5,7 +5,9 @@ birth: "1105-01-01"
 death: "1167-01-01"
 nationality: "Indian"
 occupation: ["Philosopher", "Social Reformer", "Poet"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Basava_Gaint_Statue_108_feet%2C_Basava_Kalyana.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Basava_Gaint_Statue_108_feet%2C_Basava_Kalyana.JPG"
+imageCredit: "Sscheral, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Basavanna"
 lastUpdated: "2026-02-21"

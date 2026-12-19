@@ -6,6 +6,8 @@ death: "2016-11-07"
 nationality: "Canadian"
 occupation: ["Singer", "Songwriter", "Poet", "Novelist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Leonard_Cohen%2C_1988_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALeonard_Cohen%2C_1988_01.jpg"
+imageCredit: "Gorupdebesanez, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leonard_Cohen"
 lastUpdated: "2026-02-21"

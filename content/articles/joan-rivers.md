@@ -5,6 +5,8 @@ death: "2014-09-04"
 nationality: "American"
 occupation: ["Comedian", "Actress", "Television Host"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Joan_Rivers_1966_Press_photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJoan_Rivers_1966_Press_photo.jpg"
+imageCredit: "Roy Silver, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joan_Rivers"
 lastUpdated: "2026-03-12"

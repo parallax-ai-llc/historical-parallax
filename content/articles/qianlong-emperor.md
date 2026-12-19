@@ -6,6 +6,8 @@ death: "1799-02-07"
 nationality: "China"
 occupation: ["Emperor", "Poet", "Art Collector", "Military Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/00/Portrait_of_the_Qianlong_Emperor_in_Court_Dress.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_the_Qianlong_Emperor_in_Court_Dress.jpg"
+imageCredit: "Unidentified painter, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Qianlong_Emperor"
 lastUpdated: "2025-12-20"

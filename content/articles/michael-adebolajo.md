@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/20/Lee_Rigby_Manchester_tribute.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALee_Rigby_Manchester_tribute.jpg"
+imageCredit: "Donald Judge, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michael_Adebolajo"
 lastUpdated: "2026-02-26"

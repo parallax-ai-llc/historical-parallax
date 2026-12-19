@@ -6,6 +6,8 @@ death: "living"
 nationality: "American"
 occupation: ["Astronomer", "SETI Researcher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Jill_Tarter_418407_by_Christopher_Michel_1282025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJill_Tarter_418407_by_Christopher_Michel_1282025.jpg"
+imageCredit: "Christopher Michel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jill_Tarter"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Media Executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/2022_Bob_Iger_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2022_Bob_Iger_(cropped).jpg"
+imageCredit: "Village Global, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bob_Iger"
 lastUpdated: "2026-02-21"

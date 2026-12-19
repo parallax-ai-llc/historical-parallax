@@ -6,6 +6,8 @@ death: "2020-09-18"
 nationality: "Brazil"
 occupation: ["Drug Trafficker", "Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Trof%C3%A9u_%281971891832%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATrof%C3%A9u_(1971891832)_(cropped).jpg"
+imageCredit: "Andréa Farias Farias from Brasília, Brasil, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elias_Maluco"
 lastUpdated: "2026-02-26"

@@ -7,6 +7,8 @@ death: "1957-11-02"
 nationality: "Japan"
 occupation: ["Journalist", "Publisher", "Historian", "Social Critic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Soho_Tokutomi_1_cropped.jpg/726px-Soho_Tokutomi_1_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASoho_Tokutomi_1_cropped.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tokutomi_Soh%C5%8D"
 lastUpdated: "2026-01-08"

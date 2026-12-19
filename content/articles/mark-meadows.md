@@ -5,7 +5,9 @@ birth: "1959-07-28"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Indicted Official"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2d/Mark_Meadows%2C_Official_Portrait%2C_113th_Congress.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mark_Meadows%2C_Official_Portrait%2C_113th_Congress.jpg"
+imageCredit: "US Government, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mark_Meadows"
 lastUpdated: "2026-02-26"

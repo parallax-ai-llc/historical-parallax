@@ -6,6 +6,8 @@ death: "1988-08-14"
 nationality: "Italian"
 occupation: ["Entrepreneur", "Racing Driver"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Enzo_Ferrari_Monza_1967.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEnzo_Ferrari_Monza_1967.jpg"
+imageCredit: "Rainer W. Schlegelmilch, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Enzo_Ferrari"
 lastUpdated: "2026-02-21"

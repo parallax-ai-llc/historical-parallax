@@ -5,7 +5,9 @@ birth: "1970-01-01"
 death: "Unknown"
 nationality: "Tajikistan"
 occupation: ["Warlord", "Drug Trafficker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1a/Tolib_Ayyombekov.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tolib_Ayyombekov.png"
+imageCredit: "Unknown authorUnknown author, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tolib_Ayombekov"
 lastUpdated: "2026-02-26"

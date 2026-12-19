@@ -6,6 +6,8 @@ death: "1971-04-06"
 nationality: "Russia"
 occupation: ["Composer", "Pianist", "Conductor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Igor_Stravinsky_LOC_32392u.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIgor_Stravinsky_LOC_32392u.jpg"
+imageCredit: "George Grantham Bain Collection, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Igor_Stravinsky"
 lastUpdated: "2025-12-29"

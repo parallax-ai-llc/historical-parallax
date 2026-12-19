@@ -5,7 +5,9 @@ birth: "1969-02-13"
 death: "Unknown"
 nationality: "American"
 occupation: ["Mezzo-soprano", "Opera Singer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/Joyce_DiDonato_Wigmore_Hall.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joyce_DiDonato_Wigmore_Hall.jpg"
+imageCredit: "A MA, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joyce_DiDonato"
 lastUpdated: "2026-02-21"

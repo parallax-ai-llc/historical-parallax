@@ -5,7 +5,9 @@ birth: "1932-02-09"
 death: "Unknown"
 nationality: "German"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7f/Gerhard_Richter%2C_Prague_%282017%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gerhard_Richter%2C_Prague_(2017).jpg"
+imageCredit: "Jindřich Nosek (NoJin), CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gerhard_Richter"
 lastUpdated: "2026-02-21"

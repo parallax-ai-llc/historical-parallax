@@ -6,6 +6,8 @@ death: "1985-06-14"
 nationality: "Europe"
 occupation: ["Historical Event", "Treaty", "European Integration"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/02/Schengen_Agreement_%281985%29_signatures.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASchengen_Agreement_(1985)_signatures.jpg"
+imageCredit: "Zinneke, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Schengen_Agreement"
 lastUpdated: "2026-02-21"

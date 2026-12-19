@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Hungarian-American"
 occupation: ["Mathematician", "Computer Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2a/Szemeredi1.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASzemeredi1.JPG"
+imageCredit: "Bert Seghers, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Endre_Szemer%C3%A9di"
 lastUpdated: "2026-02-21"

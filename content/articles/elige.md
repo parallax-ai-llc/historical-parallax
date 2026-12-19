@@ -6,6 +6,9 @@ occupation: ["Esports Player", "CS Pro", "Rifler"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/EliGE"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f7/Elige.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Elige.png"
+imageCredit: "BLAST Premier, CC BY 3.0"
 ---
 
 ## Summary

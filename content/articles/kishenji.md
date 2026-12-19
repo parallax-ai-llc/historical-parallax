@@ -6,6 +6,8 @@ death: "2011-11-24"
 nationality: "India"
 occupation: ["Rebel Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/44/Kishenji.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kishenji.png"
+imageCredit: "CPI-Maoist, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kishenji"
 lastUpdated: "2026-02-26"

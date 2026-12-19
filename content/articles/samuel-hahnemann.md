@@ -6,6 +6,8 @@ death: "1843-07-02"
 nationality: "German"
 occupation: ["Physician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Samuel_Hahnemann_Daguerreotype_1840s.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASamuel_Hahnemann_Daguerreotype_1840s.png"
+imageCredit: "Yfyyejgjwguj, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Samuel_Hahnemann"
 lastUpdated: "2026-02-21"

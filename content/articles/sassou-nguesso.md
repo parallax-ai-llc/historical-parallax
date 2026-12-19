@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Republic of the Congo"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/86/Denis_Sassou-Nguesso_in_January_28th%2C_2024.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADenis_Sassou-Nguesso_in_January_28th%2C_2024.jpg"
+imageCredit: "Quirinale (Francesco Ammendola), Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sassou_Nguesso"
 lastUpdated: "2026-02-26"

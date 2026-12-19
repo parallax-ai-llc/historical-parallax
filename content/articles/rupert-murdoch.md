@@ -6,6 +6,8 @@ birth: "1931-03-11"
 nationality: "Australia"
 occupation: ["Media Mogul", "Business Magnate", "Publisher", "Investor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Rupert_Murdoch_2011_Shankbone_3.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rupert_Murdoch_2011_Shankbone_3.JPG"
+imageCredit: "David Shankbone, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rupert_Murdoch"
 lastUpdated: "2026-12-19"

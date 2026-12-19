@@ -6,6 +6,8 @@ death: "1731-04-24"
 nationality: "England"
 occupation: ["Writer", "Journalist", "Spy", "Merchant", "Pamphleteer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Daniel_Defoe_Kneller_Style.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADaniel_Defoe_Kneller_Style.jpg"
+imageCredit: "UnknownUnknown , style of Sir Godfrey Kneller, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daniel_Defoe"
 lastUpdated: "2025-12-29"

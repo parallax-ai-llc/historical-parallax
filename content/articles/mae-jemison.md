@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Astronaut", "Physician", "Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Mae_Carol_Jemison.jpg/3840px-Mae_Carol_Jemison.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMae_Carol_Jemison.jpg"
+imageCredit: "NASA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mae_Jemison"
 lastUpdated: "2026-02-21"

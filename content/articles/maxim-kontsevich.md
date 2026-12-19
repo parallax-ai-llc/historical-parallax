@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russian-French"
 occupation: ["Mathematician", "Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7f/Maxim_Kontsevich_1994_%28headshot%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMaxim_Kontsevich_1994_(headshot).jpg"
+imageCredit: "George Bergman, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maxim_Kontsevich"
 lastUpdated: "2026-02-21"

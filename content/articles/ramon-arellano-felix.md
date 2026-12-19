@@ -6,7 +6,9 @@ birth: "1964-08-31"
 death: "2002-02-10"
 nationality: "Mexico"
 occupation: ["Drug Lord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/83/RAF1.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:RAF1.jpeg"
+imageCredit: "Sheev9, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ram%C3%B3n_Arellano_F%C3%A9lix"
 lastUpdated: "2026-12-19"

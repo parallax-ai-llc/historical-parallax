@@ -5,7 +5,9 @@ birth: "1334-08-30"
 death: "1369-03-23"
 nationality: "Spain"
 occupation: ["Historical Criminal", "Tyrant"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/58/Monnaie_-_Espagne%2C_Castille_et_Leon%2C_Pierre_I%2C_dobla%2C_S%C3%A9ville_-_btv1b11335305r_%281_of_2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Monnaie_-_Espagne%2C_Castille_et_Leon%2C_Pierre_I%2C_dobla%2C_S%C3%A9ville_-_btv1b11335305r_(1_of_2).jpg"
+imageCredit: "Pierre I (1334-1369 ; roi de Castille et de León). Autorité émettrice de monnaie Séville (Espagne ; atelier monétaire)., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pedro_the_Cruel"
 lastUpdated: "2026-02-26"

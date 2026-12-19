@@ -6,6 +6,9 @@ occupation: ["Basketball Player", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Victor_Wembanyama"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/65/Victor_Wembanyama_San_Antonio_Spurs_2024.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2024.jpg"
+imageCredit: "Frenchieinportland, CC BY 4.0"
 ---
 
 ## Summary

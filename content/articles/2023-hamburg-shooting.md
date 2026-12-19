@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Germany"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/K%C3%B6nigreichssaal_Alsterdorf_2023.1.nnw.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AK%C3%B6nigreichssaal_Alsterdorf_2023.1.nnw.jpg"
+imageCredit: "NordNordWest, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2023_Hamburg_Shooting"
 lastUpdated: "2026-02-26"

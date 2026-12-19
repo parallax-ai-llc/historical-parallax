@@ -7,6 +7,9 @@ occupation: ["Classical Guitarist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andr%C3%A9s_Segovia"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9b/Andr%C3%A9s_Segovia_%281963%29_by_Erling_Mandelmann.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Andr%C3%A9s_Segovia_(1963)_by_Erling_Mandelmann.jpg"
+imageCredit: "Erling Mandelmann, CC BY-SA 3.0"
 ---
 
 ## Summary

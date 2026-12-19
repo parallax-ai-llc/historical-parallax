@@ -7,6 +7,8 @@ death: "1944-06-29"
 nationality: "Korea"
 occupation: ["Buddhist Monk", "Poet", "Independence Activist", "Reformer", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Han_Yongun.jpg/186px-Han_Yongun.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHan_Yongun.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Han_Yong-un"
 lastUpdated: "2026-12-19"

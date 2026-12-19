@@ -5,7 +5,9 @@ birth: "0100-01-01"
 death: "0165-01-01"
 nationality: "Palestinian"
 occupation: ["Philosopher", "Christian Apologist", "Martyr"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Saint_Justin_Martyr_by_Theophanes_the_Cretan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Saint_Justin_Martyr_by_Theophanes_the_Cretan.jpg"
+imageCredit: "Theophanes the Cretan, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Justin_Martyr"
 lastUpdated: "2026-02-21"

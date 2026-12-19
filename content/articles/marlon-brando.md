@@ -6,6 +6,8 @@ death: "2004-07-01"
 nationality: "United States"
 occupation: ["Actor", "Director", "Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Marlon_Brando_publicity_for_One-Eyed_Jacks.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marlon_Brando_publicity_for_One-Eyed_Jacks.png"
+imageCredit: "None visible/Paramount Pictures, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marlon_Brando"
 lastUpdated: "2025-12-31"

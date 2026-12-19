@@ -6,6 +6,8 @@ death: "2017-03-20"
 nationality: "American"
 occupation: ["Banker", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a3/David_Rockefeller%2C_1984_%28cropped%29_%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavid_Rockefeller%2C_1984_(cropped)_(2).jpg"
+imageCredit: "Gotfryd, Bernard, photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Rockefeller"
 lastUpdated: "2026-02-21"

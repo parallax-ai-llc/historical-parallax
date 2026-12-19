@@ -5,7 +5,9 @@ birth: "1755-11-01"
 death: "1755-11-01"
 nationality: "Portugal"
 occupation: ["Historical Event", "Disaster", "Natural Disaster"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/1755_Lisbon_Earthquake_Location.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:1755_Lisbon_Earthquake_Location.png"
+imageCredit: "USGS, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lisbon_Earthquake"
 lastUpdated: "2026-02-21"

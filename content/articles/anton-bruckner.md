@@ -6,6 +6,8 @@ death: "1896-10-11"
 nationality: "Austrian"
 occupation: ["Composer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Anton_Bruckner.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnton_Bruckner.jpg"
+imageCredit: "Josef Büche, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anton_Bruckner"
 lastUpdated: "2026-02-21"

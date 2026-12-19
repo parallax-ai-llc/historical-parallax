@@ -5,7 +5,9 @@ birth: "1901-08-06"
 death: "1935-10-24"
 nationality: "United States"
 occupation: ["Gangster", "Bootlegger"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Schultz_dutch_mug.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Schultz_dutch_mug.jpg"
+imageCredit: "New York City Police Department, published by US Department of Justice on November 19, 1934, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dutch_Schultz"
 lastUpdated: "2026-02-21"

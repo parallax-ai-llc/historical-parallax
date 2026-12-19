@@ -5,6 +5,8 @@ birth: "1959-10-26"
 nationality: "Bolivia"
 occupation: ["Politician", "Labor Union Leader", "Coca Grower Activist", "President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Evo_Morales_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEvo_Morales_2011.jpg"
+imageCredit: "Roberto Stuckert Filho/PR, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Evo_Morales"
 lastUpdated: "2025-12-21"

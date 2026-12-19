@@ -6,6 +6,9 @@ occupation: ["Actress", "Model"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jun_Ji-hyun"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Jun_Ji-hyun_in_April_2026.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jun_Ji-hyun_in_April_2026.png"
+imageCredit: "TV10, CC BY 4.0"
 ---
 
 ## Summary

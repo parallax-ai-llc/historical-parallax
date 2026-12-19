@@ -5,7 +5,9 @@ birth: "1930-09-07"
 death: "2021-05-22"
 nationality: "Chinese"
 occupation: ["Agronomist", "Plant Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/77/Yuan_Longping_at_news_conference_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yuan_Longping_at_news_conference_(cropped).png"
+imageCredit: "China News Service, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yuan_Longping"
 lastUpdated: "2026-02-21"

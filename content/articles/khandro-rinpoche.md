@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Indian-Tibetan"
 occupation: ["Buddhist Teacher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/60/Khandro_Rinpoche.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKhandro_Rinpoche.jpg"
+imageCredit: "Birrell Walsh, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Khandro_Rinpoche"
 lastUpdated: "2026-02-21"

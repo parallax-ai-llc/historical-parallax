@@ -7,6 +7,9 @@ occupation: ["Opera Singer", "Baritone"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dietrich_Fischer-Dieskau"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/Dietrich_Fischer-Dieskau_-_Buste%2C_face_-_Baryton_allemand_-_btv1b10219465v.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dietrich_Fischer-Dieskau_-_Buste%2C_face_-_Baryton_allemand_-_btv1b10219465v.jpg"
+imageCredit: "Unknown author, Public domain"
 ---
 
 ## Summary

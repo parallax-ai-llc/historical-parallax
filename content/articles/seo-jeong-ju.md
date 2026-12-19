@@ -6,6 +6,8 @@ death: "2000-12-24"
 nationality: "Korean"
 occupation: ["Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/%EC%84%9C%EC%A0%95%EC%A3%BC_%EC%8B%9C%EC%9D%B8.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%EC%84%9C%EC%A0%95%EC%A3%BC_%EC%8B%9C%EC%9D%B8.jpg"
+imageCredit: "동아일보, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Seo_Jeong-ju"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "0634-08-23"
 nationality: "Arabian"
 occupation: ["Caliph", "Companion of the Prophet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/20131203_Istanbul_091.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A20131203_Istanbul_091.jpg"
+imageCredit: "Mark Ahsmann, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abu_Bakr_al-Siddiq"
 lastUpdated: "2026-02-21"

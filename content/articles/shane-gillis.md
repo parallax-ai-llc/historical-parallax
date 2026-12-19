@@ -4,6 +4,8 @@ birth: "1987-12-11"
 nationality: "American"
 occupation: ["Stand-up Comedian", "Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Shane_Gillis_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShane_Gillis_(cropped).jpg"
+imageCredit: "Quintin Soloviev, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shane_Gillis"
 lastUpdated: "2026-03-12"

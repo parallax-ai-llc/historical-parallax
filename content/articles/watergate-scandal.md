@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Scandal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Watergate_complex.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWatergate_complex.jpg"
+imageCredit: "U.S. District Court for the District of Columbia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Watergate_Scandal"
 lastUpdated: "2026-02-26"

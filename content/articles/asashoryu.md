@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mongolian"
 occupation: ["Athlete", "Sumo Wrestler"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Sumo_May09_Asashoryu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sumo_May09_Asashoryu.jpg"
+imageCredit: "Arcimboldo / Eckhard Pecher, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Asashoryu"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1830-07-10"
 death: "1903-11-13"
 nationality: "French"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Pissarro-portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pissarro-portrait.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Camille_Pissarro"
 lastUpdated: "2026-02-21"

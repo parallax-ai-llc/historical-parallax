@@ -5,7 +5,9 @@ birth: "1519-01-01"
 death: "1579-11-21"
 nationality: "English"
 occupation: ["Merchant", "Financier"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Anthonis_Mor_004_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Anthonis_Mor_004_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thomas_Gresham"
 lastUpdated: "2026-02-21"

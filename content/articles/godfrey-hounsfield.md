@@ -5,7 +5,9 @@ birth: "1919-08-28"
 death: "2004-08-12"
 nationality: "British"
 occupation: ["Electrical Engineer", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Godfrey_Hounsfield.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Godfrey_Hounsfield.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Godfrey_Hounsfield"
 lastUpdated: "2026-02-21"

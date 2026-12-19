@@ -5,7 +5,9 @@ birth: "1395-01-01"
 death: "1455-02-18"
 nationality: "Italian"
 occupation: ["Painter", "Friar"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/41/Fra_Angelico_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fra_Angelico_portrait.jpg"
+imageCredit: "Luca Signorelli, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fra_Angelico"
 lastUpdated: "2026-02-21"

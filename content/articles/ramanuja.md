@@ -6,6 +6,8 @@ death: "1137-01-01"
 nationality: "India"
 occupation: ["Philosopher", "Theologian", "Social Reformer", "Saint"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Ramanuja.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARamanuja.jpg"
+imageCredit: "Pakideadithya, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ramanuja"
 lastUpdated: "2025-12-31"

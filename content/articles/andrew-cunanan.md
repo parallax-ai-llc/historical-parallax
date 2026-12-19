@@ -6,6 +6,8 @@ death: "1997-07-23"
 nationality: "United States"
 occupation: ["Spree Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/FBI_Photo_of_Andrew_Cunanan_%281997%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFBI_Photo_of_Andrew_Cunanan_(1997).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andrew_Cunanan"
 lastUpdated: "2026-02-26"

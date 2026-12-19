@@ -5,7 +5,9 @@ birth: "1941-04-27"
 death: "2024-10-20"
 nationality: "Turkey"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/af/Fetullahgulen.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fetullahgulen.png"
+imageCredit: "VOA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fethullah_G%C3%BClen"
 lastUpdated: "2026-02-26"

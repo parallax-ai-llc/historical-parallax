@@ -7,6 +7,9 @@ occupation: ["Merchant", "Explorer", "Writer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marco_Polo"
 lastUpdated: "2025-12-22"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/Frontispice_%C3%A9dition_de_Nuremberg_1477_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Frontispice_%C3%A9dition_de_Nuremberg_1477_(cropped).png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 ---
 
 ## Summary

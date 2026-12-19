@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "American"
 occupation: ["Monk", "Scholar", "Translator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Ajaan_Goeff_Dhamma_Talk_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAjaan_Goeff_Dhamma_Talk_cropped.jpg"
+imageCredit: "Ajaan_Goeff_Dhamma_Talk.jpg: Sakula (Mary Reinard). The original uploader was Narcissus at English Wikipedia. derivative, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thanissaro_Bhikkhu"
 lastUpdated: "2026-02-21"

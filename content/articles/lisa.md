@@ -6,6 +6,9 @@ occupation: ["Singer", "Songwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/LiSA"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/df/LiSA_by_Gage_Skidmore.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:LiSA_by_Gage_Skidmore.jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 3.0"
 ---
 
 ## Summary

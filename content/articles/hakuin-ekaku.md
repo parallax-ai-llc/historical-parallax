@@ -6,6 +6,8 @@ death: "1769-01-18"
 nationality: "Japanese"
 occupation: ["Zen Master", "Artist", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Zen-Master-Hakuin-Ekaku-Self-Portrait-1767.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AZen-Master-Hakuin-Ekaku-Self-Portrait-1767.png"
+imageCredit: "Hakuin Ekaku (self-portrait), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hakuin_Ekaku"
 lastUpdated: "2026-02-21"

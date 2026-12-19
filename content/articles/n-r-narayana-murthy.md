@@ -6,7 +6,9 @@ birth: "1946-08-20"
 death: "Unknown"
 nationality: "Indian"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/11/Narayana_Murthy_CIF_%28cropped%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Narayana_Murthy_CIF_(cropped).JPG"
+imageCredit: "ps482207, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/N._R._Narayana_Murthy"
 lastUpdated: "2026-12-19"

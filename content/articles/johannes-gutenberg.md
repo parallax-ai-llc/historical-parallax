@@ -6,6 +6,8 @@ death: "1468-02-03"
 nationality: "German"
 occupation: ["Inventor", "Printer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/Mainz_Gutenbergdenkmal_2016_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMainz_Gutenbergdenkmal_2016_(cropped).jpg"
+imageCredit: "Kenneth C. Zirkel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Johannes_Gutenberg"
 lastUpdated: "2026-02-21"

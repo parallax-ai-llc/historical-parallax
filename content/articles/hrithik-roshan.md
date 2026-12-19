@@ -6,6 +6,9 @@ occupation: ["Actor", "Dancer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hrithik_Roshan"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/92/Hrithik_Roshan_in_2024_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hrithik_Roshan_in_2024_(cropped).jpg"
+imageCredit: "Bollywood Hungama, CC BY 3.0"
 ---
 
 ## Summary

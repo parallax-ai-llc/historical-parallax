@@ -5,7 +5,9 @@ birth: "0600-01-01"
 death: "0660-01-01"
 nationality: "Indian"
 occupation: ["Philosopher", "Logician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Tibet%2C_c._15th-16th_century_-_Portrait_of_Dharmakirti_-_2010.474_-_Cleveland_Museum_of_Art.tif"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tibet%2C_c._15th-16th_century_-_Portrait_of_Dharmakirti_-_2010.474_-_Cleveland_Museum_of_Art.tif"
+imageCredit: "Unknown author, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dharmakirti"
 lastUpdated: "2026-02-21"

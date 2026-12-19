@@ -4,6 +4,8 @@ birth: "2007-07-16"
 nationality: "Spanish (Moroccan-Equatoguinean descent)"
 occupation: ["Footballer", "Athlete"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Lamine_Yamal_in_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALamine_Yamal_in_2025.jpg"
+imageCredit: "Biso, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lamine_Yamal"
 lastUpdated: "2026-03-11"

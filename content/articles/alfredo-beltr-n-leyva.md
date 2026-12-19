@@ -5,7 +5,9 @@ birth: "1971-01-01"
 death: "Unknown"
 nationality: "Mexico"
 occupation: ["Drug Lord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/Alfredo_BELTRAN_LEYVA.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alfredo_BELTRAN_LEYVA.jpg"
+imageCredit: "U.S. Federal Government (Department of the Treasury), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alfredo_Beltr%C3%A1n_Leyva"
 lastUpdated: "2026-02-26"

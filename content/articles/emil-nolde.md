@@ -6,6 +6,8 @@ death: "1956-04-13"
 nationality: "German"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/61/WP_Emil_Nolde.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWP_Emil_Nolde.jpg"
+imageCredit: "Minya Diez-Dührkoop (* 21. Juni 1873; † 17. November 1929), deutsche Fotografin, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emil_Nolde"
 lastUpdated: "2026-02-21"

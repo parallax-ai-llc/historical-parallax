@@ -5,7 +5,9 @@ birth: "1896-06-01"
 death: "1976-08-18"
 nationality: "Japanese"
 occupation: ["Electrical engineer", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d0/Shintaro_Uda.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Shintaro_Uda.jpg"
+imageCredit: "共同通信社, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Uda_Shintaro"
 lastUpdated: "2026-02-21"

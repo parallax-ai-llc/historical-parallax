@@ -5,7 +5,9 @@ birth: "1980-01-01"
 death: "Unknown"
 nationality: "Ethiopian"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/79/SoleRebels_Bethlehem_Tilahun_Alemu.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:SoleRebels_Bethlehem_Tilahun_Alemu.png"
+imageCredit: "NdaniTV, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bethlehem_Tilahun_Alemu"
 lastUpdated: "2026-02-21"

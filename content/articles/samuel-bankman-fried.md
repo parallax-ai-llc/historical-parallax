@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Bahamas"
 occupation: ["Financial Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Sam_Bankman-Fried_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASam_Bankman-Fried_(cropped).png"
+imageCredit: "Cointelegraph, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Samuel_Bankman-Fried"
 lastUpdated: "2026-02-26"

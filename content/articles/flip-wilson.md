@@ -7,6 +7,9 @@ occupation: ["Comedian", "Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Flip_Wilson"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Bob_Hope_Flip_Wilson_1969.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bob_Hope_Flip_Wilson_1969.JPG"
+imageCredit: "NBC Television, Public domain"
 ---
 
 ## Summary

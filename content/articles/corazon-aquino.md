@@ -6,6 +6,8 @@ death: "2009-08-01"
 nationality: "Philippines"
 occupation: ["President", "Political Leader", "Democracy Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Corazon_Aquino_1986.jpg/800px-Corazon_Aquino_1986.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACorazon_Aquino_1986.jpg"
+imageCredit: "Airman Gerald B. Johnson, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corazon_Aquino"
 lastUpdated: "2025-12-23"

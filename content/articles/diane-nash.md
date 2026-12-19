@@ -5,6 +5,8 @@ birth: "1938-05-15"
 nationality: "American"
 occupation: ["Civil Rights Activist", "Strategist", "Educator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Diane_Nash_at_Germanna_Community_College_%28cropped%29.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADiane_Nash_at_Germanna_Community_College_(cropped).jpeg"
+imageCredit: "Germanna CC, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diane_Nash"
 lastUpdated: "2026-12-19"

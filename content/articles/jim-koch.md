@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Brewer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Jim_Koch_2013.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJim_Koch_2013.jpg"
+imageCredit: "Congressman Richard Neal; modified by Designate, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jim_Koch"
 lastUpdated: "2026-02-21"

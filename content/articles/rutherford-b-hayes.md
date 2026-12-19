@@ -6,6 +6,8 @@ death: "1893-01-17"
 nationality: "United States"
 occupation: ["Lawyer", "Military Officer", "Politician", "19th President of the United States"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/50/President_Rutherford_Hayes_1870_-_1880_Restored.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APresident_Rutherford_Hayes_1870_-_1880_Restored.jpg"
+imageCredit: "Mathew Benjamin Brady, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rutherford_B._Hayes"
 lastUpdated: "2025-12-20"

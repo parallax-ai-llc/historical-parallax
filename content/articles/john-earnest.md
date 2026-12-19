@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Poway_shooting_CCTV_still.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APoway_shooting_CCTV_still.jpg"
+imageCredit: "CCTV camera, presumably owned by the Chabad of Poway, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Earnest"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1945-01-01"
 death: "Unknown"
 nationality: "Burundi"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/47/Vice_President_of_Burundi_Prosper_Bazombanza.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vice_President_of_Burundi_Prosper_Bazombanza.png"
+imageCredit: "RTNB (Burundi National Radio and Television), CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prosper_Bazombanza"
 lastUpdated: "2026-02-26"

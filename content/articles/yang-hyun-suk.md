@@ -5,7 +5,9 @@ birth: "1969-12-09"
 death: "Unknown"
 nationality: "South Korean"
 occupation: ["Entrepreneur", "Music Producer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/82/161110_%EC%96%91%ED%98%84%EC%84%9D.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:161110_%EC%96%91%ED%98%84%EC%84%9D.png"
+imageCredit: "K-POPIT 케이팝잇, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yang_Hyun-suk"
 lastUpdated: "2026-02-21"

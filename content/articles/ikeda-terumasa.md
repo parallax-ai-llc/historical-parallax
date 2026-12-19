@@ -6,6 +6,8 @@ death: "1613-03-16"
 nationality: "Japan"
 occupation: ["Daimyo", "Military Commander", "Castle Builder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Ikeda_Terumasa.jpg/250px-Ikeda_Terumasa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIkeda_Terumasa.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ikeda_Terumasa"
 lastUpdated: "2026-01-08"

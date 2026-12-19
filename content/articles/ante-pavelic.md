@@ -7,6 +7,8 @@ death: "1959-12-28"
 nationality: "Croatia"
 occupation: ["War Criminal", "Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Ante_Paveli%C4%87_StAF_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnte_Paveli%C4%87_StAF_(3x4_cropped).jpg"
+imageCredit: "Willy Pragher, CC BY 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ante_Paveli%C4%87"
 lastUpdated: "2026-12-19"

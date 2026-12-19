@@ -6,6 +6,8 @@ death: "1931-11-19"
 nationality: "China"
 occupation: ["Poet", "Writer", "Translator", "Professor", "Editor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Xu_Zhimo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AXu_Zhimo.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Xu_Zhimo"
 lastUpdated: "2025-12-20"

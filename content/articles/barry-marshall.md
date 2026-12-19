@@ -5,7 +5,9 @@ birth: "1951-09-30"
 death: "Unknown"
 nationality: "Australian"
 occupation: ["Physician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9e/Barry_J_Marshall.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Barry_J_Marshall.jpg"
+imageCredit: "WikiEdtingProfile2021, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Barry_Marshall"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1876-02-27"
 death: "1876-02-27"
 nationality: "Korea"
 occupation: ["Historical Event", "Treaty", "Korean History"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b0/Japan_Korea_Treaty_of_Amity_26_February_1876.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Japan_Korea_Treaty_of_Amity_26_February_1876.jpg"
+imageCredit: "World Imaging, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treaty_of_Kanghwa"
 lastUpdated: "2026-02-21"

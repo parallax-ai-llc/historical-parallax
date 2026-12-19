@@ -6,6 +6,8 @@ death: "1961-05-16"
 nationality: "South Korea"
 occupation: ["Historical Event", "Coup", "Korean History"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/20/5.16_Coup_Park_Chung-hee.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A5.16_Coup_Park_Chung-hee.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/May_16_Coup"
 lastUpdated: "2026-02-21"

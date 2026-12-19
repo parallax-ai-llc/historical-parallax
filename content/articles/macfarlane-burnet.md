@@ -5,7 +5,9 @@ birth: "1899-09-03"
 death: "1985-08-31"
 nationality: "Australian"
 occupation: ["Virologist", "Immunologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/Frank_Macfarlane_Burnet.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Frank_Macfarlane_Burnet.jpg"
+imageCredit: "Faingold, Denver, PDM-owner"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Macfarlane_Burnet"
 lastUpdated: "2026-02-21"

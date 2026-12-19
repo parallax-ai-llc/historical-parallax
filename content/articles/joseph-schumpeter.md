@@ -7,6 +7,9 @@ occupation: ["Economist", "Political Scientist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Schumpeter"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Joseph_Schumpeter_1945_Bachrach_portrait.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joseph_Schumpeter_1945_Bachrach_portrait.png"
+imageCredit: "Louis Fabian Bachrach, Public domain"
 ---
 
 ## Summary

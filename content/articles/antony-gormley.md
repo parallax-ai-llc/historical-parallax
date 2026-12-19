@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "British"
 occupation: ["Sculptor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/56/Sir_Antony_Mark_David_Gormley_%282024%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASir_Antony_Mark_David_Gormley_(2024).jpg"
+imageCredit: "Jindřich Nosek (NoJin), CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Antony_Gormley"
 lastUpdated: "2026-02-21"

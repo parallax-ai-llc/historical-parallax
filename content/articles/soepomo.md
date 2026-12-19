@@ -6,6 +6,8 @@ death: "1958-09-12"
 nationality: "Indonesia"
 occupation: ["Legal Scholar", "Politician", "Founding Father", "Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Soepomo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Soepomo.jpg"
+imageCredit: "Embassy of the Republic of Indonesia to the United Kingdom, Ireland and IMO, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Supomo"
 lastUpdated: "2025-01-15"

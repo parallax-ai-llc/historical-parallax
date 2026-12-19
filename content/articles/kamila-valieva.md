@@ -5,7 +5,9 @@ birth: "2006-04-26"
 death: "Unknown"
 nationality: "Russian"
 occupation: ["Athlete", "Figure Skater"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Kamila_Valieva_-_2023_Russian_GP_Stage_4_-_06_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kamila_Valieva_-_2023_Russian_GP_Stage_4_-_06_(cropped).jpg"
+imageCredit: "Министерство спорта Республики Татарстан, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kamila_Valieva"
 lastUpdated: "2026-02-26"

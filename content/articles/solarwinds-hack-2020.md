@@ -6,7 +6,9 @@ location: "United States"
 coordinates: [-77.04, 38.9]
 category: ["Cybercrime", "Espionage"]
 outcome: "Russian hackers compromised US government systems"
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2a/The_Pentagon%2C_cropped_square.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:The_Pentagon%2C_cropped_square.png"
+imageCredit: "Touch Of Light, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2020_United_States_federal_government_data_breach"
 lastUpdated: "2026-02-26"

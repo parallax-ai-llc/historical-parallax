@@ -6,6 +6,8 @@ death: "1825-11-19"
 nationality: "Russia"
 occupation: ["Emperor", "Military Leader", "Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Alexander_I_of_Russia_by_G.Dawe_%281826%2C_Peterhof%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlexander_I_of_Russia_by_G.Dawe_(1826%2C_Peterhof).jpg"
+imageCredit: "George Dawe, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alexander_I_of_Russia"
 lastUpdated: "2025-12-21"

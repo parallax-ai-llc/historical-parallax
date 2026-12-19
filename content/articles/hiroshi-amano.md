@@ -5,7 +5,9 @@ birth: "1960-09-11"
 death: "Unknown"
 nationality: "Japanese"
 occupation: ["Engineer", "Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Hiroshi_Amano_20141211.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hiroshi_Amano_20141211.jpg"
+imageCredit: "研究振興局振興企画課, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hiroshi_Amano"
 lastUpdated: "2026-02-21"

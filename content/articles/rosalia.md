@@ -5,6 +5,8 @@ birth: "1992-09-25"
 nationality: "Spanish"
 occupation: ["Singer", "Songwriter", "Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/19/2023-11-16_Gala_de_los_Latin_Grammy%2C_27_%28cropped%2902_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2023-11-16_Gala_de_los_Latin_Grammy%2C_27_(cropped)02_(cropped).jpg"
+imageCredit: "Junta de Andalucía, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rosal%C3%ADa"
 lastUpdated: "2026-12-19"

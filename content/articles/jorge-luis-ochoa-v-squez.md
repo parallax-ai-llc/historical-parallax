@@ -5,7 +5,9 @@ birth: "1949-01-01"
 death: "Unknown"
 nationality: "Colombia"
 occupation: ["Drug Lord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Jorgeochoavasquez.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jorgeochoavasquez.png"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jorge_Luis_Ochoa_V%C3%A1squez"
 lastUpdated: "2026-02-26"

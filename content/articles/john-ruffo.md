@@ -5,7 +5,9 @@ birth: "1954-04-06"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Fraudster"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c4/John_ruffo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:John_ruffo.jpg"
+imageCredit: "US Marshals Service website, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Ruffo"
 lastUpdated: "2026-02-26"

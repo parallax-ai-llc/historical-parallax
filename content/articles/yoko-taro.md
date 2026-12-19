@@ -6,6 +6,9 @@ occupation: ["Game Designer", "Game Director", "Screenwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yoko_Taro"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/11/GDCA_-_Yoko_Taro_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:GDCA_-_Yoko_Taro_(cropped).jpg"
+imageCredit: "Official GDC, CC BY 2.0"
 ---
 
 ## Summary

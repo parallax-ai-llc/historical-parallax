@@ -7,6 +7,9 @@ occupation: ["Civil Rights Activist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Medgar_Evers"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Medgar_Evers_press_photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Medgar_Evers_press_photo.jpg"
+imageCredit: "Unknown; distributed by AP, Public domain"
 ---
 
 ## Summary

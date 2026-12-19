@@ -6,6 +6,8 @@ death: "1974-05-24"
 nationality: "United States"
 occupation: ["Jazz Pianist", "Composer", "Bandleader", "Arranger"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/af/Duke_Ellington_-_publicity.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADuke_Ellington_-_publicity.JPG"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Duke_Ellington"
 lastUpdated: "2025-12-31"

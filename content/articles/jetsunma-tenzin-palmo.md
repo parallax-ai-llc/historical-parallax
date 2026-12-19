@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "British"
 occupation: ["Nun", "Teacher", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Jetsunma_Tenzin_Palmo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJetsunma_Tenzin_Palmo.jpg"
+imageCredit: "DGL Nunnery, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jetsunma_Tenzin_Palmo"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "0420-01-01"
 nationality: "Dalmatian-Roman"
 occupation: ["Priest", "Theologian", "Bible Translator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/MatthiasStom-SaintJerome-Nantes.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMatthiasStom-SaintJerome-Nantes.jpg"
+imageCredit: "Matthias Stom, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jerome"
 lastUpdated: "2026-02-21"

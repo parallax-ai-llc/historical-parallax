@@ -6,6 +6,8 @@ death: "1870-05-06"
 nationality: "Scottish"
 occupation: ["Obstetrician", "Physician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Simpson_James_Young_signature_picture.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASimpson_James_Young_signature_picture.jpg"
+imageCredit: "Unidentified photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Young_Simpson"
 lastUpdated: "2026-02-21"

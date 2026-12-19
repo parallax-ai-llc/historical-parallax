@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Colombia"
 occupation: ["Drug Lord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Carlos_Lehder.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACarlos_Lehder.jpg"
+imageCredit: "U.S. state of Florida, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lehder_Carlos"
 lastUpdated: "2026-02-26"

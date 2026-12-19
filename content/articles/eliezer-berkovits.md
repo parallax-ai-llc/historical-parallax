@@ -6,6 +6,8 @@ death: "1992-08-20"
 nationality: "Romanian-Israeli Jewish"
 occupation: ["Rabbi", "Philosopher", "Theologian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a3/EliezerBerkivitsReading.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEliezerBerkivitsReading.jpg"
+imageCredit: "Brum Berkovits, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eliezer_Berkovits"
 lastUpdated: "2026-02-21"

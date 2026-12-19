@@ -6,6 +6,8 @@ death: "1969-10-21"
 nationality: "Polish"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Wac%C5%82aw_Sierpi%C5%84ski.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWac%C5%82aw_Sierpi%C5%84ski.jpg"
+imageCredit: "unknown-anonymous, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wac%C5%82aw_Sierpi%C5%84ski"
 lastUpdated: "2026-02-21"

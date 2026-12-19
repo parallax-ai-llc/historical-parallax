@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Film Director"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Kelly_Reichardt-4432.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKelly_Reichardt-4432.jpg"
+imageCredit: "Harald Krichel, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kelly_Reichardt"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1961-05-03"
 nationality: "France"
 occupation: ["Philosopher", "Phenomenologist", "Academic", "Public Intellectual"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Maurice_Merleau-Ponty.jpg/800px-Maurice_Merleau-Ponty.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMaurice_Merleau-Ponty.jpg"
+imageCredit: "http://www.philosophical-investigations.org/Users/PerigGouanvic, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maurice_Merleau-Ponty"
 lastUpdated: "2025-12-29"

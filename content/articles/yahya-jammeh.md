@@ -5,7 +5,9 @@ birth: "1965-05-25"
 death: "N/A (Exile)"
 nationality: "Gambia"
 occupation: ["Dictator", "Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Yahya_Jammeh.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yahya_Jammeh.jpg"
+imageCredit: "Amanda Lucidon / White House, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yahya_Jammeh"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1897-11-04"
 death: "1984-02-07"
 nationality: "Indian"
 occupation: ["Botanist", "Cytogeneticist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/03/E_K_Janaki_Ammal.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:E_K_Janaki_Ammal.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Janaki_Ammal"
 lastUpdated: "2026-02-21"

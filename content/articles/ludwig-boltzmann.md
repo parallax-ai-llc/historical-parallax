@@ -6,6 +6,8 @@ death: "1906-09-05"
 nationality: "Austria"
 occupation: ["Physicist", "Mathematician", "Philosopher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Boltzmann2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABoltzmann2.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ludwig_Boltzmann"
 lastUpdated: "2025-12-28"

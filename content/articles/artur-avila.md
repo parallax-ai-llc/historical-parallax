@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Brazilian-French"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Artur_%C3%81vila_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Artur_%C3%81vila_(cropped).jpg"
+imageCredit: "Breithaupt, Katrin, CC BY-SA 2.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Artur_Avila"
 lastUpdated: "2026-02-21"

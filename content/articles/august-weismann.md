@@ -6,6 +6,8 @@ death: "1914-11-05"
 nationality: "German"
 occupation: ["Evolutionary Biologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/15/August_Weismann.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAugust_Weismann.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/August_Weismann"
 lastUpdated: "2026-02-21"

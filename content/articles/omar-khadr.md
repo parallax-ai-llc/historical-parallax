@@ -5,7 +5,9 @@ birth: "1986-09-19"
 death: "Unknown"
 nationality: "Canada"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Omar_Khadr_-_PD-Family-released.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Omar_Khadr_-_PD-Family-released.jpg"
+imageCredit: "Khadr family, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Omar_Khadr"
 lastUpdated: "2026-02-21"

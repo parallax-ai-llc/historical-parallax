@@ -5,7 +5,9 @@ birth: "1994-02-20"
 death: "Unknown"
 nationality: "Kenyan"
 occupation: ["Athlete", "Olympic Medalist", "Marathon Runner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/London_Marathon_2018_%2827765192508%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:London_Marathon_2018_(27765192508).jpg"
+imageCredit: "Paul Hudson from United Kingdom, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brigid_Kosgei"
 lastUpdated: "2026-02-26"

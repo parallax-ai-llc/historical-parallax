@@ -5,7 +5,9 @@ birth: "1904-03-07"
 death: "1942-06-04"
 nationality: "Germany"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Reinhard_Heydrich_1940_Portrait_%283x4_cropped%29_%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Reinhard_Heydrich_1940_Portrait_(3x4_cropped)_(2).jpg"
+imageCredit: "Uncredited photographer. US National Archives and Records Administration (NARA ): Unrestricted access and use., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Reinhard_Heydrich"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Kazakhstan"
 occupation: ["Corrupt Politician", "Fugitive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Akezhan_Kazhegeldin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAkezhan_Kazhegeldin.jpg"
+imageCredit: "Democratic Kazakhstan / Polyton, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Akezhan_Kazhegeldin"
 lastUpdated: "2026-02-26"

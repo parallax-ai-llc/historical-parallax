@@ -5,7 +5,9 @@ birth: "1938-11-17"
 death: "2022-01-01"
 nationality: "Italy"
 occupation: ["Fraudster", "CEO"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6f/Calisto_Tanzi_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Calisto_Tanzi_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Calisto_Tanzi"
 lastUpdated: "2026-02-21"

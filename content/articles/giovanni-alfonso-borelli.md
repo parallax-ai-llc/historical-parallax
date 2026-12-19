@@ -6,6 +6,8 @@ death: "1679-12-31"
 nationality: "Italian"
 occupation: ["Physiologist", "Physicist", "Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Giovanni_Alfonso_Borelli.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGiovanni_Alfonso_Borelli.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giovanni_Alfonso_Borelli"
 lastUpdated: "2026-02-21"

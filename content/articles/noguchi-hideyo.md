@@ -5,7 +5,9 @@ birth: "1876-11-09"
 death: "1928-05-21"
 nationality: "Japanese"
 occupation: ["Bacteriologist", "Physician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Noguchi_Hideyo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Noguchi_Hideyo.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Noguchi_Hideyo"
 lastUpdated: "2026-02-21"

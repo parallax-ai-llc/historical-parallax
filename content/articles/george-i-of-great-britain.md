@@ -6,6 +6,8 @@ death: "1727-06-11"
 nationality: "Great Britain"
 occupation: ["Monarch", "Elector of Hanover", "Military Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/King_George_I_by_Sir_Godfrey_Kneller%2C_Bt.jpg/800px-King_George_I_by_Sir_Godfrey_Kneller%2C_Bt.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKing_George_I_by_Sir_Godfrey_Kneller%2C_Bt.jpg"
+imageCredit: "Godfrey Kneller, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_I_of_Great_Britain"
 lastUpdated: "2025-12-20"

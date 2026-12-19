@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Engineer", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Engineering.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEngineering.png"
+imageCredit: "In English wiki [1], CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shunpei_Yamazaki"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1950-07-17"
 death: "Unknown"
 nationality: "Lebanon"
 occupation: ["Corrupt Official"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Riad_Salameh_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Riad_Salameh_(cropped).png"
+imageCredit: "MTV Lebanon, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Riad_Salameh"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1998-06-08"
 nationality: "Nigeria"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bb/Mausoleum_of_General_Sani_Abacha_in_Kano.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMausoleum_of_General_Sani_Abacha_in_Kano.jpg"
+imageCredit: "阿道, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sani_Abacha"
 lastUpdated: "2026-02-26"

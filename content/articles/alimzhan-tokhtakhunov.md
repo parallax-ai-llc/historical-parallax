@@ -5,7 +5,9 @@ birth: "1949-01-01"
 death: "N/A"
 nationality: "Uzbekistan / Russia"
 occupation: ["Crime Boss"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/72/Alimzhan_Tokhtakhunov.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alimzhan_Tokhtakhunov.jpg"
+imageCredit: "Mikhail Popov. Original uploader was Dogad75 at ru.wikipedia, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alimzhan_Tokhtakhunov"
 lastUpdated: "2026-02-26"

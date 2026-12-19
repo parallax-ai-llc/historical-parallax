@@ -6,6 +6,8 @@ death: "282-01-01"
 nationality: "Egypt"
 occupation: ["Pharaoh", "Military General", "Historian", "Statesman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Ptolemy_I_Soter_Louvre_Ma849.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APtolemy_I_Soter_Louvre_Ma849.jpg"
+imageCredit: "Marie-Lan Nguyen, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ptolemy_I_Soter"
 lastUpdated: "2025-12-20"

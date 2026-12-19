@@ -12,6 +12,8 @@ occupation:
     "President of China",
   ]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Jiang_Zemin_St._Petersburg2002.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJiang_Zemin_St._Petersburg2002.jpg"
+imageCredit: "Presidential Press and Information Office, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jiang_Zemin"
 lastUpdated: "2025-12-21"

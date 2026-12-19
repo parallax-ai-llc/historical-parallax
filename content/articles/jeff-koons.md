@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Sculptor", "Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Jeff_Koons_01_%283x4_cropped%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jeff_Koons_01_(3x4_cropped).JPG"
+imageCredit: "Bengt Oberger, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jeff_Koons"
 lastUpdated: "2026-02-21"

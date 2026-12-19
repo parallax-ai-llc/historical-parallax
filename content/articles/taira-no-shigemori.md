@@ -6,6 +6,8 @@ death: "1179-09-02"
 nationality: "Japan"
 occupation: ["Military Commander", "Court Noble", "Inner Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Taira_no_Shigemori.jpg/220px-Taira_no_Shigemori.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATaira_no_Shigemori.jpg"
+imageCredit: "菊池容斎, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Taira_no_Shigemori"
 lastUpdated: "2026-01-07"

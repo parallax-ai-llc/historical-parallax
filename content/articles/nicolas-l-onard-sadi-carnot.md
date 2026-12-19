@@ -5,7 +5,9 @@ birth: "1796-06-01"
 death: "1832-08-24"
 nationality: "French"
 occupation: ["Physicist", "Military Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Sadi_Carnot.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sadi_Carnot.jpeg"
+imageCredit: "Louis-Léopold Boilly, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nicolas_L%C3%A9onard_Sadi_Carnot"
 lastUpdated: "2026-02-21"

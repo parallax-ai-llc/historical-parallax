@@ -5,7 +5,9 @@ birth: "1962-07-15"
 death: "Unknown"
 nationality: "Indonesia"
 occupation: ["Murderer", "Corrupt Businessman"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Tommy_Suharto_Central_Aceh.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tommy_Suharto_Central_Aceh.png"
+imageCredit: "Central Aceh Regency Government, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tommy_Suharto"
 lastUpdated: "2026-02-26"

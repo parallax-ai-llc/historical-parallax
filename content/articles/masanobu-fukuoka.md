@@ -6,6 +6,8 @@ death: "2008-08-16"
 nationality: "Japanese"
 occupation: ["Farmer", "Philosopher", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Masanobu_Fukuoka%2C_2002_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Masanobu_Fukuoka%2C_2002_(cropped).jpg"
+imageCredit: "naturalfarming.org, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Masanobu_Fukuoka"
 lastUpdated: "2026-02-21"

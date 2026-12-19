@@ -5,7 +5,9 @@ birth: "1906-04-28"
 death: "1992-05-22"
 nationality: "United States"
 occupation: ["Crime Boss"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Tony_Accardo_1960.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tony_Accardo_1960.jpg"
+imageCredit: "Associated Press, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tony_Accardo"
 lastUpdated: "2026-02-21"

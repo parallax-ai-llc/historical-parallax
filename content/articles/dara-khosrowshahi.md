@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Iranian-American"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/15/CEO_of_Uber_Technologies_Dara_Khosrowshahi_in_New_York_-_2019_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACEO_of_Uber_Technologies_Dara_Khosrowshahi_in_New_York_-_2019_(cropped).jpg"
+imageCredit: "The Presidential Office of Ukraine., CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dara_Khosrowshahi"
 lastUpdated: "2026-12-19"

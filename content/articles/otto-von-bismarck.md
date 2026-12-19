@@ -6,6 +6,8 @@ death: "1898-07-30"
 nationality: "Germany"
 occupation: ["Statesman", "Chancellor", "Diplomat", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/BismarckArbeitszimmer1886.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABismarckArbeitszimmer1886.jpg"
+imageCredit: "André Bockmann, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Otto_von_Bismarck"
 lastUpdated: "2025-12-21"

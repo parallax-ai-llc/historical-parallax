@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Astronaut"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Akihiko_Hoshide%2C_official_portrait_%282020%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAkihiko_Hoshide%2C_official_portrait_(2020)_(cropped).jpg"
+imageCredit: "Robert Markowitz, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Akihiko_Hoshide"
 lastUpdated: "2026-02-26"

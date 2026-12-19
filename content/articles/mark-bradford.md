@@ -5,7 +5,9 @@ birth: "1961-11-20"
 death: "Unknown"
 nationality: "American"
 occupation: ["Painter", "Sculptor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f1/MarkBradfordPortrait4.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:MarkBradfordPortrait4.jpg"
+imageCredit: "Prague591, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mark_Bradford"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1727-06-08"
 nationality: "German"
 occupation: ["Theologian", "Educator", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/48/August-Hermann-Francke.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAugust-Hermann-Francke.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Augustus_Hermann_Francke"
 lastUpdated: "2026-02-21"

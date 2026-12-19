@@ -4,6 +4,8 @@ birth: "1965-03-24"
 nationality: "American"
 occupation: ["Professional Wrestler"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/07/The_Undertaker_US_Marine_Visit_2019_%28cropped%292.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThe_Undertaker_US_Marine_Visit_2019_(cropped)2.jpg"
+imageCredit: "Pfc. Hilario Martinez, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/The_Undertaker"
 lastUpdated: "2026-03-12"

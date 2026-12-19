@@ -5,6 +5,8 @@ birth: "1952-02-02"
 nationality: "South Korea"
 occupation: ["Politician", "President", "First Lady"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Park_Geun-hye_2013.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APark_Geun-hye_2013.jpg"
+imageCredit: "UNC - CFC - USFK from Seoul, Republic of Korea, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Park_Geun-hye"
 lastUpdated: "2025-12-21"

@@ -6,6 +6,8 @@ death: "1898-06-02"
 nationality: "Korean"
 occupation: ["Religious Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6f/Choe_Si-hyeong_Photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChoe_Si-hyeong_Photo.jpg"
+imageCredit: "국립중앙박물관, KOGL Type 1"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Choe_Si-hyeong"
 lastUpdated: "2026-02-21"

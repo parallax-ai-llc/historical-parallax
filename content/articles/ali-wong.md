@@ -4,6 +4,8 @@ birth: "1982-04-19"
 nationality: "American"
 occupation: ["Comedian", "Actress", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Ali_Wong_2012.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAli_Wong_2012.jpg"
+imageCredit: "CleftClips, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ali_Wong"
 lastUpdated: "2026-03-12"

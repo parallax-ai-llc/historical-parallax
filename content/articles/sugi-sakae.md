@@ -7,6 +7,8 @@ death: "1923-09-16"
 nationality: "Japan"
 occupation: ["Anarchist", "Writer", "Social Critic", "Labor Organizer", "Translator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/Oba_Sakae_portrait.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOba_Sakae_portrait.JPG"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/%C5%8Csugi_Sakae"
 lastUpdated: "2026-01-08"

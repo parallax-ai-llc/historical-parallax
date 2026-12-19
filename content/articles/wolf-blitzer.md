@@ -4,6 +4,8 @@ birth: "1948-03-22"
 nationality: "American"
 occupation: ["Journalist", "Television Anchor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Wolf_Blitzer_2017.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWolf_Blitzer_2017.jpg"
+imageCredit: "Edward Kimmel from Takoma Park, MD, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wolf_Blitzer"
 lastUpdated: "2026-03-12"

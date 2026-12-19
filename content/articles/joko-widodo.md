@@ -5,6 +5,8 @@ birth: "1961-06-21"
 nationality: "Indonesia"
 occupation: ["Politician", "President", "Businessman", "Mayor", "Governor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/43/Joko_Widodo_2019_official_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJoko_Widodo_2019_official_portrait.jpg"
+imageCredit: "Ministry of State Secretariat of the Republic of Indonesia (Kementerian Sekretariat Negara Republik Indonesia), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joko_Widodo"
 lastUpdated: "2025-12-23"

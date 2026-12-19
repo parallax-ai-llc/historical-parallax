@@ -6,6 +6,8 @@ death: "1774-05-10"
 nationality: "France"
 occupation: ["King of France", "Monarch"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Louis_XV_of_France.jpg/800px-Louis_XV_of_France.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALouis_XV_of_France.jpg"
+imageCredit: "Jean-Martial Frédou / After Louis-Michel van Loo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Louis_XV"
 lastUpdated: "2025-12-20"

@@ -5,7 +5,9 @@ birth: "1883-11-23"
 death: "1949-09-07"
 nationality: "Mexican"
 occupation: ["Painter", "Muralist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/45/Jos%C3%A9_Clemente_Orozco%2C_c1930.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Clemente_Orozco%2C_c1930.jpg"
+imageCredit: "Los Angeles Times, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jose_Clemente_Orozco"
 lastUpdated: "2026-02-21"

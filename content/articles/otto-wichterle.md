@@ -6,6 +6,8 @@ death: "1998-08-18"
 nationality: "Czech"
 occupation: ["Chemist", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/48/Prof._Ing._RTDr._Otto_Wichterle.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AProf._Ing._RTDr._Otto_Wichterle.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 3.0 cz"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Otto_Wichterle"
 lastUpdated: "2026-02-21"

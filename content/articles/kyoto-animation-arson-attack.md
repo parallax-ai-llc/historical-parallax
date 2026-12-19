@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japan"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Kyoto_animation_arson_attack_1_20190721.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKyoto_animation_arson_attack_1_20190721.jpg"
+imageCredit: "L26, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kyoto_Animation_Arson_Attack"
 lastUpdated: "2026-02-26"

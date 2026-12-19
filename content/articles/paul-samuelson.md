@@ -5,6 +5,8 @@ death: "2009-12-13"
 nationality: "American"
 occupation: ["Economist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Paul_A._Samuelson%2C_economist%2C_edited.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaul_A._Samuelson%2C_economist%2C_edited.jpg"
+imageCredit: "Gotfryd, Bernard, photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Samuelson"
 lastUpdated: "2026-03-12"

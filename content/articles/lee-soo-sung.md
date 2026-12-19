@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Marine engineer", "Offshore technology researcher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2a/Lee_Soo-sung_1_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALee_Soo-sung_1_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, KOGL Type 1"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Soo-sung"
 lastUpdated: "2026-02-21"

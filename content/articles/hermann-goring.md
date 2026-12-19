@@ -6,6 +6,8 @@ death: "1946-10-15"
 nationality: "Germany"
 occupation: ["Military Officer", "Politician", "Nazi Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Bundesarchiv_Bild_102-13805%2C_Hermann_G%C3%B6ring.jpg/800px-Bundesarchiv_Bild_102-13805%2C_Hermann_G%C3%B6ring.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_102-13805%2C_Hermann_G%C3%B6ring.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hermann_G%C3%B6ring"
 lastUpdated: "2026-12-19"

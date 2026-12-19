@@ -6,6 +6,9 @@ occupation: ["Singer", "Songwriter", "Musician"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Omar_Apollo"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b2/Omar_Apollo_at_81st_Venice_International_Film_Festival.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Omar_Apollo_at_81st_Venice_International_Film_Festival.jpg"
+imageCredit: "Harald Krichel, CC BY-SA 4.0"
 ---
 
 ## Summary

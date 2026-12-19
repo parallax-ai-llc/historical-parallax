@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "United States"
 occupation: ["Serial Killer", "Nurse"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Kristen_Gilbert_mug_shot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKristen_Gilbert_mug_shot.jpg"
+imageCredit: "BOP, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kristen_Gilbert"
 lastUpdated: "2026-02-21"

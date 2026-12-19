@@ -6,6 +6,8 @@ death: "1951-01-18"
 nationality: "Irish"
 occupation: ["Missionary", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Amy_Carmichael_with_children2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAmy_Carmichael_with_children2.jpg"
+imageCredit: "Aishwarya A, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Amy_Carmichael"
 lastUpdated: "2026-02-21"

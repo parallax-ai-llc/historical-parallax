@@ -6,6 +6,8 @@ death: "1992-04-08"
 nationality: "Swiss-Italian"
 occupation: ["Pharmacologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Daniel_Bovet_nobel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADaniel_Bovet_nobel.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daniel_Bovet"
 lastUpdated: "2026-02-21"

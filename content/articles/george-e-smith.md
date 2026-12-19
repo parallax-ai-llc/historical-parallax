@@ -5,7 +5,9 @@ birth: "1930-05-10"
 death: "living"
 nationality: "American"
 occupation: ["Physicist", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Nobel_Prize_2009-Press_Conference_KVA-27.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nobel_Prize_2009-Press_Conference_KVA-27.jpg"
+imageCredit: "Prolineserver, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_E._Smith"
 lastUpdated: "2026-02-21"

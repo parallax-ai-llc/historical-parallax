@@ -5,7 +5,9 @@ birth: "1891-06-28"
 death: "1930-09-05"
 nationality: "United States"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a6/Carl_Panzram.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carl_Panzram.jpg"
+imageCredit: "Oregon, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carl_Panzram"
 lastUpdated: "2026-02-26"

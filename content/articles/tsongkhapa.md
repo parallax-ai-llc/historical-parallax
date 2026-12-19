@@ -5,7 +5,9 @@ birth: "1357-10-01"
 death: "1419-10-25"
 nationality: "Tibetan"
 occupation: ["Philosopher", "Monk", "Religious Reformer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cf/Tsonkapa%2C_16th_century%2C_Collection_of_Rubin_Museum_of_Art.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tsonkapa%2C_16th_century%2C_Collection_of_Rubin_Museum_of_Art.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tsongkhapa"
 lastUpdated: "2026-02-21"

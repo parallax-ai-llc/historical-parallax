@@ -5,7 +5,9 @@ birth: "1530-01-01"
 death: "1603-01-01"
 nationality: "Ireland"
 occupation: ["Pirate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/99/Grainne_Mhaol_Ni_Mhaille_Statue.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Grainne_Mhaol_Ni_Mhaille_Statue.jpg"
+imageCredit: "Suzanne Mischyshyn, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Grace_O%27Malley"
 lastUpdated: "2026-02-26"

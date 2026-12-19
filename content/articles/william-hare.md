@@ -6,6 +6,8 @@ death: "1860-01-01"
 nationality: "Ireland"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/01/William_Burke.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWilliam_Burke.jpg"
+imageCredit: "George Andrew Lutenor; a portrait painter who was also one of the jurors at William Hare's trial (see Burke and Hare mur, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_Hare"
 lastUpdated: "2026-02-26"

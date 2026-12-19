@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Vietnamese"
 occupation: ["Architect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Vo_Trong_Nghia_20141210_Braunschweig_768p.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVo_Trong_Nghia_20141210_Braunschweig_768p.jpg"
+imageCredit: "Verograph, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vo_Trong_Nghia"
 lastUpdated: "2026-02-21"

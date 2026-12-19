@@ -6,7 +6,9 @@ location: "Brussels, Belgium"
 coordinates: [4.35, 50.85]
 category: ["Terrorism", "Belgium"]
 outcome: "32 killed, 340 injured"
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2f/2016-Brussels-Bombings-OpenStreetMap.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:2016-Brussels-Bombings-OpenStreetMap.png"
+imageCredit: "Veggies, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2016_Brussels_bombings"
 lastUpdated: "2026-02-26"

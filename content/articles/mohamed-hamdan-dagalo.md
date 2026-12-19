@@ -5,7 +5,9 @@ birth: "1974-01-01"
 death: "Unknown"
 nationality: "Sudan"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/72/Mohamed_Hamdan_Dagalo_2022_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mohamed_Hamdan_Dagalo_2022_(cropped).jpg"
+imageCredit: "Russian Government, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mohamed_Hamdan_Dagalo"
 lastUpdated: "2026-02-26"

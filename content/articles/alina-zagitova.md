@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russian"
 occupation: ["Athlete", "Olympic Champion", "Figure Skater"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Alina_Zagitova%2C_Team_Tutberidze_Show.png/3840px-Alina_Zagitova%2C_Team_Tutberidze_Show.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlina_Zagitova%2C_Team_Tutberidze_Show.png"
+imageCredit: "Divmel ic, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alina_Zagitova"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Cambodia"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Tuol_Sleng.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tuol_Sleng.jpg"
+imageCredit: "Michael Gruijters at Dutch Wikipedia, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tuol_Sleng_Prison"
 lastUpdated: "2026-02-26"

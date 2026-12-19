@@ -5,7 +5,9 @@ birth: "1905-10-23"
 death: "1983-09-10"
 nationality: "Swiss-American"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Bloch.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bloch.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Felix_Bloch"
 lastUpdated: "2026-02-26"

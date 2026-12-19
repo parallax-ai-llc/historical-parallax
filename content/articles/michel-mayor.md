@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Swiss"
 occupation: ["Astronomer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Michel_Mayor%2C_2012_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMichel_Mayor%2C_2012_(cropped).jpg"
+imageCredit: "L. Weinstein/Ciel et Espace Photos, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michel_Mayor"
 lastUpdated: "2026-02-26"

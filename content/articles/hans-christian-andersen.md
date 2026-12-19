@@ -6,6 +6,8 @@ death: "1875-08-04"
 nationality: "Denmark"
 occupation: ["Fairy Tale Author", "Novelist", "Poet", "Playwright"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/HCA_by_Thora_Hallager_1869.jpg/800px-HCA_by_Thora_Hallager_1869.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHCA_by_Thora_Hallager_1869.jpg"
+imageCredit: "Thora Hallager, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hans_Christian_Andersen"
 lastUpdated: "2025-12-30"

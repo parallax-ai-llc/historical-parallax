@@ -6,6 +6,8 @@ death: "living"
 nationality: "American"
 occupation: ["Immunologist", "Viral Immunologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/61/Kizzmekia_Corbett_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKizzmekia_Corbett_portrait.jpg"
+imageCredit: "Kizzmekia Corbett, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kizzmekia_Corbett"
 lastUpdated: "2026-02-21"

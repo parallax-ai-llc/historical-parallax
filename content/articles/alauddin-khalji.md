@@ -6,6 +6,8 @@ death: "1316-01-04"
 nationality: "India"
 occupation: ["Historical Criminal", "Conqueror"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/The_Execution_of_Jalal-al-Din_Firuzshah_II_%28r1290-96%29%2C_Jami_al-Tawarikh_%28Alauddin_Khalji_detail%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThe_Execution_of_Jalal-al-Din_Firuzshah_II_(r1290-96)%2C_Jami_al-Tawarikh_(Alauddin_Khalji_detail).jpg"
+imageCredit: "14th century author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alauddin_Khalji"
 lastUpdated: "2026-02-26"

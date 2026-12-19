@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Prison Gang Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/01/Billy_the_Kid_tintype%2C_Fort_Sumner%2C_1879-80-Edit2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABilly_the_Kid_tintype%2C_Fort_Sumner%2C_1879-80-Edit2.jpg"
+imageCredit: "Ben Wittick, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_George_Bonney"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,9 @@ occupation: ["Baseball Player", "First Baseman", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vladimir_Guerrero_Jr."
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Vladimir_guerrero_jr.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vladimir_guerrero_jr.jpg"
+imageCredit: "Hexagonsunshine, CC0"
 ---
 
 ## Summary

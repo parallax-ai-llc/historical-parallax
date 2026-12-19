@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Sweden"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Jack_Vreeswijk_-_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJack_Vreeswijk_-_2015.jpg"
+imageCredit: "Photo:Bredband 2, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lars-Erik_Dyvik"
 lastUpdated: "2026-02-26"

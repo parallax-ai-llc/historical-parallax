@@ -5,7 +5,9 @@ birth: "1954-03-12"
 death: "Unknown"
 nationality: "Indian-British"
 occupation: ["Sculptor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Anish_Kapoor_2017.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Anish_Kapoor_2017.jpg"
+imageCredit: "Vogler, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anish_Kapoor"
 lastUpdated: "2026-02-21"

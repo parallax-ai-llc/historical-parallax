@@ -7,6 +7,8 @@ coordinates: [-77.0365, 38.8977]
 category: ["Scandals", "Politics", "USA", "Impeachment"]
 outcome: "Impeachment of Bill Clinton; Rise of 24-hour partisan news (Drudge Report); 'I did not have sexual relations...'"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Bill_Clinton.jpg/800px-Bill_Clinton.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABill_Clinton.jpg"
+imageCredit: "Bob McNeely, The White House[1], Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Clinton%E2%80%93Lewinsky_scandal"
 lastUpdated: "2026-02-26"

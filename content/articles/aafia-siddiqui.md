@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Pakistan"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/43/Afia-grad-01a.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAfia-grad-01a.jpg"
+imageCredit: "Muhammad Siddiqui, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aafia_Siddiqui"
 lastUpdated: "2026-02-26"

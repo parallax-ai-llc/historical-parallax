@@ -6,6 +6,8 @@ death: "2025-07-05"
 nationality: "United States"
 occupation: ["Natural Disaster", "Flood"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Flooding_of_the_Guadalupe_River_near_Kerrville%2C_Texas_in_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFlooding_of_the_Guadalupe_River_near_Kerrville%2C_Texas_in_2025.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/July_2025_Central_Texas_floods"
 lastUpdated: "2026-10-02"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Syrian"
 occupation: ["Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Cupid_with_Venus_and_Adonis%2C_fresco_in_Pompeii.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACupid_with_Venus_and_Adonis%2C_fresco_in_Pompeii.jpg"
+imageCredit: "Prairie Smoke, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adonis"
 lastUpdated: "2026-02-21"

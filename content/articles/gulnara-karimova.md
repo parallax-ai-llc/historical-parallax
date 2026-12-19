@@ -5,6 +5,8 @@ birth: "1972-07-08"
 nationality: "Uzbekistan"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/73/Gulnora_Karimova_-01.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gulnora_Karimova_-01.JPG"
+imageCredit: "TwoWings, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gulnara_Karimova"
 lastUpdated: "2026-12-19"

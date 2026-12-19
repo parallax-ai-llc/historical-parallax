@@ -6,6 +6,8 @@ death: "1977-11-14"
 nationality: "Indian-American"
 occupation: ["Guru", "Author", "Founder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/Prabhupada_singing_%28Germany_1974%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APrabhupada_singing_(Germany_1974).jpg"
+imageCredit: "Christian Jansen, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Swami_Prabhupada"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "2009-07-26"
 nationality: "American"
 occupation: ["Dancer", "Choreographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Merce_Cunningham_1961.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMerce_Cunningham_1961.png"
+imageCredit: "Unknown photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Merce_Cunningham"
 lastUpdated: "2026-02-21"

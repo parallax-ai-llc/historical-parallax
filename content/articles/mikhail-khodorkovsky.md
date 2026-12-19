@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russia"
 occupation: ["Oligarch"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/33/Michail_Chodorkowski%2C_Frankfurter_Buchmesse_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMichail_Chodorkowski%2C_Frankfurter_Buchmesse_2023.jpg"
+imageCredit: "Elena Ternovaja, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mikhail_Khodorkovsky"
 lastUpdated: "2026-02-26"

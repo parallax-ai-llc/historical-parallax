@@ -6,6 +6,8 @@ death: "2001-03-21"
 nationality: "Korean"
 occupation: ["Industrialist", "Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Chung_Ju-yung.jpg/800px-Chung_Ju-yung.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChung_Ju-yung.jpg"
+imageCredit: "Technical Sergeant Renee` Sitler, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chung_Ju-yung"
 lastUpdated: "2026-02-21"

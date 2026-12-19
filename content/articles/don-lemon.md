@@ -6,6 +6,9 @@ occupation: ["Journalist", "Television Anchor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Don_Lemon"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6f/Don_Lemon_2026_Status_Summit_203_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Don_Lemon_2026_Status_Summit_203_(cropped).jpg"
+imageCredit: "SWinxy, CC BY 4.0"
 ---
 
 ## Summary

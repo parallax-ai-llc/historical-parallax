@@ -5,7 +5,9 @@ birth: "1966-02-01"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Environmental Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9d/Steven_Donziger_in_Washington%2C_D.C.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Steven_Donziger_in_Washington%2C_D.C.jpg"
+imageCredit: "Alexander0154, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Steven_Donziger"
 lastUpdated: "2026-02-26"

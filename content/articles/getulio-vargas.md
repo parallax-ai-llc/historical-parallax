@@ -6,6 +6,8 @@ death: "1954-08-24"
 nationality: "Brazil"
 occupation: ["Politician", "Lawyer", "President", "Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Getulio_Vargas_%281930%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGetulio_Vargas_(1930).jpg"
+imageCredit: "Governo do Brasil, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Get%C3%BAlio_Vargas"
 lastUpdated: "2025-12-21"

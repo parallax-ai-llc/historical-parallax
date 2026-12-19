@@ -5,7 +5,9 @@ birth: "1961-11-07"
 death: "Unknown"
 nationality: "Soviet"
 occupation: ["Athlete", "Olympic Champion", "Triple Jumper"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Iolanda_Chen_in_2010.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Iolanda_Chen_in_2010.jpg"
+imageCredit: "deerstop., CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yolanda_Chen"
 lastUpdated: "2026-02-26"

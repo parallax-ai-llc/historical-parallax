@@ -5,7 +5,9 @@ birth: "1911-06-13"
 death: "1988-09-01"
 nationality: "American"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Luis_Alvarez_with_a_magnetic_monopole_detector_-_Restoration.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Luis_Alvarez_with_a_magnetic_monopole_detector_-_Restoration.jpg"
+imageCredit: "Lawrence Berkeley National Laboratory / Department of Energy (Very minor restoration by Adam Cuerden), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luis_Walter_Alvarez"
 lastUpdated: "2026-02-21"

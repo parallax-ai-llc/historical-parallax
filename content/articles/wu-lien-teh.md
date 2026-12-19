@@ -5,7 +5,9 @@ birth: "1879-03-10"
 death: "1960-01-21"
 nationality: "Malaysian-Chinese"
 occupation: ["Physician", "Epidemiologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/52/Wu_Lien-teh_-_c._1910%E2%80%931915.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wu_Lien-teh_-_c._1910%E2%80%931915.jpg"
+imageCredit: "Unknown photographer, Bain News Service, publisher, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wu_Lien-teh"
 lastUpdated: "2026-02-21"

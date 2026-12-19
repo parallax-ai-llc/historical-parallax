@@ -6,6 +6,8 @@ death: "2018-08-16"
 nationality: "United States"
 occupation: ["Singer", "Songwriter", "Pianist", "Civil Rights Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Aretha_Franklin_1968.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAretha_Franklin_1968.jpg"
+imageCredit: "Atlantic Records (Life time: Published before 1978 without a copyright notice), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aretha_Franklin"
 lastUpdated: "2025-12-31"

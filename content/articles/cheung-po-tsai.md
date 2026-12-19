@@ -6,6 +6,8 @@ death: "1822-01-01"
 nationality: "China"
 occupation: ["Pirate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/38/%E5%BC%B5%E4%BF%9D%E4%BB%94.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E5%BC%B5%E4%BF%9D%E4%BB%94.jpg"
+imageCredit: "袁永綸, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cheung_Po_Tsai"
 lastUpdated: "2026-02-26"

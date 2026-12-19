@@ -6,6 +6,8 @@ death: "1877-01-04"
 nationality: "United States"
 occupation: ["Business magnate", "Railroad tycoon", "Shipping entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Cornelius_Vanderbilt_Daguerrotype2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACornelius_Vanderbilt_Daguerrotype2.jpg"
+imageCredit: "Produced by Mathew Brady's studio, restored by Michel Vuijlsteke, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cornelius_Vanderbilt"
 lastUpdated: "2025-12-31"

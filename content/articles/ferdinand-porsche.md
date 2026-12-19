@@ -5,7 +5,9 @@ birth: "1875-09-03"
 death: "1951-01-30"
 nationality: "Austrian-German"
 occupation: ["Entrepreneur", "Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fb/Bundesarchiv_Bild_183-2005-1017-525%2C_Dr._Ferdinand_Porsche.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-2005-1017-525%2C_Dr._Ferdinand_Porsche.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ferdinand_Porsche"
 lastUpdated: "2026-02-21"

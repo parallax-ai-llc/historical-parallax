@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Irish"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/68/The_Prime_Minister_meets_with_the_Founder_%26_President_of_Stripe_-_52922981984_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThe_Prime_Minister_meets_with_the_Founder_%26_President_of_Stripe_-_52922981984_(cropped).jpg"
+imageCredit: "UK Prime Minister, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Collison"
 lastUpdated: "2026-02-21"

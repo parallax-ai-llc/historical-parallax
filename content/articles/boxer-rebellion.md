@@ -5,7 +5,9 @@ birth: "1899-11-02"
 death: "1901-09-07"
 nationality: "China"
 occupation: ["Historical Event", "Revolution", "Rebellion"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b2/Taku_Forts_Landing.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Taku_Forts_Landing.JPG"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Boxer_Rebellion"
 lastUpdated: "2026-02-21"

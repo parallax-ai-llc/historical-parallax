@@ -6,6 +6,8 @@ death: "337-05-22"
 nationality: "Roman Empire"
 occupation: ["Roman Emperor", "Military Commander", "Political Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Constantine_multiple_CdM_Beistegui_233.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AConstantine_multiple_CdM_Beistegui_233.jpg"
+imageCredit: "Marie-Lan Nguyen, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Constantine_the_Great"
 lastUpdated: "2025-12-20"

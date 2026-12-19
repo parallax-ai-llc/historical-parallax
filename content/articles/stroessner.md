@@ -5,7 +5,9 @@ birth: "1912-11-03"
 death: "2006-08-16"
 nationality: "Paraguay"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Alfredo_Stroessner_at_desk_%281cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alfredo_Stroessner_at_desk_(1cropped).jpg"
+imageCredit: "Frank Scherschel, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stroessner"
 lastUpdated: "2026-02-26"

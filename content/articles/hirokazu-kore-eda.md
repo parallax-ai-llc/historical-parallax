@@ -5,7 +5,9 @@ birth: "1962-06-06"
 death: "Unknown"
 nationality: "Japanese"
 occupation: ["Film Director", "Screenwriter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/15/Hirokazu_Kore-eda_-_The_Egyptian_Theatre.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hirokazu_Kore-eda_-_The_Egyptian_Theatre.jpg"
+imageCredit: "Kevin Paul, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hirokazu_Kore-eda"
 lastUpdated: "2026-02-21"

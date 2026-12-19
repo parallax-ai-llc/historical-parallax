@@ -7,6 +7,8 @@ death: "1931-11-11"
 nationality: "Japan"
 occupation: ["Businessman", "Industrialist", "Banker", "Economic Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/sixty/Eiichi_Shibusawa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEiichi_Shibusawa.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eiichi_Shibusawa"
 lastUpdated: "2026-12-19"

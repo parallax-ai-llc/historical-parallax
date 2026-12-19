@@ -4,6 +4,8 @@ birth: "1907-11-18"
 nationality: "Cuban"
 occupation: ["Singer", "Musician", "Songwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/CompaySegundoSayingGoodbye.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACompaySegundoSayingGoodbye.jpg"
+imageCredit: "David Shankbone at en.wikipedia, CC BY 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Compay_Segundo"
 lastUpdated: "2026-03-12"

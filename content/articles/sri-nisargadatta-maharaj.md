@@ -5,7 +5,9 @@ birth: "1897-04-17"
 death: "1981-09-08"
 nationality: "Indian"
 occupation: ["Sage", "Teacher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/66/Nisargadatta_Maharaj.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nisargadatta_Maharaj.jpg"
+imageCredit: "Shree Nisargadatta Adhyatma Kendra, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sri_Nisargadatta_Maharaj"
 lastUpdated: "2026-02-21"

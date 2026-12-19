@@ -6,7 +6,9 @@ birth: "1948-01-25"
 death: "Unknown"
 nationality: "Bosnia and Herzegovina"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Radislav_Krstic2013.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Radislav_Krstic2013.jpg"
+imageCredit: "UN International Criminal Tribunal for the former Yugoslavia, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Radislav_Krstic"
 lastUpdated: "2026-12-19"

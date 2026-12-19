@@ -6,6 +6,8 @@ death: "1972-12-31"
 nationality: "Indian"
 occupation: ["Physicist", "Spectroscopist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/Kotcherlakota_Rangadhama_Rao.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKotcherlakota_Rangadhama_Rao.jpg"
+imageCredit: "Thaejas, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kotcherlakota_Rangadhama_Rao"
 lastUpdated: "2026-02-21"

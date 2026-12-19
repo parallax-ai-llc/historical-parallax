@@ -5,7 +5,9 @@ birth: "1938-09-30"
 death: "1938-09-30"
 nationality: "Germany"
 occupation: ["Historical Event", "Treaty", "Diplomacy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Munich_Agreement_Bundesarchiv_Bild_183-R69173.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Munich_Agreement_Bundesarchiv_Bild_183-R69173.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Munich_Agreement"
 lastUpdated: "2026-02-21"

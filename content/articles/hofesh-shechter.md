@@ -5,7 +5,9 @@ birth: "1975-01-01"
 death: "Unknown"
 nationality: "Israeli-British"
 occupation: ["Choreographer", "Composer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Hofesh_Shechter.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hofesh_Shechter.jpg"
+imageCredit: "HofeshCo, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hofesh_Shechter"
 lastUpdated: "2026-02-21"

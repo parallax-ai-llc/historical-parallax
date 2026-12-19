@@ -6,6 +6,8 @@ death: "2024-06-18"
 nationality: "United States"
 occupation: ["Professional Baseball Player", "Baseball Executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Willie_Mays_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWillie_Mays_cropped.jpg"
+imageCredit: "New York World-Telegram and the Sun staff photographer, William C. Greene, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Willie_Mays"
 lastUpdated: "2025-12-31"

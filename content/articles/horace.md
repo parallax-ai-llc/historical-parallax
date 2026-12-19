@@ -6,6 +6,8 @@ death: "0008-11-27"
 nationality: "Roman Empire"
 occupation: ["Poet", "Satirist", "Philosopher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Quintus_Horatius_Flaccus.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AQuintus_Horatius_Flaccus.jpg"
+imageCredit: "Anton von Werner, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Horace"
 lastUpdated: "2025-12-29"

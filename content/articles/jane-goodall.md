@@ -6,6 +6,8 @@ death: "2025-10-01"
 nationality: "England"
 occupation: ["Primatologist", "Ethologist", "Anthropologist", "Conservationist", "UN Messenger of Peace"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Jane_Goodall_GM.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJane_Goodall_GM.JPG"
+imageCredit: "Floatjon, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jane_Goodall"
 lastUpdated: "2025-12-29"

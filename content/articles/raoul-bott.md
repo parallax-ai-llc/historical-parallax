@@ -6,6 +6,8 @@ death: "2005-12-20"
 nationality: "Hungarian-American"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/Raoul_Bott_1986_%28rescanned_B%2C_headshot%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARaoul_Bott_1986_(rescanned_B%2C_headshot).jpg"
+imageCredit: "George Bergman, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Raoul_Bott"
 lastUpdated: "2026-02-26"

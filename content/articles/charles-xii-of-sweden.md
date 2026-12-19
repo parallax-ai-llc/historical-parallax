@@ -6,6 +6,8 @@ death: "1718-11-30"
 nationality: "Sweden"
 occupation: ["King", "Military Commander", "Warrior King"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Carl_XII_of_Sweden.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACarl_XII_of_Sweden.jpg"
+imageCredit: "Attributed to David von Krafft / Johan David Schwartz, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_XII_of_Sweden"
 lastUpdated: "2025-12-25"

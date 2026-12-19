@@ -5,7 +5,9 @@ birth: "1988-07-12"
 death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Olympic Champion", "Golfer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f1/2013_Women%27s_British_Open_-_Park_Inbee_%2813%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2013_Women's_British_Open_-_Park_Inbee_(13).jpg"
+imageCredit: "Wojciech Migda (Wmigda), CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Inbee_Park"
 lastUpdated: "2026-02-26"

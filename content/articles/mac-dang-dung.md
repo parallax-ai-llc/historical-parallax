@@ -6,6 +6,8 @@ death: "1541-08-22"
 nationality: "Vietnam"
 occupation: ["Emperor", "Military General", "Dynastic Founder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/An_Nan_Lai_Wei_Tu_Ce.JPG/800px-An_Nan_Lai_Wei_Tu_Ce.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAn_Nan_Lai_Wei_Tu_Ce.JPG"
+imageCredit: "Feng Shi Yang (馮時暘), Liang Tian Xi (梁天錫), Jiang Mei Zhong (江美中), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mạc_Đăng_Dung"
 lastUpdated: "2026-01-08"

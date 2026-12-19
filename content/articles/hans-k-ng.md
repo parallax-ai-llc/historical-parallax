@@ -6,6 +6,8 @@ death: "2021-04-06"
 nationality: "Swiss"
 occupation: ["Theologian", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/K%C3%BCng3.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AK%C3%BCng3.JPG"
+imageCredit: "Muesse, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hans_K%C3%BCng"
 lastUpdated: "2026-02-21"

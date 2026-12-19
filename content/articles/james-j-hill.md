@@ -6,6 +6,8 @@ death: "1916-05-29"
 nationality: "United States"
 occupation: ["Railroad Magnate", "Businessman", "Empire Builder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/James_J._Hill_portrait_1903.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJames_J._Hill_portrait_1903.jpg"
+imageCredit: "A. Roe Anderson, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_J._Hill"
 lastUpdated: "2025-12-31"

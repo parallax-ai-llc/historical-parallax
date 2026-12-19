@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japan"
 occupation: ["Criminal Mastermind"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Sada_Abe_portrait.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sada_Abe_portrait.JPG"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abe_Sada"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Astronomer", "Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1a/Andrea_Ghez.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndrea_Ghez.jpg"
+imageCredit: "BorderlineRebel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andrea_Ghez"
 lastUpdated: "2026-02-21"

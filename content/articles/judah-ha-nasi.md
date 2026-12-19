@@ -5,7 +5,9 @@ birth: "0135-01-01"
 death: "0217-01-01"
 nationality: "Jewish"
 occupation: ["Rabbi", "Patriarch", "Redactor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Catacomb_no._14%2C_The_Cave_of_Rabbi_Yehuda_HaNasi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Catacomb_no._14%2C_The_Cave_of_Rabbi_Yehuda_HaNasi.jpg"
+imageCredit: "Davidbena, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Judah_ha-Nasi"
 lastUpdated: "2026-02-21"

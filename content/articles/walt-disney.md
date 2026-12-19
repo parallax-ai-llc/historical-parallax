@@ -7,6 +7,8 @@ death: "1966-12-15"
 nationality: "United States"
 occupation: ["Animator", "Film Producer", "Entrepreneur", "Voice Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/df/Walt_Disney_1946.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Walt_Disney_1946.JPG"
+imageCredit: "Boy Scouts of America, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Walt_Disney"
 lastUpdated: "2026-12-19"

@@ -6,6 +6,8 @@ death: "1351-03-20"
 nationality: "India"
 occupation: ["Historical Criminal", "Tyrant"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/19/Muhammad_bin_Tughlaq_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMuhammad_bin_Tughlaq_crop.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Muhammad_bin_Tughlaq"
 lastUpdated: "2026-02-26"

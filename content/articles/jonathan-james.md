@@ -5,7 +5,9 @@ birth: "1983-12-12"
 death: "2008-05-18"
 nationality: "United States"
 occupation: ["Cybercriminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Jonathanjames.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jonathanjames.jpg"
+imageCredit: "Jiemcoldest, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jonathan_James"
 lastUpdated: "2026-02-26"

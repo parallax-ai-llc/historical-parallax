@@ -7,6 +7,9 @@ occupation: ["Cosmonaut", "Physician"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Valeri_Polyakov"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/84/Valery_Polyakov.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Valery_Polyakov.jpg"
+imageCredit: "Министерство обороны Российской Федерации, CC BY 4.0"
 ---
 
 ## Summary

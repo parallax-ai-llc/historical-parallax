@@ -6,6 +6,8 @@ death: "2025-05-08"
 nationality: "Vatican City"
 occupation: ["Religious Event", "Papal Election"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Leo_XIV_%2813_October_2025%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALeo_XIV_(13_October_2025)_(cropped).jpg"
+imageCredit: "Ricardo Stuckert, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2025_conclave"
 lastUpdated: "2026-10-02"

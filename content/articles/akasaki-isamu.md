@@ -6,6 +6,8 @@ death: "2021-04-01"
 nationality: "Japanese"
 occupation: ["Engineer", "Nobel laureate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/Isamu_Akasaki_201111.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIsamu_Akasaki_201111.jpg"
+imageCredit: "大臣官房人事課, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Akasaki_Isamu"
 lastUpdated: "2026-02-21"

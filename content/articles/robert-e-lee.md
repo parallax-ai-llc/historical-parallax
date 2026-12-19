@@ -6,6 +6,8 @@ death: "1870-10-12"
 nationality: "United States"
 occupation: ["Military Officer", "Confederate General", "College President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Robert_Edward_Lee.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_Edward_Lee.jpg"
+imageCredit: "Julian Vannerson, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_E._Lee"
 lastUpdated: "2025-12-27"

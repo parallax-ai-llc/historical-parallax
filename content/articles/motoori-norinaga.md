@@ -5,7 +5,9 @@ birth: "1730-06-21"
 death: "1801-11-05"
 nationality: "Japanese"
 occupation: ["Scholar", "Theologian", "Physician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/Motoori_Norinaga_self_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Motoori_Norinaga_self_portrait.jpg"
+imageCredit: "Motoori Norinaga, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Motoori_Norinaga"
 lastUpdated: "2026-02-21"

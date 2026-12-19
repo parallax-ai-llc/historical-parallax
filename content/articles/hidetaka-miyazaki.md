@@ -6,6 +6,9 @@ occupation: ["Game Designer", "Game Director", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hidetaka_Miyazaki"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Hidetaka_Miyazaki%2C_The_Game_Awards_2022_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hidetaka_Miyazaki%2C_The_Game_Awards_2022_(cropped).png"
+imageCredit: "Zion Grassl, CC BY-SA 4.0"
 ---
 
 ## Summary

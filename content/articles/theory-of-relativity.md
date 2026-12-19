@@ -6,6 +6,8 @@ death: "1915-11-25"
 nationality: "Switzerland"
 occupation: ["Historical Event", "Discovery", "Physics"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/BBH_gravitational_lensing_of_gw150914.webm"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABBH_gravitational_lensing_of_gw150914.webm"
+imageCredit: "Simulating eXtreme Spacetimes Lensing (SXS), CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theory_of_Relativity"
 lastUpdated: "2026-02-21"

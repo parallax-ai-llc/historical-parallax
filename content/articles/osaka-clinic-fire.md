@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japan"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/2021_Osaka_building_fire_1_20211219.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2021_Osaka_building_fire_1_20211219.jpg"
+imageCredit: "W7401898, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Osaka_Clinic_Fire"
 lastUpdated: "2026-02-26"

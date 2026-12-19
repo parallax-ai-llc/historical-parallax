@@ -6,6 +6,8 @@ death: "1981-07-23"
 nationality: "Japan"
 occupation: ["Yakuza Boss"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/61/Taoka.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATaoka.JPG"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kazuo_Taoka"
 lastUpdated: "2026-02-21"

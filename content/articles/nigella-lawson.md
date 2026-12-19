@@ -6,6 +6,9 @@ occupation: ["Food Writer", "TV Personality", "Cook"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nigella_Lawson"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Nigella_Lawson_4_in_2020.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nigella_Lawson_4_in_2020.jpg"
+imageCredit: "British Library, CC BY 3.0"
 ---
 
 ## Summary

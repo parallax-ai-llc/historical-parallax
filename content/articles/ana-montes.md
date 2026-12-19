@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Spy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Ana_Montes.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAna_Montes.jpg"
+imageCredit: "Federal Bureau of Investigation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ana_Montes"
 lastUpdated: "2026-02-26"

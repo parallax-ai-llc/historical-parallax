@@ -6,6 +6,9 @@ occupation: ["Politician", "Prime Minister", "Journalist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nikol_Pashinyan"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/59/K%C3%A4tlemine_Armeenia_peaminister_Pashinyan%27iga_%28552477480461%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:K%C3%A4tlemine_Armeenia_peaminister_Pashinyan'iga_(552477480461).jpg"
+imageCredit: "Stenbocki maja, CC BY 4.0"
 ---
 
 ## Summary

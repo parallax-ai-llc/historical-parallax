@@ -5,7 +5,9 @@ birth: "1928-08-28"
 death: "2016-11-21"
 nationality: "Indian"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/50/MGK_Menon.webp"
+imageSource: "https://commons.wikimedia.org/wiki/File:MGK_Menon.webp"
+imageCredit: "Indian Space Research Organisation (ISRO), GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mambillikalathil_Govind_Kumar_Menon"
 lastUpdated: "2026-02-21"

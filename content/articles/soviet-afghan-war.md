@@ -5,7 +5,9 @@ birth: "1979-12-24"
 death: "1989-02-15"
 nationality: "Afghanistan"
 occupation: ["Historical Event", "War", "Cold War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Mortar_attack_on_Shigal_Tarna_garrison%2C_Kunar_Province%2C_87.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mortar_attack_on_Shigal_Tarna_garrison%2C_Kunar_Province%2C_87.jpg"
+imageCredit: "erwinlux, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Soviet-Afghan_War"
 lastUpdated: "2026-02-21"

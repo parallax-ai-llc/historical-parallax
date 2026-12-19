@@ -5,6 +5,8 @@ death: "1924-06-03"
 nationality: "Bohemian (Austrian-Hungarian Empire)"
 occupation: ["Novelist", "Short Story Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Kafka1906_cropped.jpg/800px-Kafka1906_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKafka1906_cropped.jpg"
+imageCredit: "Atelier Jacobi: Sigismund Jacobi (1860–1935), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Franz_Kafka"
 lastUpdated: "2025-12-22"

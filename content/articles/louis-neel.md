@@ -5,7 +5,9 @@ birth: "1904-11-22"
 death: "2000-11-17"
 nationality: "French"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Louis_N%C3%A9el_1970b.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Louis_N%C3%A9el_1970b.jpg"
+imageCredit: "Farabola, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Louis_Neel"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,9 @@ occupation: ["Fashion Model", "Actress"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Naomi_Campbell"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/10/Naomi_Campbell_Cannes_2018.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Naomi_Campbell_Cannes_2018.jpg"
+imageCredit: "Georges Biard, CC BY-SA 4.0"
 ---
 
 ## Summary

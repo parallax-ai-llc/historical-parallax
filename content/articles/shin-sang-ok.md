@@ -6,6 +6,8 @@ death: "2006-04-11"
 nationality: "South Korea"
 occupation: ["Kidnap Victim"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/73/19660529%E7%94%B3%E7%9B%B8%E7%8E%89.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A19660529%E7%94%B3%E7%9B%B8%E7%8E%89.jpg"
+imageCredit: "Photographer Pan Yuekang of the Central News Agency, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shin_Sang-ok"
 lastUpdated: "2026-02-26"

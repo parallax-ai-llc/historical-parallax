@@ -5,7 +5,9 @@ birth: "0817-01-01"
 death: "0889-01-01"
 nationality: "Persian"
 occupation: ["Hadith Scholar"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Abu_Da%27ud_al-Sijistani_%28d._889_AD%29%3B_Kitab_al-sunan%2C_probably_Andalusia%2C_13th_century.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Abu_Da'ud_al-Sijistani_(d._889_AD)%3B_Kitab_al-sunan%2C_probably_Andalusia%2C_13th_century.jpg"
+imageCredit: "Christies.com, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Imam_Abu_Dawud"
 lastUpdated: "2026-02-21"

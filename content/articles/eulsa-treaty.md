@@ -5,7 +5,9 @@ birth: "1905-11-17"
 death: "1905-11-17"
 nationality: "Korea"
 occupation: ["Historical Event", "Treaty", "Korean History"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/Jeongdong19.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jeongdong19.jpg"
+imageCredit: "RYU Cheol, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eulsa_Treaty"
 lastUpdated: "2026-02-21"

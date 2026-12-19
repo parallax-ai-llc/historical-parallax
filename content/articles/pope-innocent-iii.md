@@ -6,6 +6,8 @@ death: "1216-07-16"
 nationality: "Italy"
 occupation: ["Pope", "Canon Lawyer", "Theologian", "Political Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/19/Pope_Innocent_III.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APope_Innocent_III.jpg"
+imageCredit: "Artaud de Montor (1772–1849), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pope_Innocent_III"
 lastUpdated: "2025-12-31"

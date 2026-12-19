@@ -6,6 +6,9 @@ occupation: ["Sprinter", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Femke_Bol"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/98/Femke_Bol_240823_Budapest_2023_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Femke_Bol_240823_Budapest_2023_(cropped).jpg"
+imageCredit: "Erik van Leeuwen, attribution: Erik van Leeuwen (bron: Wikipedia)., GFDL"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "2000-09-28"
 nationality: "Canada"
 occupation: ["Politician", "Lawyer", "Prime Minister", "Writer", "Academic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Pierre_Trudeau_%281975%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APierre_Trudeau_(1975).jpg"
+imageCredit: "Rob Mieremet / Anefo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pierre_Trudeau"
 lastUpdated: "2025-12-20"

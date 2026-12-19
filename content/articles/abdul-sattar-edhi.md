@@ -6,6 +6,8 @@ death: "2016-07-08"
 nationality: "Pakistani"
 occupation: ["Humanitarian", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Abdul_Sattar_Edhi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Abdul_Sattar_Edhi.jpg"
+imageCredit: "Hussain, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdul_Sattar_Edhi"
 lastUpdated: "2026-03-17"

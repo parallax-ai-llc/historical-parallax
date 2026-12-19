@@ -5,7 +5,9 @@ birth: "1840-02-06"
 death: "1840-02-06"
 nationality: "New Zealand"
 occupation: ["Historical Event", "Treaty", "Colonial Agreement"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/87/Treatyofwaitangi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Treatyofwaitangi.jpg"
+imageCredit: "William Hobson, James Freeman, and James Busby (English version); Henry Williams and Edward Williams (Māori translation), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treaty_of_Waitangi"
 lastUpdated: "2026-02-21"

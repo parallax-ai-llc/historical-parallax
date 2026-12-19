@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "French"
 occupation: ["Athlete", "Olympic Champion", "Cyclist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Jeannie_Longo_-_6_jours_de_Grenoble_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jeannie_Longo_-_6_jours_de_Grenoble_2011.jpg"
+imageCredit: "Matthieu Riegler English : This photo has been taken by Matthieu Riegler (User:Kyro) and released under the licenses sta, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jeannie_Longo"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "2004-06-05"
 nationality: "United States"
 occupation: ["Actor", "Politician", "President", "Governor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Portrait_of_President_Reagan_1981.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOfficial_Portrait_of_President_Reagan_1981.jpg"
+imageCredit: "Michael Evans, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ronald_Reagan"
 lastUpdated: "2025-12-21"

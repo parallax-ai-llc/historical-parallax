@@ -4,7 +4,9 @@ name: "Carl Lewis"
 birth: "1961-07-01"
 nationality: "United States"
 occupation: ["Track and Field Athlete", "Coach", "Actor", "Humanitarian"]
-image: "https://commons.wikimedia.org/wiki/Category:Carl_Lewis"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/Carl_Lewis_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carl_Lewis_(cropped).jpg"
+imageCredit: "Bertolinephotos, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carl_Lewis"
 lastUpdated: "2025-12-31"

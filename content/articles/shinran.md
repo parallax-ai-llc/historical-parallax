@@ -6,6 +6,8 @@ death: "1263-01-16"
 nationality: "Japanese"
 occupation: ["Monk", "Theologian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9b/Shinran_%28Nara_National_Museum%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShinran_(Nara_National_Museum).jpg"
+imageCredit: "Nanbokucho-period artist, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shinran"
 lastUpdated: "2026-02-21"

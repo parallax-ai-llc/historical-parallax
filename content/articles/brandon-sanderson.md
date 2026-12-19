@@ -6,6 +6,9 @@ occupation: ["Author", "Novelist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brandon_Sanderson"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/28/Brandon_Sanderson_by_Gage_Skidmore.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Brandon_Sanderson_by_Gage_Skidmore.jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 3.0"
 ---
 
 ## Summary

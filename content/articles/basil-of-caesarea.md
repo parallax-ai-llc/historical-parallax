@@ -5,7 +5,9 @@ birth: "0330-01-01"
 death: "0379-01-01"
 nationality: "Cappadocian"
 occupation: ["Bishop", "Theologian", "Church Father"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Basil_of_Caesarea.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Basil_of_Caesarea.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Basil_of_Caesarea"
 lastUpdated: "2026-02-21"

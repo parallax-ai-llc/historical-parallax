@@ -6,6 +6,8 @@ death: "2011-06-20"
 nationality: "Chinese"
 occupation: ["Nuclear Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/He_Zehui.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHe_Zehui.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/He_Zehui"
 lastUpdated: "2026-02-21"

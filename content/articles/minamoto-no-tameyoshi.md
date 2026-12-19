@@ -6,6 +6,8 @@ death: "1156-08-17"
 nationality: "Japan"
 occupation: ["Samurai Lord", "Military Commander", "Head of Minamoto Clan"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Minamoto_no_Tameyoshi.jpg/250px-Minamoto_no_Tameyoshi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMinamoto_no_Tameyoshi.jpg"
+imageCredit: "Usiwakamaru, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Minamoto_no_Tameyoshi"
 lastUpdated: "2026-01-07"

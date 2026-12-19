@@ -6,6 +6,8 @@ death: "1657-06-03"
 nationality: "England"
 occupation: ["Physician", "Anatomist", "Physiologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9e/William_Harvey_%281578-1657%29_Venenbild.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWilliam_Harvey_(1578-1657)_Venenbild.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_Harvey"
 lastUpdated: "2025-12-27"

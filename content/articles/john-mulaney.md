@@ -4,6 +4,8 @@ birth: "1982-08-26"
 nationality: "American"
 occupation: ["Comedian", "Writer", "Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2f/John_Mulaney_PaleyFest_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Mulaney_PaleyFest_crop.jpg"
+imageCredit: "Dominick D, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Mulaney"
 lastUpdated: "2026-03-12"

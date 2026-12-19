@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Russia"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/Beslan_foto_pogibshih.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Beslan_foto_pogibshih.jpg"
+imageCredit: "Leon, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Beslan_School_Siege"
 lastUpdated: "2026-02-26"

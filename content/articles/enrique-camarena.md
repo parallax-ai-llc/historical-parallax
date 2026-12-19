@@ -6,6 +6,8 @@ death: "1985-02-09"
 nationality: "United States"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Enrique-camarena1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEnrique-camarena1.jpg"
+imageCredit: "United States Drug Enforcement Administration (DEA) PD-USGOV., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Enrique_Camarena"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1981-09-08"
 nationality: "Indian"
 occupation: ["Sage", "Advaita Teacher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/66/Nisargadatta_Maharaj.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANisargadatta_Maharaj.jpg"
+imageCredit: "Shree Nisargadatta Adhyatma Kendra, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nisargadatta_Maharaj"
 lastUpdated: "2026-02-21"

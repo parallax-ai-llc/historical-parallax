@@ -13,6 +13,8 @@ occupation:
     "Royal Air Force Officer",
   ]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/34/King_George_VI_of_England%2C_formal_photo_portrait%2C_circa_1940-1946.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKing_George_VI_of_England%2C_formal_photo_portrait%2C_circa_1940-1946.jpg"
+imageCredit: "Matson Photo Service, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_VI"
 lastUpdated: "2025-12-20"

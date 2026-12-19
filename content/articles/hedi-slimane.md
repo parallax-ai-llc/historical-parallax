@@ -4,6 +4,8 @@ birth: "1968-07-05"
 nationality: "French"
 occupation: ["Fashion Designer", "Photographer", "Creative Director"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6f/Hedi_Slimane_in_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHedi_Slimane_in_2015.jpg"
+imageCredit: "Yann Rzepka, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hedi_Slimane"
 lastUpdated: "2026-03-12"

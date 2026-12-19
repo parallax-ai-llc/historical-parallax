@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Geneticist", "Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Eric_Lander_in_2023_A_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEric_Lander_in_2023_A_01.jpg"
+imageCredit: "Christopher Michel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eric_Lander"
 lastUpdated: "2026-02-21"

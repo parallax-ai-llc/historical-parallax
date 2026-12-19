@@ -6,6 +6,8 @@ death: "0235-01-01"
 nationality: "China"
 occupation: ["Philosopher", "Scholar", "Teacher", "Government Official"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Xun_zi.jpg/800px-Xun_zi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AXun_zi.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Xunzi_(philosopher)"
 lastUpdated: "2025-12-29"

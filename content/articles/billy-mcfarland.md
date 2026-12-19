@@ -5,7 +5,9 @@ birth: "1991-12-11"
 death: "N/A"
 nationality: "United States"
 occupation: ["Fraudster"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6f/Billy_McFarland_Entrepreneur_2014_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Billy_McFarland_Entrepreneur_2014_(cropped).jpg"
+imageCredit: "Ian Moran (I to Z Photo + Video), CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Billy_McFarland_(fraudster)"
 lastUpdated: "2026-02-21"

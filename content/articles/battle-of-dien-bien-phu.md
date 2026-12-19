@@ -5,7 +5,9 @@ birth: "1954-03-13"
 death: "1954-05-07"
 nationality: "Vietnam"
 occupation: ["Historical Event", "Battle", "Colonial War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Victory_in_Battle_of_Dien_Bien_Phu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Victory_in_Battle_of_Dien_Bien_Phu.jpg"
+imageCredit: "Vietnam People's Army, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Dien_Bien_Phu"
 lastUpdated: "2026-02-21"

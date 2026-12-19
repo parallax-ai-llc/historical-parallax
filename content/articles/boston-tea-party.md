@@ -5,7 +5,9 @@ birth: "1773-12-16"
 death: "1773-12-16"
 nationality: "United States"
 occupation: ["Historical Event", "Political", "American History"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Boston_Tea_Party_w.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Boston_Tea_Party_w.jpg"
+imageCredit: "Original uploader was Cornischong at lb.wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Boston_Tea_Party"
 lastUpdated: "2026-02-21"

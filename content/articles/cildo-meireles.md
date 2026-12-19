@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Brazilian"
 occupation: ["Sculptor", "Installation Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Cildo_Meireles_davant_de_la_seva_obra_%E2%80%98Entrevendo%E2%80%99.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACildo_Meireles_davant_de_la_seva_obra_%E2%80%98Entrevendo%E2%80%99.jpg"
+imageCredit: "MACBA Museu d'Art Contemporani de Barcelona, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cildo_Meireles"
 lastUpdated: "2026-02-21"

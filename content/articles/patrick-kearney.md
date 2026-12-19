@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Patrick_Kearney_mug.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APatrick_Kearney_mug.jpg"
+imageCredit: "Riverside County jail, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Patrick_Kearney"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indonesia"
 occupation: ["Environmental Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/01/Riau_palm_oil_2007.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARiau_palm_oil_2007.jpg"
+imageCredit: "Hayden, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adelin_Lis"
 lastUpdated: "2026-02-26"

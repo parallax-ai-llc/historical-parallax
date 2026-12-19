@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Sports Executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Michael_Rubin_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMichael_Rubin_2023.jpg"
+imageCredit: "Alex Subers, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michael_Rubin"
 lastUpdated: "2026-02-21"

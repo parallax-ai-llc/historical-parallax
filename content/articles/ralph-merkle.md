@@ -5,7 +5,9 @@ birth: "1952-02-02"
 death: "living"
 nationality: "American"
 occupation: ["Computer Scientist", "Cryptographer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c2/Ralph_Merkle.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ralph_Merkle.png"
+imageCredit: "david.orban, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ralph_Merkle"
 lastUpdated: "2026-02-21"

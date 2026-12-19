@@ -5,7 +5,9 @@ birth: "0835-01-01"
 death: "0884-07-13"
 nationality: "China"
 occupation: ["Historical Criminal", "Rebel"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/67/%E9%BB%83%E5%B7%A2%EF%BC%88%E6%AE%98%E5%94%90%E4%BA%94%E4%BB%A3%E5%8F%B2%E6%BC%94%E7%BE%A9%E5%82%B3%EF%BC%89.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E9%BB%83%E5%B7%A2%EF%BC%88%E6%AE%98%E5%94%90%E4%BA%94%E4%BB%A3%E5%8F%B2%E6%BC%94%E7%BE%A9%E5%82%B3%EF%BC%89.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Huang_Chao"
 lastUpdated: "2026-02-26"

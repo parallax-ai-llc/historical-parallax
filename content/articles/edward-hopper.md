@@ -6,6 +6,8 @@ death: "1967-05-15"
 nationality: "United States"
 occupation: ["Painter", "Printmaker", "Illustrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Edward_Hopper%2C_New_York_artist_LCCN2016871478.tif/lossy-page1-800px-Edward_Hopper%2C_New_York_artist_LCCN2016871478.tif.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Edward_Hopper%2C_New_York_artist_LCCN2016871478.tif"
+imageCredit: "Harris &amp; Ewing, photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edward_Hopper"
 lastUpdated: "2025-12-29"

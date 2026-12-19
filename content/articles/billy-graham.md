@@ -6,6 +6,8 @@ death: "2018-02-21"
 nationality: "United States"
 occupation: ["Evangelist", "Minister", "Author", "Christian Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Billy_Graham_bw_photo%2C_April_11%2C_1966.jpg/800px-Billy_Graham_bw_photo%2C_April_11%2C_1966.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABilly_Graham_bw_photo%2C_April_11%2C_1966.jpg"
+imageCredit: "Warren K. Leffler, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Billy_Graham"
 lastUpdated: "2025-12-31"

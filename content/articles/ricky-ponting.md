@@ -4,6 +4,8 @@ birth: "1974-12-19"
 nationality: "Australian"
 occupation: ["Cricketer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/49/Ricky_Ponting_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARicky_Ponting_2015.jpg"
+imageCredit: "Tourism Victoria, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ricky_Ponting"
 lastUpdated: "2026-03-12"

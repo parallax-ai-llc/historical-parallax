@@ -6,6 +6,8 @@ death: "1956-05-24"
 nationality: "South Africa"
 occupation: ["Spy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Capt_fritz_duquesne.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACapt_fritz_duquesne.jpg"
+imageCredit: "The Library of Congress, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fritz_Joubert_Duquesne"
 lastUpdated: "2026-12-19"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "China"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/48/Guo_Boxiong.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Guo_Boxiong.jpg"
+imageCredit: "Department of Foreign Affairs and Trade, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guo_Boxiong"
 lastUpdated: "2026-02-26"

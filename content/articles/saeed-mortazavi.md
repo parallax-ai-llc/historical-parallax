@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Iran"
 occupation: ["Torturer", "Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c0/Saeed_Mortazavi01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASaeed_Mortazavi01.jpg"
+imageCredit: "Mahmoud Hoseini, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Saeed_Mortazavi"
 lastUpdated: "2026-02-26"

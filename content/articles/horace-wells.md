@@ -5,7 +5,9 @@ birth: "1815-01-21"
 death: "1848-01-24"
 nationality: "American"
 occupation: ["Dentist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Wells_Horace.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wells_Horace.jpg"
+imageCredit: "Henry Bryan Hall († 1884), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Horace_Wells"
 lastUpdated: "2026-02-21"

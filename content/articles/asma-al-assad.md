@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ac/Asma_Al-Assad_in_2008.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAsma_Al-Assad_in_2008.jpg"
+imageCredit: "President's Secretariat, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Asma_al-Assad"
 lastUpdated: "2026-02-26"

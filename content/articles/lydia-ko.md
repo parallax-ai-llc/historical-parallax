@@ -5,7 +5,9 @@ birth: "1997-04-24"
 death: "Unknown"
 nationality: "New Zealander/South Korean"
 occupation: ["Athlete", "Olympic Medalist", "Golfer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Lydia_Ko_240215.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lydia_Ko_240215.png"
+imageCredit: "Ecco Golf, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lydia_Ko"
 lastUpdated: "2026-02-26"

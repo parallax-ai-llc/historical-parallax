@@ -6,6 +6,9 @@ occupation: ["Voice Actor", "Singer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mamoru_Miyano"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/27/Miyano_Mamoru_from_%22Human_Lost%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2019_%2849013608721%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Miyano_Mamoru_from_%22Human_Lost%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2019_(49013608721).jpg"
+imageCredit: "Dick Thomas Johnson from Tokyo, Japan, CC BY 2.0"
 ---
 
 ## Summary

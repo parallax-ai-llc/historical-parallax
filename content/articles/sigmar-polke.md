@@ -5,7 +5,9 @@ birth: "1941-02-13"
 death: "2010-06-10"
 nationality: "German"
 occupation: ["Painter", "Photographer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Sigmar_Polke.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sigmar_Polke.jpg"
+imageCredit: "Cornel Wachter, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sigmar_Polke"
 lastUpdated: "2026-02-21"

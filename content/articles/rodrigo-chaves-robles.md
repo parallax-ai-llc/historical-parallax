@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Costa Rica"
 occupation: ["Controversial Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Rodrigo_Chaves_2022-5-16_Foto_by_Julieth_Mendez_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARodrigo_Chaves_2022-5-16_Foto_by_Julieth_Mendez_(cropped).jpg"
+imageCredit: "Julieth Mendez, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rodrigo_Chaves_Robles"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1874-04-07"
 death: "1943-09-20"
 nationality: "Japanese"
 occupation: ["Chemist", "Agricultural Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/Umetarosuzuki-pre1943.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Umetarosuzuki-pre1943.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Umetaro_Suzuki"
 lastUpdated: "2026-02-21"

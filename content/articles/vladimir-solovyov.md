@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russia"
 occupation: ["Propagandist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/VS_Solovyov.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVS_Solovyov.jpg"
+imageCredit: "S. Sdobnov, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vladimir_Solovyov"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "living"
 nationality: "Spanish"
 occupation: ["Astronaut", "Aeronautical Engineer", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Pedro_Duque_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APedro_Duque_(cropped).jpg"
+imageCredit: "NASA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pedro_Duque"
 lastUpdated: "2026-02-21"

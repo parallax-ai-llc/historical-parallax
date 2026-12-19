@@ -6,6 +6,8 @@ death: "806-04-09"
 nationality: "Japan"
 occupation: ["Emperor", "Political Reformer", "Military Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Emperor_Kammu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmperor_Kammu.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emperor_Kanmu"
 lastUpdated: "2025-12-21"

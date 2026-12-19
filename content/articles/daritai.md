@@ -6,6 +6,8 @@ death: "1180-01-01"
 nationality: "Mongolia"
 occupation: ["Mongol Nobleman", "Tribal Leader", "Warrior"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/YuanEmperorAlbumGenghisPortrait.jpg/440px-YuanEmperorAlbumGenghisPortrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYuanEmperorAlbumGenghisPortrait.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yesugei"
 lastUpdated: "2026-01-08"

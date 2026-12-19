@@ -6,6 +6,9 @@ occupation: ["Esports Player", "League of Legends Pro", "Mid Laner"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Perkz"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/00/Perkz_2020.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Perkz_2020.jpg"
+imageCredit: "G2 Esports, CC BY 3.0"
 ---
 
 ## Summary

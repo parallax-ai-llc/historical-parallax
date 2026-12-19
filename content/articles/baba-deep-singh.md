@@ -6,6 +6,8 @@ death: "1757-11-13"
 nationality: "Indian"
 occupation: ["Sikh Warrior", "Martyr"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Baba_Deep_Singh_fresco_from_Gurdwara_Baba_Atal%2C_Amritsar.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABaba_Deep_Singh_fresco_from_Gurdwara_Baba_Atal%2C_Amritsar.jpg"
+imageCredit: "Painted by Jaimal Singh Naqqash (1860–1916), Mehtab Singh Naqqash (1871–1940), and Hukum Singh., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Baba_Deep_Singh"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1844-08-12"
 death: "1885-06-22"
 nationality: "Sudanese"
 occupation: ["Religious Leader", "Revolutionary"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Muhammad_Ahmad.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Muhammad_Ahmad.jpg"
+imageCredit: "Not identified, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Muhammad_Ahmad_al-Mahdi"
 lastUpdated: "2026-02-21"

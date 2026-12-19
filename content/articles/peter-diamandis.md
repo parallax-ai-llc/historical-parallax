@@ -5,7 +5,9 @@ birth: "1961-05-20"
 death: "Unknown"
 nationality: "Greek-American"
 occupation: ["Entrepreneur", "Visionary"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/64/Peter-Diamandis-Headshot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Peter-Diamandis-Headshot.jpg"
+imageCredit: "Brassfield, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_Diamandis"
 lastUpdated: "2026-02-21"

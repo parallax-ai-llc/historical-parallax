@@ -5,7 +5,9 @@ birth: "1966-09-06"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Insurrection Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Stewart_Rhodes_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stewart_Rhodes_2011.jpg"
+imageCredit: "Photo:Gage Skidmore, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stewart_Rhodes"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1944-05-09"
 death: "Unknown"
 nationality: "Algerian"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Rebrab.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rebrab.jpg"
+imageCredit: "Benoudina samir, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Issad_Rebrab"
 lastUpdated: "2026-02-21"

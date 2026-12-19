@@ -6,6 +6,8 @@ death: "1377-04-01"
 nationality: "French"
 occupation: ["Composer", "Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Machaut_1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMachaut_1.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guillaume_de_Machaut"
 lastUpdated: "2026-12-19"

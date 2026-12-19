@@ -5,7 +5,9 @@ birth: "1906-11-15"
 death: "1999-10-04"
 nationality: "Japanese"
 occupation: ["Religious Leader", "Peace Activist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/99/Shin-Yukan-Shinbunsha-1956-1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Shin-Yukan-Shinbunsha-1956-1.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nikkyo_Niwano"
 lastUpdated: "2026-02-21"

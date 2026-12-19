@@ -5,7 +5,9 @@ birth: "1969-01-01"
 death: "Unknown"
 nationality: "Somalia"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Mukhtar_Robow_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mukhtar_Robow_(cropped).jpg"
+imageCredit: "Atmis Somalia, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mukhtar_Robow"
 lastUpdated: "2026-02-26"

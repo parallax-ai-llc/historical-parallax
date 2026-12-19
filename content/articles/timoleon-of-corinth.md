@@ -5,7 +5,9 @@ birth: "-411-01-01"
 death: "-336-01-01"
 nationality: "Ancient Greece"
 occupation: ["Fratricide"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/86/Silver_stater%2C_Syracuse%2C_Timoleon%2C_344-337_BC.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Silver_stater%2C_Syracuse%2C_Timoleon%2C_344-337_BC.jpg"
+imageCredit: "UnknownUnknown / Photography: CNG coins, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Timoleon_of_Corinth"
 lastUpdated: "2026-02-26"

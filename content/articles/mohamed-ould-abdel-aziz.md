@@ -5,7 +5,9 @@ birth: "1956-12-20"
 death: "Unknown"
 nationality: "Mauritania"
 occupation: ["Dictator", "Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Mohamed_Ould_Abdel_Aziz_August_2014_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mohamed_Ould_Abdel_Aziz_August_2014_(cropped).jpg"
+imageCredit: "U.S. Department of State, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mohamed_Ould_Abdel_Aziz"
 lastUpdated: "2026-02-26"

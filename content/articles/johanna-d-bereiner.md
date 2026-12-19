@@ -6,6 +6,8 @@ death: "2000-10-05"
 nationality: "Brazilian"
 occupation: ["Agronomist", "Microbiologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b0/Johanna-D%C3%B6bereiner.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohanna-D%C3%B6bereiner.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Johanna_D%C3%B6bereiner"
 lastUpdated: "2026-02-21"

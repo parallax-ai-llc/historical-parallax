@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Romania"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/89/Novak_Djokovi%C4%87_French_Open_2023_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANovak_Djokovi%C4%87_French_Open_2023_(cropped).jpg"
+imageCredit: "Partynia, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roland_Radu"
 lastUpdated: "2026-02-26"

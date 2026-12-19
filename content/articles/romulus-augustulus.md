@@ -6,6 +6,8 @@ death: "c. 511-01-01"
 nationality: "Roman Empire"
 occupation: ["Roman Emperor", "Last Western Roman Emperor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Romulus_Augustulus_coin.png/220px-Romulus_Augustulus_coin.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARomulus_Augustulus_coin.png"
+imageCredit: "Sailko (original photograph)Ichthyovenator (edits), CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Romulus_Augustulus"
 lastUpdated: "2025-12-20"

@@ -6,6 +6,8 @@ death: "1935-05-15"
 nationality: "Russian-Ukrainian"
 occupation: ["Painter", "Art Theorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/63/Casimir_Malevich_photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACasimir_Malevich_photo.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kazimir_Malevich"
 lastUpdated: "2026-02-21"

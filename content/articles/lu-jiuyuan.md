@@ -5,7 +5,9 @@ birth: "1139-01-01"
 death: "1193-01-01"
 nationality: "Chinese"
 occupation: ["Philosopher", "Official"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Chiu_Yuan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chiu_Yuan.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lu_Jiuyuan"
 lastUpdated: "2026-02-21"

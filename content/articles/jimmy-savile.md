@@ -6,6 +6,8 @@ death: "2011-10-29"
 nationality: "United Kingdom"
 occupation: ["Sex Offender", "Television Presenter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Jimmy_Savile_2006.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJimmy_Savile_2006.jpg"
+imageCredit: "Jimmy_Savile_PICT6249a_gaussian_blur.jpg: The original uploader was Jmb at English Wikipedia. derivative work: Maximilia, CC BY 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jimmy_Savile"
 lastUpdated: "2026-02-21"

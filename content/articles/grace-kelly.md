@@ -6,6 +6,8 @@ death: "1982-09-14"
 nationality: "United States"
 occupation: ["Actress", "Princess of Monaco"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Grace_Kelly_MGM_photo.jpg/800px-Grace_Kelly_MGM_photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGrace_Kelly_MGM_photo.jpg"
+imageCredit: "Metro-Goldwyn-Mayer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Grace_Kelly"
 lastUpdated: "2025-12-31"

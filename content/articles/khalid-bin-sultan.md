@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Saudi Arabia"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/18/DA-ST-92-08034-C_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADA-ST-92-08034-C_(cropped).jpg"
+imageCredit: "SGT. TREJO, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Khalid_bin_Sultan"
 lastUpdated: "2026-02-26"

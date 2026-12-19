@@ -5,6 +5,8 @@ birth: "1940-04-25"
 nationality: "United States"
 occupation: ["Actor", "Filmmaker", "Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/98/Al_Pacino.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAl_Pacino.jpg"
+imageCredit: "Kindly granted by Thomas Schulz from Vienna, Austria, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Al_Pacino"
 lastUpdated: "2025-12-31"

@@ -6,6 +6,8 @@ death: "2015-12-02"
 nationality: "United States"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Syed_Rizwan_Farook.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASyed_Rizwan_Farook.png"
+imageCredit: "Department of Motor Vehicles, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Syed_Rizwan_Farook"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1823-04-03"
 death: "1878-04-12"
 nationality: "United States"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/24/William_M._%28Boss%29_Tweed%2C_N.Y_-_NARA_-_526217_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:William_M._(Boss)_Tweed%2C_N.Y_-_NARA_-_526217_(cropped).jpg"
+imageCredit: "Mathew Benjamin Brady, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Boss_Tweed"
 lastUpdated: "2026-02-26"

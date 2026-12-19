@@ -6,6 +6,8 @@ death: "1956-02-16"
 nationality: "Indian"
 occupation: ["Astrophysicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Dr-Meghnad-Saha.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADr-Meghnad-Saha.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Meghnad_Saha"
 lastUpdated: "2026-02-21"

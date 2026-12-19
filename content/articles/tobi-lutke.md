@@ -5,7 +5,9 @@ birth: "1981-07-16"
 death: "Unknown"
 nationality: "German-Canadian"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2d/NYC-Commerce-Tobi-L%C3%BCtki-561.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:NYC-Commerce-Tobi-L%C3%BCtki-561.jpg"
+imageCredit: "Benjamin Forrest, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tobi_Lutke"
 lastUpdated: "2026-12-19"

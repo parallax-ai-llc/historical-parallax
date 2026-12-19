@@ -6,6 +6,8 @@ death: "1321-09-14"
 nationality: "Italy"
 occupation: ["Poet", "Philosopher", "Political Theorist", "Diplomat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Dante-alighieri.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADante-alighieri.jpg"
+imageCredit: "Giotto, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dante_Alighieri"
 lastUpdated: "2025-12-29"

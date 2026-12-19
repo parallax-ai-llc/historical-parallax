@@ -6,6 +6,8 @@ death: "1798-01-01"
 nationality: "Indian (Punjabi)"
 occupation: ["Sufi Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/db/Portrait_of_the_Punjabi_poet_Waris_Shah_%28Lahore%2C_ca.1859%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portrait_of_the_Punjabi_poet_Waris_Shah_(Lahore%2C_ca.1859).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Waris_Shah"
 lastUpdated: "2026-02-21"

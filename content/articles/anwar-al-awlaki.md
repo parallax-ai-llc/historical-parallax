@@ -6,6 +6,8 @@ death: "2011-09-30"
 nationality: "Yemen"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Anwar_al-Awlaki_sitting_on_couch%2C_lightened_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnwar_al-Awlaki_sitting_on_couch%2C_lightened_(3x4_cropped).jpg"
+imageCredit: "Awlaki_1008.JPG: Muhammad ud-Deen derivative work: Greg A L, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anwar_al-Awlaki"
 lastUpdated: "2026-02-26"

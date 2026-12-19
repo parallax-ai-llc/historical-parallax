@@ -6,6 +6,8 @@ death: "1503-08-18"
 nationality: "Italy"
 occupation: ["Pope", "Cardinal", "Vice-Chancellor", "Religious Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/47/Pope_Alexander_Vi_adj.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APope_Alexander_Vi_adj.JPG"
+imageCredit: "Cristofano dell'Altissimo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pope_Alexander_VI"
 lastUpdated: "2025-12-20"

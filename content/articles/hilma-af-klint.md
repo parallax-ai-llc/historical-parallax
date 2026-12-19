@@ -5,7 +5,9 @@ birth: "1862-10-26"
 death: "1944-10-21"
 nationality: "Swedish"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Hilma_af_Klint%2C_portrait_photograph_published_in_1901.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hilma_af_Klint%2C_portrait_photograph_published_in_1901.jpg"
+imageCredit: "According to Moderna Museet the photographer is unknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hilma_af_Klint"
 lastUpdated: "2026-02-21"

@@ -7,6 +7,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/TechCrunch_Disrupt_San_Francisco_2018_-_day_2_%2830647055838%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATechCrunch_Disrupt_San_Francisco_2018_-_day_2_(30647055838).jpg"
+imageCredit: "TechCrunch, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Whitney_Wolfe_Herd"
 lastUpdated: "2026-12-19"

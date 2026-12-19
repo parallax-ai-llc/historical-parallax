@@ -6,6 +6,8 @@ death: "1612-04-13"
 nationality: "Japanese"
 occupation: ["Swordsman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/08/Sasaki-Ganryu-%28Kojiro%29-by-Utagawa-Kuniyoshi-1845.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASasaki-Ganryu-(Kojiro)-by-Utagawa-Kuniyoshi-1845.png"
+imageCredit: "Utagawa Kuniyoshi (Japanese, 1797–1861), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sasaki_Kojir%C5%8D"
 lastUpdated: "2026-02-26"

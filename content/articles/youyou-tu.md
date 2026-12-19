@@ -5,7 +5,9 @@ birth: "1930-12-30"
 death: "living"
 nationality: "Chinese"
 occupation: ["Pharmaceutical Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/D810_4987_Tu_Youyou%2C_medicine_%2822945001843%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:D810_4987_Tu_Youyou%2C_medicine_(22945001843)_(cropped).jpg"
+imageCredit: "Bengt Nyman from Vaxholm, Sweden, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Youyou_Tu"
 lastUpdated: "2026-02-26"

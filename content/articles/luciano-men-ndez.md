@@ -5,7 +5,9 @@ birth: "1927-06-19"
 death: "2018-02-27"
 nationality: "Argentina"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e5/L.B.Men%C3%A9ndez.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:L.B.Men%C3%A9ndez.jpg"
+imageCredit: "Horacio Villalobos, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luciano_Men%C3%A9ndez"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "0030-01-01"
 death: "0069-01-01"
 nationality: "Roman Empire"
 occupation: ["Historical Criminal", "Poisoner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/70/Sylvestre_Locuste_essaye_le_poison%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sylvestre_Locuste_essaye_le_poison(2).jpg"
+imageCredit: "Joseph-Noël Sylvestre, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Locusta"
 lastUpdated: "2026-02-26"

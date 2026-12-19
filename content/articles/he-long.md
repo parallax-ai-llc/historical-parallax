@@ -6,6 +6,8 @@ death: "1969-06-09"
 nationality: "China"
 occupation: ["Military Commander", "Marshal", "Revolutionary", "Vice Premier", "Sports Administrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/He_Long.jpg/220px-He_Long.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHe_Long.jpg"
+imageCredit: "​《解放军画报》记者 林扬, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/He_Long"
 lastUpdated: "2025-01-07"

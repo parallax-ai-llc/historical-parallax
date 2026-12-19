@@ -6,6 +6,8 @@ death: "living"
 nationality: "Indian"
 occupation: ["Film Director"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/47/Shyam_Benegal.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShyam_Benegal.jpg"
+imageCredit: "Satyen K. Bordoloi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shyam_Benegal"
 lastUpdated: "2026-02-26"

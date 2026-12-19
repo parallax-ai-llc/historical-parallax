@@ -6,6 +6,8 @@ death: "1983-02-25"
 nationality: "United States"
 occupation: ["Playwright", "Screenwriter", "Poet", "Novelist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Tennessee_Williams_NYWTS.jpg/800px-Tennessee_Williams_NYWTS.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATennessee_Williams_NYWTS.jpg"
+imageCredit: "Orlando Fernandez, World Telegram staff photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tennessee_Williams"
 lastUpdated: "2025-12-30"

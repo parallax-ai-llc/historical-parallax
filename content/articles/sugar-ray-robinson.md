@@ -5,7 +5,9 @@ birth: "1921-05-03"
 death: "1989-04-12"
 nationality: "American"
 occupation: ["Athlete", "Boxer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Sugar_Ray_Robinson_1947.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sugar_Ray_Robinson_1947.jpg"
+imageCredit: "ACME, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sugar_Ray_Robinson"
 lastUpdated: "2026-02-26"

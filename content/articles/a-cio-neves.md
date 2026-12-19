@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Brazil"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9b/A%C3%A9cio_Neves_2014-02-20.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AA%C3%A9cio_Neves_2014-02-20.jpg"
+imageCredit: "PSDB MG, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/A%C3%A9cio_Neves"
 lastUpdated: "2026-02-26"

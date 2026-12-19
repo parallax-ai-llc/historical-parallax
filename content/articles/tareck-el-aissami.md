@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Venezuela"
 occupation: ["Drug Lord", "Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Tareck_El_Aissami_Portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATareck_El_Aissami_Portrait.jpg"
+imageCredit: "EneasMx, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tareck_El_Aissami"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "0200-01-01"
 nationality: "Indian"
 occupation: ["Physician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Charak.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharak.jpg"
+imageCredit: "Alokprasad,Balajijagadesh, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charaka"
 lastUpdated: "2026-02-26"

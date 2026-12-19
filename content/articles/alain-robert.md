@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "France"
 occupation: ["Urban Climber"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bb/Alain_Robert_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlain_Robert_(cropped).jpg"
+imageCredit: "Graeme Deuchars, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alain_Robert"
 lastUpdated: "2026-02-26"

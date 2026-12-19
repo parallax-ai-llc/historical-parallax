@@ -6,6 +6,9 @@ occupation: ["Singer", "Songwriter", "Actress"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Olivia_Rodrigo"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/68/Glasto2025-546_%28cropped%29_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Glasto2025-546_(cropped)_2.jpg"
+imageCredit: "Raph_PH, CC BY 4.0"
 ---
 
 ## Summary

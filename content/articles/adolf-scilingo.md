@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Argentina"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Siegel_Adolf_von_Nassau_Posse.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASiegel_Adolf_von_Nassau_Posse.JPG"
+imageCredit: "Otto Posse, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adolf_Scilingo"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1947-08-15"
 nationality: "India"
 occupation: ["Historical Event", "Empire", "Decolonization"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/47/Brit_IndianEmpireReligions3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABrit_IndianEmpireReligions3.jpg"
+imageCredit: "John George Bartholomew, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Partition_of_India"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1954-04-27"
 death: "Unknown"
 nationality: "Fiji"
 occupation: ["Coup Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Frank_Bainimarama_November_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Frank_Bainimarama_November_2014.jpg"
+imageCredit: "Foreign and Commonwealth Office, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Josaia_Vorege_Bainimarama"
 lastUpdated: "2026-02-26"

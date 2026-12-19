@@ -5,7 +5,9 @@ birth: "1973-03-21"
 death: "Unknown"
 nationality: "Canadian"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Web_Summit_2017_-_Day_1_CG1_6591_%2838187890026%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Web_Summit_2017_-_Day_1_CG1_6591_(38187890026).jpg"
+imageCredit: "Web Summit, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stewart_Butterfield"
 lastUpdated: "2026-12-19"

@@ -5,7 +5,9 @@ birth: "1900-02-11"
 death: "1958-04-02"
 nationality: "Japanese"
 occupation: ["Buddhist Leader", "Educator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Former_President_Toda.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Former_President_Toda.jpg"
+imageCredit: "Soka Gakkai, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Josei_Toda"
 lastUpdated: "2026-02-21"

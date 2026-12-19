@@ -6,6 +6,9 @@ occupation: ["Actress"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tilda_Swinton"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Tilda_Swinton_at_Berlinale_2025-2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tilda_Swinton_at_Berlinale_2025-2.jpg"
+imageCredit: "Elena Ternovaja, CC BY-SA 3.0"
 ---
 
 ## Summary

@@ -5,7 +5,9 @@ birth: "1922-11-16"
 death: "2010-06-18"
 nationality: "Portuguese"
 occupation: ["Novelist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/1999-Saramago_a_Siena.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:1999-Saramago_a_Siena.jpg"
+imageCredit: "opera propria, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jose_Saramago"
 lastUpdated: "2026-02-21"

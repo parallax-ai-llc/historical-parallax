@@ -5,7 +5,9 @@ birth: "1842-01-01"
 death: "1900-04-22"
 nationality: "Sudan"
 occupation: ["Warlord", "Slave Trader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/49/Rabih_statue.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rabih_statue.jpg"
+imageCredit: "Arrantzaleak, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rabih_az-Zubayr"
 lastUpdated: "2026-02-26"

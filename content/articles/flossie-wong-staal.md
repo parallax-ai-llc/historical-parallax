@@ -5,7 +5,9 @@ birth: "1946-08-27"
 death: "2020-07-08"
 nationality: "Chinese-American"
 occupation: ["Virologist", "Molecular Biologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Flossie_Wong-Staal_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Flossie_Wong-Staal_(cropped).jpg"
+imageCredit: "Bill Branson, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Flossie_Wong-Staal"
 lastUpdated: "2026-02-21"

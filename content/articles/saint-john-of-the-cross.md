@@ -6,6 +6,8 @@ death: "1591-12-14"
 nationality: "Spain"
 occupation: ["Mystic", "Poet", "Priest", "Religious Reformer", "Doctor of the Church"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Juan_de_la_Cruz.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJuan_de_la_Cruz.jpg"
+imageCredit: "TinoGarcia, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_of_the_Cross"
 lastUpdated: "2025-12-30"

@@ -5,7 +5,9 @@ birth: "1930-06-03"
 death: "2019-01-29"
 nationality: "Indian"
 occupation: ["Politician", "Activist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/39/George_Fernandes_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:George_Fernandes_(cropped).jpg"
+imageCredit: "Helene C. Stikkel, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Fernandes"
 lastUpdated: "2026-02-26"

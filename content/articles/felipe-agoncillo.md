@@ -5,7 +5,9 @@ birth: "1859-05-26"
 death: "1941-09-29"
 nationality: "Philippines"
 occupation: ["Diplomat", "Lawyer", "Judge", "Politician"]
-image: "https://commons.wikimedia.org/wiki/Category:Felipe_Agoncillo"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Felipe_Agoncillo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Felipe_Agoncillo.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Felipe_Agoncillo"
 lastUpdated: "2025-01-15"

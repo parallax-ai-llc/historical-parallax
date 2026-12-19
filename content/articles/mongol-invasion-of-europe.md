@@ -5,7 +5,9 @@ birth: "1241-04-09"
 death: "1242-03-01"
 nationality: "Europe"
 occupation: ["Historical Event", "Battle", "Medieval War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/35/1236-1242_Mongol_invasions_of_Europe.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:1236-1242_Mongol_invasions_of_Europe.jpg"
+imageCredit: "Qiushufang, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mongol_Invasion_of_Europe"
 lastUpdated: "2026-02-21"

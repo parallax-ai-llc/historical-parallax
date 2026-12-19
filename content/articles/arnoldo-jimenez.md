@@ -6,6 +6,8 @@ death: "N/A (Fugitive)"
 nationality: "United States / Mexico"
 occupation: ["Fugitive", "Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Arnoldo_Jimenez_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Arnoldo_Jimenez_(cropped).png"
+imageCredit: "Federal Bureau of Investigation (FBI), Public domain"
 socialLinks:
   wikipedia: ""
 lastUpdated: "2026-02-21"

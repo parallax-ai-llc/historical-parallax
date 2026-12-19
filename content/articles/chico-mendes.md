@@ -7,6 +7,9 @@ occupation: ["Environmental Activist", "Trade Union Leader"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chico_Mendes"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Chico_Mendes_in_1988.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chico_Mendes_in_1988.jpg"
+imageCredit: "Miranda Smith, Miranda Productions, Inc., CC BY-SA 3.0"
 ---
 
 ## Summary

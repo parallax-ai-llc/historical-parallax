@@ -5,7 +5,9 @@ birth: "1872-12-05"
 death: "1957-06-10"
 nationality: "Indian"
 occupation: ["Poet", "Scholar", "Reformer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Bahi_Veer_Singh.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bahi_Veer_Singh.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bhai_Vir_Singh"
 lastUpdated: "2026-02-21"

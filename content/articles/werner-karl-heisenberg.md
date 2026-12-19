@@ -6,6 +6,8 @@ death: "1976-02-01"
 nationality: "German"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Werner_Heisenberg_Portrait_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWerner_Heisenberg_Portrait_(3x4_cropped).jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Werner_Karl_Heisenberg"
 lastUpdated: "2026-02-26"

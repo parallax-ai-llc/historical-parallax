@@ -5,6 +5,8 @@ birth: "1947-12-14"
 nationality: "Brazil"
 occupation: ["Politician", "Economist", "Former President of Brazil"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/55/Dilma_Rousseff_-_foto_oficial_2011-01-09.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADilma_Rousseff_-_foto_oficial_2011-01-09.jpg"
+imageCredit: "Roberto Stuckert Filho/Presidência da República, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dilma_Rousseff"
 lastUpdated: "2025-12-21"

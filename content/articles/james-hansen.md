@@ -6,6 +6,8 @@ death: "living"
 nationality: "American"
 occupation: ["Climatologist", "Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/19/James_Hansen_profile_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJames_Hansen_profile_(cropped).jpg"
+imageCredit: "NASA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Hansen"
 lastUpdated: "2026-02-21"

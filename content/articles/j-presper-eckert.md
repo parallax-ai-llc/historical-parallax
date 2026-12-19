@@ -5,7 +5,9 @@ birth: "1919-04-09"
 death: "1995-06-03"
 nationality: "American"
 occupation: ["Electrical Engineer", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a6/Computer_Engineer_J._Presper_Eckert.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Computer_Engineer_J._Presper_Eckert.png"
+imageCredit: "Unknown, dedicated to Bettmann Archive, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/J._Presper_Eckert"
 lastUpdated: "2026-02-21"

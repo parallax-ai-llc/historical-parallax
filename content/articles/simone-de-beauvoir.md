@@ -6,6 +6,8 @@ death: "1986-04-14"
 nationality: "France"
 occupation: ["Writer", "Philosopher", "Feminist Theorist", "Political Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Simone_de_Beauvoir2.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASimone_de_Beauvoir2.png"
+imageCredit: "Moshe Milner, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Simone_de_Beauvoir"
 lastUpdated: "2025-12-29"

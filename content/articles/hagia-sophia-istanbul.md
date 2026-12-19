@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Turkey"
 occupation: ["Sacred Site", "Cathedral", "Mosque", "Museum", "UNESCO World Heritage Site"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Hagia_Sophia_Mars_2013.jpg/1280px-Hagia_Sophia_Mars_2013.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHagia_Sophia_Mars_2013.jpg"
+imageCredit: "Arild Vågen, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hagia_Sophia"
 lastUpdated: "2026-03-11"

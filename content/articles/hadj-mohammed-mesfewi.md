@@ -6,6 +6,8 @@ death: "1906-01-01"
 nationality: "Morocco"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/92/Hadj_Mohammed_Mesfewi.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHadj_Mohammed_Mesfewi.png"
+imageCredit: "Non signé., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hadj_Mohammed_Mesfewi"
 lastUpdated: "2026-02-26"

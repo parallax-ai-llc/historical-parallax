@@ -6,6 +6,9 @@ occupation: ["Entrepreneur", "Venture Capitalist", "Founders Fund Partner"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luke_Nosek"
 lastUpdated: "2025-12-22"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/93/Luke_Nosek_%288518034389%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Luke_Nosek_(8518034389)_(cropped).jpg"
+imageCredit: "Loic Le Meur from France, CC BY 2.0"
 ---
 
 ## Summary

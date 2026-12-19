@@ -5,7 +5,9 @@ birth: "1029-01-01"
 death: "1087-10-15"
 nationality: "Andalusian"
 occupation: ["Astronomer", "Instrument maker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/43/Azarquiel_%28MUNCYT%2C_Eulogia_Merle%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Azarquiel_(MUNCYT%2C_Eulogia_Merle).jpg"
+imageCredit: "Eulogia Merle, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Al-Zarqali"
 lastUpdated: "2026-02-21"

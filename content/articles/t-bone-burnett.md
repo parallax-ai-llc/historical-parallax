@@ -5,6 +5,8 @@ birth: "1948-01-14"
 nationality: "United States"
 occupation: ["Record Producer", "Songwriter", "Guitarist", "Singer", "Film Music Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/T_Bone_Burnett_by_Gage_Skidmore.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AT_Bone_Burnett_by_Gage_Skidmore.jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/T_Bone_Burnett"
 lastUpdated: "2026-12-19"

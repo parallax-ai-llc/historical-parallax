@@ -6,6 +6,8 @@ death: "1996-02-04"
 nationality: "Korean"
 occupation: ["Chemist", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/31/LeeSeungGi4.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALeeSeungGi4.jpg"
+imageCredit: "프로스펙스, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Seung-gi"
 lastUpdated: "2026-02-21"

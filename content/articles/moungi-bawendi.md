@@ -5,7 +5,9 @@ birth: "1961-03-15"
 death: "Unknown"
 nationality: "American"
 occupation: ["Chemist", "Nobel laureate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5c/US_Embassy_Sweden_2023_Nobel_Reception_%2853390424864%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:US_Embassy_Sweden_2023_Nobel_Reception_(53390424864)_(cropped).jpg"
+imageCredit: "US Embassy Sweden, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Moungi_Bawendi"
 lastUpdated: "2026-02-21"

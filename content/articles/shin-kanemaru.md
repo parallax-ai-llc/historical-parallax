@@ -6,6 +6,8 @@ death: "1996-03-28"
 nationality: "Japan"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/13/Shin_Kanemaru_19920407.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShin_Kanemaru_19920407.jpg"
+imageCredit: "外務省大臣官房儀典官室, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shin_Kanemaru"
 lastUpdated: "2026-02-26"

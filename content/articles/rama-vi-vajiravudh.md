@@ -6,6 +6,8 @@ death: "1925-11-26"
 nationality: "Thailand (Siam)"
 occupation: ["King", "Writer", "Playwright", "Translator", "Military Officer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/King_Vajiravudh_portrait_photograph.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKing_Vajiravudh_portrait_photograph.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vajiravudh"
 lastUpdated: "2026-01-08"

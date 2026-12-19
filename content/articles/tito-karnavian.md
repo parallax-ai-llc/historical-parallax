@@ -5,7 +5,9 @@ birth: "1966-10-01"
 death: "Unknown"
 nationality: "Indonesia"
 occupation: ["Controversial Police Official"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Prof_Tito_Karnavian.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Prof_Tito_Karnavian.jpg"
+imageCredit: "Kementrian Dalam Negeri, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tito_Karnavian"
 lastUpdated: "2026-02-26"

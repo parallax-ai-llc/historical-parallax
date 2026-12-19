@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Financial Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ac/Michael_Cohen_at_%22The_Apprentice%22_in_NYC_03_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMichael_Cohen_at_%22The_Apprentice%22_in_NYC_03_(cropped).jpg"
+imageCredit: "Jay Dixit, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michael_Cohen"
 lastUpdated: "2026-02-26"

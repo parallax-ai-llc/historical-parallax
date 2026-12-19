@@ -6,6 +6,8 @@ death: "1910-03-26"
 nationality: "Korea"
 occupation: ["Independence Activist", "Lieutenant General", "Educator", "Catholic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/An_Jung-geun.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAn_Jung-geun.JPG"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/An_Jung-geun"
 lastUpdated: "2026-12-19"

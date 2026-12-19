@@ -6,6 +6,8 @@ death: "2023-06-10"
 nationality: "United States"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/90/Ted_Kaczynski_2_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATed_Kaczynski_2_(cropped).jpg"
+imageCredit: "Federal Bureau of Investigation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Unabomber"
 lastUpdated: "2026-02-26"

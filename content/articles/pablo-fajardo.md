@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ecuador"
 occupation: ["Environmental Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b0/Pablo_Fajardo%2C_The_Green_Interview.webm"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pablo_Fajardo%2C_The_Green_Interview.webm"
+imageCredit: "The Green Interview, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pablo_Fajardo"
 lastUpdated: "2026-02-26"

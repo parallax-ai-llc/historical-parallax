@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Corporate Scandal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Anne_Hathaway-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194764955_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnne_Hathaway-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194764955_(cropped).jpg"
+imageCredit: "Ministry of culture, sports and Tourism- Lee Jeong-woo, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/WeWork_Scandal"
 lastUpdated: "2026-02-26"

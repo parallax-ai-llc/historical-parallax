@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indonesia"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Setya_Novanto_Official_Portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASetya_Novanto_Official_Portrait.jpg"
+imageCredit: "Indonesian People's Representative Council (DPR), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Setya_Novanto"
 lastUpdated: "2026-02-26"

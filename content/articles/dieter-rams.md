@@ -5,7 +5,9 @@ birth: "1932-05-20"
 death: "Unknown"
 nationality: "German"
 occupation: ["Industrial Designer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/Designer-Dieter_Rams.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Designer-Dieter_Rams.jpg"
+imageCredit: "Vitsœ at English Wikipedia, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dieter_Rams"
 lastUpdated: "2026-02-21"

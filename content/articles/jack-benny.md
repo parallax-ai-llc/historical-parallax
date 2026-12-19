@@ -7,6 +7,9 @@ occupation: ["Comedian", "Actor", "Violinist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jack_Benny"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Jack_Benny_-_1964.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jack_Benny_-_1964.jpg"
+imageCredit: "studio, Public domain"
 ---
 
 ## Summary

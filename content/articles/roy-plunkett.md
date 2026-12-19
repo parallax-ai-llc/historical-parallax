@@ -6,6 +6,8 @@ death: "1994-05-12"
 nationality: "American"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/14/EL-1994-00019.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:EL-1994-00019.jpeg"
+imageCredit: "NASA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roy_Plunkett"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Brazil"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/26/Deputado_Anthony_Garotinho_entrevistado_em_2011_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADeputado_Anthony_Garotinho_entrevistado_em_2011_(cropped).jpg"
+imageCredit: "Leonardo Prado/Câmara dos Deputados, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anthony_Garotinho"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1994-05-01"
 nationality: "Brazil"
 occupation: ["Formula One Racing Driver", "Philanthropist", "Three-Time F1 World Champion"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/99/Ayrton_Senna_8_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAyrton_Senna_8_(cropped).jpg"
+imageCredit: "Instituo Ayrton Senna, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ayrton_Senna"
 lastUpdated: "2025-12-31"

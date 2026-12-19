@@ -5,7 +5,9 @@ birth: "1955-12-18"
 death: "N/A"
 nationality: "India / United Kingdom"
 occupation: ["Fraudster", "Business Tycoon"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/54/Vijaymallya.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vijaymallya.jpg"
+imageCredit: "Copyright World Economic Forum (www.weforum.org)/Photo by Dana Smillie, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vijay_Mallya"
 lastUpdated: "2026-02-21"

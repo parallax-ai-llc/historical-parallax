@@ -5,7 +5,9 @@ birth: "1962-03-17"
 death: "2003-02-01"
 nationality: "Indian-American"
 occupation: ["Astronaut", "Aerospace Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Kalpana_Chawla%2C_NASA_photo_portrait_in_orange_suit.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kalpana_Chawla%2C_NASA_photo_portrait_in_orange_suit.jpg"
+imageCredit: "NASA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kalpana_Chawla"
 lastUpdated: "2026-02-21"

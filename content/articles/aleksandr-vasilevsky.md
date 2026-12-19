@@ -6,6 +6,8 @@ death: "1977-12-05"
 nationality: "Soviet Union"
 occupation: ["Military Commander", "Marshal of the Soviet Union", "Minister of Defense"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Aleksandr_Vasilevsky.jpg/440px-Aleksandr_Vasilevsky.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAleksandr_Vasilevsky.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aleksandr_Vasilevsky"
 lastUpdated: "2025-12-27"

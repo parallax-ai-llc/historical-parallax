@@ -5,7 +5,9 @@ birth: "1939-09-05"
 death: "Unknown"
 nationality: "Japanese"
 occupation: ["Biologist", "Immunologist", "Neuroscientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1e/Susumu_Tonegawa_Photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Susumu_Tonegawa_Photo.jpg"
+imageCredit: "User9131986 A cropped version, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Susumu_Tonegawa"
 lastUpdated: "2026-02-21"

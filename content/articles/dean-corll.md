@@ -6,6 +6,8 @@ death: "1973-08-08"
 nationality: "United States"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a2/Dean_Corll_Pasadena_Lowell_Sun_August_14%2C_1973A.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADean_Corll_Pasadena_Lowell_Sun_August_14%2C_1973A.jpg"
+imageCredit: "Believed Henley family member. Easter 1973., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dean_Corll"
 lastUpdated: "2026-02-21"

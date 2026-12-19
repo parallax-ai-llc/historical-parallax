@@ -5,7 +5,9 @@ birth: "1894-02-03"
 death: "1978-11-08"
 nationality: "American"
 occupation: ["Painter", "Illustrator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/37/Rockwell-Norman-LOC.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rockwell-Norman-LOC.jpg"
+imageCredit: "en:Underwood &amp; Underwood, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Norman_Rockwell"
 lastUpdated: "2026-02-21"

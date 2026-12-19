@@ -5,7 +5,9 @@ birth: "1934-05-30"
 death: "2019-10-11"
 nationality: "Soviet"
 occupation: ["Cosmonaut", "Artist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Alexei_Leonov.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alexei_Leonov.jpg"
+imageCredit: "This image or video was catalogued by Lyndon B. Johnson Space Center of the United States National Aeronautics and Space, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alexei_Leonov"
 lastUpdated: "2026-02-21"

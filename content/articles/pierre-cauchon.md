@@ -5,7 +5,9 @@ birth: "1371-01-01"
 death: "1442-12-18"
 nationality: "France"
 occupation: ["Corrupt Judge"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Tombeau_de_Pierre_Cauchon_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tombeau_de_Pierre_Cauchon_(cropped).jpg"
+imageCredit: "Roger de Gaignières (collector), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pierre_Cauchon"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1954-06-17"
 death: "2023-03-05"
 nationality: "Brazil"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Pedrinho_Matador%2C_1991%2C_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pedrinho_Matador%2C_1991%2C_2.jpg"
+imageCredit: "not informed, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pedro_Rodrigues_Filho"
 lastUpdated: "2026-02-26"

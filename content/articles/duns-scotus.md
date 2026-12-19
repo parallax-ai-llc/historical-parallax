@@ -6,6 +6,8 @@ death: "1308-11-08"
 nationality: "Scotland"
 occupation: ["Philosopher", "Theologian", "Franciscan Friar", "Catholic Priest", "University Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Duns-Scotus.jpg/472px-Duns-Scotus.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADuns-Scotus.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Duns_Scotus"
 lastUpdated: "2025-12-29"

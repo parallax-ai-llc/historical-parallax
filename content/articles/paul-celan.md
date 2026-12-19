@@ -5,7 +5,9 @@ birth: "1920-11-23"
 death: "1970-04-20"
 nationality: "Romanian-French"
 occupation: ["Poet"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c7/Paul_Celan_%281938%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Paul_Celan_(1938).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Celan"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1972-05-30"
 nationality: "China"
 occupation: ["Christian Church Leader", "Theologian", "Author", "Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Watchman_Nee.jpg/220px-Watchman_Nee.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWatchman_Nee.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Watchman_Nee"
 lastUpdated: "2026-01-07"

@@ -5,7 +5,9 @@ birth: "1886-11-27"
 death: "1968-01-29"
 nationality: "Japanese-French"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/af/1930_Tsuguharu_Fujita.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:1930_Tsuguharu_Fujita.jpg"
+imageCredit: "Georges Chevalier, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tsuguharu_Foujita"
 lastUpdated: "2026-02-21"

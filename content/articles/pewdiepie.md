@@ -6,6 +6,9 @@ occupation: ["YouTuber", "Content Creator", "Comedian"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/PewDiePie"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Pewdiepie_head_shot_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pewdiepie_head_shot_(3x4_cropped).jpg"
+imageCredit: "Cold Ones Clips, CC BY 3.0"
 ---
 
 ## Summary

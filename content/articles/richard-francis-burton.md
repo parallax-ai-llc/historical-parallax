@@ -6,6 +6,8 @@ death: "1890-10-20"
 nationality: "England"
 occupation: ["Explorer", "Translator", "Diplomat", "Scholar", "Soldier", "Linguist", "Writer", "Geographer", "Ethnologist", "Fencer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Sir_Richard_Francis_Burton._Photograph._Wellcome_V0026122.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASir_Richard_Francis_Burton._Photograph._Wellcome_V0026122.jpg"
+imageCredit: "Unknown author, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Francis_Burton"
 lastUpdated: "2025-12-31"

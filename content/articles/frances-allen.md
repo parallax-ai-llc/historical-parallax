@@ -5,7 +5,9 @@ birth: "1932-08-04"
 death: "2020-08-04"
 nationality: "American"
 occupation: ["Computer Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/15/Allen_mg_2528-3750K-b.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Allen_mg_2528-3750K-b.jpg"
+imageCredit: "Rama, CC BY-SA 2.0 fr"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frances_Allen"
 lastUpdated: "2026-02-21"

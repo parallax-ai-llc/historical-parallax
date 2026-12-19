@@ -5,7 +5,9 @@ birth: "1840-04-20"
 death: "1916-07-06"
 nationality: "French"
 occupation: ["Painter", "Printmaker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Odilon_Redon_vers_1880.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Odilon_Redon_vers_1880.jpg"
+imageCredit: "Guy et Mockel (Pierre Mockel), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Odilon_Redon"
 lastUpdated: "2026-02-21"

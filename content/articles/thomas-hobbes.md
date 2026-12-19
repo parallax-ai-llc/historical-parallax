@@ -6,6 +6,8 @@ death: "1679-12-04"
 nationality: "England"
 occupation: ["Philosopher", "Political Theorist", "Mathematician", "Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d8/Thomas_Hobbes_%28portrait%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThomas_Hobbes_(portrait).jpg"
+imageCredit: "John Michael Wright, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thomas_Hobbes"
 lastUpdated: "2025-12-29"

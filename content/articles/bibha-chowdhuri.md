@@ -5,7 +5,9 @@ birth: "1913-07-03"
 death: "1991-06-02"
 nationality: "Indian"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Indian_Scientist_Bibha_Chowdhuri.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Indian_Scientist_Bibha_Chowdhuri.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bibha_Chowdhuri"
 lastUpdated: "2026-02-21"

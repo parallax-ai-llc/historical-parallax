@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Taiwan"
 occupation: ["Natural Disaster", "Earthquake"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/02/Rescue_workers_near_the_semi-collapsed_ten-story_Uranus_Building_on_Xuanyuan_Road_after_the_2024_Hualien_earthquake.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARescue_workers_near_the_semi-collapsed_ten-story_Uranus_Building_on_Xuanyuan_Road_after_the_2024_Hualien_earthquake.jpg"
+imageCredit: "總統府 / Official Photo by Shufu Liu / Office of the President Perspective correction made by Basile Morin from the origina, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2024_Hualien_earthquake"
 lastUpdated: "2026-10-02"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Saint Kitts and Nevis"
 occupation: ["Athlete", "World Champion", "Sprinter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Kim_Collins_Berlin_2009.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKim_Collins_Berlin_2009.jpg"
+imageCredit: "André Zehetbauer from Schwerin, Deutschland, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Collins"
 lastUpdated: "2026-02-26"

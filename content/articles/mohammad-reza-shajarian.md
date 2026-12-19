@@ -6,6 +6,9 @@ occupation: ["Singer", "Musician", "Calligrapher"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mohammad_Reza_Shajarian"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/88/Mohammad-Reza_Shajarian_press_conference_-_26_December_2007_%288_8610050604_L600%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mohammad-Reza_Shajarian_press_conference_-_26_December_2007_(8_8610050604_L600).jpg"
+imageCredit: "Ali Rafiei, CC BY 4.0"
 ---
 
 ## Summary

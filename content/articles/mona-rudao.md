@@ -6,6 +6,8 @@ death: "1930-12-01"
 nationality: "Taiwan"
 occupation: ["Indigenous Chieftain", "Resistance Leader", "Tribal Chief"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Mona_Rudao_and_Seediq_tribal_leaders.jpg/600px-Mona_Rudao_and_Seediq_tribal_leaders.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMona_Rudao_and_Seediq_tribal_leaders.jpg"
+imageCredit: "Unknown photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mona_Rudao"
 lastUpdated: "2026-01-08"

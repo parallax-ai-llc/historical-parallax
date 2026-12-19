@@ -5,7 +5,9 @@ birth: "1930-06-20"
 death: "2017-04-20"
 nationality: "Polish"
 occupation: ["Sculptor", "Fiber Artist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Magdalena_Abakanowicz_crop_3x4.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Magdalena_Abakanowicz_crop_3x4.jpg"
+imageCredit: "Kontrola, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Magdalena_Abakanowicz"
 lastUpdated: "2026-02-21"

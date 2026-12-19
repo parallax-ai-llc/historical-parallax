@@ -6,6 +6,9 @@ occupation: ["Rapper", "Singer", "Songwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lil_Baby"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Lil_Baby_2023.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lil_Baby_2023.png"
+imageCredit: "MILLION DOLLAZ WORTH OF GAME, CC BY 3.0"
 ---
 
 ## Summary

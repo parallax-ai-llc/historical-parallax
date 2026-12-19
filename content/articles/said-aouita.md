@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Moroccan"
 occupation: ["Athlete", "Olympic Champion", "Runner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Said_Aouita.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASaid_Aouita.jpg"
+imageCredit: "GingerBeast at English Wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Said_Aouita"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1964-04-04"
 death: "Unknown"
 nationality: "Indonesia"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/91/Riduan_Isamuddin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Riduan_Isamuddin.jpg"
+imageCredit: "Department of Defense, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nurjaman_Riduan_Isamuddin"
 lastUpdated: "2026-02-26"

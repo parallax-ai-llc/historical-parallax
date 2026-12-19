@@ -5,7 +5,9 @@ birth: "1934-02-07"
 death: "2019-03-04"
 nationality: "Mexico / United States"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/75/JuanCorona1971.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:JuanCorona1971.png"
+imageCredit: "Yuba City Police Department, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Juan_Corona"
 lastUpdated: "2026-02-21"

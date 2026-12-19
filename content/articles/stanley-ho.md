@@ -5,7 +5,9 @@ birth: "1921-11-25"
 death: "2020-05-26"
 nationality: "Macau / Hong Kong"
 occupation: ["Casino Mogul"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Stanleyho2006.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stanleyho2006.jpg"
+imageCredit: "太皮, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stanley_Ho"
 lastUpdated: "2026-02-21"

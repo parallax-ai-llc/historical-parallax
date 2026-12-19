@@ -5,6 +5,8 @@ death: "1991-06-09"
 nationality: "Chilean"
 occupation: ["Pianist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Claudio_Arrau_1_Allan_Warren.jpg/3840px-Claudio_Arrau_1_Allan_Warren.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AClaudio_Arrau_1_Allan_Warren.jpg"
+imageCredit: "Allan warren, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Claudio_Arrau"
 lastUpdated: "2026-03-12"

@@ -7,6 +7,9 @@ occupation: ["Economist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gary_Becker"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/GaryBecker-May24-2008.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:GaryBecker-May24-2008.jpg"
+imageCredit: "MAR, Public domain"
 ---
 
 ## Summary

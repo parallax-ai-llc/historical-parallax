@@ -14,6 +14,8 @@ occupation:
     "Military Governor",
   ]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/Andrew_Johnson_photo_portrait_head_and_shoulders%2C_c1870-1880-Edit1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndrew_Johnson_photo_portrait_head_and_shoulders%2C_c1870-1880-Edit1.jpg"
+imageCredit: "Mathew Benjamin Brady, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andrew_Johnson"
 lastUpdated: "2025-12-20"

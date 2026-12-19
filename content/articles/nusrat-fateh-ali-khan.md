@@ -6,6 +6,8 @@ death: "1997-08-16"
 nationality: "Pakistani"
 occupation: ["Singer", "Musician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2d/Nusrat_Fateh_Ali_Khan_%281948-1997%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANusrat_Fateh_Ali_Khan_(1948-1997).jpg"
+imageCredit: "Thomas Rome, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nusrat_Fateh_Ali_Khan"
 lastUpdated: "2026-02-21"

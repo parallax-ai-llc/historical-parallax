@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Political Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/Roger_Stone_%2854671195403%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARoger_Stone_(54671195403)_(cropped).jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roger_Stone"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1602-03-24"
 nationality: "Japan"
 occupation: ["Samurai General", "Daimyo", "Diplomat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Ii_Naomasa.jpg/800px-Ii_Naomasa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIi_Naomasa.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ii_Naomasa"
 lastUpdated: "2026-01-08"

@@ -5,7 +5,9 @@ birth: "1941-08-27"
 death: "2020-02-02"
 nationality: "Canada / United States"
 occupation: ["Fraudster", "CEO"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Bernard_Ebbers_%28cropped%29%28b%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bernard_Ebbers_(cropped)(b).jpg"
+imageCredit: "U.S. National Communications System, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bernard_Ebbers"
 lastUpdated: "2026-02-21"

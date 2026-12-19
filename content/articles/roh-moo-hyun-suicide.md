@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korea"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/30/Roh_Moo-hyun_presidential_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARoh_Moo-hyun_presidential_portrait.jpg"
+imageCredit: "대한민국 국가기록원, KOGL Type 1"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roh_Moo-hyun_Suicide"
 lastUpdated: "2026-02-26"

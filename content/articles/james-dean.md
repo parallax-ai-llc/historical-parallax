@@ -6,6 +6,8 @@ death: "1955-09-30"
 nationality: "United States"
 occupation: ["Actor", "Cultural Icon", "Racing Enthusiast"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/75/James_Dean_in_Rebel_Without_a_Cause.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJames_Dean_in_Rebel_Without_a_Cause.jpg"
+imageCredit: "In-house publicity still, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Dean"
 lastUpdated: "2025-12-31"

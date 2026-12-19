@@ -10,6 +10,8 @@ occupation:
     "Supreme Commander of the Armed Forces",
   ]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Kim_Jong-un_April_2019_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKim_Jong-un_April_2019_(cropped).jpg"
+imageCredit: "Alexei Nikolsky, The Presidential Press and Information Office, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Jong_Un"
 lastUpdated: "2025-12-21"

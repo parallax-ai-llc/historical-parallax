@@ -6,6 +6,9 @@ occupation: ["Actor", "Director", "Screenwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ben_Affleck"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Ben_Affleck_at_83rd_Venice_International_Film_Festival-1_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ben_Affleck_at_83rd_Venice_International_Film_Festival-1_(cropped).jpg"
+imageCredit: "LucaFazPhoto, CC BY-SA 4.0"
 ---
 
 ## Summary

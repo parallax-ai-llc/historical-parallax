@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "France"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/98/320_GERMANWINGS_D-AIPX_147_09_06_14_BCN_RIP.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:320_GERMANWINGS_D-AIPX_147_09_06_14_BCN_RIP.jpg"
+imageCredit: "SEBASTIEN MORTIER, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Germanwings_Flight_9525"
 lastUpdated: "2026-02-26"

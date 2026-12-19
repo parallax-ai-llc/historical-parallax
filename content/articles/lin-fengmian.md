@@ -5,7 +5,9 @@ birth: "1900-11-22"
 death: "1991-08-12"
 nationality: "Chinese"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fb/%E6%9E%97%E9%A2%A8%E7%9C%A01234567.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E6%9E%97%E9%A2%A8%E7%9C%A01234567.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lin_Fengmian"
 lastUpdated: "2026-02-21"

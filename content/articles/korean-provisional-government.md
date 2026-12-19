@@ -6,6 +6,8 @@ death: "1945-08-15"
 nationality: "China"
 occupation: ["Historical Event", "Government", "Korean History"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Flag_of_the_Provisional_Government_of_the_Republic_of_Korea.svg/960px-Flag_of_the_Provisional_Government_of_the_Republic_of_Korea.svg.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFlag_of_the_Provisional_Government_of_the_Republic_of_Korea.svg"
+imageCredit: "Lumia1234, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Korean_Provisional_Government"
 lastUpdated: "2026-02-21"

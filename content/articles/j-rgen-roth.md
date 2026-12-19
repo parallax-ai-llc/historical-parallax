@@ -5,7 +5,9 @@ birth: "1945-01-01"
 death: "2017-05-19"
 nationality: "Germany"
 occupation: ["Journalist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/J%C3%BCrgen_Roth_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:J%C3%BCrgen_Roth_2011.jpg"
+imageCredit: "Henryk Plötz, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/J%C3%BCrgen_Roth"
 lastUpdated: "2026-02-26"

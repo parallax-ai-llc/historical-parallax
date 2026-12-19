@@ -5,7 +5,9 @@ birth: "1964-04-23"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Anti-Corruption Activist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/07/Bill_Browder_Tryzub_Award_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bill_Browder_Tryzub_Award_2023.jpg"
+imageCredit: "Mykola Swarnyk, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bill_Browder"
 lastUpdated: "2026-02-26"

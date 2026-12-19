@@ -5,7 +5,9 @@ birth: "1958-01-01"
 death: "Unknown"
 nationality: "Chinese"
 occupation: ["Entrepreneur", "Restaurateur"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Zhang_Lan_1955.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zhang_Lan_1955.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhang_Lan"
 lastUpdated: "2026-02-21"

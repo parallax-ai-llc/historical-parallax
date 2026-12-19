@@ -5,7 +5,9 @@ birth: "1977-08-01"
 death: "Unknown"
 nationality: "New Zealander"
 occupation: ["Entrepreneur", "Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Peter_Beck_KNZM_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Peter_Beck_KNZM_(cropped).jpg"
+imageCredit: "New Zealand Government, Office of the Governor-General, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_Beck"
 lastUpdated: "2026-02-21"

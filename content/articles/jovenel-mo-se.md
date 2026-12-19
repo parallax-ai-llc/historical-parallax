@@ -5,7 +5,9 @@ birth: "1968-06-26"
 death: "2021-07-07"
 nationality: "Haiti"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Jovenel_Mo%C3%AFse_in_Taiwan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jovenel_Mo%C3%AFse_in_Taiwan.jpg"
+imageCredit: "總統府, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jovenel_Mo%C3%AFse"
 lastUpdated: "2026-02-26"

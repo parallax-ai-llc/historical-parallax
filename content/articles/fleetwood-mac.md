@@ -6,6 +6,9 @@ occupation: ["Band", "Musician"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fleetwood_Mac"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Fleetwood_Mac_Billboard_1977.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fleetwood_Mac_Billboard_1977.jpg"
+imageCredit: "Warner Bros. Records, Public domain"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Gymnast"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/37/Raisman_Rio_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARaisman_Rio_2016.jpg"
+imageCredit: "Agência Brasil Fotografias, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aly_Raisman"
 lastUpdated: "2026-02-26"

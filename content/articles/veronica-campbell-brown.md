@@ -5,7 +5,9 @@ birth: "1982-05-15"
 death: "Unknown"
 nationality: "Jamaican"
 occupation: ["Athlete", "Olympic Champion", "Sprinter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Veronica_Campbell_Daegu_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Veronica_Campbell_Daegu_2011.jpg"
+imageCredit: "Erik van Leeuwen, GFDL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Veronica_Campbell-Brown"
 lastUpdated: "2026-02-26"

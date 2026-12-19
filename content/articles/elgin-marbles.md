@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Greece"
 occupation: ["Cultural Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/23/Elgin-marbles-jan-2024.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AElgin-marbles-jan-2024.jpg"
+imageCredit: "Jay.M, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elgin_Marbles"
 lastUpdated: "2026-02-26"

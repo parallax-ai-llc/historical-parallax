@@ -6,6 +6,8 @@ death: "1389-01-01"
 nationality: "Bukharan"
 occupation: ["Sufi Master"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/55/Bahaouddin_Naqshbandi_mausoleum_entrance_3.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABahaouddin_Naqshbandi_mausoleum_entrance_3.JPG"
+imageCredit: "Faqscl, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bahauddin_Naqshband"
 lastUpdated: "2026-02-21"

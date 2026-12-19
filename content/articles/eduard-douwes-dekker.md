@@ -6,6 +6,8 @@ death: "1887-02-19"
 nationality: "Netherlands"
 occupation: ["Whistleblower"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Portret_van_de_schrijver_Multatuli_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portret_van_de_schrijver_Multatuli_(cropped).jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eduard_Douwes_Dekker"
 lastUpdated: "2026-02-26"

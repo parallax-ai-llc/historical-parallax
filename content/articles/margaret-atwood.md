@@ -6,6 +6,9 @@ occupation: ["Author", "Novelist", "Poet"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Margaret_Atwood"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Margaret_Atwood_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Margaret_Atwood_(3x4_cropped).jpg"
+imageCredit: "Collision Conf, CC BY 2.0"
 ---
 
 ## Summary

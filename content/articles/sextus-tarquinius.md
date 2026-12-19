@@ -6,6 +6,8 @@ death: "-509-01-01"
 nationality: "Ancient Rome"
 occupation: ["Rapist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Tizian_094.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATizian_094.jpg"
+imageCredit: "Titian, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sextus_Tarquinius"
 lastUpdated: "2026-02-26"

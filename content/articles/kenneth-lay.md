@@ -6,6 +6,8 @@ death: "2006-07-05"
 nationality: "United States"
 occupation: ["Fraudster", "CEO"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Ken_Lay.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKen_Lay.jpg"
+imageCredit: "United States Marshals Service, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kenneth_Lay"
 lastUpdated: "2026-02-21"

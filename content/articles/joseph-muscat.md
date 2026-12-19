@@ -5,7 +5,9 @@ birth: "1974-01-22"
 death: "Unknown"
 nationality: "Malta"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e7/Joseph_muscat_2018_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joseph_muscat_2018_(cropped).jpg"
+imageCredit: "Arne Müseler, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Muscat"
 lastUpdated: "2026-02-26"

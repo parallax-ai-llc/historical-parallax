@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Shot Putter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/59/Ryan_Crouser_2019_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARyan_Crouser_2019_(cropped).jpg"
+imageCredit: "jenaragon94 on Flickr (Original version) UCinternational (Crop), CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ryan_Crouser"
 lastUpdated: "2026-02-26"

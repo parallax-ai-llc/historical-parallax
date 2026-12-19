@@ -6,6 +6,8 @@ death: "1539-09-22"
 nationality: "India"
 occupation: ["Spiritual Teacher", "Mystic", "Poet", "Religious Reformer", "Founder of Sikhism"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/71/A_painting_of_Guru_Nanak_from_Baghdad%2C_Iraq_attributed_to_a_painter_by_the_name_of_Kamal-ud-din_Behzad_%281450-1535%29_of_Tabriz_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:A_painting_of_Guru_Nanak_from_Baghdad%2C_Iraq_attributed_to_a_painter_by_the_name_of_Kamal-ud-din_Behzad_(1450-1535)_of_Tabriz_01.jpg"
+imageCredit: "Kamal-ud-din Behzad (1450-1535) of Tabriz (claimed), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guru_Nanak"
 lastUpdated: "2025-12-30"

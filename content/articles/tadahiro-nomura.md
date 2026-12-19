@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Athlete", "Olympic Champion", "Judoka"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/Tadahiro_Nomura_IMG_2218r_20151220.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATadahiro_Nomura_IMG_2218r_20151220.JPG"
+imageCredit: "Ogiyoshisan, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tadahiro_Nomura"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1818-01-01"
 nationality: "Japanese"
 occupation: ["Painter", "Scientist", "Cartographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Portrait_of_Shiba_Kokan.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_Shiba_Kokan.JPG"
+imageCredit: "Takahashi Yuichi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shiba_Kokan"
 lastUpdated: "2026-02-21"

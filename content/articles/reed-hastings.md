@@ -7,6 +7,8 @@ death: null
 nationality: "United States"
 occupation: ["Entrepreneur", "Philanthropist", "Software Engineer", "Business Executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Reed_Hastings_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AReed_Hastings_2014.jpg"
+imageCredit: "cellanr, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Reed_Hastings"
 lastUpdated: "2026-12-19"

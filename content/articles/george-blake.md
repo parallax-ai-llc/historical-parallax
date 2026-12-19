@@ -6,6 +6,8 @@ death: "2020-12-26"
 nationality: "United Kingdom"
 occupation: ["Spy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/George_Blake_spy.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:George_Blake_spy.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Blake"
 lastUpdated: "2026-12-19"

@@ -6,7 +6,9 @@ birth: "1883-05-26"
 death: "1931-07-02"
 nationality: "Germany"
 occupation: ["Serial Killer", "Rapist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/01/Bundesarchiv_Bild_102-11502%2C_Polizeiaufnahme_eines_Massenm%C3%B6rders_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-11502%2C_Polizeiaufnahme_eines_Massenm%C3%B6rders_(cropped).jpg"
+imageCredit: "UnknownUnknown, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_K%C3%BCrten"
 lastUpdated: "2026-12-19"

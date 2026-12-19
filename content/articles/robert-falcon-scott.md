@@ -6,6 +6,8 @@ death: "1912-03-29"
 nationality: "England"
 occupation: ["Naval Officer", "Polar Explorer", "Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Robert_Falcon_Scott_by_Herbert_Ponting.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_Falcon_Scott_by_Herbert_Ponting.jpg"
+imageCredit: "Herbert Ponting, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Falcon_Scott"
 lastUpdated: "2025-12-31"

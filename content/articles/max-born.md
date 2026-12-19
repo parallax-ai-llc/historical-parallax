@@ -6,6 +6,8 @@ death: "1970-01-05"
 nationality: "Germany"
 occupation: ["Physicist", "Mathematician", "Academic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/Max_Born.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMax_Born.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Max_Born"
 lastUpdated: "2025-12-28"

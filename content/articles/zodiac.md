@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/de/Ecliptic_path.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ecliptic_path.jpg"
+imageCredit: "Tauʻolunga, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zodiac"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1952-10-07"
 death: "Unknown"
 nationality: "Russia"
 occupation: ["Dictator", "War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(cropped).jpg"
+imageCredit: "Kremlin.ru, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Putin"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "2019-08-23"
 nationality: "American"
 occupation: ["Entrepreneur", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/36/David_Koch_by_Gage_Skidmore.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavid_Koch_by_Gage_Skidmore.jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Koch"
 lastUpdated: "2026-02-21"

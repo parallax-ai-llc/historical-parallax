@@ -6,6 +6,8 @@ death: "2001-05-07"
 nationality: "American"
 occupation: ["Linguist", "Anthropologist", "Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Linguist_Joseph_Greenberg_%281967%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALinguist_Joseph_Greenberg_(1967).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Greenberg"
 lastUpdated: "2026-12-19"

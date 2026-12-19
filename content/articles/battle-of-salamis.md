@@ -5,7 +5,9 @@ birth: "0480-09-01"
 death: "0480-09-01"
 nationality: "Greece"
 occupation: ["Historical Event", "Battle", "Naval Battle"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Battle_of_salamis.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Battle_of_salamis.png"
+imageCredit: "The Department of History, United States Military Academy, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Salamis"
 lastUpdated: "2026-02-21"

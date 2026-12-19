@@ -6,6 +6,8 @@ death: "1998-05-03"
 nationality: "China"
 occupation: ["Military General", "Nationalist Commander", "Anti-Japanese War Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Xue_Yue.jpg/220px-Xue_Yue.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AXue_Yue.jpg"
+imageCredit: "Unknown; scanned by 天竺鼠 and Sgsg 00:34, 31 March 2012 (UTC), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Xue_Yue"
 lastUpdated: "2026-01-07"

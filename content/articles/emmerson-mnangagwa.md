@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Zimbabwe"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Emmerson_Mnangagwa_at_US-Africa_Business_Summit%2C_2023_%283x4%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmmerson_Mnangagwa_at_US-Africa_Business_Summit%2C_2023_(3x4).jpg"
+imageCredit: "Mqondisi Dube / VOA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emmerson_Mnangagwa"
 lastUpdated: "2026-02-26"

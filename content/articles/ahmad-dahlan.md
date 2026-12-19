@@ -6,6 +6,8 @@ death: "1923-02-23"
 nationality: "Indonesia"
 occupation: ["Islamic Scholar", "Religious Reformer", "Social Activist", "Educator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Muhammad_Darwis.jpg/406px-Muhammad_Darwis.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMuhammad_Darwis.jpg"
+imageCredit: "Mu'arif, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ahmad_Dahlan"
 lastUpdated: "2026-01-08"

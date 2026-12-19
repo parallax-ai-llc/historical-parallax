@@ -5,7 +5,9 @@ birth: "1889-03-12"
 death: "1950-04-08"
 nationality: "Russian-Polish"
 occupation: ["Ballet Dancer", "Choreographer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/20/Talisman_-Vayou_-Vaslav_Nijinsky_-1909.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Talisman_-Vayou_-Vaslav_Nijinsky_-1909.JPG"
+imageCredit: "Unknown photographer of the photography department of the Imperial Mariinsky Theatre. St. Petersburg, Russian Empire., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vaslav_Nijinsky"
 lastUpdated: "2026-02-21"

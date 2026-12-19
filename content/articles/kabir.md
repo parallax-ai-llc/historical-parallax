@@ -5,7 +5,9 @@ birth: "1440-01-01"
 death: "1518-01-01"
 nationality: "Indian"
 occupation: ["Poet", "Mystic", "Saint"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/Kabir004.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kabir004.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kabir"
 lastUpdated: "2026-02-21"

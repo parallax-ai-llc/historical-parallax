@@ -6,6 +6,8 @@ death: "2022-07-13"
 nationality: "United States"
 occupation: ["Financial Fraud"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Celsius_logo.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACelsius_logo.svg"
+imageCredit: "Celsius Network Ltd., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Celsius_Network"
 lastUpdated: "2026-02-26"

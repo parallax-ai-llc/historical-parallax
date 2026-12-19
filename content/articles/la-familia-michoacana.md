@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mexico"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/45/La_Familia_-_la_vida_loca_2014-05-05_16-41.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALa_Familia_-_la_vida_loca_2014-05-05_16-41.jpg"
+imageCredit: "User:Benny Brett, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/La_Familia_Michoacana"
 lastUpdated: "2026-02-26"

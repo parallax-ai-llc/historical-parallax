@@ -5,7 +5,9 @@ birth: "1962-05-17"
 death: "Unknown"
 nationality: "Hungarian-Austrian"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/19/Ferenc_Krausz_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ferenc_Krausz_(cropped).jpg"
+imageCredit: "Original uploaded by C.laschinger (Transfered by Syp), CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ferenc_Krausz"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1806-04-09"
 death: "1859-09-15"
 nationality: "British"
 occupation: ["Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Robert_Howlett_%28Isambard_Kingdom_Brunel_Standing_Before_the_Launching_Chains_of_the_Great_Eastern%29%2C_The_Metropolitan_Museum_of_Art_-_restoration1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Robert_Howlett_(Isambard_Kingdom_Brunel_Standing_Before_the_Launching_Chains_of_the_Great_Eastern)%2C_The_Metropolitan_Museum_of_Art_-_restoration1.jpg"
+imageCredit: "Robert Howlett, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Isambard_Kingdom_Brunel"
 lastUpdated: "2026-02-21"

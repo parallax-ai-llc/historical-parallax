@@ -6,6 +6,8 @@ death: "2014-05-25"
 nationality: "Poland"
 occupation: ["Military General", "Politician", "Head of State", "Prime Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Gen._Wojciech_Jaruzelski_13_grudnia_1981.JPG/800px-Gen._Wojciech_Jaruzelski_13_grudnia_1981.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGen._Wojciech_Jaruzelski_13_grudnia_1981.JPG"
+imageCredit: "Original: Unknown authorUnknown authorDerivative work: TharonXX, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wojciech_Jaruzelski"
 lastUpdated: "2025-12-20"

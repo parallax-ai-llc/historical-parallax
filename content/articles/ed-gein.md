@@ -6,6 +6,8 @@ death: "1984-07-26"
 nationality: "United States"
 occupation: ["Serial Killer", "Body Snatcher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Ed-Gein.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEd-Gein.jpeg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ed_Gein"
 lastUpdated: "2026-02-21"

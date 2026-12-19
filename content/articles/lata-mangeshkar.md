@@ -4,6 +4,8 @@ birth: "1929-09-28"
 nationality: "Indian"
 occupation: ["Singer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Lata-Mangeshkar.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALata-Mangeshkar.jpg"
+imageCredit: "Bollywood Hungama, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lata_Mangeshkar"
 lastUpdated: "2026-03-12"

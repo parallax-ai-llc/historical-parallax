@@ -5,7 +5,9 @@ birth: "1966-01-01"
 death: "Unknown"
 nationality: "Kazakhstan"
 occupation: ["Corrupt Oligarch"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a6/Qairat_Boranbaev_in_Kazan_%282012-11-05%29_01_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Qairat_Boranbaev_in_Kazan_(2012-11-05)_01_(cropped).jpg"
+imageCredit: "Рустем Кадыров, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kairat_Boranbayev"
 lastUpdated: "2026-02-26"

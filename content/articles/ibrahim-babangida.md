@@ -5,7 +5,9 @@ birth: "1941-08-17"
 death: "Unknown"
 nationality: "Nigeria"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Ibrahim_Babangida_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ibrahim_Babangida_(cropped).jpg"
+imageCredit: "Seiperi, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ibrahim_Babangida"
 lastUpdated: "2026-02-26"

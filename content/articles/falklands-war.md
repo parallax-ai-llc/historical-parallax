@@ -5,7 +5,9 @@ birth: "1982-04-02"
 death: "1982-06-14"
 nationality: "South Atlantic"
 occupation: ["Historical Event", "War", "Modern War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8b/HMS_Broadsword_and_Hermes%2C_1982_%28IWM%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:HMS_Broadsword_and_Hermes%2C_1982_(IWM).jpg"
+imageCredit: "Royal Navy official photographer, OGL v1.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Falklands_War"
 lastUpdated: "2026-02-21"

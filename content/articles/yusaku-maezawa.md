@@ -6,7 +6,9 @@ birth: "1975-11-22"
 death: "Unknown"
 nationality: "Japanese"
 occupation: ["Entrepreneur", "Art Collector"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/95/Yusaku_Maezawa_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yusaku_Maezawa_(cropped).jpg"
+imageCredit: "Mark Vande Hei (see EXIF data), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yusaku_Maezawa"
 lastUpdated: "2026-02-21"

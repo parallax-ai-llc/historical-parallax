@@ -5,7 +5,9 @@ birth: "1933-05-03"
 death: "2021-07-23"
 nationality: "American"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Steven_Weinberg_2010.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Steven_Weinberg_2010.jpg"
+imageCredit: "Larry D. Moore, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Steven_Weinberg"
 lastUpdated: "2026-02-21"

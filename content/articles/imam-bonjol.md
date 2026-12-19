@@ -6,6 +6,8 @@ death: "1864-11-06"
 nationality: "Indonesia (Padri War)"
 occupation: ["Islamic Scholar", "Military Commander", "Religious Reformer", "National Hero"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Tuanku_Imam_Bonjol.jpg/404px-Tuanku_Imam_Bonjol.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATuanku_Imam_Bonjol.jpg"
+imageCredit: "Ridder Hubert Joseph Jean Lambert de Stuers, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tuanku_Imam_Bonjol"
 lastUpdated: "2026-01-08"

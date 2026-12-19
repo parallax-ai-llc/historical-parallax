@@ -5,7 +5,9 @@ birth: "1965-01-01"
 death: "Unknown"
 nationality: "Saudi Arabia"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/Abdul_Rahim_al-Nashiri_mug_shot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Abdul_Rahim_al-Nashiri_mug_shot.jpg"
+imageCredit: "Central Intelligence Agency; United States Department of Defense, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abd_al-Rahim_al-Nashiri"
 lastUpdated: "2026-02-26"

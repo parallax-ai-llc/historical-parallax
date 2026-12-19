@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Uganda"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Operation_Thunderbolt._IV.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOperation_Thunderbolt._IV.jpg"
+imageCredit: "IDF Spokesperson's Unit photographer, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Entebbe_Hijacking"
 lastUpdated: "2026-02-26"

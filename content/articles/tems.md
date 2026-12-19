@@ -6,6 +6,9 @@ occupation: ["Singer", "Songwriter", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tems"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/10/Tems_Afro_Plus_Fest_%2855514652102%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tems_Afro_Plus_Fest_(55514652102).jpg"
+imageCredit: "Maryland GovPics, CC BY 4.0"
 ---
 
 ## Summary

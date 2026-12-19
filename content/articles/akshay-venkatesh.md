@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Australian"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/12/Akshay_Venkatesh_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAkshay_Venkatesh_2014.jpg"
+imageCredit: "Institut des Hautes Études Scientifiques (IHÉS), CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Akshay_Venkatesh"
 lastUpdated: "2026-02-21"

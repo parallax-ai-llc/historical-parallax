@@ -6,6 +6,8 @@ death: "1813-10-19"
 nationality: "Europe"
 occupation: ["Historical Event", "Battle", "Napoleonic War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/MoshkovVI_SrazhLeypcigomGRM.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMoshkovVI_SrazhLeypcigomGRM.jpg"
+imageCredit: "Vladimir Moshkov, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Leipzig"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1903-01-01"
 nationality: "Switzerland"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/L%C3%A9opold_Robert.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AL%C3%A9opold_Robert.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/L%C3%A9opold_Robert"
 lastUpdated: "2026-02-26"

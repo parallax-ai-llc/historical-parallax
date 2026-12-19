@@ -6,6 +6,8 @@ death: "1632-11-06"
 nationality: "Sweden"
 occupation: ["King of Sweden", "Military Commander", "Military Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Attributed_to_Jacob_Hoefnagel_-_Gustavus_Adolphus%2C_King_of_Sweden_1611-1632_-_Google_Art_Project.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Attributed_to_Jacob_Hoefnagel_-_Gustavus_Adolphus%2C_King_of_Sweden_1611-1632_-_Google_Art_Project.jpg"
+imageCredit: "Presumably Jacob Hoefnagel, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gustavus_Adolphus"
 lastUpdated: "2025-12-25"

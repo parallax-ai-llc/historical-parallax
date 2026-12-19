@@ -5,6 +5,8 @@ date: "1947-02-28"
 location: "Taipei, Taiwan"
 category: ["Historical Event", "Anti-Government Uprising", "State Violence", "Colonial Transition"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/61/228_Incident_h.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A228_Incident_h.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/February_28_incident"
 lastUpdated: "2025-12-21"

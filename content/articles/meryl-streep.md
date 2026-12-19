@@ -5,6 +5,8 @@ birth: "1949-06-22"
 nationality: "United States"
 occupation: ["Actress", "Producer", "Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/40/Meryl_Streep_December_2018.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMeryl_Streep_December_2018.jpg"
+imageCredit: "Montclair Film, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Meryl_Streep"
 lastUpdated: "2025-12-31"

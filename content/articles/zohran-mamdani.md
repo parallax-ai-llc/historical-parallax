@@ -5,6 +5,8 @@ birth: "1991-10-18"
 nationality: "United States"
 occupation: ["Politician", "Mayor of New York City", "Housing Counselor", "Rapper"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/59/Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AZohran_Mamdani_05.25.25_(b)_(cropped).jpg"
+imageCredit: "Dmitryshein, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zohran_Mamdani"
 lastUpdated: "2026-12-19"

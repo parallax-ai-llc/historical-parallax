@@ -6,6 +6,8 @@ death: "1827-03-05"
 nationality: "France"
 occupation: ["Mathematician", "Astronomer", "Physicist", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Pierre-Simon_Laplace.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APierre-Simon_Laplace.jpg"
+imageCredit: "Paulin Jean-Baptiste Guérin (1783 - 1855), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pierre-Simon_Laplace"
 lastUpdated: "2025-12-28"

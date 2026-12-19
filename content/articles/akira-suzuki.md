@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Nobel_Prize_2010-Press_Conference_KVA-DSC_7383.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANobel_Prize_2010-Press_Conference_KVA-DSC_7383.jpg"
+imageCredit: "Holger Motzkau, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Akira_Suzuki"
 lastUpdated: "2026-02-21"

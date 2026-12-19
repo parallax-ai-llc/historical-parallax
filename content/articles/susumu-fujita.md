@@ -5,7 +5,9 @@ birth: "1973-10-16"
 death: "Unknown"
 nationality: "Japanese"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Susumu_Fujita_1947_IMG_20200830_0002.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Susumu_Fujita_1947_IMG_20200830_0002.jpg"
+imageCredit: "映画世界社Eiga Sekaisha Ltd., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Susumu_Fujita"
 lastUpdated: "2026-02-21"

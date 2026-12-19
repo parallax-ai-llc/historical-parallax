@@ -6,6 +6,8 @@ death: "2021-01-22"
 nationality: "United States"
 occupation: ["Professional Baseball Player", "Baseball Executive", "Civil Rights Advocate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/90/Hank_Aaron_1960.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHank_Aaron_1960.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hank_Aaron"
 lastUpdated: "2025-12-31"

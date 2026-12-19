@@ -6,6 +6,8 @@ death: "1982-02-17"
 nationality: "United States"
 occupation: ["Jazz Pianist", "Composer", "Bandleader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Thelonious_Monk%2C_Minton%27s_Playhouse%2C_New_York%2C_N.Y.%2C_ca._Sept._1947_%28William_P._Gottlieb_06191%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThelonious_Monk%2C_Minton's_Playhouse%2C_New_York%2C_N.Y.%2C_ca._Sept._1947_(William_P._Gottlieb_06191).jpg"
+imageCredit: "William P. Gottlieb / Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thelonious_Monk"
 lastUpdated: "2025-12-31"

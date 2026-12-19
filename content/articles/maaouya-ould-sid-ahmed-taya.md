@@ -5,7 +5,9 @@ birth: "1941-11-01"
 death: "Unknown"
 nationality: "Mauritania"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Maaouya_Ould_Sid%27Ahmed_Taya_%282005%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Maaouya_Ould_Sid'Ahmed_Taya_(2005).jpg"
+imageCredit: "VOA News, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maaouya_Ould_Sid'Ahmed_Taya"
 lastUpdated: "2026-02-26"

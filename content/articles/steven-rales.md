@@ -5,7 +5,9 @@ birth: "1951-03-31"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Steven_Rales.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Steven_Rales.jpg"
+imageCredit: "Keithacarlson, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Steven_Rales"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1818-12-24"
 death: "1889-10-11"
 nationality: "British"
 occupation: ["Physicist", "Brewer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Joule_James_sitting.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joule_James_sitting.jpg"
+imageCredit: "Henry Roscoe, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Prescott_Joule"
 lastUpdated: "2026-02-21"

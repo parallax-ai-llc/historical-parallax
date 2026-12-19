@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Baseball Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b9/Shin-Soo_Choo_in_2017_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShin-Soo_Choo_in_2017_(cropped).jpg"
+imageCredit: "Keith Allison from Hanover, MD, USA, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Choo_Shin-soo"
 lastUpdated: "2026-02-26"

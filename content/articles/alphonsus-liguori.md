@@ -6,6 +6,8 @@ death: "1787-08-01"
 nationality: "Italian"
 occupation: ["Bishop", "Theologian", "Doctor of the Church"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Liguori.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALiguori.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alphonsus_Liguori"
 lastUpdated: "2026-02-21"

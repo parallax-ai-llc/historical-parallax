@@ -6,6 +6,8 @@ death: "2011-10-23"
 nationality: "Libya"
 occupation: ["Criminal Conflict"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Libyan_Civil_War.svg/1280px-Libyan_Civil_War.svg.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALibyan_Civil_War.svg"
+imageCredit: "Ali Zifan (vectorized map), CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Libyan_Civil_War"
 lastUpdated: "2026-02-26"

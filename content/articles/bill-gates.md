@@ -4,6 +4,8 @@ birth: "1955-10-28"
 nationality: American
 occupation: ["Business Magnate", "Philanthropist", "Microsoft Co-founder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Bill_Gates_2017_%28cropped%29.jpg/800px-Bill_Gates_2017_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABill_Gates_2017_(cropped).jpg"
+imageCredit: "Kuhlmann /MSC, CC BY 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bill_Gates"
 lastUpdated: "2025-12-22"

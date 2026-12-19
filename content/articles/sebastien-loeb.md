@@ -6,6 +6,8 @@ birth: "1974-02-26"
 nationality: "French"
 occupation: ["Rally Driver", "WRC Champion", "Athlete"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/41/Sebastien_Loeb_2014_WTCC_Race_of_Japan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASebastien_Loeb_2014_WTCC_Race_of_Japan.jpg"
+imageCredit: "Morio, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/S%C3%A9bastien_Loeb"
 lastUpdated: "2026-12-19"

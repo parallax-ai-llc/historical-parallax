@@ -6,6 +6,9 @@ occupation: ["Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Wayne"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/John_Wayne_-_still_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:John_Wayne_-_still_portrait.jpg"
+imageCredit: "Unknown photographer, Public domain"
 ---
 
 ## Summary

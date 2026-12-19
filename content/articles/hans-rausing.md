@@ -6,6 +6,8 @@ death: "2012-08-28"
 nationality: "Swedish"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Rausing256_148782a.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARausing256_148782a.jpg"
+imageCredit: "Lars A. Lindqvist, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hans_Rausing"
 lastUpdated: "2026-02-21"

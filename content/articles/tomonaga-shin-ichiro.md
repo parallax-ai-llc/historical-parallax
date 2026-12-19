@@ -5,7 +5,9 @@ birth: "1906-03-31"
 death: "1979-07-08"
 nationality: "Japanese"
 occupation: ["Physicist", "Nobel laureate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tomonaga.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tomonaga.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tomonaga_Shin'ichiro"
 lastUpdated: "2026-02-21"

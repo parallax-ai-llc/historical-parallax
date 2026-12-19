@@ -6,6 +6,8 @@ death: "87 BC"
 nationality: "China"
 occupation: ["Emperor", "Military Leader", "Political Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Emperor_Wu_of_Han.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmperor_Wu_of_Han.jpg"
+imageCredit: "Hu Bing, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emperor_Wu_of_Han"
 lastUpdated: "2026-01-07"

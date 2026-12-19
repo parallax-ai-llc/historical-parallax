@@ -6,6 +6,8 @@ death: "1564-10-15"
 nationality: "Flemish"
 occupation: ["Physician", "Anatomist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f7/Man_dressed_in_Black_by_Calcar_%28Hermitage%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMan_dressed_in_Black_by_Calcar_(Hermitage).jpg"
+imageCredit: "Jan van Calcar, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andreas_Vesalius"
 lastUpdated: "2026-02-21"

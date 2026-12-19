@@ -6,6 +6,8 @@ death: "1251-01-01"
 nationality: "Tibetan"
 occupation: ["Scholar", "Diplomat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/60/MET_2006_285.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMET_2006_285.jpeg"
+imageCredit: "anonymous, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sakya_Pandita"
 lastUpdated: "2026-02-21"

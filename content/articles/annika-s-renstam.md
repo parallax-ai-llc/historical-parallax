@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Swedish"
 occupation: ["Athlete", "Golfer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/2008_LPGA_Championship_-_Annika_Sorenstam_tee_shot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2008_LPGA_Championship_-_Annika_Sorenstam_tee_shot.jpg"
+imageCredit: "Keith Allison, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Annika_S%C3%B6renstam"
 lastUpdated: "2026-02-21"

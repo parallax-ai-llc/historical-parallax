@@ -5,7 +5,9 @@ birth: "1939-09-01"
 death: "1945-09-02"
 nationality: "Global"
 occupation: ["Historical Event", "War", "World War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/10/Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg"
+imageCredit: "Richard Opitz, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/World_War_II"
 lastUpdated: "2026-02-26"

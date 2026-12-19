@@ -7,6 +7,9 @@ occupation: ["Neurologist", "Psychoanalyst", "Founder of Psychoanalysis"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sigmund_Freud"
 lastUpdated: "2025-12-22"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Sigmund_Freud%2C_by_Max_Halberstadt_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sigmund_Freud%2C_by_Max_Halberstadt_(cropped).jpg"
+imageCredit: "Max Halberstadt, Public domain"
 ---
 
 ## Summary

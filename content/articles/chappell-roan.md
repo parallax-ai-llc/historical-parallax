@@ -4,6 +4,8 @@ birth: "1998-02-19"
 nationality: "American"
 occupation: ["Singer", "Songwriter", "Musician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/84/ChappellRoanRockES200825-198_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChappellRoanRockES200825-198_(cropped).jpg"
+imageCredit: "Raph_PH, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chappell_Roan"
 lastUpdated: "2026-03-12"

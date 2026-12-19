@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South African-American-British-Israeli"
 occupation: ["Biophysicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/66/DIMG_7539_%2811253383215%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADIMG_7539_(11253383215).jpg"
+imageCredit: "Bengt Nyman from Vaxholm, Sweden, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michael_Levitt"
 lastUpdated: "2026-02-26"

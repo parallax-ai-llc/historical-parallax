@@ -6,6 +6,8 @@ death: "0238-05-10"
 nationality: "Roman Empire"
 occupation: ["Historical Criminal", "Tyrant"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Maximinus_Thrax_Musei_Capitolini_MC473.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMaximinus_Thrax_Musei_Capitolini_MC473.jpg"
+imageCredit: "Unknown artistUnknown artist, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maximinus_Thrax"
 lastUpdated: "2026-02-26"

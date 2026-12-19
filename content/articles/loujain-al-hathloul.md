@@ -5,7 +5,9 @@ birth: "1989-07-31"
 death: "Unknown"
 nationality: "Saudi Arabia"
 occupation: ["Political Prisoner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/42/Loujain_Alhathloul.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Loujain_Alhathloul.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Loujain_al-Hathloul"
 lastUpdated: "2026-02-26"

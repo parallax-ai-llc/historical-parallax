@@ -5,7 +5,9 @@ birth: "1887-09-26"
 death: "1979-10-30"
 nationality: "English"
 occupation: ["Engineer", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/Barnes_Wallis_%28RNV%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Barnes_Wallis_(RNV).jpg"
+imageCredit: "Unknown author., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Barnes_Wallis"
 lastUpdated: "2026-02-21"

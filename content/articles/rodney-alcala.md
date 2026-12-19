@@ -6,6 +6,8 @@ death: "2021-07-24"
 nationality: "United States"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/33/Rodney_Alcala_1979_mugshot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARodney_Alcala_1979_mugshot.jpg"
+imageCredit: "Huntington Beach Police Department, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rodney_Alcala"
 lastUpdated: "2026-02-21"

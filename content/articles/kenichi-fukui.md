@@ -6,6 +6,8 @@ death: "1998-01-09"
 nationality: "Japanese"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/af/Kenichi_Fukui_nobel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKenichi_Fukui_nobel.jpg"
+imageCredit: "Nobel Foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kenichi_Fukui"
 lastUpdated: "2026-02-21"

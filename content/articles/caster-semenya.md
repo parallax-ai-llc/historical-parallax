@@ -5,7 +5,9 @@ birth: "1991-01-07"
 death: "Unknown"
 nationality: "South African"
 occupation: ["Athlete", "Olympic Champion", "Middle-Distance Runner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Caster_Semenya_of_South_Africa_at_the_2018_African_Athletics_Championships.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Caster_Semenya_of_South_Africa_at_the_2018_African_Athletics_Championships.jpg"
+imageCredit: "Bob Ramsak, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Caster_Semenya"
 lastUpdated: "2026-02-26"

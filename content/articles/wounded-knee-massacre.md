@@ -5,7 +5,9 @@ birth: "1890-12-29"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Government Crime"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/64/Soldiers_at_a_burial_for_the_dead_at_Wounded_Knee%2C_South_Dakota%2C_c._1891.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Soldiers_at_a_burial_for_the_dead_at_Wounded_Knee%2C_South_Dakota%2C_c._1891.jpg"
+imageCredit: "Northwestern Photo Co., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wounded_Knee_Massacre"
 lastUpdated: "2026-02-26"

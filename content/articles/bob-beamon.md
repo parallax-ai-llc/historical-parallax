@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Long Jumper"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/1992_Bob_Beamon.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A1992_Bob_Beamon.JPG"
+imageCredit: "Chell Hill, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bob_Beamon"
 lastUpdated: "2026-02-26"

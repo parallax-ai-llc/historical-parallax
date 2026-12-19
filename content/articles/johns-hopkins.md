@@ -6,6 +6,8 @@ death: "1873-12-24"
 nationality: "American"
 occupation: ["Merchant", "Investor", "Banker", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/Hopkinsp.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHopkinsp.jpg"
+imageCredit: "Bendann Brothers (American, active 1850s - 1873), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Johns_Hopkins"
 lastUpdated: "2026-12-19"

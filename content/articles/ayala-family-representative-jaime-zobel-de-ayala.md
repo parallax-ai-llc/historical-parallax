@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Filipino"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/30/The_Zobel_de_Ayala_family_from_the_Philippines.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThe_Zobel_de_Ayala_family_from_the_Philippines.jpg"
+imageCredit: "Irishandys, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ayala_family_representative%3A_Jaime_Zobel_de_Ayala"
 lastUpdated: "2026-02-21"

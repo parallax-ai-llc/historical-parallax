@@ -5,7 +5,9 @@ birth: "1934-01-01"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Systemic Crime"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/41/Home_Owners%27_Loan_Corporation_Philadelphia_redlining_map.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Home_Owners'_Loan_Corporation_Philadelphia_redlining_map.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Redlining"
 lastUpdated: "2026-02-26"

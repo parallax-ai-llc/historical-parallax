@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Boris_Johnson_official_portrait_%28cropped%29.jpg/800px-Boris_Johnson_official_portrait_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABoris_Johnson_official_portrait_(cropped).jpg"
+imageCredit: "Ben Shread, OGL 3"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Boris_Johnson"
 lastUpdated: "2026-02-26"

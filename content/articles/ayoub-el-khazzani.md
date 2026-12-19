@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Morocco"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Coupling_THA_9364_B_M-Z%2C_June_2014_%282%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACoupling_THA_9364_B_M-Z%2C_June_2014_(2).JPG"
+imageCredit: "Bahnfrend, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ayoub_El_Khazzani"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russian"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ac/2021_Vladimir_Potanin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2021_Vladimir_Potanin.jpg"
+imageCredit: "council.gov.ru, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vladimir_Potanin"
 lastUpdated: "2026-02-21"

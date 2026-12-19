@@ -5,7 +5,9 @@ birth: "1797-06-26"
 death: "1871-02-04"
 nationality: "Avar (Caucasian)"
 occupation: ["Imam", "Military Leader", "Sufi"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/41/Shamil_by_Denier_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Shamil_by_Denier_(cropped).jpg"
+imageCredit: "Andrey Denyer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Imam_Shamil"
 lastUpdated: "2026-02-21"

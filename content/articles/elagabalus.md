@@ -6,6 +6,8 @@ death: "0222-03-11"
 nationality: "Roman Empire"
 occupation: ["Historical Criminal", "Tyrant"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/02/Marble_bust_of_Roman_emperor_Elagabalus%2C_ca._221_AD%2C_Capitoline_Museums_%2820814003112%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMarble_bust_of_Roman_emperor_Elagabalus%2C_ca._221_AD%2C_Capitoline_Museums_(20814003112).jpg"
+imageCredit: "Carole Raddato from FRANKFURT, Germany, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elagabalus"
 lastUpdated: "2026-02-26"

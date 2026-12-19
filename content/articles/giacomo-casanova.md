@@ -5,7 +5,9 @@ birth: "1725-04-02"
 death: "1798-06-04"
 nationality: "Republic of Venice"
 occupation: ["Con Artist", "Historical Figure"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Giacomo_Casanova_by_Francesco_Narici.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Giacomo_Casanova_by_Francesco_Narici.jpg"
+imageCredit: "Attributed to Francesco Narici, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giacomo_Casanova"
 lastUpdated: "2026-02-26"

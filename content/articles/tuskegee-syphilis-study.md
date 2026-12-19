@@ -9,6 +9,9 @@ outcome: "National Research Act of 1974, Institutional Review Boards (IRBs), For
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tuskegee_Syphilis_Study"
 lastUpdated: "2026-12-19"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tuskegee-syphilis-study_doctor-injecting-subject.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tuskegee-syphilis-study_doctor-injecting-subject.jpg"
+imageCredit: "National Archives Atlanta, GA (U.S. government), Public domain"
 ---
 
 ## Summary

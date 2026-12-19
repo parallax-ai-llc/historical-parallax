@@ -6,6 +6,8 @@ death: "2016-01-01"
 nationality: "Senegal"
 occupation: ["Legal Case"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Isaaq_Chiefs_Hargeisa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIsaaq_Chiefs_Hargeisa.jpg"
+imageCredit: "Michael Pitt, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Habr%C3%A9_Trial"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "2008-01-27"
 nationality: "Indonesia"
 occupation: ["Military Officer", "President", "Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/59/President_Suharto%2C_1993.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APresident_Suharto%2C_1993.jpg"
+imageCredit: "State Secretariat of the Republic of Indonesia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Suharto"
 lastUpdated: "2025-12-23"

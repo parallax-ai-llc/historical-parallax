@@ -5,7 +5,9 @@ birth: "0480-01-01"
 death: "0547-01-01"
 nationality: "Italian"
 occupation: ["Monk", "Abbot", "Religious Founder"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Memling%2C_Trittico_di_Benedetto_Portinari%2C_San_Benedetto.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Memling%2C_Trittico_di_Benedetto_Portinari%2C_San_Benedetto.jpg"
+imageCredit: "Hans Memling, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Benedict_of_Nursia"
 lastUpdated: "2026-02-21"

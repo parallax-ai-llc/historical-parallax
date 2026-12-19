@@ -7,6 +7,9 @@ occupation: ["Anti-Apartheid Activist", "Political Leader"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Walter_Sisulu"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Walter_Sisulu_1991_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Walter_Sisulu_1991_(cropped).jpg"
+imageCredit: "Commonwealth of Learning (COL), CC BY-SA 4.0"
 ---
 
 ## Summary

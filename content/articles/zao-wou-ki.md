@@ -5,7 +5,9 @@ birth: "1920-02-13"
 death: "2013-04-09"
 nationality: "Chinese-French"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Bernardaud%2C_Vase_balustre_5%2C_M.C._2016-4_%282_of_2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bernardaud%2C_Vase_balustre_5%2C_M.C._2016-4_(2_of_2).jpg"
+imageCredit: "Zao, Wou-ki 趙無極 (Pékin (Beijing), 01–02–1920 - Nyon, 09–04–2013), peintre, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zao_Wou-Ki"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1862-09-17"
 nationality: "United States"
 occupation: ["Historical Event", "Battle", "American Civil War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Thure_de_Thulstrup_-_Battle_of_Antietam.jpg/3840px-Thure_de_Thulstrup_-_Battle_of_Antietam.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThure_de_Thulstrup_-_Battle_of_Antietam.jpg"
+imageCredit: "Thure de Thulstrup / Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Antietam"
 lastUpdated: "2026-02-21"

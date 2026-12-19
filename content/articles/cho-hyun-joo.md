@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/63/Seo_Hyun-woo_%EC%84%9C%ED%98%84%EC%9A%B0_2022.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Seo_Hyun-woo_%EC%84%9C%ED%98%84%EC%9A%B0_2022.jpg"
+imageCredit: "K-POPIT 케이팝잇 TV10, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cho_Hyun-joo"
 lastUpdated: "2026-02-26"

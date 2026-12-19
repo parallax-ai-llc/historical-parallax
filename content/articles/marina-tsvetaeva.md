@@ -5,7 +5,9 @@ birth: "1892-10-08"
 death: "1941-08-31"
 nationality: "Russian"
 occupation: ["Poet"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/%D0%9C%D0%B0%D1%80%D0%B8%D0%BD%D0%B0_%D0%A6%D0%B2%D0%B5%D1%82%D0%B0%D0%B5%D0%B2%D0%B0_%281925%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D0%B8%D0%BD%D0%B0_%D0%A6%D0%B2%D0%B5%D1%82%D0%B0%D0%B5%D0%B2%D0%B0_(1925)_(cropped).jpg"
+imageCredit: "Pierre Choumoff, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marina_Tsvetaeva"
 lastUpdated: "2026-02-26"

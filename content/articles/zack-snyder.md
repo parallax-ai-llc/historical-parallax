@@ -6,6 +6,9 @@ occupation: ["Film Director", "Producer", "Screenwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zack_Snyder"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5a/%22The_Last_Photograph%22_screening_during_the_2026_Toronto_International_Film_Festival_04_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%22The_Last_Photograph%22_screening_during_the_2026_Toronto_International_Film_Festival_04_(cropped).jpg"
+imageCredit: "Gabriel Hutchinson, CC BY-SA 4.0"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "1939-10-07"
 nationality: "American"
 occupation: ["Neurosurgeon", "Researcher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/79/Harvey_Williams_Cushing_1938b.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHarvey_Williams_Cushing_1938b.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Harvey_Cushing"
 lastUpdated: "2026-02-21"

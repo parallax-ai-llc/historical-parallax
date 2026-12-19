@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mexico"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/EPN_Firma.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEPN_Firma.png"
+imageCredit: "Microstar, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ayotzinapa_Mass_Kidnapping_2014"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Niger"
 occupation: ["Coup Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/02/Abdourahamane_Tchiani_in_2025_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Abdourahamane_Tchiani_in_2025_(cropped).jpg"
+imageCredit: "Sule Barma, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdourahamane_Tchiani"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1781-06-09"
 death: "1848-08-12"
 nationality: "British"
 occupation: ["Engineer", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/33/George_Stephenson_-_Project_Gutenberg_etext_13103.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:George_Stephenson_-_Project_Gutenberg_etext_13103.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Stephenson"
 lastUpdated: "2026-02-21"

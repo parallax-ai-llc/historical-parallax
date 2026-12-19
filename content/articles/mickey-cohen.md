@@ -6,6 +6,8 @@ death: "1976-07-29"
 nationality: "United States"
 occupation: ["Gangster"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/af/Mickey_Cohen_at_his_arraignment_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMickey_Cohen_at_his_arraignment_(cropped).jpg"
+imageCredit: "Los Angeles Times, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mickey_Cohen"
 lastUpdated: "2026-02-21"

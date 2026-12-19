@@ -5,7 +5,9 @@ birth: "1931-06-03"
 death: "Unknown"
 nationality: "Cuba"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Raul-castro-2015_%28cropped%29%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Raul-castro-2015_(cropped)(2).jpg"
+imageCredit: "Пресс-служба Президента России/ Presidential Executive Office Russia, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ra%C3%BAl_Castro"
 lastUpdated: "2026-02-26"

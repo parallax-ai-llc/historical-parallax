@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Central African Republic"
 occupation: ["Militia Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Hassan_Bouba.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHassan_Bouba.jpg"
+imageCredit: "CorbeauNews, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hassan_Bouba"
 lastUpdated: "2026-02-26"

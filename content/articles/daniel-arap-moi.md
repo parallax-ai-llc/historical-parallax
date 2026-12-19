@@ -6,6 +6,8 @@ death: "2020-02-04"
 nationality: "Kenya"
 occupation: ["Authoritarian Leader", "Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Daniel_arap_Moi_1979b.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADaniel_arap_Moi_1979b.jpg"
+imageCredit: "Croes, Rob C. / Anefo, CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daniel_arap_Moi"
 lastUpdated: "2026-02-21"

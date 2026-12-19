@@ -6,6 +6,8 @@ death: "1985-09-30"
 nationality: "American"
 occupation: ["Seismologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/62/CharlesRichter.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharlesRichter.jpg"
+imageCredit: "en:Caltech photograph, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Richter"
 lastUpdated: "2026-02-26"

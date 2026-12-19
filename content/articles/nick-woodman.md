@@ -5,7 +5,9 @@ birth: "1975-06-24"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Nick_Woodman.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nick_Woodman.jpg"
+imageCredit: "Ownership by GoPro, Inc., CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nick_Woodman"
 lastUpdated: "2026-02-21"

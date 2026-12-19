@@ -5,7 +5,9 @@ birth: "1952-02-17"
 death: "Unknown"
 nationality: "Laos"
 occupation: ["Kidnapping Victim"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Sombath_Somphone_2006.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sombath_Somphone_2006.jpg"
+imageCredit: "Shui-Meng Ng, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sombath_Somphone"
 lastUpdated: "2026-02-26"

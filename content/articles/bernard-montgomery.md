@@ -6,6 +6,8 @@ death: "1976-03-24"
 nationality: "Great Britain"
 occupation: ["Military Officer", "Field Marshal", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Bernard_Law_Montgomery.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABernard_Law_Montgomery.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bernard_Montgomery"
 lastUpdated: "2025-12-27"

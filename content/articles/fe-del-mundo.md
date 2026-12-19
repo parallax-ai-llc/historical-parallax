@@ -5,7 +5,9 @@ birth: "1911-11-27"
 death: "2011-08-06"
 nationality: "Filipino"
 occupation: ["Pediatrician"]
-image: "https://upload.wikimedia.org/wikipedia/en/6/67/Fe_del_Mundo.png"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/49/National_Scientist_Dr._Fe_Del_Mundo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:National_Scientist_Dr._Fe_Del_Mundo.jpg"
+imageCredit: "National Academy of Science and Technology, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fe_del_Mundo"
 lastUpdated: "2026-02-21"

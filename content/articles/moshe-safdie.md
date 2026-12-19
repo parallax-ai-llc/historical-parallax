@@ -5,7 +5,9 @@ birth: "1938-07-14"
 death: "Unknown"
 nationality: "Israeli-Canadian"
 occupation: ["Architect"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dc/Moshe_Safdie_by_Michal_Ronnen_Safdie_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Moshe_Safdie_by_Michal_Ronnen_Safdie_(cropped).jpg"
+imageCredit: "Sa-rp-2021, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Moshe_Safdie"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "2022-06-27"
 nationality: "Italian"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Leonardo_Del_Vecchio_giovane.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALeonardo_Del_Vecchio_giovane.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leonardo_Del_Vecchio"
 lastUpdated: "2026-12-19"

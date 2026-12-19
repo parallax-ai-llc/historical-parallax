@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Engineer", "Industrialist", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/CMJhyundai.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACMJhyundai.JPG"
+imageCredit: "Robert D. Ward, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chung_Mong-joon"
 lastUpdated: "2026-02-21"

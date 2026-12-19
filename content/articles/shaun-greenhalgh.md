@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Forger"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Amarna_Princess.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAmarna_Princess.JPG"
+imageCredit: "Geni Shaun Greenhalgh, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shaun_Greenhalgh"
 lastUpdated: "2026-02-26"

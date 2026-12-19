@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Egypt"
 occupation: ["Sacred Site", "Ancient Egyptian Temple", "UNESCO World Heritage Site"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Karnak_temple.jpg/1280px-Karnak_temple.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKarnak_temple.jpg"
+imageCredit: "Mira sayed, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Karnak"
 lastUpdated: "2026-03-11"

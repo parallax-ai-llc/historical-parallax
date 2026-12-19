@@ -4,6 +4,8 @@ birth: "1955-11-05"
 nationality: "American"
 occupation: ["Reality TV Star", "Manager", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Kris_Jenner_by_Gage_Skidmore.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKris_Jenner_by_Gage_Skidmore.jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kris_Jenner"
 lastUpdated: "2026-03-12"

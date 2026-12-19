@@ -5,7 +5,9 @@ birth: "1943-08-30"
 death: "Unknown"
 nationality: "American"
 occupation: ["Chemist", "Nobel laureate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/78/Louis_E_Brus.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Louis_E_Brus.jpg"
+imageCredit: "Credit Line: AIP Emilio Segrè Visual Archives, Copyrighted free use"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Louis_Brus"
 lastUpdated: "2026-02-21"

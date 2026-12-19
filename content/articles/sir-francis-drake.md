@@ -5,7 +5,9 @@ birth: "1540-01-01"
 death: "1596-01-28"
 nationality: "English"
 occupation: ["Explorer", "Navigator", "Privateer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Gheeraerts_Francis_Drake_1591.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gheeraerts_Francis_Drake_1591.jpg"
+imageCredit: "Marcus Gheeraerts the Younger, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sir_Francis_Drake"
 lastUpdated: "2026-02-26"

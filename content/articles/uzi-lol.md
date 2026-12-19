@@ -6,6 +6,9 @@ occupation: ["Esports Player", "League of Legends Pro", "AD Carry"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Uzi_(gamer)"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Uzi_in_Journey_to_the_Top_-_2022_LPL_Spring_Split.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Uzi_in_Journey_to_the_Top_-_2022_LPL_Spring_Split.jpg"
+imageCredit: "LPL, CC BY 3.0"
 ---
 
 ## Summary

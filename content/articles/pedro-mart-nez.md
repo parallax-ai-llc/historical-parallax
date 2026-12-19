@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Dominican"
 occupation: ["Athlete", "Baseball Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Pedro%27s_return.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APedro's_return.jpg"
+imageCredit: "Andrew Malone, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pedro_Mart%C3%ADnez"
 lastUpdated: "2026-02-26"

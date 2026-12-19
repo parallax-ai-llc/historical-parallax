@@ -5,7 +5,9 @@ birth: "1716-10-04"
 death: "1794-07-13"
 nationality: "Scottish"
 occupation: ["Physician", "Naval Surgeon"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/James_Lind_by_Chalmers.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:James_Lind_by_Chalmers.jpg"
+imageCredit: "George Chalmers, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Lind"
 lastUpdated: "2026-02-21"

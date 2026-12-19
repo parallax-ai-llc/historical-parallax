@@ -5,7 +5,9 @@ birth: "1829-03-07"
 death: "1897-01-31"
 nationality: "Japanese"
 occupation: ["Philosopher", "Scholar"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Nishi_Amane.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nishi_Amane.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nishi_Amane"
 lastUpdated: "2026-02-21"

@@ -6,7 +6,9 @@ birth: "1420-10-14"
 death: "1498-09-16"
 nationality: "Spain"
 occupation: ["Inquisitor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Tom%C3%A1s_de_Torquemada.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tom%C3%A1s_de_Torquemada.jpg"
+imageCredit: "Maestro de la Virgen de los Reyes Católicos., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tomas_de_Torquemada"
 lastUpdated: "2026-12-19"

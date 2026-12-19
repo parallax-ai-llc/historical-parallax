@@ -5,6 +5,8 @@ death: "348/347 BC"
 nationality: "Greek (Athens)"
 occupation: ["Philosopher", "Mathematician", "Founder of the Academy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Plato_Silanion_Musei_Capitolini_MC1377.jpg/800px-Plato_Silanion_Musei_Capitolini_MC1377.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APlato_Silanion_Musei_Capitolini_MC1377.jpg"
+imageCredit: "Marie-Lan Nguyen, CC BY 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Plato"
 lastUpdated: "2025-12-22"

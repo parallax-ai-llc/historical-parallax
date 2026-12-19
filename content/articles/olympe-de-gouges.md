@@ -6,6 +6,8 @@ death: "1793-11-03"
 nationality: "France"
 occupation: ["Playwright", "Political Activist", "Writer", "Abolitionist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Olympe_de_Gouges.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOlympe_de_Gouges.png"
+imageCredit: "Alexander Kucharsky, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Olympe_de_Gouges"
 lastUpdated: "2026-12-19"

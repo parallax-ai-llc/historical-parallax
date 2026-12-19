@@ -5,7 +5,9 @@ birth: "1295-03-21"
 death: "1366-01-25"
 nationality: "German"
 occupation: ["Mystic", "Preacher", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Heinrich_Suso_Gem%C3%A4lde_1601.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Heinrich_Suso_Gem%C3%A4lde_1601.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_Suso"
 lastUpdated: "2026-02-21"

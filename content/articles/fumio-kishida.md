@@ -6,6 +6,8 @@ death: null
 nationality: "Japan"
 occupation: ["Politician", "Former Prime Minister", "Diplomat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/64/Fumio_Kishida_20211005.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFumio_Kishida_20211005.jpg"
+imageCredit: "内閣官房内閣広報室, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fumio_Kishida"
 lastUpdated: "2025-12-21"

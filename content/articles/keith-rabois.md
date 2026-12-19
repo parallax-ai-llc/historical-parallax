@@ -4,6 +4,8 @@ birth: "1969-03-17"
 nationality: American
 occupation: ["Venture Capitalist", "Entrepreneur", "Investor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Keith_Rabois_-_2011_TechCrunch_Disrupt.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKeith_Rabois_-_2011_TechCrunch_Disrupt.jpg"
+imageCredit: "TechCrunch, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Keith_Rabois"
 lastUpdated: "2025-12-22"

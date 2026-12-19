@@ -5,7 +5,9 @@ birth: "1958-08-21"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ac/Steve_Case_at_Strictly_VC_event_in_2024_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Steve_Case_at_Strictly_VC_event_in_2024_(cropped).jpg"
+imageCredit: "TechCrunch, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Steve_Case"
 lastUpdated: "2026-02-21"

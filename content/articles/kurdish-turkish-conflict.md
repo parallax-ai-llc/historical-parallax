@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Turkey"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Sabiha_Gokcen_and_her_colleagues_in_front_of_Breguet_19.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASabiha_Gokcen_and_her_colleagues_in_front_of_Breguet_19.jpg"
+imageCredit: "NA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kurdish-Turkish_Conflict"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ukraine"
 occupation: ["Cybercriminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Liberty_Reserve_logo.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Liberty_Reserve_logo.svg"
+imageCredit: "Liberty Reserve, SVG by User:McZusatz, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arthur_Budovsky"
 lastUpdated: "2026-02-26"

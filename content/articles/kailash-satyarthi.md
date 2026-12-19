@@ -5,7 +5,9 @@ birth: "1954-01-11"
 death: "living"
 nationality: "Indian"
 occupation: ["Children's Rights Activist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Kailash_Satyarthi%2C_August_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kailash_Satyarthi%2C_August_2023.jpg"
+imageCredit: "Lula Oficial, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kailash_Satyarthi"
 lastUpdated: "2026-02-26"

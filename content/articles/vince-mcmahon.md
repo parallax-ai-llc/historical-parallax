@@ -5,7 +5,9 @@ birth: "1945-08-24"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Entertainment Executive"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Vince_McMahon_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vince_McMahon_2.jpg"
+imageCredit: "Airman 1st Class Nicholas Pilch, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vince_McMahon"
 lastUpdated: "2026-02-21"

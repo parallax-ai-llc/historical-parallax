@@ -6,6 +6,8 @@ death: "2002-04-27"
 nationality: "American"
 occupation: ["Inventor", "Businesswoman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Ruth_Handler_1961_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARuth_Handler_1961_(cropped).jpg"
+imageCredit: "Originally published by the Los Angeles Times. Photographer unknown. Restored by Adam Cuerden, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ruth_Handler"
 lastUpdated: "2026-02-21"

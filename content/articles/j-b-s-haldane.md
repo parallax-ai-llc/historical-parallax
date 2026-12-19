@@ -5,7 +5,9 @@ birth: "1892-11-05"
 death: "1964-12-01"
 nationality: "British-Indian"
 occupation: ["Geneticist", "Evolutionary Biologist", "Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/Haldane-desk.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Haldane-desk.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/J._B._S._Haldane"
 lastUpdated: "2026-02-21"

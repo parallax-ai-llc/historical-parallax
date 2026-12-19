@@ -5,7 +5,9 @@ birth: "2007-12-13"
 death: "2007-12-13"
 nationality: "Portugal"
 occupation: ["Historical Event", "Treaty", "European Integration"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Tratado_de_Lisboa_13_12_2007_%2804%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tratado_de_Lisboa_13_12_2007_(04).jpg"
+imageCredit: "Archiwum Kancelarii Prezydenta RP, GFDL 1.2"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treaty_of_Lisbon"
 lastUpdated: "2026-02-21"

@@ -4,6 +4,8 @@ birth: "1941-09-08"
 nationality: "American"
 occupation: ["Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Bernie_Sanders_in_March_2020.jpg/800px-Bernie_Sanders_in_March_2020.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABernie_Sanders_in_March_2020.jpg"
+imageCredit: "Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bernie_Sanders"
 lastUpdated: "2026-03-12"

@@ -5,7 +5,9 @@ birth: "1951-05-15"
 death: "Unknown"
 nationality: "American"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/FrankStockholm2004.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:FrankStockholm2004.jpg"
+imageCredit: "photograph by Betsy Devine (User:Betsythedevine), CC BY 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frank_Wilczek"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1688-11-05"
 death: "1689-02-13"
 nationality: "England"
 occupation: ["Historical Event", "Revolution", "Political"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/William_of_Orange_III_and_his_Dutch_army_land_in_Brixham%2C_1688.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:William_of_Orange_III_and_his_Dutch_army_land_in_Brixham%2C_1688.jpg"
+imageCredit: "Johan Herman Isings, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Glorious_Revolution"
 lastUpdated: "2026-02-21"

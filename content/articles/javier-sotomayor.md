@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Cuban"
 occupation: ["Athlete", "Olympic Champion", "High Jumper"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/81/Javier_Sotomayor_2009.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJavier_Sotomayor_2009.jpg"
+imageCredit: "ZBOBZ, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Javier_Sotomayor"
 lastUpdated: "2026-02-26"

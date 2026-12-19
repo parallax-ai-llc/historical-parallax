@@ -5,7 +5,9 @@ birth: "1910-02-21"
 death: "1979-07-12"
 nationality: "United States"
 occupation: ["Crime Boss", "Mafioso"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Carmine_Galante_1947.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carmine_Galante_1947.jpg"
+imageCredit: "The New York Police Department, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carmine_Galante"
 lastUpdated: "2026-02-21"

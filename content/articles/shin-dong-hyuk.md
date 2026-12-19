@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "North Korea"
 occupation: ["Escapee"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Shin_Dong-Hyuk.jpg/3840px-Shin_Dong-Hyuk.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShin_Dong-Hyuk.jpg"
+imageCredit: "U.S. Mission Geneva/ Eric Bridiers, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shin_Dong-hyuk"
 lastUpdated: "2026-02-26"

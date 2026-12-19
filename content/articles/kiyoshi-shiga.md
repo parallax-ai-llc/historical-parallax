@@ -6,6 +6,8 @@ death: "1957-01-25"
 nationality: "Japanese"
 occupation: ["Physician", "Bacteriologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Kiyoshi_Shiga.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKiyoshi_Shiga.jpg"
+imageCredit: "anonymous/unknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kiyoshi_Shiga"
 lastUpdated: "2026-02-21"

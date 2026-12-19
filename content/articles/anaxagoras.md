@@ -6,6 +6,8 @@ death: "428-01-01"
 nationality: "Greece"
 occupation: ["Philosopher", "Astronomer", "Natural Scientist", "Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Anaxagoras_Lebiedzki_Rahl.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnaxagoras_Lebiedzki_Rahl.jpg"
+imageCredit: "Eduard Lebiedzki, after a design by Carl Rahl, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anaxagoras"
 lastUpdated: "2025-12-29"

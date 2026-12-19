@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Cameroonian"
 occupation: ["Athlete", "Football Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fb/Samuel_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASamuel_2011.jpg"
+imageCredit: "Майоров Владимир, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Samuel_Eto'o"
 lastUpdated: "2026-02-26"

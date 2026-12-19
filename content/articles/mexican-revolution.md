@@ -6,6 +6,8 @@ death: "1920-05-21"
 nationality: "Mexico"
 occupation: ["Historical Event", "Revolution", "Political"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Decena_tr%C3%A1gica.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADecena_tr%C3%A1gica.JPG"
+imageCredit: "Osuna, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mexican_Revolution"
 lastUpdated: "2026-02-21"

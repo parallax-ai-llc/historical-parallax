@@ -5,7 +5,9 @@ birth: "1960-01-01"
 death: "Unknown"
 nationality: "Chad"
 occupation: ["Warlord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/77/Timane_Erdimi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Timane_Erdimi.jpg"
+imageCredit: "Chakazoulu, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Timan_Erdimi"
 lastUpdated: "2026-02-26"

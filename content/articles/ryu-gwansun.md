@@ -6,6 +6,8 @@ death: "1920-09-28"
 nationality: "Korean"
 occupation: ["Independence activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Ryu_Gwan-sun.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARyu_Gwan-sun.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ryu_Gwansun"
 lastUpdated: "2026-02-21"

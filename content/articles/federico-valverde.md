@@ -6,6 +6,9 @@ occupation: ["Footballer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Federico_Valverde"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/73/Federico_Valverde_2021_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Federico_Valverde_2021_(cropped).jpg"
+imageCredit: "Real Madrid, CC BY 3.0"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "2017-06-06"
 nationality: "Saudi Arabia"
 occupation: ["Arms Dealer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/AdnanKhashoggi06_%28cropped%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAdnanKhashoggi06_(cropped).JPG"
+imageCredit: "Roland Godefroy, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adnan_Khashoggi"
 lastUpdated: "2026-02-26"

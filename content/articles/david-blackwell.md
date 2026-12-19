@@ -6,6 +6,8 @@ death: "2010-07-08"
 nationality: "American"
 occupation: ["Mathematician", "Statistician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/David_Blackwell_1999_%28re-scanned%2C_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavid_Blackwell_1999_(re-scanned%2C_cropped).jpg"
+imageCredit: "George Bergman, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Blackwell"
 lastUpdated: "2026-02-21"

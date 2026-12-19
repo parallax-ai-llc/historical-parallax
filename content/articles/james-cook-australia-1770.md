@@ -7,6 +7,8 @@ coordinates: [151.2313, -34.0007]
 category: ["Explorers", "UK", "Scientific", "Pacific"]
 outcome: "Mapped New Zealand and East Coast of Australia; First crossing of Antarctic Circle; Reduced scurvy; Death in Hawaii"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Captainjamescookportrait.jpg/800px-Captainjamescookportrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACaptainjamescookportrait.jpg"
+imageCredit: "Nathaniel Dance-Holland, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Cook"
 lastUpdated: "2025-12-22"

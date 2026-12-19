@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "India"
 occupation: ["Corrupt Police"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/61/Assistant_Police_Inspector.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAssistant_Police_Inspector.png"
+imageCredit: "Myopia123, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sachin_Waze"
 lastUpdated: "2026-02-26"

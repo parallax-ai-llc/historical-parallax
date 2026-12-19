@@ -6,6 +6,8 @@ death: "2024-11-16"
 nationality: "Spain"
 occupation: ["Natural Disaster", "Flood"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/04/2024-11-02_Voluntaris_per_netejar_cam%C3%AD_de_Sedav%C3%AD_05.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2024-11-02_Voluntaris_per_netejar_cam%C3%AD_de_Sedav%C3%AD_05.jpg"
+imageCredit: "Pacopac, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2024_Spanish_floods"
 lastUpdated: "2026-10-02"

@@ -6,6 +6,8 @@ death: "1403-03-08"
 nationality: "Ottoman Empire"
 occupation: ["Sultan", "Military Commander", "Statesman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Bayezid_I_-_Manyal_Palace_Museum.JPG/600px-Bayezid_I_-_Manyal_Palace_Museum.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABayezid_I_-_Manyal_Palace_Museum.JPG"
+imageCredit: "Painting: Unknown artist Photograph: BomBom, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bayezid_I"
 lastUpdated: "2025-12-20"

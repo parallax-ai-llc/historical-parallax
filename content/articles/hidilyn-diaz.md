@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Filipino"
 occupation: ["Athlete", "Olympic Champion", "Weightlifter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Hidilyn_Diaz_with_her_gold_medal_2021_%281-44_screenshot%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHidilyn_Diaz_with_her_gold_medal_2021_(1-44_screenshot).jpg"
+imageCredit: "PTV News, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hidilyn_Diaz"
 lastUpdated: "2026-02-26"

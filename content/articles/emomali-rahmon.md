@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Tajikistan"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/01/Vladimir_Putin_and_Emomali_Rahmon_made_statements_for_the_press_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVladimir_Putin_and_Emomali_Rahmon_made_statements_for_the_press_(cropped).jpg"
+imageCredit: "Kristina Kormilitsyna (”Rossiya Segodnya“), CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emomali_Rahmon"
 lastUpdated: "2026-02-26"

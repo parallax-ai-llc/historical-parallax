@@ -6,6 +6,8 @@ death: "1983-01-15"
 nationality: "Belarus / United States"
 occupation: ["Crime Boss", "Financier"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Meyer_Lansky_NYWTS_1_Edit_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMeyer_Lansky_NYWTS_1_Edit_(3x4_cropped).jpg"
+imageCredit: "Al Ravenna, World Telegram staff photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Meyer_Lansky"
 lastUpdated: "2026-02-21"

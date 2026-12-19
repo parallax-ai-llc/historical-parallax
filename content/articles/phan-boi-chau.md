@@ -6,6 +6,8 @@ death: "1940-10-29"
 nationality: "Vietnam"
 occupation: ["Revolutionary", "Nationalist Leader", "Writer", "Political Theorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/PhanBoiChau.JPG/212px-PhanBoiChau.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APhanBoiChau.JPG"
+imageCredit: "en:User:CarlKenner, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Phan_Bội_Châu"
 lastUpdated: "2026-01-08"

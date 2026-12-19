@@ -6,6 +6,9 @@ occupation: ["Music Producer", "Songwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Max_Martin"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/48/MaxMartin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:MaxMartin.jpg"
+imageCredit: "Philip Romano, CC BY-SA 4.0"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ birth: "1984-05-11"
 nationality: "Spanish"
 occupation: ["Footballer", "Midfielder", "Athlete"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/Andr%C3%A9s_Iniesta_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndr%C3%A9s_Iniesta_(cropped).jpg"
+imageCredit: "Кирилл Венедиктов, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta"
 lastUpdated: "2026-12-19"

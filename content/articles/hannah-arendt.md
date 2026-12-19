@@ -6,6 +6,8 @@ death: "1975-12-04"
 nationality: "Germany"
 occupation: ["Political Theorist", "Philosopher", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/48/Hannah_Arendt_1933.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHannah_Arendt_1933.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hannah_Arendt"
 lastUpdated: "2025-12-29"

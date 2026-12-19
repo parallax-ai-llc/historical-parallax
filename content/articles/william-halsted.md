@@ -6,6 +6,8 @@ death: "1922-09-07"
 nationality: "American"
 occupation: ["Surgeon", "Educator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/William_Stewart_Halsted.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWilliam_Stewart_Halsted.jpg"
+imageCredit: "John H. Stocksdale, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_Halsted"
 lastUpdated: "2026-02-26"

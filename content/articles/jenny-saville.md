@@ -5,7 +5,9 @@ birth: "1970-05-07"
 death: "Unknown"
 nationality: "British"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1e/Jenny_Saville_PAINTER.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jenny_Saville_PAINTER.png"
+imageCredit: "Portraits, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jenny_Saville"
 lastUpdated: "2026-02-21"

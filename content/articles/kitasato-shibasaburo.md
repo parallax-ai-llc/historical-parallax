@@ -6,6 +6,8 @@ death: "1931-06-13"
 nationality: "Japanese"
 occupation: ["Physician", "Bacteriologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Kitasato_Shibasaburo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKitasato_Shibasaburo.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kitasato_Shibasaburo"
 lastUpdated: "2026-02-21"

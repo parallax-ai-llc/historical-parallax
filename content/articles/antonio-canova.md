@@ -6,6 +6,8 @@ death: "1822-10-13"
 nationality: "Italian"
 occupation: ["Sculptor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Antonio_Canova_Selfportrait_1792.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAntonio_Canova_Selfportrait_1792.jpg"
+imageCredit: "Antonio Canova, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Antonio_Canova"
 lastUpdated: "2026-02-21"

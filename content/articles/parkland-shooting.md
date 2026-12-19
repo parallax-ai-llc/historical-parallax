@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Parkland_Shooting.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AParkland_Shooting.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Parkland_Shooting"
 lastUpdated: "2026-02-26"

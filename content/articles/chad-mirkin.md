@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Chemist", "Nanotechnologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/85/Chad_Mirkin_CHF-Heritage-Day-AIC-2016-004.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChad_Mirkin_CHF-Heritage-Day-AIC-2016-004.jpg"
+imageCredit: "Conrad Erb, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chad_Mirkin"
 lastUpdated: "2026-02-21"

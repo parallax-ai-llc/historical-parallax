@@ -6,6 +6,8 @@ death: "1860-07-01"
 nationality: "American"
 occupation: ["Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/06/Southworth_and_Hawes_-_Charles_Goodyear_%28Zeno_Fotografie%29_crop.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASouthworth_and_Hawes_-_Charles_Goodyear_(Zeno_Fotografie)_crop.png"
+imageCredit: "Southworth &amp; Hawes, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Goodyear"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1912-04-19"
 death: "1999-02-25"
 nationality: "American"
 occupation: ["Chemist", "Nuclear Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/47/Glenn_Seaborg_-_1964.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Glenn_Seaborg_-_1964.jpg"
+imageCredit: "Atomic Energy Commission. (1946 - 01/19/1975), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Glenn_Seaborg"
 lastUpdated: "2026-02-21"

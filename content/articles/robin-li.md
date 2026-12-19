@@ -7,6 +7,8 @@ death: "Unknown"
 nationality: "Chinese"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/df/Robin_Li_%282020%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobin_Li_(2020).png"
+imageCredit: "中国新闻社, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robin_Li"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1886-05-17"
 nationality: "American"
 occupation: ["Entrepreneur", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/John_Deere_World_Headquarters_04.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Deere_World_Headquarters_04.jpg"
+imageCredit: "dwhartwig, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Deere"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ukraine"
 occupation: ["Far-Right Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Andrii_Biletskyi.jpg/3840px-Andrii_Biletskyi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndrii_Biletskyi.jpg"
+imageCredit: "Jbuket, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andriy_Biletsky"
 lastUpdated: "2026-02-26"

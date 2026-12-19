@@ -4,6 +4,8 @@ birth: "1975-06-04"
 nationality: "American"
 occupation: ["Actress", "Filmmaker", "Humanitarian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Angelina_Jolie_2_June_2014_%28cropped%29.jpg/800px-Angelina_Jolie_2_June_2014_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAngelina_Jolie_2_June_2014_(cropped).jpg"
+imageCredit: "Foreign and Commonwealth Office, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Angelina_Jolie"
 lastUpdated: "2026-03-12"

@@ -5,7 +5,9 @@ birth: "-570-01-01"
 death: "-554-01-01"
 nationality: "Ancient Greece"
 occupation: ["Inventor", "Torturer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1a/Pierre_Woeiriot_Phalaris.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pierre_Woeiriot_Phalaris.jpg"
+imageCredit: "Pierre Woeiriot, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Perillos_of_Athens"
 lastUpdated: "2026-02-26"

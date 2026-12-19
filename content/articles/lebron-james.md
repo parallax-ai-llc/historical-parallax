@@ -5,6 +5,8 @@ birth: "1984-12-30"
 nationality: "United States"
 occupation: ["Professional Basketball Player", "Businessman", "Philanthropist", "Media Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/LeBron_James_%2851959977144%29_%28cropped2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALeBron_James_(51959977144)_(cropped2).jpg"
+imageCredit: "Erik Drost, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/LeBron_James"
 lastUpdated: "2025-12-31"

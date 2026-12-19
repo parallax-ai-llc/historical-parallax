@@ -6,6 +6,8 @@ death: "2021-06-06"
 nationality: "Japanese-American"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Nobel_Prize_2010-Press_Conference_KVA-DSC_7398.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANobel_Prize_2010-Press_Conference_KVA-DSC_7398.jpg"
+imageCredit: "Holger Motzkau, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ei-ichi_Negishi"
 lastUpdated: "2026-02-21"

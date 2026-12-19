@@ -6,6 +6,8 @@ death: "1947-10-04"
 nationality: "Germany"
 occupation: ["Theoretical Physicist", "Nobel Laureate", "Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c7/Max_Planck_1933.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMax_Planck_1933.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Max_Planck"
 lastUpdated: "2025-12-20"

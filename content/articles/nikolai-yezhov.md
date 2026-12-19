@@ -5,7 +5,9 @@ birth: "1895-05-01"
 death: "1940-02-04"
 nationality: "Soviet Union"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Ezhov_NI.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ezhov_NI.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nikolai_Yezhov"
 lastUpdated: "2026-02-26"

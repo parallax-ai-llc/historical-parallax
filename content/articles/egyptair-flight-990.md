@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Egypt"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f7/SU-GAP_No._1_engine_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASU-GAP_No._1_engine_(cropped).jpg"
+imageCredit: "NTSB, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/EgyptAir_Flight_990"
 lastUpdated: "2026-02-26"

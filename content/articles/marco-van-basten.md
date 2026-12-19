@@ -5,7 +5,9 @@ birth: "1964-10-31"
 death: "Unknown"
 nationality: "Dutch"
 occupation: ["Athlete", "Football Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Marco_van_Basten_%282%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marco_van_Basten_(2)_(cropped).jpg"
+imageCredit: "Paul Blank, CC BY 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marco_van_Basten"
 lastUpdated: "2026-02-26"

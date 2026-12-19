@@ -5,7 +5,9 @@ birth: "1972-07-19"
 death: "Unknown"
 nationality: "South African"
 occupation: ["Photographer", "Activist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8b/Zanele_Muholi%2C_2011_%28cropped%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zanele_Muholi%2C_2011_(cropped).JPG"
+imageCredit: "International Gay and Lesbian Film Festival «Side by Side», CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zanele_Muholi"
 lastUpdated: "2026-02-21"

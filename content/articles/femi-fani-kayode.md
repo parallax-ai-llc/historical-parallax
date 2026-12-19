@@ -5,7 +5,9 @@ birth: "1960-10-16"
 death: "Unknown"
 nationality: "Nigeria"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Chief_Femi_Fani-Kayode.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chief_Femi_Fani-Kayode.jpg"
+imageCredit: "Solosoftnigeria, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Femi_Fani-Kayode"
 lastUpdated: "2026-02-26"

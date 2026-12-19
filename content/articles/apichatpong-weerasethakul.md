@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Thai"
 occupation: ["Film Director"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Apichatpong_Portrait_02.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AApichatpong_Portrait_02.jpg"
+imageCredit: "Parichart, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Apichatpong_Weerasethakul"
 lastUpdated: "2026-02-21"

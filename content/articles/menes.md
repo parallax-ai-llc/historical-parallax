@@ -7,6 +7,9 @@ occupation: ["Pharaoh", "Founder of First Dynasty"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Menes"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/85/Abydos_KL_01-01_n01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Abydos_KL_01-01_n01.jpg"
+imageCredit: "Abydos_Königsliste_06.jpg: Olaf Tausch derivative work: JMCC1, CC BY 3.0"
 ---
 
 ## Summary

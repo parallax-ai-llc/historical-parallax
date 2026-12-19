@@ -6,6 +6,8 @@ death: "1180-01-01"
 nationality: "Greek"
 occupation: ["Legendary Warrior", "Mythological Hero"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Achilles_fighting_against_Memnon_Leiden_Rijksmuseum_voor_Oudheden.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAchilles_fighting_against_Memnon_Leiden_Rijksmuseum_voor_Oudheden.jpg"
+imageCredit: "Jona Lendering, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Achilles"
 lastUpdated: "2026-02-26"

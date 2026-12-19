@@ -6,6 +6,8 @@ death: "2011-05-07"
 nationality: "Canadian"
 occupation: ["Physicist", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Nobel_Prize_2009-Press_Conference_KVA-23.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANobel_Prize_2009-Press_Conference_KVA-23.jpg"
+imageCredit: "Prolineserver, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Willard_Boyle"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1930-02-27"
 death: "2007-11-19"
 nationality: "United Kingdom"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/John_Thomas_Straffen_Bath_Somerset_1951_Mugshot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:John_Thomas_Straffen_Bath_Somerset_1951_Mugshot.jpg"
+imageCredit: "Booking photograph taken by Avon and Somerset police officer. August 1951., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Straffen"
 lastUpdated: "2026-02-26"

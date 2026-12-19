@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Venture Capitalist", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b2/TechCrunch_SF_2013_SJP2372_%289727140956%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATechCrunch_SF_2013_SJP2372_(9727140956).jpg"
+imageCredit: "TechCrunch, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Doerr"
 lastUpdated: "2026-02-21"

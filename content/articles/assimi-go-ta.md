@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mali"
 occupation: ["Coup Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Assimi_Go%C3%AFta_in_July_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAssimi_Go%C3%AFta_in_July_2023.jpg"
+imageCredit: "President of Russia,Kremlin, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Assimi_Go%C3%AFta"
 lastUpdated: "2026-02-26"

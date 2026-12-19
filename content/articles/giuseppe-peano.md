@@ -5,7 +5,9 @@ birth: "1858-08-27"
 death: "1932-04-20"
 nationality: "Italian"
 occupation: ["Mathematician", "Logician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Giuseppe_Peano.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Giuseppe_Peano.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giuseppe_Peano"
 lastUpdated: "2026-02-21"

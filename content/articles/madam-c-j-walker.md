@@ -5,7 +5,9 @@ birth: "1867-12-23"
 death: "1919-05-25"
 nationality: "American"
 occupation: ["Inventor", "Entrepreneur", "Philanthropist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dc/Madam_C._J._Walker_by_Addison_N._Scurlock.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Madam_C._J._Walker_by_Addison_N._Scurlock.jpg"
+imageCredit: "Addison N. Scurlock / Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Madam_C.J._Walker"
 lastUpdated: "2026-02-21"

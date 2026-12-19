@@ -5,7 +5,9 @@ birth: "1919-05-03"
 death: "2014-01-27"
 nationality: "American"
 occupation: ["Singer", "Songwriter", "Activist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Pete_Seeger_NYWTS.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pete_Seeger_NYWTS.jpg"
+imageCredit: "Fred Palumbo, World Telegram staff photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pete_Seeger"
 lastUpdated: "2026-02-21"

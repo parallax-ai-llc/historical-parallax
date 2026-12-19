@@ -6,6 +6,8 @@ death: "1976-08-04"
 nationality: "Canadian-British"
 occupation: ["Entrepreneur", "Media Mogul"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/59/Roy_Thomson_Cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Roy_Thomson_Cropped.jpg"
+imageCredit: "Roy_Thomson.jpg: The original uploader was YUL89YYZ at English Wikipedia. derivative work: Crashandspin, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roy_Thomson"
 lastUpdated: "2026-02-21"

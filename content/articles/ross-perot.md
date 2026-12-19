@@ -6,6 +6,8 @@ death: "2019-07-09"
 nationality: "American"
 occupation: ["Entrepreneur", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/RossPerotColor.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:RossPerotColor.jpg"
+imageCredit: "Allan Warren, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ross_Perot"
 lastUpdated: "2026-02-21"

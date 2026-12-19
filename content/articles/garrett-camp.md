@@ -5,7 +5,9 @@ birth: "1978-10-04"
 death: "Unknown"
 nationality: "Canadian"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/60/Garrett_Camp_2018_Headshot_Cameron_Harris_Flickr.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Garrett_Camp_2018_Headshot_Cameron_Harris_Flickr.jpg"
+imageCredit: "Cameron Harris, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Garrett_Camp"
 lastUpdated: "2026-02-21"

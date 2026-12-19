@@ -5,7 +5,9 @@ birth: "1666-09-02"
 death: "1666-09-05"
 nationality: "England"
 occupation: ["Historical Event", "Disaster", "Fire"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b6/Great_Fire_London.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Great_Fire_London.jpg"
+imageCredit: "Unknown artistUnknown artist, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Great_Fire_of_London"
 lastUpdated: "2026-02-21"

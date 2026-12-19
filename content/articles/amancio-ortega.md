@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Spanish"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Coat_of_Arms_of_Amancio_Ortega.svg/960px-Coat_of_Arms_of_Amancio_Ortega.svg.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACoat_of_Arms_of_Amancio_Ortega.svg"
+imageCredit: "Heralder, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Amancio_Ortega"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1479-09-04"
 death: "1479-09-04"
 nationality: "Europe"
 occupation: ["Historical Event", "Treaty", "Colonial"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b0/Alca%C3%A7ovas1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alca%C3%A7ovas1.jpg"
+imageCredit: "Public document conserved in the Archivo General de Simancas (Spain). Signature R.G.S. III-1480 302., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treaty_of_Alcacovas"
 lastUpdated: "2026-02-21"

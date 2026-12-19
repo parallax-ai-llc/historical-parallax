@@ -7,6 +7,8 @@ death: "living"
 nationality: "Hungarian-American"
 occupation: ["Biochemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/27/Katalin_Karik%C3%B3_by_Michel_2024_02.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKatalin_Karik%C3%B3_by_Michel_2024_02.jpg"
+imageCredit: "Christopher Michel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Katalin_Karik%C3%B3"
 lastUpdated: "2026-12-19"

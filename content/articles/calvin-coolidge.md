@@ -6,6 +6,8 @@ death: "1933-01-05"
 nationality: "United States"
 occupation: ["President", "Lawyer", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c6/Calvin_Coolidge_cph.3g10777_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACalvin_Coolidge_cph.3g10777_(cropped).jpg"
+imageCredit: "Notman Studio, Boston. Restoration by User:Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Calvin_Coolidge"
 lastUpdated: "2025-12-21"

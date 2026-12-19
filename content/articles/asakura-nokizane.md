@@ -6,7 +6,9 @@ birth: "1529-01-01"
 death: "1574-05-04"
 nationality: "Japan"
 occupation: ["Samurai", "Military Commander", "Daimyo"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Asakura_Kageakira_Yakata-ato01s3s4350.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Asakura_Kageakira_Yakata-ato01s3s4350.jpg"
+imageCredit: "663highland, CC BY 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Asakura_Kageakira"
 lastUpdated: "2026-01-08"

@@ -5,7 +5,9 @@ birth: "1985-10-01"
 death: "Unknown"
 nationality: "Ethiopian"
 occupation: ["Athlete", "Olympic Champion", "Long-Distance Runner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Tirunesh_Dibaba_Bislett_Games_2008.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tirunesh_Dibaba_Bislett_Games_2008.jpg"
+imageCredit: "Ragnar Singsaas, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tirunesh_Dibaba"
 lastUpdated: "2026-02-26"

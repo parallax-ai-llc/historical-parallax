@@ -5,7 +5,9 @@ birth: "1955-03-16"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Counterfeiter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Mark_Landis.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mark_Landis.JPG"
+imageCredit: "Obada Mercedes Benz, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mark_Landis"
 lastUpdated: "2026-02-26"

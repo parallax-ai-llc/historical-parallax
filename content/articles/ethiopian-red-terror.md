@@ -5,7 +5,9 @@ birth: "1977-02-01"
 death: "Unknown"
 nationality: "Ethiopia"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/88/Red_Terror_Martyrs_Memorial_Museum%2C_Addis_Ababa_%2826854504685%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Red_Terror_Martyrs_Memorial_Museum%2C_Addis_Ababa_(26854504685).jpg"
+imageCredit: "Insights Unspoken, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ethiopian_Red_Terror"
 lastUpdated: "2026-02-26"

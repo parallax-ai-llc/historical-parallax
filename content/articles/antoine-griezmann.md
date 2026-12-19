@@ -4,6 +4,8 @@ birth: "1991-03-21"
 nationality: "French"
 occupation: ["Footballer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/FRA-ARG_%2810%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFRA-ARG_(10)_(cropped).jpg"
+imageCredit: "Антон Зайцев, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Antoine_Griezmann"
 lastUpdated: "2026-03-12"

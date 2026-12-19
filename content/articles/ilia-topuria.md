@@ -4,6 +4,8 @@ birth: "1997-03-21"
 nationality: "Georgian (Spanish-raised)"
 occupation: ["MMA Fighter", "Athlete", "UFC Champion"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/61/Ilia_Topuria_at_the_Orbeliani_Palace_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIlia_Topuria_at_the_Orbeliani_Palace_(cropped).jpg"
+imageCredit: "საქართველოს პრეზიდენტის ადმინისტრაცია, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ilia_Topuria"
 lastUpdated: "2026-03-11"

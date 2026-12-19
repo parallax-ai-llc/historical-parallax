@@ -11,6 +11,8 @@ occupation:
     "President of the People's Republic of China",
   ]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Hu_Jintao_at_White_House_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHu_Jintao_at_White_House_2011.jpg"
+imageCredit: "Pete Souza, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hu_Jintao"
 lastUpdated: "2025-12-21"

@@ -4,6 +4,8 @@ birth: "1975-09-26"
 nationality: "American"
 occupation: ["Neuroscientist", "Podcaster"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/86/Andrew_D._Huberman%2C_Ph.D..jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndrew_D._Huberman%2C_Ph.D..jpg"
+imageCredit: "Jamesbrianbounds, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andrew_Huberman"
 lastUpdated: "2026-03-12"

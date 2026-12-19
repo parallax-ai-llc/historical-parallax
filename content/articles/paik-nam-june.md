@@ -6,6 +6,8 @@ death: "2006-01-29"
 nationality: "Korean-American"
 occupation: ["Artist", "Technology pioneer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/47/Nam_June_Paik_signature.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nam_June_Paik_signature.png"
+imageCredit: "en:Nam June Paik, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paik_Nam-June"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1828-09-22"
 nationality: "South Africa"
 occupation: ["Zulu King", "Military Commander", "Nation Builder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/KingShaka.jpg/440px-KingShaka.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKingShaka.jpg"
+imageCredit: "James King, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shaka"
 lastUpdated: "2025-12-23"

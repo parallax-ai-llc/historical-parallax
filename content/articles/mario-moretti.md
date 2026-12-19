@@ -5,7 +5,9 @@ birth: "1946-01-16"
 death: "Unknown"
 nationality: "Italy"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Mario_Moretti_Brigate_Rosse.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mario_Moretti_Brigate_Rosse.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mario_Moretti"
 lastUpdated: "2026-02-26"

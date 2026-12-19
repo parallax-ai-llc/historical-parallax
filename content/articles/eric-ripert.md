@@ -4,6 +4,8 @@ birth: "1965-03-02"
 nationality: "French"
 occupation: ["Chef", "Restaurateur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a0/Eric_ripert_5213048.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEric_ripert_5213048.jpg"
+imageCredit: "Slowking4, GFDL 1.2"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eric_Ripert"
 lastUpdated: "2026-03-12"

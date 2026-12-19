@@ -4,6 +4,8 @@ birth: "1947-03-25"
 nationality: "British"
 occupation: ["Musician", "Singer", "Pianist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/61/EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEltonDocBFILFF101024_(4_of_17)_(cropped).jpg"
+imageCredit: "Raph_PH, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elton_John"
 lastUpdated: "2026-03-12"

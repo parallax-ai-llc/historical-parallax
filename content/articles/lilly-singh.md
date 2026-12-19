@@ -4,6 +4,8 @@ birth: "1988-09-26"
 nationality: "Canadian"
 occupation: ["YouTuber", "Comedian", "TV Host"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/90/Lilly_Singh_SDG_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALilly_Singh_SDG_2025.jpg"
+imageCredit: "PMO Barbados, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lilly_Singh"
 lastUpdated: "2026-03-11"

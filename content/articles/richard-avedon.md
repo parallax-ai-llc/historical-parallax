@@ -5,7 +5,9 @@ birth: "1923-05-15"
 death: "2004-10-01"
 nationality: "American"
 occupation: ["Photographer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Richard_Avedon_2004.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Richard_Avedon_2004.jpg"
+imageCredit: "blaze6t9, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Avedon"
 lastUpdated: "2026-02-21"

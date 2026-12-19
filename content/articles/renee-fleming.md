@@ -6,6 +6,9 @@ occupation: ["Opera Singer", "Soprano"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ren%C3%A9e_Fleming"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Ren%C3%A9e_Fleming_became_a_46th_Kennedy_Center_honoree_on_December_3%2C_2023_in_the_White_House_Oval_Office_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ren%C3%A9e_Fleming_became_a_46th_Kennedy_Center_honoree_on_December_3%2C_2023_in_the_White_House_Oval_Office_(cropped).jpg"
+imageCredit: "The White House, Public domain"
 ---
 
 ## Summary

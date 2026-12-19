@@ -6,6 +6,8 @@ death: "0865-02-03"
 nationality: "Frankish"
 occupation: ["Archbishop", "Missionary"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/52/Bendixen_Ansgar.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABendixen_Ansgar.jpg"
+imageCredit: "Siegfried Detlev Bendixen / After Hans Bornemann, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ansgar"
 lastUpdated: "2026-02-21"

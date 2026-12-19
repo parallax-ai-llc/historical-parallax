@@ -6,6 +6,8 @@ death: "1865-04-15"
 nationality: "United States"
 occupation: ["Lawyer", "Politician", "16th President of the United States", "Military Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAbraham_Lincoln_O-77_matte_collodion_print.jpg"
+imageCredit: "Alexander Gardner, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abraham_Lincoln"
 lastUpdated: "2026-12-19"

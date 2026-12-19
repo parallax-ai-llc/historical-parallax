@@ -5,7 +5,9 @@ birth: "1889-06-04"
 death: "1960-01-25"
 nationality: "German-American"
 occupation: ["Seismologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Beno_Gutenberg.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Beno_Gutenberg.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Beno_Gutenberg"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1452-09-21"
 death: "1498-05-23"
 nationality: "Italian"
 occupation: ["Friar", "Reformer", "Preacher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/de/Savonarola_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Savonarola_(cropped).jpg"
+imageCredit: "Fra Bartolomeo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Girolamo_Savonarola"
 lastUpdated: "2026-02-21"

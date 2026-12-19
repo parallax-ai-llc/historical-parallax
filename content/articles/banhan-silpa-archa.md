@@ -7,6 +7,8 @@ death: "2016-04-23"
 nationality: "Thailand (Siam)"
 occupation: ["Politician", "Construction Businessman", "Prime Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Banharn_Silpa-Archa_1996.jpg/800px-Banharn_Silpa-Archa_1996.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABanharn_Silpa-Archa_1996.jpg"
+imageCredit: "Christian Lambiotte, European Union, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Banharn_Silpa-archa"
 lastUpdated: "2026-01-08"

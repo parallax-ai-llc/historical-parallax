@@ -5,7 +5,9 @@ birth: "1919-08-29"
 death: "2010-06-25"
 nationality: "Chinese"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Wuguanzhong01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wuguanzhong01.jpg"
+imageCredit: "Unknown author, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wu_Guanzhong"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1881-03-13"
 nationality: "Russia"
 occupation: ["Emperor of Russia", "Tsar", "Military Leader", "Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Alexander_II_of_Russia_photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlexander_II_of_Russia_photo.jpg"
+imageCredit: "Attributed to W. &amp; D. Downey, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alexander_II_of_Russia"
 lastUpdated: "2025-12-20"

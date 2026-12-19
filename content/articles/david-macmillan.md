@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "British-American"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/David_MacMillan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavid_MacMillan.jpg"
+imageCredit: "North Lanarkshire Council, OGL 3"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_MacMillan"
 lastUpdated: "2026-02-21"

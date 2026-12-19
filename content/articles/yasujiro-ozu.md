@@ -6,6 +6,8 @@ death: "1963-12-12"
 nationality: "Japanese"
 occupation: ["Film Director", "Screenwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Ozu_Yasujiro.jpg/800px-Ozu_Yasujiro.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOzu_Yasujiro.jpg"
+imageCredit: "朝日新聞社, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yasujiro_Ozu"
 lastUpdated: "2026-02-21"

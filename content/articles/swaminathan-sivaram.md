@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indian"
 occupation: ["Polymer chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Swaminathan_Sivaram_-_Kolkata_2011-08-02_4634.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASwaminathan_Sivaram_-_Kolkata_2011-08-02_4634.JPG"
+imageCredit: "Biswarup Ganguly, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Swaminathan_Sivaram"
 lastUpdated: "2026-02-21"

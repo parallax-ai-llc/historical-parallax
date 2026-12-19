@@ -5,7 +5,9 @@ birth: "1934-03-14"
 death: "2017-01-16"
 nationality: "American"
 occupation: ["Astronaut", "Naval Aviator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Cernan_s71-51308.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Cernan_s71-51308.jpg"
+imageCredit: "NASA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gene_Cernan"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1985-08-19"
 death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Snowboarder"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Lindsey_Jacobellis.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lindsey_Jacobellis.jpg"
+imageCredit: "http://www.VancityAllie.com, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lindsey_Jacobellis"
 lastUpdated: "2026-02-26"

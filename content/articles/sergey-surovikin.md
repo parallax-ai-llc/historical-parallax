@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russia"
 occupation: ["Military Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Sergey_Surovikin_%282021_photomontage%29_%284x5_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASergey_Surovikin_(2021_photomontage)_(4x5_cropped).jpg"
+imageCredit: "Министерство обороны Российской Федерации (Vitaliy Pikov), CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sergey_Surovikin"
 lastUpdated: "2026-02-26"

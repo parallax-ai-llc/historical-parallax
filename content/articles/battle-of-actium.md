@@ -5,7 +5,9 @@ birth: "0031-09-02"
 death: "0031-09-02"
 nationality: "Roman Republic"
 occupation: ["Historical Event", "Battle", "Naval Battle"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1a/Medinaceli_Actium_reliefs_06.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Medinaceli_Actium_reliefs_06.jpg"
+imageCredit: "Mark Landon, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Actium"
 lastUpdated: "2026-02-21"

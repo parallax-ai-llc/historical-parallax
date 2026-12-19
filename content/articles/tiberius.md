@@ -6,6 +6,8 @@ death: "0037-03-16"
 nationality: "Roman Empire"
 occupation: ["Roman Emperor", "Military Commander", "Administrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/00/Tiberius_NyCarlsberg01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATiberius_NyCarlsberg01.jpg"
+imageCredit: "No machine-readable author provided. Cnyborg assumed (based on copyright claims)., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tiberius"
 lastUpdated: "2025-12-20"

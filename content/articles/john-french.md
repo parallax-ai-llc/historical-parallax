@@ -6,6 +6,8 @@ death: "1925-05-22"
 nationality: "Great Britain"
 occupation: ["Field Marshal", "Military Commander", "Chief of the Imperial General Staff", "Lord Lieutenant of Ireland"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Portrait_of_John_French%2C_1st_Earl_of_Ypres.jpg/800px-Portrait_of_John_French%2C_1st_Earl_of_Ypres.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_John_French%2C_1st_Earl_of_Ypres.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_French,_1st_Earl_of_Ypres"
 lastUpdated: "2025-12-27"

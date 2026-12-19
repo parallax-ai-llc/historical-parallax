@@ -5,7 +5,9 @@ birth: "1948-02-28"
 death: "Unknown"
 nationality: "American"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Steven_Chu_official_DOE_portrait_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Steven_Chu_official_DOE_portrait_crop.jpg"
+imageCredit: "Department of Energy, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Steven_Chu"
 lastUpdated: "2026-02-26"

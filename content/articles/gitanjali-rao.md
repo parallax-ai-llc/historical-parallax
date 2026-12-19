@@ -5,7 +5,9 @@ birth: "2005-11-19"
 death: "living"
 nationality: "American"
 occupation: ["Inventor", "Science Advocate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/af/Gitanjali_Rao_at_2026_Shanghai_International_Film_Festival_01_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gitanjali_Rao_at_2026_Shanghai_International_Film_Festival_01_(cropped).jpg"
+imageCredit: "Runawaymo, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gitanjali_Rao"
 lastUpdated: "2026-02-21"

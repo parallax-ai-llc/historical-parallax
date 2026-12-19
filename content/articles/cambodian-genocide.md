@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Cambodia"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c9/Skulls_from_the_killing_fields.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Skulls_from_the_killing_fields.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cambodian_Genocide"
 lastUpdated: "2026-02-26"

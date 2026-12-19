@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Computer Scientist", "Software Freedom Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Richard_Stallman_at_LibrePlanet_2019.jpg/800px-Richard_Stallman_at_LibrePlanet_2019.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARichard_Stallman_at_LibrePlanet_2019.jpg"
+imageCredit: "Ruben Rodriguez, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Stallman"
 lastUpdated: "2026-02-21"

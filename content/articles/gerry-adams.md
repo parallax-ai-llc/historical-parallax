@@ -5,6 +5,8 @@ birth: "1948-10-06"
 nationality: "United Kingdom"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ac/Gerry_Adams_at_the_Fringe_Event_on_Citizens%27_Assembly_on_Irish_Unity_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gerry_Adams_at_the_Fringe_Event_on_Citizens'_Assembly_on_Irish_Unity_(cropped).jpg"
+imageCredit: "Sinn Féin, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gerry_Adams"
 lastUpdated: "2026-12-19"

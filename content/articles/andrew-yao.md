@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Chinese-American"
 occupation: ["Computer Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Andrew_Yao_P1130016_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndrew_Yao_P1130016_(cropped).jpg"
+imageCredit: "David.Monniaux, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andrew_Yao"
 lastUpdated: "2026-02-26"

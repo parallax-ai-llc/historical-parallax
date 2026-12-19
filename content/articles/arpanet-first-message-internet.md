@@ -6,6 +6,8 @@ death: "1969-10-29"
 nationality: "United States"
 occupation: ["Historical Event", "Discovery", "Technology"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Arpanet_logical_map%2C_march_1977.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Arpanet_logical_map%2C_march_1977.png"
+imageCredit: "ARPANET, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/ARPANET_First_Message_Internet"
 lastUpdated: "2026-02-21"

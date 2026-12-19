@@ -5,7 +5,9 @@ birth: "-370-01-01"
 death: "-329-01-01"
 nationality: "Persia"
 occupation: ["Regicide", "Usurper"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/72/Alexander_Executes_Janusiyar_and_Mahiyar%2C_the_Slayers_of_Darius%22%2C_Folio_from_a_Shahnama_%28Book_of_Kings%29_of_Firdausi_MET_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alexander_Executes_Janusiyar_and_Mahiyar%2C_the_Slayers_of_Darius%22%2C_Folio_from_a_Shahnama_(Book_of_Kings)_of_Firdausi_MET_(cropped).jpg"
+imageCredit: "Ferdowsi, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bessus"
 lastUpdated: "2026-02-26"

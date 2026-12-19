@@ -6,6 +6,8 @@ death: "1971-09-05"
 nationality: "Chinese"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Pan_Tianshou.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APan_Tianshou.JPG"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pan_Tianshou"
 lastUpdated: "2026-02-21"

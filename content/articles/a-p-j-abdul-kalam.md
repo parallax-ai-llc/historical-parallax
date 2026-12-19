@@ -7,6 +7,8 @@ death: "2015-07-27"
 nationality: "Indian"
 occupation: ["Aerospace Engineer", "Nuclear scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/A._P._J._Abdul_Kalam.jpg/800px-A._P._J._Abdul_Kalam.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AA._P._J._Abdul_Kalam.jpg"
+imageCredit: "Government of India, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/APJ_Abdul_Kalam"
 lastUpdated: "2026-12-19"

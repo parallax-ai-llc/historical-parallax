@@ -5,7 +5,9 @@ birth: "1960-11-14"
 death: "Unknown"
 nationality: "Italy"
 occupation: ["Fraudster"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/Costa_Concordia_in_Palma%2C_Majorca%2C_Spain.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Costa_Concordia_in_Palma%2C_Majorca%2C_Spain.JPG"
+imageCredit: "Jean-Philippe Boulet, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Francesco_Schettino"
 lastUpdated: "2026-02-26"

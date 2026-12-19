@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "German"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/39/Theodor_Haensch.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATheodor_Haensch.jpg"
+imageCredit: "Markus Pössel (User: Mapos), CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theodor_H%C3%A4nsch"
 lastUpdated: "2026-02-26"

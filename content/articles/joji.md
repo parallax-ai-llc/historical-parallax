@@ -6,6 +6,9 @@ occupation: ["Singer", "Songwriter", "Former YouTuber"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joji_(musician)"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Joji_Performing_Live_in_2018_%28cropped%29_%28better_quality%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joji_Performing_Live_in_2018_(cropped)_(better_quality).png"
+imageCredit: "Samuel Kenwright, CC BY 2.0"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "1966-11-18"
 nationality: "Japanese"
 occupation: ["Potter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/20/Kawai_Kanjir%C5%8D_photographed_by_Shigeru_Tamura.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKawai_Kanjir%C5%8D_photographed_by_Shigeru_Tamura.jpg"
+imageCredit: "Shigeru Tamura, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kawai_Kanjiro"
 lastUpdated: "2026-02-21"

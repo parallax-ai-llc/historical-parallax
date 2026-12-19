@@ -5,7 +5,9 @@ birth: "1930-03-15"
 death: "2019-03-01"
 nationality: "Soviet-Russian"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Zhores_Alferov_April_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zhores_Alferov_April_2016.jpg"
+imageCredit: "Рустем Кадыров, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhores_Alferov"
 lastUpdated: "2026-02-21"

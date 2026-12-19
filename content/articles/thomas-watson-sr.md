@@ -6,6 +6,8 @@ death: "1956-06-19"
 nationality: "United States"
 occupation: ["Business Executive", "CEO of IBM", "Corporate Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Thomas_J_Watson_Sr.jpg/800px-Thomas_J_Watson_Sr.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThomas_J_Watson_Sr.jpg"
+imageCredit: "The original uploader was Paul C. Lasewicz at English Wikipedia., CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thomas_J._Watson"
 lastUpdated: "2025-12-31"

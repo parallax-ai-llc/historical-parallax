@@ -5,7 +5,9 @@ birth: "1955-05-10"
 death: "N/A (Imprisoned)"
 nationality: "United States"
 occupation: ["Assassin"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Mark_David_Chapman%2C_NYPD_mugshot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mark_David_Chapman%2C_NYPD_mugshot.jpg"
+imageCredit: "New York City Police Department, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mark_David_Chapman"
 lastUpdated: "2026-02-21"

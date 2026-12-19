@@ -5,7 +5,9 @@ birth: "1947-12-02"
 death: "Unknown"
 nationality: "Indian"
 occupation: ["Banker", "Entrepreneur"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/The_President%2C_New_Development_Bank%2C_Shri_K.V._Kamath_addressing_a_press_conference_after_the_Second_National_Development_Bank_%28NDB%29_Annual_Board_of_Governors%E2%80%99_Meeting%2C_in_New_Delhi_on_April_01%2C_2017_%28Cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:The_President%2C_New_Development_Bank%2C_Shri_K.V._Kamath_addressing_a_press_conference_after_the_Second_National_Development_Bank_(NDB)_Annual_Board_of_Governors%E2%80%99_Meeting%2C_in_New_Delhi_on_April_01%2C_2017_(Cropped).jpg"
+imageCredit: "Ministry of Finance of India, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/K.V._Kamath"
 lastUpdated: "2026-02-21"

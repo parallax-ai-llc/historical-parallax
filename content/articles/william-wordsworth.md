@@ -6,6 +6,8 @@ death: "1850-04-23"
 nationality: "England"
 occupation: ["Poet", "Poet Laureate", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9e/William_Wordsworth_001.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWilliam_Wordsworth_001.jpg"
+imageCredit: "National Portrait Gallery, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_Wordsworth"
 lastUpdated: "2025-12-30"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Photographer", "Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Cindy_Sherman_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACindy_Sherman_(cropped).jpg"
+imageCredit: "New Zealand Government, Office of the Governor-General, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cindy_Sherman"
 lastUpdated: "2026-02-21"

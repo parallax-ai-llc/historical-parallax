@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Virologist", "Physician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Dr._Harvey_J._Alter_wins_2020_Nobel_Prize_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADr._Harvey_J._Alter_wins_2020_Nobel_Prize_(cropped).jpg"
+imageCredit: "NIH Image Gallery from Bethesda, Maryland, USA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Harvey_Alter"
 lastUpdated: "2026-02-21"

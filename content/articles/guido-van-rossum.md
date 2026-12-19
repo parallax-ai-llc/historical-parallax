@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Dutch"
 occupation: ["Computer Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Guido_van_Rossum_OSCON_2006.jpg/800px-Guido_van_Rossum_OSCON_2006.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGuido_van_Rossum_OSCON_2006.jpg"
+imageCredit: "Doc Searls, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guido_van_Rossum"
 lastUpdated: "2026-02-21"

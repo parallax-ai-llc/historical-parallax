@@ -6,6 +6,8 @@ death: "1225-01-01"
 nationality: "Mongolia"
 occupation: ["Military General", "Archer", "Mongol Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Mongol_Empire_map.gif/1200px-Mongol_Empire_map.gif"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mongol_Empire_map.gif"
+imageCredit: "User:Astrokey44, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jebei"
 lastUpdated: "2026-01-08"

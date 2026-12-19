@@ -6,6 +6,8 @@ death: "1111-04-17"
 nationality: "French"
 occupation: ["Abbot", "Religious Founder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Robert_de_Molesme_statue_XVIe_point_peint_08345.JPG/1920px-Robert_de_Molesme_statue_XVIe_point_peint_08345.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_de_Molesme_statue_XVIe_point_peint_08345.JPG"
+imageCredit: "G.Garitan, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_de_Molesme"
 lastUpdated: "2026-02-21"

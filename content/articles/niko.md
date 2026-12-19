@@ -7,6 +7,9 @@ occupation: ["Esports Player", "CS Pro", "Rifler"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/NiKo"
 lastUpdated: "2026-12-19"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/51/NiKo_2022.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:NiKo_2022.png"
+imageCredit: "G2 Esports, CC BY 4.0"
 ---
 
 ## Summary

@@ -5,7 +5,9 @@ birth: "1959-08-08"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Mass Shooter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Frank_James.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Frank_James.jpg"
+imageCredit: "Guerin, St. Louis, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frank_James"
 lastUpdated: "2026-02-26"

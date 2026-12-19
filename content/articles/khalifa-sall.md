@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Senegal"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Khalifa_Ababacar_Sall_en_2023_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKhalifa_Ababacar_Sall_en_2023_(cropped).jpg"
+imageCredit: "Amadou Mamoune Diop, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Khalifa_Sall"
 lastUpdated: "2026-02-26"

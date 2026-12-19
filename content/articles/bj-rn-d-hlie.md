@@ -5,7 +5,9 @@ birth: "1967-06-19"
 death: "Unknown"
 nationality: "Norwegian"
 occupation: ["Athlete", "Olympic Champion", "Cross-Country Skier"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Bj%C3%B8rn_D%C3%A6hlie_2011-01-26_001_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bj%C3%B8rn_D%C3%A6hlie_2011-01-26_001_(cropped).jpg"
+imageCredit: "http://www.peakinnovation.se, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bj%C3%B8rn_D%C3%A6hlie"
 lastUpdated: "2026-02-26"

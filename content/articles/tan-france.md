@@ -4,6 +4,8 @@ birth: "1983-04-20"
 nationality: "British-American"
 occupation: ["Television Personality", "Fashion Designer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Tan_France%2C_2018-06_on_MTV_International.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATan_France%2C_2018-06_on_MTV_International.jpg"
+imageCredit: "MTV International, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tan_France"
 lastUpdated: "2026-03-12"

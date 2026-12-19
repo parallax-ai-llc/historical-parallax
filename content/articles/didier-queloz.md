@@ -5,7 +5,9 @@ birth: "1966-02-23"
 death: "Unknown"
 nationality: "Swiss"
 occupation: ["Astronomer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Queloz_profile.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Queloz_profile.jpg"
+imageCredit: "Astrofisch66, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Didier_Queloz"
 lastUpdated: "2026-02-26"

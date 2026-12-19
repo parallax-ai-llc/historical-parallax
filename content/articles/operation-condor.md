@@ -5,7 +5,9 @@ birth: "1975-01-01"
 death: "1989-01-01"
 nationality: "Chile"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/90/Operation_Condor_participants.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Operation_Condor_participants.svg"
+imageCredit: "Sannita, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Operation_Condor"
 lastUpdated: "2026-02-26"

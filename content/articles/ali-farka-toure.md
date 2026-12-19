@@ -5,7 +5,9 @@ birth: "1939-10-21"
 death: "2006-03-07"
 nationality: "Malian"
 occupation: ["Guitarist", "Singer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Ali_Farka_Toure.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ali_Farka_Toure.jpg"
+imageCredit: "Tagles, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ali_Farka_Toure"
 lastUpdated: "2026-02-21"

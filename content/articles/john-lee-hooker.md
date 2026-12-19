@@ -6,6 +6,8 @@ death: "2001-06-21"
 nationality: "American"
 occupation: ["Blues Singer", "Guitarist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/John_Lee_Hooker_two.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Lee_Hooker_two.jpg"
+imageCredit: "Jean-Luc, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Lee_Hooker"
 lastUpdated: "2026-02-21"

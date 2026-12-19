@@ -4,6 +4,8 @@ birth: "2013-10-19"
 nationality: "British"
 occupation: ["YouTube Group", "Content Creators", "Entrepreneurs"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Sidemen_collage_5.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASidemen_collage_5.jpg"
+imageCredit: "inzinghyMILLION DOLLAZ WORTH OF GAMEFaZe JasperGymshark (x2)Tom Roberts GolfSoccer Aid, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sidemen"
 lastUpdated: "2026-03-11"

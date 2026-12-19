@@ -5,7 +5,9 @@ name: "Iga Świątek"
 birth: "2001-05-31"
 nationality: "Polish"
 occupation: ["Tennis Player", "Athlete"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/98/Iga_Swiatek_2023_Cropped_%2B_Retouched.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Iga_Swiatek_2023_Cropped_%2B_Retouched.jpg"
+imageCredit: "Hameltion, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Iga_%C5%9Awi%C4%85tek"
 lastUpdated: "2026-12-19"

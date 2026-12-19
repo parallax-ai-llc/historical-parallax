@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Singaporean"
 occupation: ["Entrepreneur", "Investor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/08/Ho_Ching_in_August_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHo_Ching_in_August_2016.jpg"
+imageCredit: "U.S. Department of State from United States, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Temasek_CEO_Ho_Ching"
 lastUpdated: "2026-02-21"

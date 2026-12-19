@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Sprinter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/10/AllysonFelixRio2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAllysonFelixRio2016.jpg"
+imageCredit: "Fernando Frazão/Agência Brasil, CC BY 3.0 br"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Allyson_Felix"
 lastUpdated: "2026-02-26"

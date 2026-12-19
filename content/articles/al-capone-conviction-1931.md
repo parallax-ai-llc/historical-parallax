@@ -7,6 +7,8 @@ coordinates: [-87.6298, 41.8781]
 category: ["Organized Crime", "Mafia", "USA", "Prohibition"]
 outcome: "Convicted of tax evasion; sentenced to 11 years; end of reign"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Al_Capone_in_1930.jpg/800px-Al_Capone_in_1930.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAl_Capone_in_1930.jpg"
+imageCredit: "Chicago Bureau (Federal Bureau of Investigation) - Wide World Photos., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Al_Capone"
 lastUpdated: "2025-12-22"

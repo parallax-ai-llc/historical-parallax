@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Kenyan"
 occupation: ["Athlete", "Olympic Champion", "Marathon Runner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Eliud_Kipchoge_in_Berlin_-_2015_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEliud_Kipchoge_in_Berlin_-_2015_(cropped).jpg"
+imageCredit: "Denis Barthel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eliud_Kipchoge"
 lastUpdated: "2026-02-26"

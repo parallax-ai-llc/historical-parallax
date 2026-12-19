@@ -5,6 +5,8 @@ birth: "1955-01-28"
 nationality: "France"
 occupation: ["Politician", "Lawyer", "President of France"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Nicolas_Sarkozy_in_2010.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANicolas_Sarkozy_in_2010.jpg"
+imageCredit: "European People's Party, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nicolas_Sarkozy"
 lastUpdated: "2025-12-21"

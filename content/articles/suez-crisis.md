@@ -5,7 +5,9 @@ birth: "1956-10-29"
 death: "1956-11-07"
 nationality: "Egypt"
 occupation: ["Historical Event", "Political", "Cold War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d0/Port_Said_from_air.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Port_Said_from_air.jpg"
+imageCredit: "Fleet Air Arm official photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Suez_Crisis"
 lastUpdated: "2026-02-21"

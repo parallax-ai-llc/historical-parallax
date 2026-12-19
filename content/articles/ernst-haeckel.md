@@ -5,7 +5,9 @@ birth: "1834-02-16"
 death: "1919-08-09"
 nationality: "German"
 occupation: ["Biologist", "Naturalist", "Philosopher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/81/Ernst_Haeckel_5.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ernst_Haeckel_5.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ernst_Haeckel"
 lastUpdated: "2026-02-21"

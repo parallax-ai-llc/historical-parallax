@@ -5,7 +5,9 @@ birth: "1981-09-16"
 death: "N/A (Imprisoned)"
 nationality: "United States"
 occupation: ["Fraudster", "CEO"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/64/Trevor_Milton_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Trevor_Milton_(cropped).jpg"
+imageCredit: "Miljøstiftelsen ZERO, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trevor_Milton"
 lastUpdated: "2026-02-21"

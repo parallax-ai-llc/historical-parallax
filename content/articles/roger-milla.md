@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Cameroonian"
 occupation: ["Athlete", "Football Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Milla2008cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMilla2008cropped.jpg"
+imageCredit: "Jmex60, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roger_Milla"
 lastUpdated: "2026-02-26"

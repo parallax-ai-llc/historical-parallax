@@ -6,6 +6,8 @@ death: "1832-03-22"
 nationality: "Germany"
 occupation: ["Poet", "Playwright", "Novelist", "Scientist", "Statesman", "Theatre Director", "Literary Critic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Goethe_%28Stieler_1828%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGoethe_(Stieler_1828).jpg"
+imageCredit: "Joseph Karl Stieler, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe"
 lastUpdated: "2025-12-29"

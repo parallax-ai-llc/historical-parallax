@@ -5,7 +5,9 @@ birth: "1898-07-29"
 death: "1988-01-11"
 nationality: "American"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/II_Rabi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:II_Rabi.jpg"
+imageCredit: "Nobel Foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Isidor_Isaac_Rabi"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1919-05-14"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/df/Henry_John_Heinz_by_the_Pach_Brothers_Studio%2C_c._1914%2C_gelatin_silver_print%2C_from_the_National_Portrait_Gallery_-_NPG-NPG_93_388_14.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHenry_John_Heinz_by_the_Pach_Brothers_Studio%2C_c._1914%2C_gelatin_silver_print%2C_from_the_National_Portrait_Gallery_-_NPG-NPG_93_388_14.jpg"
+imageCredit: "Pach Brothers Studio, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_John_Heinz"
 lastUpdated: "2026-02-21"

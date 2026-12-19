@@ -5,7 +5,9 @@ birth: "1654-01-22"
 death: "1701-05-23"
 nationality: "United Kingdom"
 occupation: ["Pirate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/50/William_Kidd.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:William_Kidd.jpg"
+imageCredit: "James Thornhill, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Captain_Kidd"
 lastUpdated: "2026-02-26"

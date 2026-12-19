@@ -5,7 +5,9 @@ birth: "1966-03-01"
 death: "Unknown"
 nationality: "China"
 occupation: ["Purged Official"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/87/Qin_Gang%2C_Foreign_Minister_of_China%2C_2023_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Qin_Gang%2C_Foreign_Minister_of_China%2C_2023_(cropped).jpg"
+imageCredit: "U.S. Department of State, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Qin_Gang"
 lastUpdated: "2026-02-26"

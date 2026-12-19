@@ -5,7 +5,9 @@ birth: "1920-10-23"
 death: "1988-04-25"
 nationality: "Brazilian"
 occupation: ["Sculptor", "Installation Artist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bb/Lygia_Clark_e_Fayga_Ostrower.tif"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lygia_Clark_e_Fayga_Ostrower.tif"
+imageCredit: "UnknownUnknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lygia_Clark"
 lastUpdated: "2026-02-21"

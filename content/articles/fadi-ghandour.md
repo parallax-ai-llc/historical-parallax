@@ -5,7 +5,9 @@ birth: "1959-01-01"
 death: "Unknown"
 nationality: "Jordanian-Lebanese"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/de/Fadi_Ali_Ghandour.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fadi_Ali_Ghandour.jpg"
+imageCredit: "Rawan Khawaldeh, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fadi_Ghandour"
 lastUpdated: "2026-02-21"

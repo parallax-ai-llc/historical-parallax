@@ -6,6 +6,8 @@ death: "1871-10-18"
 nationality: "British"
 occupation: ["Mathematician", "Inventor", "Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Charles_Babbage_-_1860.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_Babbage_-_1860.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Babbage"
 lastUpdated: "2026-02-21"

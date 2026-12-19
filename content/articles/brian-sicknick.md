@@ -6,7 +6,9 @@ birth: "1978-07-30"
 death: "2021-01-07"
 nationality: "United States"
 occupation: ["Death in Line of Duty"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/39/President_Joe_Biden_and_First_Lady_Jill_Biden_pay_tribute_to_Officer_Brian_Sicknick.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:President_Joe_Biden_and_First_Lady_Jill_Biden_pay_tribute_to_Officer_Brian_Sicknick.jpg"
+imageCredit: "The White House, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brian_Sicknick"
 lastUpdated: "2026-02-26"

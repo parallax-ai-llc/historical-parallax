@@ -6,6 +6,8 @@ death: "1987-02-22"
 nationality: "United States"
 occupation: ["Artist", "Filmmaker", "Producer", "Visual Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/42/Andy_Warhol_1975.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndy_Warhol_1975.jpg"
+imageCredit: "Walter Mori, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andy_Warhol"
 lastUpdated: "2025-12-29"

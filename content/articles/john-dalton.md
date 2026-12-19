@@ -6,6 +6,8 @@ death: "1844-07-27"
 nationality: "England"
 occupation: ["Chemist", "Physicist", "Meteorologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/John_Dalton_by_Charles_Turner.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Dalton_by_Charles_Turner.jpg"
+imageCredit: "Charles Turner / After James Lonsdale, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Dalton"
 lastUpdated: "2025-12-28"

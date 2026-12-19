@@ -5,7 +5,9 @@ birth: "1938-11-02"
 death: "2024-03-26"
 nationality: "American"
 occupation: ["Sculptor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/37/Oliver_Mark_-_Richard_Serra%2C_Siegen_2005.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Oliver_Mark_-_Richard_Serra%2C_Siegen_2005.jpg"
+imageCredit: "Unknown author, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Serra"
 lastUpdated: "2026-02-21"

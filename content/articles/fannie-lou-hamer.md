@@ -7,6 +7,9 @@ occupation: ["Civil Rights Activist", "Voting Rights Activist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fannie_Lou_Hamer"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Fannie_Lou_Hamer_1964-08-22.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fannie_Lou_Hamer_1964-08-22.png"
+imageCredit: "Adam Cuerden, Public domain"
 ---
 
 ## Summary

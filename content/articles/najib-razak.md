@@ -5,7 +5,9 @@ birth: "1953-07-23"
 death: "N/A (Imprisoned)"
 nationality: "Malaysia"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Najib_Razak_2008-08-21.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Najib_Razak_2008-08-21.jpg"
+imageCredit: "Government of Malaysia, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Najib_Razak"
 lastUpdated: "2026-02-21"

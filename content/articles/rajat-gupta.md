@@ -5,7 +5,9 @@ birth: "1948-12-02"
 death: "Unknown"
 nationality: "India"
 occupation: ["Fraudster"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Rajat_Kumar_Gupta_-_World_Economic_Forum_Annual_Meeting_Davos_2010_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rajat_Kumar_Gupta_-_World_Economic_Forum_Annual_Meeting_Davos_2010_crop.jpg"
+imageCredit: "World Economic Forum, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rajat_Gupta"
 lastUpdated: "2026-02-26"

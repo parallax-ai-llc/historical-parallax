@@ -6,6 +6,9 @@ occupation: ["Record Producer", "DJ", "Songwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Metro_Boomin"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/85/Metro_Boomin_November_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Metro_Boomin_November_2025.jpg"
+imageCredit: "HOTSPOTATL, CC BY 4.0"
 ---
 
 ## Summary

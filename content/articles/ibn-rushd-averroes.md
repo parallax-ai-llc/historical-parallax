@@ -6,6 +6,8 @@ death: "1198-12-10"
 nationality: "Spain"
 occupation: ["Philosopher", "Jurist", "Physician", "Polymath"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e5/Averroes_closeup.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAverroes_closeup.jpg"
+imageCredit: "Raphael, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Averroes"
 lastUpdated: "2025-12-27"

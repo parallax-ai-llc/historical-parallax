@@ -5,7 +5,9 @@ birth: "1969-03-22"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/56/Tony_Fadell_at_Web_Summit_2022_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tony_Fadell_at_Web_Summit_2022_(cropped).jpg"
+imageCredit: "Web Summit, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tony_Fadell"
 lastUpdated: "2026-02-21"

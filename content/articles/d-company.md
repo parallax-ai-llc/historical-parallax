@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "India"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a1/D-Company_logo.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AD-Company_logo.png"
+imageCredit: "Qw1234567, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/D-Company"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "Uzbekistan / United States"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/46/2017_NYC_Truck_Attack_Home_Depot_Truck.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2017_NYC_Truck_Attack_Home_Depot_Truck.jpg"
+imageCredit: "Gh9449, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2017_New_York_City_truck_attack"
 lastUpdated: "2026-02-26"

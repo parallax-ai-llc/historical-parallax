@@ -5,7 +5,9 @@ birth: "0031-01-01"
 death: "0100-01-01"
 nationality: "Indian (Tamil)"
 occupation: ["Poet", "Philosopher", "Ethicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Stamp_of_India_-_1960_-_Colnect_141769_-_1_-_Thiruvalluvar_Commemoration.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stamp_of_India_-_1960_-_Colnect_141769_-_1_-_Thiruvalluvar_Commemoration.jpeg"
+imageCredit: "Post of India, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thiruvalluvar"
 lastUpdated: "2026-02-26"

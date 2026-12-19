@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mozambique"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Armando_Guebuza%2C_President_of_Mozambique_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AArmando_Guebuza%2C_President_of_Mozambique_(cropped).jpg"
+imageCredit: "Chatham House, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Armando_Guebuza"
 lastUpdated: "2026-02-26"

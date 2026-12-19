@@ -6,6 +6,8 @@ death: "1823-01-26"
 nationality: "England"
 occupation: ["Physician", "Surgeon", "Scientist", "Natural Historian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9b/Edward_Jenner.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Edward_Jenner.jpg"
+imageCredit: "John Raphael Smith, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edward_Jenner"
 lastUpdated: "2025-12-28"

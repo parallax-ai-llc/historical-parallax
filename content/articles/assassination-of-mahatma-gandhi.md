@@ -6,6 +6,8 @@ death: "1948-01-30"
 nationality: "India"
 occupation: ["Historical Event", "Political", "Indian History"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/Gandhi_Smriti_Delhi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGandhi_Smriti_Delhi.jpg"
+imageCredit: "Wilson Loo Kok Wee, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Assassination_of_Mahatma_Gandhi"
 lastUpdated: "2026-02-21"

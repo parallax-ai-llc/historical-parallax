@@ -6,6 +6,8 @@ death: "1925-04-15"
 nationality: "Germany"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Friedrich_Haarmann.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFriedrich_Haarmann.jpg"
+imageCredit: "zur Druckversion, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fritz_Haarmann"
 lastUpdated: "2026-12-19"

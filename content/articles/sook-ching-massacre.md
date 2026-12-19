@@ -5,7 +5,9 @@ birth: "1942-02-18"
 death: "Unknown"
 nationality: "Singapore"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Civilian_War_Memorial_2019.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Civilian_War_Memorial_2019.jpg"
+imageCredit: "Deoma12, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sook_Ching_Massacre"
 lastUpdated: "2026-02-26"

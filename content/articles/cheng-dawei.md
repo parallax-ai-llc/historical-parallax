@@ -6,6 +6,8 @@ death: "1606-01-01"
 nationality: "Chinese"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Suanfatongzong-036-036.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASuanfatongzong-036-036.jpg"
+imageCredit: "明朝 龚显, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cheng_Dawei"
 lastUpdated: "2026-02-21"

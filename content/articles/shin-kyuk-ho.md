@@ -6,6 +6,8 @@ death: "2020-01-19"
 nationality: "Korean-Japanese"
 occupation: ["Industrialist", "Food scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Shin_Kyuk-ho.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShin_Kyuk-ho.jpg"
+imageCredit: "宣伝会議 撮影者不明, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shin_Kyuk-ho"
 lastUpdated: "2026-02-21"

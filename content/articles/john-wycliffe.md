@@ -5,7 +5,9 @@ birth: "1320-01-01"
 death: "1384-12-31"
 nationality: "English"
 occupation: ["Theologian", "Reformer", "Translator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Wycliffe_by_Kirby.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wycliffe_by_Kirby.jpg"
+imageCredit: "Thomas Kirkby, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Wycliffe"
 lastUpdated: "2026-02-21"

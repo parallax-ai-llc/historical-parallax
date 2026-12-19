@@ -5,7 +5,9 @@ birth: "1728-09-03"
 death: "1809-08-17"
 nationality: "English"
 occupation: ["Manufacturer", "Industrialist", "Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Matthew_Boulton_-_Carl_Frederik_von_Breda.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Matthew_Boulton_-_Carl_Frederik_von_Breda.jpg"
+imageCredit: "Carl Frederik von Breda, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Matthew_Boulton"
 lastUpdated: "2026-02-21"

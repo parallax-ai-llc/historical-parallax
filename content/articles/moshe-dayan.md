@@ -6,6 +6,8 @@ death: "1981-10-16"
 nationality: "Israel"
 occupation: ["Military Commander", "Politician", "Defense Minister", "Foreign Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/92/Flickr_-_Government_Press_Office_%28GPO%29_-_Moshe_Dayan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFlickr_-_Government_Press_Office_(GPO)_-_Moshe_Dayan.jpg"
+imageCredit: "https://www.flickr.com/people/69061470@N05, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Moshe_Dayan"
 lastUpdated: "2025-12-27"

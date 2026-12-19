@@ -6,6 +6,8 @@ death: "1109-04-21"
 nationality: "Italy (Aosta), later England"
 occupation: ["Benedictine Monk", "Abbot", "Archbishop of Canterbury", "Philosopher", "Theologian", "Doctor of the Church"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Anselm_of_Canterbury.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnselm_of_Canterbury.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anselm_of_Canterbury"
 lastUpdated: "2025-12-29"

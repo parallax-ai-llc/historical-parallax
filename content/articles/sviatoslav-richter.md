@@ -6,6 +6,8 @@ death: "1997-08-01"
 nationality: "Russian"
 occupation: ["Pianist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fb/RICHTER_Sviatoslav_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARICHTER_Sviatoslav_(cropped).jpg"
+imageCredit: "Щербинин Юрий, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sviatoslav_Richter"
 lastUpdated: "2026-02-21"

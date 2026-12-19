@@ -5,7 +5,9 @@ birth: "1969-11-04"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Sex Trafficker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Sean_Combs_Cannes_2012_%283x4_cropped_3%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sean_Combs_Cannes_2012_(3x4_cropped_3).jpg"
+imageCredit: "Nicolas Richoffer, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diddy"
 lastUpdated: "2026-02-26"

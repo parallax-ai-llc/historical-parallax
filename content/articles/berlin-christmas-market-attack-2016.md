@@ -6,7 +6,9 @@ location: "Berlin, Germany"
 coordinates: [13.34, 52.51]
 category: ["Terrorism", "Germany"]
 outcome: "12 killed, 56 injured"
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Terroranschlag-Berlin-Breitscheidplatz-2016_%282%29_%2831731061626%29_%28square_crop%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Terroranschlag-Berlin-Breitscheidplatz-2016_(2)_(31731061626)_(square_crop).jpg"
+imageCredit: "Andreas Trojak, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2016_Berlin_truck_attack"
 lastUpdated: "2026-02-26"

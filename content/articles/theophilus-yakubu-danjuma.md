@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Nigeria"
 occupation: ["Military Leader", "Corrupt Businessman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/TY-Danjuma2.gif"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATY-Danjuma2.gif"
+imageCredit: "unitbus, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theophilus_Yakubu_Danjuma"
 lastUpdated: "2026-02-26"

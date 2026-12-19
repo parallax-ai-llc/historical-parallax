@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Mexico"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Cartel_De_Sinaloa.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Cartel_De_Sinaloa.svg"
+imageCredit: "HadesTTW, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sinaloa_Cartel"
 lastUpdated: "2026-02-26"

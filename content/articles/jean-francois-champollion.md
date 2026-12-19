@@ -7,6 +7,9 @@ occupation: ["Linguist", "Egyptologist", "Philologist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Champollion"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/21/Jean-Fran%C3%A7ois_Champollion%2C_by_L%C3%A9on_Cogniet.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Champollion%2C_by_L%C3%A9on_Cogniet.jpg"
+imageCredit: "Léon Cogniet, Public domain"
 ---
 
 ## Summary

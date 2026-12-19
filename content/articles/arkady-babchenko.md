@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russia"
 occupation: ["Faked Death"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Arkady_Babchenko_2018_portrait_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AArkady_Babchenko_2018_portrait_crop.jpg"
+imageCredit: "President.gov.ua, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arkady_Babchenko"
 lastUpdated: "2026-02-26"

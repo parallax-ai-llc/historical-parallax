@@ -4,7 +4,9 @@ name: "Mustafa Suleyman"
 birth: "1984"
 nationality: "British"
 occupation: ["Entrepreneur", "AI Researcher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/20/Mustafa_Suleyman_photo_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mustafa_Suleyman_photo_(cropped).jpg"
+imageCredit: "Christopher Wilson, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mustafa_Suleyman"
 lastUpdated: "2026-12-19"

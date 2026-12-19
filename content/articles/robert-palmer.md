@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Insurrectionist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Robert_Palmer.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_Palmer.jpg"
+imageCredit: "Nathan Callahan from Southern California, USA, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Palmer"
 lastUpdated: "2026-02-26"

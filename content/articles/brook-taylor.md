@@ -5,7 +5,9 @@ birth: "1685-08-18"
 death: "1731-12-29"
 nationality: "English"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Hans_Hysing_%281678-1753%29_%28attributed_to_studio_of%29_-_Brook_Taylor_%281685%E2%80%931731%29_-_RS.9685_-_Royal_Society.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hans_Hysing_(1678-1753)_(attributed_to_studio_of)_-_Brook_Taylor_(1685%E2%80%931731)_-_RS.9685_-_Royal_Society.jpg"
+imageCredit: "Hans Hysing, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brook_Taylor"
 lastUpdated: "2026-02-21"

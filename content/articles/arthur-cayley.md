@@ -6,6 +6,8 @@ death: "1895-01-26"
 nationality: "British"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/Arthur_Cayley.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Arthur_Cayley.jpg"
+imageCredit: "Herbert Barraud (1845–1896), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arthur_Cayley"
 lastUpdated: "2026-02-21"

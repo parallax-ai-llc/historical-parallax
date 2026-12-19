@@ -6,7 +6,9 @@ birth: "1869-11-30"
 death: "1937-12-09"
 nationality: "Swedish"
 occupation: ["Physicist", "Inventor", "Nobel laureate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/56/Nils_Gustaf_Dal%C3%A9n.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nils_Gustaf_Dal%C3%A9n.jpg"
+imageCredit: "Atelier Jaeger, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nils_Gustaf_Dal%C3%A9n"
 lastUpdated: "2026-12-19"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Hong Kong"
 occupation: ["Political Prisoner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/48/Jimmy_Lai_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJimmy_Lai_(cropped).jpg"
+imageCredit: "Office of Speaker Nancy Pelosi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jimmy_Lai"
 lastUpdated: "2026-02-26"

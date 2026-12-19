@@ -6,6 +6,8 @@ death: "1936-02-28"
 nationality: "French"
 occupation: ["Bacteriologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/26/Charles_Nicolle_at_microscope.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_Nicolle_at_microscope.jpg"
+imageCredit: "Roland Huet, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Nicolle"
 lastUpdated: "2026-02-21"

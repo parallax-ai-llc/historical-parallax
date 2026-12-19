@@ -5,7 +5,9 @@ birth: "1950-11-03"
 death: "Unknown"
 nationality: "American"
 occupation: ["Biochemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/James_Edward_Rothman.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:James_Edward_Rothman.jpg"
+imageCredit: "US Embassy Sweden, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Rothman"
 lastUpdated: "2026-02-26"

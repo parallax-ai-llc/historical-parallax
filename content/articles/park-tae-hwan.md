@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Olympic Champion", "Swimmer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d9/400_meter_freestyle_%286404091897%29_Park.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A400_meter_freestyle_(6404091897)_Park.jpg"
+imageCredit: "JD Lasica from Pleasanton, CA, US, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Park_Tae-hwan"
 lastUpdated: "2026-02-26"

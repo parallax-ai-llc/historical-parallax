@@ -6,6 +6,8 @@ death: "1982-01-10"
 nationality: "Japanese"
 occupation: ["Microbiologist", "Physician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Minoru_Shirota.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMinoru_Shirota.jpg"
+imageCredit: "光淋書院 撮影者不明, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Minoru_Shirota"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,9 @@ occupation: ["Comedian", "Actor", "Writer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ricky_Gervais"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/GervaisPall230921_%2815_of_17%29_%2851527411486%29_%28cropped_2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:GervaisPall230921_(15_of_17)_(51527411486)_(cropped_2).jpg"
+imageCredit: "Raph_PH, CC BY 2.0"
 ---
 
 ## Summary

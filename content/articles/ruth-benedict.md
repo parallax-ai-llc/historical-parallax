@@ -6,6 +6,8 @@ death: "1948-09-17"
 nationality: "American"
 occupation: ["Anthropologist", "Folklorist", "Poet", "University Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/93/Ruth_Benedict.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARuth_Benedict.jpg"
+imageCredit: "World Telegram staff photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ruth_Benedict"
 lastUpdated: "2026-12-19"

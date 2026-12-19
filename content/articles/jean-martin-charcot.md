@@ -6,6 +6,8 @@ death: "1893-08-16"
 nationality: "French"
 occupation: ["Neurologist", "Pathologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Jean-Martin_Charcot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jean-Martin_Charcot.jpg"
+imageCredit: "Unidentified photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean-Martin_Charcot"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/David_Gross_LANL.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavid_Gross_LANL.jpg"
+imageCredit: "LANL, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Gross"
 lastUpdated: "2026-02-21"

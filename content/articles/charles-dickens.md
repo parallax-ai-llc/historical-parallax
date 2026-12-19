@@ -6,6 +6,8 @@ death: "1870-06-09"
 nationality: "England"
 occupation: ["Novelist", "Social Reformer", "Journalist", "Editor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Dickens_Gurney_head.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADickens_Gurney_head.jpg"
+imageCredit: "Jeremiah Gurney, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Dickens"
 lastUpdated: "2025-12-30"

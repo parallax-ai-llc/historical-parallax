@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "India"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/Ahmedabad_riots1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAhmedabad_riots1.jpg"
+imageCredit: "Aksi great, CC BY 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gujarat_Riots_2002"
 lastUpdated: "2026-02-26"

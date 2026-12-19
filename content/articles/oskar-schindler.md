@@ -6,6 +6,8 @@ death: "1974-10-09"
 nationality: "Germany"
 occupation: ["Spy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/Schindler%2C_Oskar_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASchindler%2C_Oskar_(3x4_cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oskar_Schindler"
 lastUpdated: "2026-02-26"

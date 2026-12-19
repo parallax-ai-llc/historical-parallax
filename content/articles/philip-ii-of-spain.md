@@ -6,6 +6,8 @@ death: "1598-09-13"
 nationality: "Spain"
 occupation: ["King of Spain", "King of Portugal", "King of Naples and Sicily", "Monarch"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"
+imageCredit: "Sofonisba Anguissola, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Philip_II_of_Spain"
 lastUpdated: "2025-12-21"

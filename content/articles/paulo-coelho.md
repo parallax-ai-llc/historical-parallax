@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Brazilian"
 occupation: ["Author", "Spiritual Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/02/Paulo_Coelho%2C_June_2024.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaulo_Coelho%2C_June_2024.jpg"
+imageCredit: "Lula Oficial, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paulo_Coelho"
 lastUpdated: "2026-02-21"

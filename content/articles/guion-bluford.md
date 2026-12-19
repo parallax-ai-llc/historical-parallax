@@ -6,6 +6,8 @@ death: "living"
 nationality: "American"
 occupation: ["Astronaut", "Aerospace Engineer", "Pilot"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Guion_Bluford.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGuion_Bluford.jpg"
+imageCredit: "NASA; retouched by Cofeeandcrumbs, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guion_Bluford"
 lastUpdated: "2026-02-21"

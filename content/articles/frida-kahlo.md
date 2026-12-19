@@ -6,6 +6,8 @@ death: "1954-07-13"
 nationality: "Mexico"
 occupation: ["Painter", "Artist", "Political Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/06/Frida_Kahlo%2C_by_Guillermo_Kahlo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFrida_Kahlo%2C_by_Guillermo_Kahlo.jpg"
+imageCredit: "Guillermo Kahlo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frida_Kahlo"
 lastUpdated: "2025-12-29"

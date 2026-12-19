@@ -5,7 +5,9 @@ birth: "1920-09-27"
 death: "1982-09-03"
 nationality: "Italy"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/DallaChiesa_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:DallaChiesa_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carlo_Alberto_dalla_Chiesa"
 lastUpdated: "2026-02-26"

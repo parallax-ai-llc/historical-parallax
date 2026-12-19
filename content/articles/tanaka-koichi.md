@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Engineer", "Nobel laureate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/72/Koichi_Tanaka_2003.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKoichi_Tanaka_2003.jpg"
+imageCredit: "内閣官房内閣広報室, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tanaka_Koichi"
 lastUpdated: "2026-02-21"

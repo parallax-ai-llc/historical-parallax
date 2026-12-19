@@ -6,6 +6,8 @@ death: "1875-02-22"
 nationality: "British"
 occupation: ["Geologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Charles_Lyell00.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_Lyell00.jpg"
+imageCredit: "George J. Stodart, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Lyell"
 lastUpdated: "2026-02-21"

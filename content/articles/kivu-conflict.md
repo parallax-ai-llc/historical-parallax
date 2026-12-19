@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "DR Congo"
 occupation: ["Criminal Conflict"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e5/Kivuconflict.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKivuconflict.png"
+imageCredit: "Borysk5, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kivu_Conflict"
 lastUpdated: "2026-02-26"

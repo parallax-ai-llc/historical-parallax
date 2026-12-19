@@ -5,7 +5,9 @@ birth: "-1190-01-01"
 death: "-1155-01-01"
 nationality: "Ancient Egypt"
 occupation: ["Regicide Conspirator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Mummy_UM-E_Smith.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mummy_UM-E_Smith.JPG"
+imageCredit: "G. Elliott Smith (1871-1937), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pentawer"
 lastUpdated: "2026-02-26"

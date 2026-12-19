@@ -7,6 +7,9 @@ occupation: ["Singer", "Musician", "Actor", "Politician"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Youssou_N%27Dour"
 lastUpdated: "2026-12-19"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/33/YoussouNdour20090913.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:YoussouNdour20090913.jpg"
+imageCredit: "Kotoviski photograph by Henryk Kotowski, CC BY-SA 3.0"
 ---
 
 ## Summary

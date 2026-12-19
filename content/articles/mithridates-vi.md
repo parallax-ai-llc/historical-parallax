@@ -6,6 +6,8 @@ death: "-63-01-01"
 nationality: "Pontus"
 occupation: ["Mass Murderer", "Tyrant"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/06/Mithridates_VI_Louvre.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMithridates_VI_Louvre.jpg"
+imageCredit: "Unknown artistUnknown artist, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mithridates_VI"
 lastUpdated: "2026-02-26"

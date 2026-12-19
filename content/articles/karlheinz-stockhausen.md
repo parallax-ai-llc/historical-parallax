@@ -6,6 +6,8 @@ death: "2007-12-05"
 nationality: "German"
 occupation: ["Composer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Stockhausen_1994_WDR.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AStockhausen_1994_WDR.jpg"
+imageCredit: "Kathinka Pasveer, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Karlheinz_Stockhausen"
 lastUpdated: "2026-02-21"

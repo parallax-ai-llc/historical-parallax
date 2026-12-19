@@ -6,6 +6,8 @@ death: "1973-10-02"
 nationality: "Finnish"
 occupation: ["Athlete", "Olympic Champion", "Long-Distance Runner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Paavo_Nurmi_%28Antwerp_1920%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Paavo_Nurmi_(Antwerp_1920).jpg"
+imageCredit: "Unknown authorUnknown author (Suomen Urheilumuseo), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paavo_Nurmi"
 lastUpdated: "2026-02-26"

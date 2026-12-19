@@ -5,7 +5,9 @@ birth: "1856-01-12"
 death: "1925-04-14"
 nationality: "American"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/John_Singer_Sargent_1903.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:John_Singer_Sargent_1903.jpg"
+imageCredit: "James E. Purdy, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Singer_Sargent"
 lastUpdated: "2026-02-21"

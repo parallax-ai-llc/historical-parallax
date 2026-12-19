@@ -5,7 +5,9 @@ birth: "1524-11-12"
 death: "1579-04-29"
 nationality: "Spain"
 occupation: ["Cultural Destroyer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Diego_de_Landa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Diego_de_Landa.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diego_de_Landa"
 lastUpdated: "2026-02-26"

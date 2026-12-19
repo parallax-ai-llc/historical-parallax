@@ -6,6 +6,8 @@ death: "1909-12-17"
 nationality: "Belgium"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/39/Leopold_ii_garter_knight.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Leopold_ii_garter_knight.jpg"
+imageCredit: "London Stereoscopic and Photographic Company, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/King_Leopold_II"
 lastUpdated: "2026-02-26"

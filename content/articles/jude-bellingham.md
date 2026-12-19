@@ -6,6 +6,9 @@ occupation: ["Footballer", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jude_Bellingham"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/23/Jude_Bellingham_England_v_Ghana_23_June_2026-061_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jude_Bellingham_England_v_Ghana_23_June_2026-061_(cropped).jpg"
+imageCredit: "Bryan Berlin, CC BY-SA 4.0"
 ---
 
 ## Summary

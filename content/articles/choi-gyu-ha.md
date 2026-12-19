@@ -6,6 +6,8 @@ death: "2002-01-01"
 nationality: "Korean"
 occupation: ["Computer scientist", "Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c7/Presidents_of_the_Republic_Of_Korea_%284261836786%29_Choi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APresidents_of_the_Republic_Of_Korea_(4261836786)_Choi.jpg"
+imageCredit: "Korea.net / Korean Culture and Information Service, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Choi_Gyu-ha"
 lastUpdated: "2026-02-21"

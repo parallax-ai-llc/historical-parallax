@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Choreographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Forsythe.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AForsythe.jpg"
+imageCredit: "Jim Reynolds from Akron, USA, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_Forsythe"
 lastUpdated: "2026-02-26"

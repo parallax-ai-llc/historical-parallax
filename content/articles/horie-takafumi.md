@@ -5,7 +5,9 @@ birth: "1972-10-29"
 death: "Unknown"
 nationality: "Japan"
 occupation: ["Financial Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Horie_Takafumi_20211030.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Horie_Takafumi_20211030.jpg"
+imageCredit: "Noukei314, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Horie_Takafumi"
 lastUpdated: "2026-02-26"

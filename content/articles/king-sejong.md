@@ -6,6 +6,8 @@ death: "1450-04-08"
 nationality: "Joseon (Korea)"
 occupation: ["Monarch", "Scholar", "Reformer", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Portrait_of_King_Sejong_1965.jpg/800px-Portrait_of_King_Sejong_1965.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portrait_of_King_Sejong_1965.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sejong_the_Great"
 lastUpdated: "2025-12-31"

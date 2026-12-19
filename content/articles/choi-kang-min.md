@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Computational materials scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Choi_Min-sik.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChoi_Min-sik.jpg"
+imageCredit: "che (Please credit as \"Petr Novák, Wikipedia\" in case you use this outside Wikimedia projects.), CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Choi_Kang-min"
 lastUpdated: "2026-02-21"

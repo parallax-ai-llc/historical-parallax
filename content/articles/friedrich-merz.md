@@ -5,6 +5,8 @@ birth: "1955-11-11"
 nationality: "Germany"
 occupation: ["Politician", "Lawyer", "Chancellor of Germany"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/2024-08-21_Friedrich_Merz_in_Erfurt_2024_STP_3041_by_Stepro_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2024-08-21_Friedrich_Merz_in_Erfurt_2024_STP_3041_by_Stepro_(3x4_cropped).jpg"
+imageCredit: "Steffen Prößdorf, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Friedrich_Merz"
 lastUpdated: "2026-12-19"

@@ -6,6 +6,8 @@ death: "1831-07-04"
 nationality: "United States"
 occupation: ["President", "Diplomat", "Lawyer", "Military Officer", "Statesman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/James_Monroe_White_House_portrait_1819.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJames_Monroe_White_House_portrait_1819.jpg"
+imageCredit: "Samuel Finley Breese Morse, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Monroe"
 lastUpdated: "2025-12-20"

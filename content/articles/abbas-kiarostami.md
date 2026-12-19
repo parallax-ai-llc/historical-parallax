@@ -6,6 +6,8 @@ death: "2016-07-04"
 nationality: "Iranian"
 occupation: ["Film Director", "Screenwriter", "Photographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Kiarostami_Boroujerdi_%283%29%28Cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKiarostami_Boroujerdi_(3)(Cropped).jpg"
+imageCredit: "مهرزاد بروجردی, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abbas_Kiarostami"
 lastUpdated: "2026-02-21"

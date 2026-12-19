@@ -5,7 +5,9 @@ birth: "1950-01-01"
 death: "N/A"
 nationality: "Colombia"
 occupation: ["Drug Lord", "Medellín Cartel"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Jorgeochoavasquez.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jorgeochoavasquez.png"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jorge_Luis_Ochoa"
 lastUpdated: "2026-02-26"

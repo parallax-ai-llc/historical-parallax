@@ -5,7 +5,9 @@ birth: "1917-07-12"
 death: "2009-01-16"
 nationality: "American"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Andrew_Wyeth.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Andrew_Wyeth.jpg"
+imageCredit: "derivative work: RandomOrca2 from enwiki Andrew_Wyeth-George_W_Bush.jpg: NEA photographer Michael Stewart, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andrew_Wyeth"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1858-01-22"
 death: "1945-04-11"
 nationality: "United Kingdom"
 occupation: ["Colonial Administrator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/LordLugard.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:LordLugard.jpg"
+imageCredit: "Elliott &amp; Fry, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frederick_Lugard"
 lastUpdated: "2026-02-26"

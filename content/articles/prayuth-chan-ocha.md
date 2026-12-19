@@ -5,7 +5,9 @@ birth: "1954-03-21"
 death: "Unknown"
 nationality: "Thailand"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/07/Prayut_2022.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Prayut_2022.jpg"
+imageCredit: "U.S. Secretary of Defense, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prayuth_Chan-ocha"
 lastUpdated: "2026-02-26"

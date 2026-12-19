@@ -6,6 +6,8 @@ death: "220-03-15"
 nationality: "China"
 occupation: ["Military General", "Statesman", "Warlord", "Poet", "Chancellor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/41/Cao_Cao_scth.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACao_Cao_scth.jpg"
+imageCredit: "Wang Qi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cao_Cao"
 lastUpdated: "2025-12-20"

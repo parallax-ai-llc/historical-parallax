@@ -5,7 +5,9 @@ birth: "1913-06-27"
 death: "1980-06-07"
 nationality: "Canadian-American"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Philip_Guston_at_a_mural.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Philip_Guston_at_a_mural.jpg"
+imageCredit: "Sol Libsohn, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Philip_Guston"
 lastUpdated: "2026-02-26"

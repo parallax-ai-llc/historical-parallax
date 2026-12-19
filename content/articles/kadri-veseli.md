@@ -5,7 +5,9 @@ birth: "1967-07-30"
 death: "Unknown"
 nationality: "Kosovo"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7f/Kadri_Veseli_2017.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kadri_Veseli_2017.jpg"
+imageCredit: "Estonian Foreign Ministry (https://www.flickr.com/photos/estonian-foreign-ministry/), CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kadri_Veseli"
 lastUpdated: "2026-02-26"

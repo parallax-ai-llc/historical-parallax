@@ -5,6 +5,8 @@ death: "1973-03-25"
 nationality: "American"
 occupation: ["Photographer", "Painter", "Curator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/Edward_Steichen.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Edward_Steichen.jpg"
+imageCredit: "F. Holland Day, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edward_Steichen"
 lastUpdated: "2026-03-12"

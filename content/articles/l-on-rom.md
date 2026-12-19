@@ -6,6 +6,8 @@ death: "1924-01-01"
 nationality: "Belgium"
 occupation: ["Colonial Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/61/LeonRom.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALeonRom.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/L%C3%A9on_Rom"
 lastUpdated: "2026-02-26"

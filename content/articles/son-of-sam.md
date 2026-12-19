@@ -5,7 +5,9 @@ birth: "1953-06-01"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1a/David_Berkowitz_Arrested_August_10_1977_Mount_Vernon_Argus.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:David_Berkowitz_Arrested_August_10_1977_Mount_Vernon_Argus.jpg"
+imageCredit: "Vernun Argus press photographer. 10 August 1977, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Son_of_Sam"
 lastUpdated: "2026-02-26"

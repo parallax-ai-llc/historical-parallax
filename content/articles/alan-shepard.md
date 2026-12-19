@@ -5,7 +5,9 @@ birth: "1923-11-18"
 death: "1998-07-21"
 nationality: "American"
 occupation: ["Astronaut", "Test Pilot", "Naval Officer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9b/Business_suit_portrait_of_Al_Shepard.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Business_suit_portrait_of_Al_Shepard.jpg"
+imageCredit: "NASA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alan_Shepard"
 lastUpdated: "2026-02-21"

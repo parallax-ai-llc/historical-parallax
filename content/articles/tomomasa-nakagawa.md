@@ -5,7 +5,9 @@ birth: "1962-11-01"
 death: "2018-07-06"
 nationality: "Japan"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Omachi_Dam_park_Sakamoto_Tatsuhiko_cenotaph.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Omachi_Dam_park_Sakamoto_Tatsuhiko_cenotaph.jpg"
+imageCredit: "photo: Qurren Taken with Canon IXY DIGITAL 450 (Digital IXUS 430), CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tomomasa_Nakagawa"
 lastUpdated: "2026-02-26"

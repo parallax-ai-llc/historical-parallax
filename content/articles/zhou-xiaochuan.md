@@ -5,7 +5,9 @@ birth: "1948-01-29"
 death: "Unknown"
 nationality: "Chinese"
 occupation: ["Banker", "Economist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Zhou_Xiaochuan_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zhou_Xiaochuan_cropped.jpg"
+imageCredit: "U.S. Department of the Treasury, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhou_Xiaochuan"
 lastUpdated: "2026-02-21"

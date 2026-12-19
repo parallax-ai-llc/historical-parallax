@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Malaysia"
 occupation: ["Banking Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/1mdb_logo.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A1mdb_logo.png"
+imageCredit: "1Malaysia Development Berhad, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/1MDB_Goldman_Sachs"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "DR Congo"
 occupation: ["Criminal Conflict"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/Joint_MONUSCO-FARDC_operation_against_ADF_in_Beni_%2813246946614%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJoint_MONUSCO-FARDC_operation_against_ADF_in_Beni_(13246946614).jpg"
+imageCredit: "MONUSCO Photos, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/ADF_Insurgency"
 lastUpdated: "2026-02-26"

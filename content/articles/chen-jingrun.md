@@ -6,6 +6,8 @@ death: "1996-03-19"
 nationality: "Chinese"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Chen_Jingrun.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChen_Jingrun.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chen_Jingrun"
 lastUpdated: "2026-02-21"

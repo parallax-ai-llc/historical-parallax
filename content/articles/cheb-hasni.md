@@ -6,6 +6,8 @@ death: "1994-09-29"
 nationality: "Algeria"
 occupation: ["Assassination Victim"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c2/Photo_of_Cheb_Hasni_%281986%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APhoto_of_Cheb_Hasni_(1986).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cheb_Hasni"
 lastUpdated: "2026-02-26"

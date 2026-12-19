@@ -5,7 +5,9 @@ birth: "1921-04-27"
 death: "2011-07-27"
 nationality: "British"
 occupation: ["Pastor", "Author", "Theologian"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/72/John_stott.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:John_stott.jpg"
+imageCredit: "Photo owned by Langham Partnership International (http://langham.org/)., CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Stott"
 lastUpdated: "2026-02-21"

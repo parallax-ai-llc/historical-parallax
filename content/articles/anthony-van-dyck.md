@@ -6,6 +6,8 @@ death: "1641-12-09"
 nationality: "Flemish (Spanish Netherlands)"
 occupation: ["Painter", "Court Artist", "Etcher", "Draughtsman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Anthony_van_Dyck_-_Self-Portrait_-_WGA07407.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnthony_van_Dyck_-_Self-Portrait_-_WGA07407.jpg"
+imageCredit: "Anthony van Dyck, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anthony_van_Dyck"
 lastUpdated: "2025-12-29"

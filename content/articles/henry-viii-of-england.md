@@ -6,6 +6,8 @@ death: "1547-01-28"
 nationality: "England"
 occupation: ["King of England", "Head of the Church of England", "Monarch"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/07/Workshop_of_Hans_Holbein_the_Younger_-_Portrait_of_Henry_VIII_-_Google_Art_Project.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWorkshop_of_Hans_Holbein_the_Younger_-_Portrait_of_Henry_VIII_-_Google_Art_Project.jpg"
+imageCredit: "Workshop of Hans Holbein the Younger, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_VIII"
 lastUpdated: "2025-12-20"

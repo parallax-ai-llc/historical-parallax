@@ -4,7 +4,9 @@ name: "Demis Hassabis"
 birth: "1976-07-27"
 nationality: "British"
 occupation: ["Computer Scientist", "Neuroscientist", "Entrepreneur"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Demis_Hassabis%2C_2024_Nobel_Prize_Laureate_in_Chemistry_7_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Demis_Hassabis%2C_2024_Nobel_Prize_Laureate_in_Chemistry_7_(cropped).jpg"
+imageCredit: "John Sears, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Demis_Hassabis"
 lastUpdated: "2026-12-19"

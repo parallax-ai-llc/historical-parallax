@@ -5,7 +5,9 @@ birth: "1934-10-07"
 death: "1976-05-09"
 nationality: "Germany"
 occupation: ["Terrorist", "Revolutionary"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Ulrike_Meinhof_als_junge_Journalistin_%28retuschiert%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ulrike_Meinhof_als_junge_Journalistin_(retuschiert).jpg"
+imageCredit: "unknown member of the Meinhof family, Copyrighted free use"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ulrike_Meinhof"
 lastUpdated: "2026-02-21"

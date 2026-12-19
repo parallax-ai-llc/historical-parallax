@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Cybercriminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Joell_Ortiz_at_Amager_Bio_13.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJoell_Ortiz_at_Amager_Bio_13.jpg"
+imageCredit: "Bo Borbye Pedersen from Copenhagen, Denmark, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joel_Ortiz"
 lastUpdated: "2026-02-26"

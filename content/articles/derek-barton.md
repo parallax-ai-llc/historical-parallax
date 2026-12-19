@@ -5,7 +5,9 @@ birth: "1918-09-08"
 death: "1998-03-16"
 nationality: "British"
 occupation: ["Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d9/Derek-Harold-Richard-Barton.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Derek-Harold-Richard-Barton.jpg"
+imageCredit: "National Portrait Gallery, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Derek_Barton"
 lastUpdated: "2026-02-21"

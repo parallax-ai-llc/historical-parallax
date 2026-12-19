@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Financial Scandal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Wells_Fargo_Logo_%282020%29.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWells_Fargo_Logo_(2020).svg"
+imageCredit: "Wells Fargo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wells_Fargo_Fake_Accounts"
 lastUpdated: "2026-02-26"

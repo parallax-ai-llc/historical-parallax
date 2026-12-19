@@ -5,7 +5,9 @@ birth: "1682-12-26"
 death: "1720-11-18"
 nationality: "England"
 occupation: ["Pirate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Rackham%2C_Jack.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rackham%2C_Jack.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Calico_Jack"
 lastUpdated: "2026-02-21"

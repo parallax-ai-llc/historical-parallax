@@ -5,7 +5,9 @@ birth: "1945-07-21"
 death: "N/A"
 nationality: "Greek"
 occupation: ["Bishop", "Author", "Theologian"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c6/Nafpaktou_Ierotheos.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nafpaktou_Ierotheos.jpg"
+imageCredit: "Tilemachos Pappas, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hierotheos_Vlachos"
 lastUpdated: "2026-02-21"

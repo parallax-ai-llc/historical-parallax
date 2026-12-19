@@ -6,6 +6,9 @@ occupation: ["Film Director", "Producer", "Screenwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Wan"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/94/James_Wan_at_Sundance_Film_Festival_2026.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:James_Wan_at_Sundance_Film_Festival_2026.jpg"
+imageCredit: "Kirby Taylor, CC BY 4.0"
 ---
 
 ## Summary

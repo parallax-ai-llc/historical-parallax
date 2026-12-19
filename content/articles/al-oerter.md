@@ -6,6 +6,8 @@ death: "2007-10-01"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Discus Thrower"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Al_Oerter_1960.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAl_Oerter_1960.jpg"
+imageCredit: "Angelo Cozzi (Mondadori Publishers), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Al_Oerter"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1948-12-15"
 death: "Unknown"
 nationality: "Brazilian"
 occupation: ["Entrepreneur", "Financier"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Plen%C3%A1rio_do_Senado_%2817945297220%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Plen%C3%A1rio_do_Senado_(17945297220).jpg"
+imageCredit: "Senado Federal, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carlos_Alberto_Sicupira"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,9 @@ occupation: ["Actress"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ingrid_Bergman"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Ingrid_Bergman_by_Whitey_Schafer_1940.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ingrid_Bergman_by_Whitey_Schafer_1940.jpg"
+imageCredit: "Whitey Schafer, Public domain"
 ---
 
 ## Summary

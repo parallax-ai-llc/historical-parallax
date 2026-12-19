@@ -5,7 +5,9 @@ birth: "1971-01-01"
 death: "Unknown"
 nationality: "Indonesia"
 occupation: ["Militia Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/0240_Militia_Leader_Eurico_Guterres_1999.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:0240_Militia_Leader_Eurico_Guterres_1999.jpg"
+imageCredit: "Jörg Meier, Watch Indonesia!, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eurico_Guterres"
 lastUpdated: "2026-02-26"

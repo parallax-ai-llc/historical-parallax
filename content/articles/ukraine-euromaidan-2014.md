@@ -5,6 +5,8 @@ date: "2013-11-21"
 location: "Kyiv (Maidan Nezalezhnosti) and nationwide, Ukraine"
 category: ["Historical Event", "Revolution of Dignity", "Pro-Democracy Movement", "State Violence"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Euromaidan_01.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEuromaidan_01.JPG"
+imageCredit: "Evgeny Feldman, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Euromaidan"
 lastUpdated: "2025-12-21"

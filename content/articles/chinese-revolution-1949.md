@@ -6,6 +6,8 @@ death: "1949-10-01"
 nationality: "China"
 occupation: ["Historical Event", "Revolution", "Political"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/52/Communists_Being_Arrested_in_the_Shanghai_Massacre.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Communists_Being_Arrested_in_the_Shanghai_Massacre.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chinese_Revolution_1949"
 lastUpdated: "2026-02-21"

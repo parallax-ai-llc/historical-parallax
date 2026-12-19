@@ -5,7 +5,9 @@ birth: "2000-11-10"
 death: "Unknown"
 nationality: "Swedish"
 occupation: ["Athlete", "Olympic Champion", "Pole Vaulter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Armand_Duplantis_wins_the_Pole_Vault_at_the_2026_Wanda_Diamond_League%E2%80%99s_Weltklasse_Z%C3%BCrich_athletics_competition.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Armand_Duplantis_wins_the_Pole_Vault_at_the_2026_Wanda_Diamond_League%E2%80%99s_Weltklasse_Z%C3%BCrich_athletics_competition.jpg"
+imageCredit: "Quejaytee, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mondo_Duplantis"
 lastUpdated: "2026-02-26"

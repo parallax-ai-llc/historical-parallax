@@ -6,6 +6,8 @@ death: "2005-04-11"
 nationality: "American"
 occupation: ["Microbiologist", "Vaccinologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Hilleman-Walter-Reed.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHilleman-Walter-Reed.jpeg"
+imageCredit: "Walter Reed Army Medical Center, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maurice_Hilleman"
 lastUpdated: "2026-02-21"

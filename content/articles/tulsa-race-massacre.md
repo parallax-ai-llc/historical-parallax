@@ -9,6 +9,9 @@ outcome: "Complete destruction of 35 blocks, Generational wealth wiped out, Deca
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tulsa_race_massacre"
 lastUpdated: "2026-12-19"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Tulsa_Aftermath.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tulsa_Aftermath.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 ---
 
 ## 1. Introduction: The Hidden Holocaust

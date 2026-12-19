@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Controversial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Madison_Ave_Jordan_Neely_protest_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMadison_Ave_Jordan_Neely_protest_01.jpg"
+imageCredit: "Legoktm, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daniel_Penny"
 lastUpdated: "2026-02-26"

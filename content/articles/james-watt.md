@@ -6,6 +6,8 @@ death: "1819-08-25"
 nationality: "Scotland"
 occupation: ["Inventor", "Mechanical Engineer", "Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/48/Watt_James_von_Breda.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWatt_James_von_Breda.jpg"
+imageCredit: "Carl Frederik von Breda, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Watt"
 lastUpdated: "2025-12-28"

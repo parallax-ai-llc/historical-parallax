@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "French"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Jean-Marie_Lehn_par_Claude_Truong-Ngoc_octobre_2018.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJean-Marie_Lehn_par_Claude_Truong-Ngoc_octobre_2018.jpg"
+imageCredit: "Photo Claude TRUONG-NGOC, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean-Marie_Lehn"
 lastUpdated: "2026-02-21"

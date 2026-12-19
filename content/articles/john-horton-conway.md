@@ -6,6 +6,8 @@ death: "2020-04-11"
 nationality: "English"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/04/John_H_Conway_2005_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_H_Conway_2005_(cropped).jpg"
+imageCredit: "\"Thane Plambeck\", CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Horton_Conway"
 lastUpdated: "2026-02-21"

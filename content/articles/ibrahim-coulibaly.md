@@ -5,7 +5,9 @@ birth: "1963-01-01"
 death: "2011-04-26"
 nationality: "Ivory Coast"
 occupation: ["Warlord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/IBRAHIMA_COULIBALY_dit_MAJOR_IB.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:IBRAHIMA_COULIBALY_dit_MAJOR_IB.JPG"
+imageCredit: "KOFIKOFI, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ibrahim_Coulibaly"
 lastUpdated: "2026-02-26"

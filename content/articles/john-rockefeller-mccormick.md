@@ -5,7 +5,9 @@ birth: "1839-02-15"
 death: "1884-05-13"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2d/Edith_Rockefeller_032_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Edith_Rockefeller_032_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Rockefeller_McCormick"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1965-04-10"
 death: "Unknown"
 nationality: "Burkinabe-German"
 occupation: ["Architect"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d0/Francis_Kere%2C_2019_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Francis_Kere%2C_2019_(cropped).jpg"
+imageCredit: "Astrid Eckert, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diebedo_Francis_Kere"
 lastUpdated: "2026-02-21"

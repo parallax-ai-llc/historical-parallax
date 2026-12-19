@@ -5,7 +5,9 @@ birth: "1946-10-14"
 death: "Unknown"
 nationality: "Central African Republic"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/df/Fran%C3%A7ois_Boziz%C3%A9_2007-10-26.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Boziz%C3%A9_2007-10-26.jpg"
+imageCredit: "UNDP | hdptcar, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Boziz%C3%A9"
 lastUpdated: "2026-02-26"

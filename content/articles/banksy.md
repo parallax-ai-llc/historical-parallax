@@ -4,7 +4,9 @@ name: "Banksy"
 birth: "1974-07-28"
 nationality: "England"
 occupation: ["Street Artist", "Political Activist", "Film Director"]
-image: "https://upload.wikimedia.org/wikipedia/en/6/6e/Banksy.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/84/Image_of_Banksy_street_art_in_Walthamstow%2C_London.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Image_of_Banksy_street_art_in_Walthamstow%2C_London.jpg"
+imageCredit: "Panicshouter, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Banksy"
 lastUpdated: "2025-12-29"

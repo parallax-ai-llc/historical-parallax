@@ -6,6 +6,9 @@ occupation: ["Conductor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Valery_Gergiev"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Valery_Gergiev_David_Shankbone_2010.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Valery_Gergiev_David_Shankbone_2010.jpg"
+imageCredit: "David Shankbone, CC BY 3.0"
 ---
 
 ## Summary

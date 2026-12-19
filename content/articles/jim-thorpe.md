@@ -6,6 +6,8 @@ death: "1953-03-28"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Football Player", "Baseball Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/64/Jim_Thorpe_1913b-cr.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJim_Thorpe_1913b-cr.jpg"
+imageCredit: "Underwood &amp; Underwood, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jim_Thorpe"
 lastUpdated: "2026-02-21"

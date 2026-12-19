@@ -6,6 +6,8 @@ death: "1855-01-08"
 nationality: "Indonesia (Java War leader)"
 occupation: ["Prince", "Military Commander", "Islamic Leader", "Nobleman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Raden_Saleh_-_Diponegoro_arrest.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARaden_Saleh_-_Diponegoro_arrest.jpg"
+imageCredit: "Raden Saleh, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diponegoro"
 lastUpdated: "2025-12-20"

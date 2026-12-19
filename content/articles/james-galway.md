@@ -6,6 +6,9 @@ occupation: ["Flutist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Galway"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7f/JamesGalway.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:JamesGalway.jpg"
+imageCredit: "Shtue, CC BY 3.0"
 ---
 
 ## Summary

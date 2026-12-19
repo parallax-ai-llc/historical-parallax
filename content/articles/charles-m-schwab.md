@@ -6,6 +6,8 @@ death: "1939-09-18"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/08/Charles_M._Schwab_cph.3b33668.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_M._Schwab_cph.3b33668.jpg"
+imageCredit: "Pirie MacDonald, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_M._Schwab"
 lastUpdated: "2026-02-21"

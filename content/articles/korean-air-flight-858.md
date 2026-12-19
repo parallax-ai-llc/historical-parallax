@@ -6,6 +6,8 @@ death: "1987-11-29"
 nationality: "North Korea"
 occupation: ["State Terrorism"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Korean_Air_HL7406_Boeing_707-3B5C_at_Nagoya_Airport%2C_October_1987.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKorean_Air_HL7406_Boeing_707-3B5C_at_Nagoya_Airport%2C_October_1987.jpg"
+imageCredit: "ハミングバードさん, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Korean_Air_Flight_858"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1892-01-22"
 death: "1986-04-17"
 nationality: "French"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Dassault%2C_Marcel_-_4728420593.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dassault%2C_Marcel_-_4728420593.jpg"
+imageCredit: "SDASM Archives, No restrictions"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marcel_Dassault"
 lastUpdated: "2026-02-21"

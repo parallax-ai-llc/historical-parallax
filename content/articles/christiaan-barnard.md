@@ -6,6 +6,8 @@ death: "2001-09-02"
 nationality: "South African"
 occupation: ["Surgeon"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Heart_transplant_pioneer_Barnard_here_on_Visit_%28FL61733185%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHeart_transplant_pioneer_Barnard_here_on_Visit_(FL61733185).jpg"
+imageCredit: "IPPA photographer, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Christiaan_Barnard"
 lastUpdated: "2026-02-21"

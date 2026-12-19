@@ -5,7 +5,9 @@ birth: "1921-01-01"
 death: "1986-05-27"
 nationality: "Palestinian-American"
 occupation: ["Scholar", "Philosopher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/70/Ismail_al-Faruqi_in_Kenosha_News_May_28_1986_p._3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ismail_al-Faruqi_in_Kenosha_News_May_28_1986_p._3.jpg"
+imageCredit: "UPI Photo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ismail_al-Faruqi"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Germany"
 occupation: ["Corporate Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Thalidomide_effects.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThalidomide_effects.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thalidomide_Scandal"
 lastUpdated: "2026-02-26"

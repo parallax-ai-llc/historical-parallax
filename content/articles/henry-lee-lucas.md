@@ -6,6 +6,8 @@ death: "2001-03-12"
 nationality: "United States"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Henry_Lee_Lucas_arrives_at_Texas_courthouse_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHenry_Lee_Lucas_arrives_at_Texas_courthouse_(cropped).jpg"
+imageCredit: "UPI Wirephoto, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_Lee_Lucas"
 lastUpdated: "2026-02-21"

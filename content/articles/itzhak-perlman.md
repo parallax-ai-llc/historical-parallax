@@ -5,7 +5,9 @@ birth: "1945-08-31"
 death: "Unknown"
 nationality: "Israeli-American"
 occupation: ["Violinist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Itzhak_Perlman_violinist_1984.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Itzhak_Perlman_violinist_1984.jpg"
+imageCredit: "Kenneth C. Zirkel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Itzhak_Perlman"
 lastUpdated: "2026-02-21"

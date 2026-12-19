@@ -5,7 +5,9 @@ birth: "1941-06-05"
 death: "Unknown"
 nationality: "Argentine"
 occupation: ["Pianist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/95/Martha_argerich_photo_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Martha_argerich_photo_(cropped).jpg"
+imageCredit: "Presidencia de la Nación Argentina, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Martha_Argerich"
 lastUpdated: "2026-02-21"

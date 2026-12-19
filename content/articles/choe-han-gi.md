@@ -6,6 +6,8 @@ death: "1877-01-01"
 nationality: "Korean"
 occupation: ["Philosopher", "Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ac/Choe_Han-gi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChoe_Han-gi.jpg"
+imageCredit: "Judokitty, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Choe_Han-gi"
 lastUpdated: "2026-02-21"

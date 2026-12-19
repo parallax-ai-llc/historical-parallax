@@ -6,6 +6,8 @@ death: "2019-10-03"
 nationality: "France"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a3/Map_of_%C3%8Ele_de_la_Cit%C3%A9_-_OpenStreetMap_2015.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMap_of_%C3%8Ele_de_la_Cit%C3%A9_-_OpenStreetMap_2015.svg"
+imageCredit: "Paris 16 and OpenStreetMap contributors, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Micka%C3%ABl_Harpon"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1837-03-31"
 nationality: "England"
 occupation: ["Landscape Painter", "Artist", "Draughtsman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b0/John_Constable_by_Ramsay_Richard_Reinagle.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Constable_by_Ramsay_Richard_Reinagle.jpg"
+imageCredit: "Ramsay Richard Reinagle, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Constable"
 lastUpdated: "2025-12-29"

@@ -6,6 +6,8 @@ death: "0275-01-01"
 nationality: "Greece"
 occupation: ["Philosopher", "Teacher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Pyrrho_in_Thomas_Stanley_History_of_Philosophy.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APyrrho_in_Thomas_Stanley_History_of_Philosophy.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pyrrho"
 lastUpdated: "2025-12-29"

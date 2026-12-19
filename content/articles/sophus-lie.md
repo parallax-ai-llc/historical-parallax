@@ -5,7 +5,9 @@ birth: "1842-12-17"
 death: "1899-02-18"
 nationality: "Norwegian"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a3/Portrett_av_Sophus_Lie.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portrett_av_Sophus_Lie.jpg"
+imageCredit: "L. Szaciński (Christiania), No restrictions"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sophus_Lie"
 lastUpdated: "2026-02-21"

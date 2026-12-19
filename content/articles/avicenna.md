@@ -6,6 +6,8 @@ death: "1037-01-01"
 nationality: "Persian"
 occupation: ["Physician", "Philosopher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1a/Avicenna_Bust%2C_left_profile_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAvicenna_Bust%2C_left_profile_(cropped).jpg"
+imageCredit: "National Library of Medicine, No restrictions"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Avicenna"
 lastUpdated: "2026-02-26"

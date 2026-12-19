@@ -6,6 +6,8 @@ death: "2013-06-27"
 nationality: "French"
 occupation: ["Athlete", "Olympic Champion", "Marathon Runner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/Alain_Mimoun.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlain_Mimoun.jpg"
+imageCredit: "Christophe95, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alain_Mimoun"
 lastUpdated: "2026-02-26"

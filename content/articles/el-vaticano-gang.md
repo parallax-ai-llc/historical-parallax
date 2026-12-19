@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Colombia"
 occupation: ["Organized Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/33/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador_junio_2024.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndr%C3%A9s_Manuel_L%C3%B3pez_Obrador_junio_2024.jpg"
+imageCredit: "EneasMx, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/El_Vaticano_Gang"
 lastUpdated: "2026-02-26"

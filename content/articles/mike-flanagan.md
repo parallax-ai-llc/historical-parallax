@@ -6,6 +6,9 @@ occupation: ["Film Director", "Screenwriter", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mike_Flanagan_(filmmaker)"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/89/2026_Toronto_International_Film_Festival_-_%22Carrie%22_Premiere_14_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2026_Toronto_International_Film_Festival_-_%22Carrie%22_Premiere_14_(cropped).jpg"
+imageCredit: "Gabriel Hutchinson, CC BY-SA 4.0"
 ---
 
 ## Summary

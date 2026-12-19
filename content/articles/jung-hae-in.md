@@ -6,6 +6,9 @@ occupation: ["Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jung_Hae-in"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Jung_Hae-in_at_Bvlgari_event_in_March_2025_02.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jung_Hae-in_at_Bvlgari_event_in_March_2025_02.jpg"
+imageCredit: "K-POPIT 케이팝잇, CC BY 3.0"
 ---
 
 ## Summary

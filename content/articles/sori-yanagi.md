@@ -5,7 +5,9 @@ birth: "1915-06-29"
 death: "2011-12-25"
 nationality: "Japanese"
 occupation: ["Designer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Yanagi_Sori.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yanagi_Sori.jpg"
+imageCredit: "朝日新聞社, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sori_Yanagi"
 lastUpdated: "2026-02-21"

@@ -5,6 +5,8 @@ date: "1997-08-31"
 location: "Paris, France"
 category: ["Historical Mystery", "Royal Death", "Conspiracy Theories", "Tragic Accident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Diana%2C_Princess_of_Wales_1997.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADiana%2C_Princess_of_Wales_1997.jpg"
+imageCredit: "John Mathew Smith &amp; www.celebrity-photos.com from Laurel Maryland, USA, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Death_of_Diana,_Princess_of_Wales"
 lastUpdated: "2025-12-21"

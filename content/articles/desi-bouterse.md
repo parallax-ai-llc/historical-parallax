@@ -5,7 +5,9 @@ birth: "1945-10-13"
 death: "Unknown"
 nationality: "Suriname"
 occupation: ["Drug Lord", "Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d7/%D0%94%D0%B5%D0%B7%D0%B8_%D0%91%D0%B0%D1%83%D1%82%D0%B5%D1%80%D1%81%D0%B5.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B5%D0%B7%D0%B8_%D0%91%D0%B0%D1%83%D1%82%D0%B5%D1%80%D1%81%D0%B5.jpg"
+imageCredit: "Cabinet of the President of the Republic of Suriname, Copyrighted free use"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Desi_Bouterse"
 lastUpdated: "2026-02-21"

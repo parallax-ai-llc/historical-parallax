@@ -6,6 +6,8 @@ death: "1922-07-21"
 nationality: "Ottoman Empire"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8b/Djemal_Pasha2.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADjemal_Pasha2.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cemal_Pasha"
 lastUpdated: "2026-02-26"

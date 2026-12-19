@@ -8,6 +8,8 @@ category: ["Economic Crisis", "20th Century", "Global", "Finance"]
 duration: "1929-1939"
 impact: "Peak unemployment 25% (USA); GDP fell 30%+"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Lange-MigrantMother02.jpg/800px-Lange-MigrantMother02.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALange-MigrantMother02.jpg"
+imageCredit: "Dorothea Lange, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Great_Depression"
 lastUpdated: "2025-12-22"

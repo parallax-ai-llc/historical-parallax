@@ -5,7 +5,9 @@ birth: "1957-03-11"
 death: "2020-01-03"
 nationality: "Iran"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/87/Qasem_Soleimani_with_Zolfaghar_Order.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Qasem_Soleimani_with_Zolfaghar_Order.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Qasem_Soleimani"
 lastUpdated: "2026-02-26"

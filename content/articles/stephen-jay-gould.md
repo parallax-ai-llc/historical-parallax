@@ -5,7 +5,9 @@ birth: "1941-09-10"
 death: "2002-05-20"
 nationality: "American"
 occupation: ["Paleontologist", "Evolutionary Biologist", "Science Writer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/38/SJ_Gould_1985_Flamingos_Smile_Jacket_Photo_by_Eric_Taylor.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:SJ_Gould_1985_Flamingos_Smile_Jacket_Photo_by_Eric_Taylor.png"
+imageCredit: "Eric Taylor, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stephen_Jay_Gould"
 lastUpdated: "2026-02-21"

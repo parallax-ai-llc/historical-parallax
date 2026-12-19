@@ -5,7 +5,9 @@ birth: "1934-01-11"
 death: "Unknown"
 nationality: "British"
 occupation: ["Computer Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Sir_Tony_Hoare_IMG_5125.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sir_Tony_Hoare_IMG_5125.jpg"
+imageCredit: "Rama, CC BY-SA 2.0 fr"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tony_Hoare"
 lastUpdated: "2026-02-21"

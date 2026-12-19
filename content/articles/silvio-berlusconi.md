@@ -6,6 +6,8 @@ death: "2023-06-12"
 nationality: "Italy"
 occupation: ["Businessman", "Media Magnate", "Politician", "Prime Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Silvio_Berlusconi_2010.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASilvio_Berlusconi_2010.jpg"
+imageCredit: "RaminusFalcon, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Silvio_Berlusconi"
 lastUpdated: "2025-12-21"

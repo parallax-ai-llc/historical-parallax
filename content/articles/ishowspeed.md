@@ -6,6 +6,9 @@ occupation: ["Streamer", "Content Creator", "Singer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/IShowSpeed"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/IShowSpeed_at_Chinatown_%28Portrait%29_04.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:IShowSpeed_at_Chinatown_(Portrait)_04.jpg"
+imageCredit: "Chin Yu Chu, CC BY-SA 2.0"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "1648-02-28"
 nationality: "Denmark"
 occupation: ["King of Denmark and Norway", "Duke of Holstein and Schleswig", "Military Commander", "Architect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Christian_IV_Pieter_Isaacsz_1612.jpg/800px-Christian_IV_Pieter_Isaacsz_1612.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChristian_IV_Pieter_Isaacsz_1612.jpg"
+imageCredit: "Pieter Isaacsz, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Christian_IV_of_Denmark"
 lastUpdated: "2025-12-25"

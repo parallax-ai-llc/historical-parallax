@@ -5,7 +5,9 @@ birth: "0337-01-01"
 death: "0422-01-01"
 nationality: "Chinese"
 occupation: ["Explorer", "Scholar", "Monk"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Faxian_statue_in_Maritime_Experiential_Museum_%26_Aquarium_Singapore.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Faxian_statue_in_Maritime_Experiential_Museum_%26_Aquarium_Singapore.jpg"
+imageCredit: "Ms Sarah Welch, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Faxian"
 lastUpdated: "2026-02-21"

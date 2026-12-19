@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Japan"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/IMTFE_court_chamber_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:IMTFE_court_chamber_2.jpg"
+imageCredit: "The Occupation administration, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tokyo_War_Crimes_Trials"
 lastUpdated: "2026-02-26"

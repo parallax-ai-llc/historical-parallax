@@ -8,6 +8,8 @@ category: ["Economic Crisis", "17th Century", "Europe", "Bubble"]
 duration: "1634-1637"
 impact: "First recorded speculative bubble; prices crashed 90%+"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Semper_Augustus_Tulip_17th_century.jpg/800px-Semper_Augustus_Tulip_17th_century.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASemper_Augustus_Tulip_17th_century.jpg"
+imageCredit: "Unknown artistUnknown artist, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tulip_mania"
 lastUpdated: "2025-12-22"

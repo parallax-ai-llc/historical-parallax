@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Brazilian"
 occupation: ["Athlete", "MMA Fighter", "Martial Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Royce_Gracie_Photo_Pose_4975753_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Royce_Gracie_Photo_Pose_4975753_(cropped).jpg"
+imageCredit: "Sgt. Malcolm Cohens-Ashley, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Royce_Gracie"
 lastUpdated: "2026-02-26"

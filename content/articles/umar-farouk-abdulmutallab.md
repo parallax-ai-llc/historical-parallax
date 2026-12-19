@@ -5,7 +5,9 @@ birth: "1986-12-22"
 death: "N/A (Imprisoned)"
 nationality: "Nigeria"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/UmarFarouk.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:UmarFarouk.jpg"
+imageCredit: "United States Marshals Service, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Umar_Farouk_Abdulmutallab"
 lastUpdated: "2026-02-26"

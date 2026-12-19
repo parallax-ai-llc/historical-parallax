@@ -5,7 +5,9 @@ birth: "1952-12-31"
 death: "2020-09-06"
 nationality: "New Zealander"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/Vaughan_Jones_2018_%28cropped%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vaughan_Jones_2018_(cropped).JPG"
+imageCredit: "George Bergman, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vaughan_Jones"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1894-03-25"
 death: "1979-03-30"
 nationality: "Serbian"
 occupation: ["Monk", "Theologian"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/53/%D0%9F%D1%80%D0%BE%D1%84._%D0%B4%D1%80_%D0%88%D1%83%D1%81%D1%82%D0%B8%D0%BD_%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%BE%D1%84._%D0%B4%D1%80_%D0%88%D1%83%D1%81%D1%82%D0%B8%D0%BD_%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Justin_Popovi%C4%87"
 lastUpdated: "2026-02-21"

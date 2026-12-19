@@ -6,6 +6,8 @@ death: "2016-10-13"
 nationality: "Thailand"
 occupation: ["King", "Musician", "Photographer", "Inventor", "Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/King_Bhumibol_Adulyadej_2010-9-29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKing_Bhumibol_Adulyadej_2010-9-29.jpg"
+imageCredit: "Bhumibol_Adulyadej_2010-9-29.jpg: Government of Thailand derivative work: 2T, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bhumibol_Adulyadej"
 lastUpdated: "2025-12-23"

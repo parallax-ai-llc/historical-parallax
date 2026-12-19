@@ -5,7 +5,9 @@ birth: "1891-11-07"
 death: "1938-03-15"
 nationality: "Soviet Union"
 occupation: ["Mass Murderer", "Secret Police Chief"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/92/1936_genrich_grigorijewitsch_jagoda_%28cropped%29%28b%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:1936_genrich_grigorijewitsch_jagoda_(cropped)(b).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Genrikh_Yagoda"
 lastUpdated: "2026-02-26"

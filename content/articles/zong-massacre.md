@@ -5,7 +5,9 @@ birth: "1781-11-29"
 death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Criminal Incident"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/26/Slave-ship.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Slave-ship.jpg"
+imageCredit: "J. M. W. Turner, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zong_Massacre"
 lastUpdated: "2026-02-26"

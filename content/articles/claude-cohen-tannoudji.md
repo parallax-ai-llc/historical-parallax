@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "French-Algerian"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Claude_Cohen-Tannoudji_%28cropped%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AClaude_Cohen-Tannoudji_(cropped).JPG"
+imageCredit: "Amir Bernat, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Claude_Cohen-Tannoudji"
 lastUpdated: "2026-02-26"

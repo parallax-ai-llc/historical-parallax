@@ -6,6 +6,9 @@ occupation: ["Rapper", "Singer", "Songwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lil_Nas_X"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Lil_Nas_X_Talks_About_Gaining_His_Father%27s_Acceptance%2C_Growing_Up_in_Atlanta%2C_%26_FINDING_HIMSELF_7-32_screenshot_%28headshot%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lil_Nas_X_Talks_About_Gaining_His_Father's_Acceptance%2C_Growing_Up_in_Atlanta%2C_%26_FINDING_HIMSELF_7-32_screenshot_(headshot).jpg"
+imageCredit: "HOTSPOTATL, CC BY 3.0"
 ---
 
 ## Summary

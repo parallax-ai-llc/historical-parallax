@@ -5,7 +5,9 @@ birth: "1996-12-19"
 death: "Unknown"
 nationality: "Dutch"
 occupation: ["Athlete", "Paralympic Champion", "Wheelchair Tennis Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/18/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Diede_de_Groot_-_240422_184135_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Diede_de_Groot_-_240422_184135_(cropped).jpg"
+imageCredit: "Barcex, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diede_de_Groot"
 lastUpdated: "2026-02-26"

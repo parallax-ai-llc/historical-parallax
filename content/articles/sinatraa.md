@@ -6,6 +6,9 @@ occupation: ["Esports Player", "Valorant Pro", "Streamer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sinatraa"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/29/Sinatraa_at_OWWC_2018_-_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sinatraa_at_OWWC_2018_-_cropped.jpg"
+imageCredit: "File:Sinatraa at OWWC 2018.jpg: Play Overwatch, CC BY 3.0"
 ---
 
 ## Summary

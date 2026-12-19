@@ -6,6 +6,8 @@ death: "1917-07-27"
 nationality: "Swiss"
 occupation: ["Surgeon"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/13/Emil_Theodor_Kocher_%28slight_3x4_crop%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmil_Theodor_Kocher_(slight_3x4_crop).jpg"
+imageCredit: "User Magnus Manske on en.wikipedia; Unknown photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theodor_Kocher"
 lastUpdated: "2026-02-21"

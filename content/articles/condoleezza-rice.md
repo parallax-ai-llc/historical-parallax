@@ -12,6 +12,8 @@ occupation:
     "National Security Advisor",
   ]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Condoleezza_Rice_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACondoleezza_Rice_cropped.jpg"
+imageCredit: "Department of State, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Condoleezza_Rice"
 lastUpdated: "2025-12-20"

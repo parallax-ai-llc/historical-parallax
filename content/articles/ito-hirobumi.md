@@ -6,6 +6,8 @@ death: "1909-10-26"
 nationality: "Japan"
 occupation: ["Statesman", "Prime Minister", "Politician", "Constitutional Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Ito_Hirobumi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIto_Hirobumi.jpg"
+imageCredit: "Unknown photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/It%C5%8D_Hirobumi"
 lastUpdated: "2025-12-21"

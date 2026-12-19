@@ -6,6 +6,8 @@ death: "2025-04-22"
 nationality: "India"
 occupation: ["Terrorist Attack", "Mass Shooting"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Baisaran_Valley_Kashmir24102023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Baisaran_Valley_Kashmir24102023.jpg"
+imageCredit: "Hellohappy, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2025_Pahalgam_attack"
 lastUpdated: "2026-10-02"

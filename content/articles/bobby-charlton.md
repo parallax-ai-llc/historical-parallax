@@ -5,7 +5,9 @@ birth: "1937-10-11"
 death: "2023-10-21"
 nationality: "English"
 occupation: ["Athlete", "Football Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/09/LondonHouseAmsterdam1966_Bobby_Charlton.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:LondonHouseAmsterdam1966_Bobby_Charlton.jpg"
+imageCredit: "ANEFO, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bobby_Charlton"
 lastUpdated: "2026-02-26"

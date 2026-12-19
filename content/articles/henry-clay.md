@@ -14,6 +14,8 @@ occupation:
     "U.S. Senator",
   ]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Henry_Clay.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHenry_Clay.JPG"
+imageCredit: "Matthew Harris Jouett, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_Clay"
 lastUpdated: "2025-12-20"

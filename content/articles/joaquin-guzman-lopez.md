@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mexico"
 occupation: ["Drug Lord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Wanted_Poster%2C_Joaquin_Guzman_Lopez_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWanted_Poster%2C_Joaquin_Guzman_Lopez_(cropped).png"
+imageCredit: "U.S. State Department, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joaquin_Guzman_Lopez"
 lastUpdated: "2026-02-26"

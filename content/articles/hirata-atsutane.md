@@ -5,7 +5,9 @@ birth: "1776-10-06"
 death: "1843-11-02"
 nationality: "Japanese"
 occupation: ["Scholar", "Theologian"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Hirata_Atsutane_Jigazo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hirata_Atsutane_Jigazo.jpg"
+imageCredit: "Hirata Atsutane, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hirata_Atsutane"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1922-04-01"
 nationality: "Austria-Hungary"
 occupation: ["Emperor of Austria", "King of Hungary", "Military Commander", "Catholic Monarch"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/42/Emperor_karl_of_austria-hungary_1917.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmperor_karl_of_austria-hungary_1917.png"
+imageCredit: "Wenzl Weis, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_I_of_Austria"
 lastUpdated: "2025-12-20"

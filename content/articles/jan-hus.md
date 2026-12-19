@@ -6,6 +6,8 @@ death: "1415-07-06"
 nationality: "Czech Republic"
 occupation: ["Theologian", "Priest", "Reformer", "Academic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Jan_Hus_at_the_Stake.jpg/800px-Jan_Hus_at_the_Stake.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJan_Hus_at_the_Stake.jpg"
+imageCredit: "Janíček Zmilelý z Písku, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jan_Hus"
 lastUpdated: "2025-12-25"

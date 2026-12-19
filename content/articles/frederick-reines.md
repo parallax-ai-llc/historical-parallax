@@ -6,6 +6,8 @@ death: "1998-08-26"
 nationality: "American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Frederick_Reines%2C_early_1950s.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFrederick_Reines%2C_early_1950s.jpg"
+imageCredit: "Los Alamos National Laboratory, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frederick_Reines"
 lastUpdated: "2026-12-19"

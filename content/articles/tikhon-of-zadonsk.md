@@ -5,7 +5,9 @@ birth: "1724-01-01"
 death: "1783-08-13"
 nationality: "Russian"
 occupation: ["Bishop", "Theologian", "Saint"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/db/NH-TihonZadonsky-sait.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:NH-TihonZadonsky-sait.JPG"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tikhon_of_Zadonsk"
 lastUpdated: "2026-02-21"

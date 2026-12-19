@@ -5,7 +5,9 @@ birth: "1861-04-26"
 death: "1919-04-24"
 nationality: "Chinese"
 occupation: ["Railroad engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/81/1918%E5%B9%B4%E8%A9%B9%E5%A4%A9%E4%BD%91.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:1918%E5%B9%B4%E8%A9%B9%E5%A4%A9%E4%BD%91.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhan_Tianyou"
 lastUpdated: "2026-02-21"

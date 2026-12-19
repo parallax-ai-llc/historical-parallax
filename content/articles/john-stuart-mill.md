@@ -6,6 +6,8 @@ death: "1873-05-07"
 nationality: "England"
 occupation: ["Philosopher", "Political Economist", "Member of Parliament", "Civil Servant", "Political Theorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/99/John_Stuart_Mill_by_London_Stereoscopic_Company%2C_c1870.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Stuart_Mill_by_London_Stereoscopic_Company%2C_c1870.jpg"
+imageCredit: "London Stereoscopic Company, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Stuart_Mill"
 lastUpdated: "2025-12-29"

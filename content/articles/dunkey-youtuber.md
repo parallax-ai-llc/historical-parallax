@@ -4,6 +4,8 @@ birth: "1990-01-30"
 nationality: "American"
 occupation: ["YouTuber", "Gaming Commentator", "Content Creator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Videogamedunkey_%28Jason_Gastrow%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVideogamedunkey_(Jason_Gastrow).jpg"
+imageCredit: "@CraigsCornerStudios, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dunkey"
 lastUpdated: "2026-03-12"

@@ -5,7 +5,9 @@ birth: "1944-01-01"
 death: "2001-11-15"
 nationality: "Egypt"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/85/Atef.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Atef.jpg"
+imageCredit: "This image or file is a work of a Federal Bureau of Investigation employee, taken or made as part of that person's offic, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mohammed_Atef"
 lastUpdated: "2026-02-26"

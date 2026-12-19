@@ -5,7 +5,9 @@ birth: "1080-01-01"
 death: "1134-06-06"
 nationality: "German"
 occupation: ["Archbishop", "Religious Founder"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/SSACRAM_62.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:SSACRAM_62.JPG"
+imageCredit: "Carolus, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Norbert_of_Xanten"
 lastUpdated: "2026-02-21"

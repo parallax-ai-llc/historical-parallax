@@ -6,6 +6,8 @@ death: "2019-04-13"
 nationality: "American"
 occupation: ["Neuroscientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/Paul_Greengard.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaul_Greengard.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Greengard"
 lastUpdated: "2026-02-26"

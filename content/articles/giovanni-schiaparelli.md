@@ -5,7 +5,9 @@ birth: "1835-03-14"
 death: "1910-07-04"
 nationality: "Italian"
 occupation: ["Astronomer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Giovanni_Schiaparelli_1890s.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Giovanni_Schiaparelli_1890s.jpg"
+imageCredit: "Unknown (Mondadori Publishers), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giovanni_Schiaparelli"
 lastUpdated: "2026-02-21"

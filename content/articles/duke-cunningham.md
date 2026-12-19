@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2d/Duke_Cunningham%2C_1992.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADuke_Cunningham%2C_1992.jpg"
+imageCredit: "United States Congress, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Duke_Cunningham"
 lastUpdated: "2026-02-26"

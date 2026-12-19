@@ -6,6 +6,8 @@ death: "1833-08-28"
 nationality: "United Kingdom"
 occupation: ["Historical Event", "Social Movement", "Abolition"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Coat_of_Arms_of_the_United_Kingdom_%281816-1837%29.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACoat_of_Arms_of_the_United_Kingdom_(1816-1837).svg"
+imageCredit: "Sodacan, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abolition_of_Slavery_British"
 lastUpdated: "2026-02-21"

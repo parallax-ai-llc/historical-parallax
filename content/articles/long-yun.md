@@ -6,6 +6,8 @@ death: "1962-06-27"
 nationality: "China"
 occupation: ["Military Commander", "Politician", "Warlord", "Provincial Governor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Long_Yun.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALong_Yun.jpg"
+imageCredit: "Unknown; scanned by 天竺鼠 10:54, 19 August 2009 (UTC), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Long_Yun"
 lastUpdated: "2026-01-07"

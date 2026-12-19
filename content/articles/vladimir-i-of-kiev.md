@@ -6,6 +6,8 @@ death: "1015-07-15"
 nationality: "Kievan Rus"
 occupation: ["Grand Prince", "Saint"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/11/Coin_of_Vladimir_the_Great.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACoin_of_Vladimir_the_Great.JPG"
+imageCredit: "Влад Федченко, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vladimir_I_of_Kiev"
 lastUpdated: "2026-02-21"

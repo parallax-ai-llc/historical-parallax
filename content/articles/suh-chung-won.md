@@ -5,7 +5,9 @@ birth: "1942-01-01"
 death: "Unknown"
 nationality: "South Korean"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/62/Star%EC%97%B0%EC%98%88%EC%9D%B8_%EC%8B%9C%EB%AF%BC%EB%B4%89%EC%82%AC%EB%8B%A8_%EB%B0%9C%EB%8C%80%EC%8B%9D%EC%97%90_%EC%9E%88%EB%8A%94_%EC%84%9C%EC%B2%AD%EC%9B%90.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Star%EC%97%B0%EC%98%88%EC%9D%B8_%EC%8B%9C%EB%AF%BC%EB%B4%89%EC%82%AC%EB%8B%A8_%EB%B0%9C%EB%8C%80%EC%8B%9D%EC%97%90_%EC%9E%88%EB%8A%94_%EC%84%9C%EC%B2%AD%EC%9B%90.png"
+imageCredit: "sangwoong lee, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Suh_Chung-won"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Spanish-Swiss"
 occupation: ["Architect", "Engineer", "Sculptor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Santiago_Calatrava_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASantiago_Calatrava_(cropped).jpg"
+imageCredit: "Wilson Center, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Santiago_Calatrava"
 lastUpdated: "2026-02-21"

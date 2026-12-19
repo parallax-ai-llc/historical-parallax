@@ -5,7 +5,9 @@ birth: "1314-06-23"
 death: "1314-06-24"
 nationality: "Scotland"
 occupation: ["Historical Event", "Battle", "Medieval War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Battle_of_Bannockburn.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Battle_of_Bannockburn.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Bannockburn"
 lastUpdated: "2026-02-21"

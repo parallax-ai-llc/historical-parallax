@@ -6,6 +6,8 @@ death: "1849-10-07"
 nationality: "United States"
 occupation: ["Writer", "Poet", "Literary Critic", "Editor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Edgar_Allan_Poe%2C_circa_1849%2C_restored%2C_squared_off.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Edgar_Allan_Poe%2C_circa_1849%2C_restored%2C_squared_off.jpg"
+imageCredit: "Unknown authorUnknown author; Restored by Yann Forget and Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edgar_Allan_Poe"
 lastUpdated: "2025-12-30"

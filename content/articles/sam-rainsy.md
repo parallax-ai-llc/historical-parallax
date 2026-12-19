@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Cambodia"
 occupation: ["Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/af/Sam_Rainsy.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASam_Rainsy.jpg"
+imageCredit: "Nov Povleakhena/VOA Khmer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sam_Rainsy"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1938-10-15"
 death: "1997-08-02"
 nationality: "Nigerian"
 occupation: ["Musician", "Bandleader", "Activist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/12/Fela_Kuti_circa_1986.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fela_Kuti_circa_1986.jpg"
+imageCredit: "Distributed by Celluloid Records, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fela_Kuti"
 lastUpdated: "2026-02-21"

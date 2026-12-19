@@ -6,6 +6,8 @@ death: "1763-09-20"
 nationality: "Philippines"
 occupation: ["Military Leader", "Revolutionary", "Independence Fighter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Gabriela_Silang_Monument%2C_Ayala_Triangle%2C_Makati_City.jpg/800px-Gabriela_Silang_Monument%2C_Ayala_Triangle%2C_Makati_City.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGabriela_Silang_Monument%2C_Ayala_Triangle%2C_Makati_City.jpg"
+imageCredit: "Ralff Nestor Nacor, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gabriela_Silang"
 lastUpdated: "2025-01-15"

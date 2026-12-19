@@ -6,6 +6,8 @@ death: "1934-01-09"
 nationality: "Japanese"
 occupation: ["Physician", "Medical researcher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ac/Hashimoto_photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHashimoto_photo.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hashimoto_Hakaru"
 lastUpdated: "2026-02-21"

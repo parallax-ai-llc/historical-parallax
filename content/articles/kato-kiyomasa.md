@@ -6,6 +6,8 @@ death: "1611-08-02"
 nationality: "Japan"
 occupation: ["Daimyo", "Military Commander", "Castle Builder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Kat%C5%8D_Kiyomasa.jpg/800px-Kat%C5%8D_Kiyomasa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKat%C5%8D_Kiyomasa.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kat%C5%8D_Kiyomasa"
 lastUpdated: "2026-01-08"

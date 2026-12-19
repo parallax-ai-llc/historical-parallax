@@ -5,6 +5,8 @@ birth: "1988-03-14"
 nationality: "United States"
 occupation: ["Professional Basketball Player", "Philanthropist", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Stephen_Curry_dribbling_2016_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AStephen_Curry_dribbling_2016_(cropped).jpg"
+imageCredit: "Keith Allison from Hanover, MD, USA, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stephen_Curry"
 lastUpdated: "2025-12-31"

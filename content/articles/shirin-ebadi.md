@@ -5,6 +5,8 @@ birth: "1947-06-21"
 nationality: "Iran"
 occupation: ["Lawyer", "Judge", "Human Rights Activist", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Shirin_Ebadi_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShirin_Ebadi_01.jpg"
+imageCredit: "Bengt Oberger, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shirin_Ebadi"
 lastUpdated: "2026-12-19"

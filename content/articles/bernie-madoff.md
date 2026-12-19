@@ -5,7 +5,9 @@ birth: "1938-04-29"
 death: "2021-04-14"
 nationality: "United States"
 occupation: ["Fraudster", "Financier"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f7/Bernard_Madoff_2009_mug_shot_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bernard_Madoff_2009_mug_shot_(3x4_cropped).jpg"
+imageCredit: "U.S. Department of Justice, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bernie_Madoff"
 lastUpdated: "2026-02-21"

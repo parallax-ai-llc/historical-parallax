@@ -7,6 +7,8 @@ death: "1948-12-19"
 nationality: "Indonesia"
 occupation: ["Politician", "Journalist", "Prime Minister", "Minister of Defense", "Revolutionary Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Amir_Sjarifoeddin.jpg/220px-Amir_Sjarifoeddin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAmir_Sjarifoeddin.jpg"
+imageCredit: "Fotograaf Onbekend / DLC, CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Amir_Sjarifuddin"
 lastUpdated: "2025-12-20"

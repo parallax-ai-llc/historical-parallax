@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Athlete", "Paralympic Champion", "Wheelchair Tennis Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Shingo_Kunieda_%28JPN%29_Volley.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShingo_Kunieda_(JPN)_Volley.jpg"
+imageCredit: "robbiesaurus, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shingo_Kunieda"
 lastUpdated: "2026-02-26"

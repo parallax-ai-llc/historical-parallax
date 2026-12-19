@@ -6,6 +6,8 @@ death: "2009-09-12"
 nationality: "American"
 occupation: ["Agronomist", "Plant Scientist", "Humanitarian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Norman_Borlaug%2C_2004_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANorman_Borlaug%2C_2004_(cropped).jpg"
+imageCredit: "Ben Zinner, USAID, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Norman_Borlaug"
 lastUpdated: "2026-02-21"

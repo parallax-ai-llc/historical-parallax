@@ -6,6 +6,8 @@ death: "1977-08-16"
 nationality: "United States"
 occupation: ["Singer", "Actor", "Musician", "Cultural Icon"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/99/Elvis_Presley_promoting_Jailhouse_Rock.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AElvis_Presley_promoting_Jailhouse_Rock.jpg"
+imageCredit: "Metro-Goldwyn-Mayer, Inc. Reproduction Number: LC-USZ6-2067 Location: NYWTS -- BIOG, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elvis_Presley"
 lastUpdated: "2025-12-31"

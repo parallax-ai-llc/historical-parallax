@@ -5,7 +5,9 @@ birth: "1965-02-09"
 death: "Unknown"
 nationality: "Jordanian-American"
 occupation: ["Chemist", "Materials scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Omar_Yaghi_413953_by_Christopher_Michel_1-7-2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Omar_Yaghi_413953_by_Christopher_Michel_1-7-2025.jpg"
+imageCredit: "Christopher Michel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Omar_Yaghi"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1959-01-01"
 death: "Unknown"
 nationality: "Serbia"
 occupation: ["Smuggler", "Corrupt Businessman"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/69/Cane_signature.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Cane_signature.jpg"
+imageCredit: "ReD MiLL, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stanko_Suboti%C4%87"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1931-12-11"
 death: "1990-01-19"
 nationality: "India"
 occupation: ["Cult Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Bhagwan_beweging_gekwetst_door_reclame-affiche_van_het_NRC_met_de_tekst_profeet%2C_Bestanddeelnr_933-0734-cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bhagwan_beweging_gekwetst_door_reclame-affiche_van_het_NRC_met_de_tekst_profeet%2C_Bestanddeelnr_933-0734-cropped.jpg"
+imageCredit: "Sjakkelien Vollebregt, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bhagwan_Shree_Rajneesh"
 lastUpdated: "2026-02-26"

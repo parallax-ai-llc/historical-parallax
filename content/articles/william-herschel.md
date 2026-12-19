@@ -6,6 +6,8 @@ death: "1822-08-25"
 nationality: "German-British"
 occupation: ["Astronomer", "Composer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/36/William_Herschel01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWilliam_Herschel01.jpg"
+imageCredit: "Lemuel Francis Abbott, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_Herschel"
 lastUpdated: "2026-02-21"

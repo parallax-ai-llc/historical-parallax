@@ -6,6 +6,9 @@ occupation: ["Photographer", "Fashion Photographer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mario_Testino"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Mario_testino.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mario_testino.jpg"
+imageCredit: "Walterlan Papetti, CC BY-SA 4.0"
 ---
 
 ## Summary

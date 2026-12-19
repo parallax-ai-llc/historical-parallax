@@ -6,7 +6,9 @@ birth: "1897-09-12"
 death: "1956-03-17"
 nationality: "France"
 occupation: ["Physicist", "Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/95/Ir%C3%A8ne_Joliot-Curie_working_in_1925_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ir%C3%A8ne_Joliot-Curie_working_in_1925_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ir%C3%A8ne_Joliot-Curie"
 lastUpdated: "2026-12-19"

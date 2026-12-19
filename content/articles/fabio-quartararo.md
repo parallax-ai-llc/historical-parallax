@@ -6,6 +6,9 @@ occupation: ["Racing Driver", "MotoGP Champion", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fabio_Quartararo"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/Fabio_Quartararo_at_the_2026_German_motorcycle_Grand_Prix_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fabio_Quartararo_at_the_2026_German_motorcycle_Grand_Prix_(cropped).jpg"
+imageCredit: "TeamEG00, Public domain"
 ---
 
 ## Summary

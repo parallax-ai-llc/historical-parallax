@@ -5,7 +5,9 @@ birth: "1733-10-20"
 death: "1817-06-01"
 nationality: "Japanese"
 occupation: ["Physician", "Scholar"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Sugita_Genpaku.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sugita_Genpaku.jpg"
+imageCredit: "Ishikawa Tairō, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sugita_Genpaku"
 lastUpdated: "2026-02-21"

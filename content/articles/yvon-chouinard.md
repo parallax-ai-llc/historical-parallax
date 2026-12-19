@@ -5,7 +5,9 @@ birth: "1938-11-09"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Environmentalist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Yvon_Chouinard_by_Tom_Frost.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yvon_Chouinard_by_Tom_Frost.jpg"
+imageCredit: "Tom Frost, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yvon_Chouinard"
 lastUpdated: "2026-02-21"

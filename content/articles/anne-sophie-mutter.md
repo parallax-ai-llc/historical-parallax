@@ -4,6 +4,8 @@ birth: "1963-06-29"
 nationality: "German"
 occupation: ["Violinist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e5/Anne-Sophie_Mutter_B10-13.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnne-Sophie_Mutter_B10-13.jpg"
+imageCredit: "A.Savin, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anne-Sophie_Mutter"
 lastUpdated: "2026-03-12"

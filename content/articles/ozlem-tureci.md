@@ -6,6 +6,8 @@ death: "living"
 nationality: "German"
 occupation: ["Physician", "Immunologist", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/90/Ozlem_Tureci_v1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ozlem_Tureci_v1.jpg"
+imageCredit: "BioNTech, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ozlem_Tureci"
 lastUpdated: "2026-02-21"

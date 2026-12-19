@@ -5,7 +5,9 @@ birth: "1914-12-05"
 death: "1992-03-20"
 nationality: "Italian-Brazilian"
 occupation: ["Architect", "Designer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/Lina_Bo_Bardi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lina_Bo_Bardi.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lina_Bo_Bardi"
 lastUpdated: "2026-02-21"

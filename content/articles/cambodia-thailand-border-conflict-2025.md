@@ -6,6 +6,8 @@ death: "2025-07-28"
 nationality: "Cambodia and Thailand"
 occupation: ["Armed Conflict", "Border Dispute"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Cambodia_Thailand_Locator_%28cropped%29.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACambodia_Thailand_Locator_(cropped).svg"
+imageCredit: "Original: Hariboneagle927, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2025_Cambodian%E2%80%93Thai_border_crisis"
 lastUpdated: "2026-10-02"

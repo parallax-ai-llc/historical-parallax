@@ -4,6 +4,8 @@ birth: "1976-02-24"
 nationality: "Israeli"
 occupation: ["Historian", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/58/MKr364751_Yuval_Noah_Harari_%28Frankfurter_Buchmesse_2024%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMKr364751_Yuval_Noah_Harari_(Frankfurter_Buchmesse_2024).jpg"
+imageCredit: "Martin Kraft, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yuval_Noah_Harari"
 lastUpdated: "2026-03-12"

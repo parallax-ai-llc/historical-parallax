@@ -5,7 +5,9 @@ birth: "1947-01-01"
 death: "Unknown"
 nationality: "Mexican"
 occupation: ["Anthropologist", "Social scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Marta_Lamas.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marta_Lamas.jpg"
+imageCredit: "Tania Victoria / Secretaría de Cultura CDMX, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marta_Lamas"
 lastUpdated: "2026-02-21"

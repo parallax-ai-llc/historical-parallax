@@ -5,7 +5,9 @@ birth: "1759-05-21"
 death: "1820-12-25"
 nationality: "France"
 occupation: ["Mass Murderer", "Political Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/01/Fouch%C3%A9_Joseph_Duke_of_Otranto.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fouch%C3%A9_Joseph_Duke_of_Otranto.jpg"
+imageCredit: "Claude-Marie Dubufe / After René Théodore Berthon, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Fouch%C3%A9"
 lastUpdated: "2026-02-26"

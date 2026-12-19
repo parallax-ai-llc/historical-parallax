@@ -5,7 +5,9 @@ birth: "1918-01-23"
 death: "1999-02-21"
 nationality: "American"
 occupation: ["Chemist", "Pharmacologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5c/Gertrude_Elion.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gertrude_Elion.jpg"
+imageCredit: "GlaxoSmithKline plc, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gertrude_Elion"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1993-08-03"
 nationality: "Indian"
 occupation: ["Monk", "Teacher", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/Sourire_coul_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASourire_coul_2.jpg"
+imageCredit: "Chmadeline, FAL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Swami_Chinmayananda"
 lastUpdated: "2026-02-21"

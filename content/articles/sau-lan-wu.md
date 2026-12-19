@@ -6,6 +6,8 @@ death: "living"
 nationality: "Chinese-American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Physicist_Sau_Lan_Wu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APhysicist_Sau_Lan_Wu.jpg"
+imageCredit: "DASwartz, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sau_Lan_Wu"
 lastUpdated: "2026-02-21"

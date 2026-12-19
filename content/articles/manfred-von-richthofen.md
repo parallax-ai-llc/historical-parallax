@@ -6,6 +6,8 @@ death: "1918-04-21"
 nationality: "Germany"
 occupation: ["Fighter Pilot", "Military Officer", "Aviation Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Manfred_von_Richthofen.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AManfred_von_Richthofen.jpg"
+imageCredit: "C. J. von Dühren, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Manfred_von_Richthofen"
 lastUpdated: "2025-12-27"

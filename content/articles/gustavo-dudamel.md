@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Venezuelan"
 occupation: ["Conductor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Gustavo_Dudamel.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gustavo_Dudamel.jpeg"
+imageCredit: "Gustavo Dudamel, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gustavo_Dudamel"
 lastUpdated: "2026-02-21"

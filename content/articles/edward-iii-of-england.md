@@ -6,6 +6,8 @@ death: "1377-06-21"
 nationality: "England"
 occupation: ["King", "Military Commander", "Monarch"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/King_Edward_III_from_NPG.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:King_Edward_III_from_NPG.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edward_III_of_England"
 lastUpdated: "2025-12-21"

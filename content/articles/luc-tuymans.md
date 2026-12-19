@@ -5,7 +5,9 @@ birth: "1958-06-14"
 death: "Unknown"
 nationality: "Belgian"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/64/Luc_Tuymans_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Luc_Tuymans_01.jpg"
+imageCredit: "Marcwathieu, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luc_Tuymans"
 lastUpdated: "2026-02-21"

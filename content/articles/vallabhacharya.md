@@ -5,7 +5,9 @@ birth: "1479-01-01"
 death: "1531-01-01"
 nationality: "Indian"
 occupation: ["Philosopher", "Theologian"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/02/Shri_mahaprabhuji.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Shri_mahaprabhuji.jpg"
+imageCredit: "User:Madhurtanwani, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vallabhacharya"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1786-08-17"
 nationality: "Prussia"
 occupation: ["King", "Military Commander", "Philosopher", "Composer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Frederick_II_of_Prussia_Coloured_drawing.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFrederick_II_of_Prussia_Coloured_drawing.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frederick_the_Great"
 lastUpdated: "2025-12-21"

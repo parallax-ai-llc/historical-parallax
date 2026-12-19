@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Palestine"
 occupation: ["Terrorist", "Hijacker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/63/Leila_Khaled_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALeila_Khaled_(cropped).jpg"
+imageCredit: "Sebastian Baryli from Vienna, Austria., CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leila_Khaled"
 lastUpdated: "2026-02-21"

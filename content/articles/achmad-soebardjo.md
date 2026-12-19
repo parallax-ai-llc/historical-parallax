@@ -6,6 +6,8 @@ death: "1978-12-15"
 nationality: "Indonesia"
 occupation: ["Diplomat", "Lawyer", "Statesman", "Foreign Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Achmad_soebardjo.jpg/177px-Achmad_soebardjo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAchmad_soebardjo.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Achmad_Subardjo"
 lastUpdated: "2025-12-20"

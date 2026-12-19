@@ -5,7 +5,9 @@ birth: "1983-10-09"
 death: "Unknown"
 nationality: "Myanmar"
 occupation: ["Criminal Incident"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Chun_Doo-hwan.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chun_Doo-hwan.png"
+imageCredit: "TEMPLETON, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rangoon_Bombing"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1946-04-10"
 death: "Unknown"
 nationality: "Serbia"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Neboj%C5%A1a_Pavkovi%C4%87_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Neboj%C5%A1a_Pavkovi%C4%87_(cropped).jpg"
+imageCredit: "Balkan Info, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Neboj%C5%A1a_Pavkovi%C4%87"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1918-03-25"
 nationality: "France"
 occupation: ["Composer", "Pianist", "Music Critic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/89/Claude_Debussy%2C_portrait_by_Marcel_Baschet_%281884%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AClaude_Debussy%2C_portrait_by_Marcel_Baschet_(1884).jpg"
+imageCredit: "Marcel Baschet, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Claude_Debussy"
 lastUpdated: "2025-12-29"

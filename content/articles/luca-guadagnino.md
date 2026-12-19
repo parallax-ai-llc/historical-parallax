@@ -6,6 +6,9 @@ occupation: ["Film Director", "Screenwriter", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luca_Guadagnino"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Luca_Guadagnino_at_the_2026_New_York_Film_Festival-40.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Luca_Guadagnino_at_the_2026_New_York_Film_Festival-40.jpg"
+imageCredit: "Bryan Berlin, CC BY-SA 4.0"
 ---
 
 ## Summary

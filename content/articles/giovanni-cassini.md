@@ -5,7 +5,9 @@ birth: "1625-06-08"
 death: "1712-09-14"
 nationality: "Italian-French"
 occupation: ["Astronomer", "Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Giovanni_Domenico_Cassini%2C_Museo_di_Palazzo_Poggi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Giovanni_Domenico_Cassini%2C_Museo_di_Palazzo_Poggi.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giovanni_Cassini"
 lastUpdated: "2026-02-21"

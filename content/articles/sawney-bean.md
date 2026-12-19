@@ -6,6 +6,8 @@ death: "1435-01-01"
 nationality: "United Kingdom"
 occupation: ["Serial Killer", "Historical Figure"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Sawney_Beane_and_his_wife_outside_their_cave_in_Scotland._Engraving_by_I._Basire_after_J._Nicholls.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASawney_Beane_and_his_wife_outside_their_cave_in_Scotland._Engraving_by_I._Basire_after_J._Nicholls.jpg"
+imageCredit: "Isaac Basire, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sawney_Bean"
 lastUpdated: "2026-02-26"

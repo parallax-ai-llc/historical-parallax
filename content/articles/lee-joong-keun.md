@@ -6,6 +6,8 @@ death: "2014-11-19"
 nationality: "South Korean"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/13/Song_Joong-ki_at_Style_Icon_Asia_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASong_Joong-ki_at_Style_Icon_Asia_2016.jpg"
+imageCredit: "Pabian, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Joong-keun"
 lastUpdated: "2026-02-21"

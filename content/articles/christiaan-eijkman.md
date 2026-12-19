@@ -6,6 +6,8 @@ death: "1930-11-05"
 nationality: "Dutch"
 occupation: ["Physician", "Pathologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ac/Christiaan_Eijkman.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChristiaan_Eijkman.jpg"
+imageCredit: "Unknown authorUnknown author, Copyrighted free use"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Christiaan_Eijkman"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Israeli"
 occupation: ["Entrepreneur", "Film Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f7/Arnon_Milchan_%28990040376210205171%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Arnon_Milchan_(990040376210205171).jpg"
+imageCredit: "Ilana Baruch, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arnon_Milchan"
 lastUpdated: "2026-02-21"

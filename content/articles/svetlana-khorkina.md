@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russian"
 occupation: ["Athlete", "Olympic Champion", "Gymnast"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fb/Svetlana_Khorkina_2017.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASvetlana_Khorkina_2017.jpg"
+imageCredit: "Department of Information of the Ministry of Defense of Russia, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Svetlana_Khorkina"
 lastUpdated: "2026-02-26"

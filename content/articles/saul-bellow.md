@@ -6,6 +6,8 @@ death: "2005-04-05"
 nationality: "Canadian, American"
 occupation: ["Novelist", "Short Story Writer", "Essayist", "University Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Saul_Bellow_%28Herzog_portrait%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASaul_Bellow_(Herzog_portrait).jpg"
+imageCredit: "Photograph by Jeff Lowenthal. Published by Viking Press., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Saul_Bellow"
 lastUpdated: "2026-12-19"

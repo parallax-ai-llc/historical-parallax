@@ -6,6 +6,8 @@ death: "1891-12-31"
 nationality: "Nigerian-British"
 occupation: ["Linguist", "Bishop", "Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Bishop_Samuel_Ajayi_Crowther_1867.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABishop_Samuel_Ajayi_Crowther_1867.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Samuel_Ajayi_Crowther"
 lastUpdated: "2026-02-21"

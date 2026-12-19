@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Papua New Guinea"
 occupation: ["Rebel Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Bvdistricts.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABvdistricts.svg"
+imageCredit: "Isaac Sutcliffe, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sam_Kauona"
 lastUpdated: "2026-02-26"

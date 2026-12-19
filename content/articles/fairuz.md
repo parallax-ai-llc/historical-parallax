@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Lebanese"
 occupation: ["Singer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Fairuz_1971.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFairuz_1971.jpg"
+imageCredit: "photographer unknown, published by AP, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fairuz"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "2010-11-06"
 nationality: "North Korea"
 occupation: ["Military Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Cho_Myong-nok_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACho_Myong-nok_(cropped).jpg"
+imageCredit: "David Scull, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jo_Myong-rok"
 lastUpdated: "2026-02-26"

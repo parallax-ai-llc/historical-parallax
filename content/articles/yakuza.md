@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Japan"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Tattooed-Helper-Yakuza-Ukiyo-e-by-Suzuki-Kinsen-1900.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tattooed-Helper-Yakuza-Ukiyo-e-by-Suzuki-Kinsen-1900.png"
+imageCredit: "Suzuki Kinsen, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yakuza"
 lastUpdated: "2026-02-26"

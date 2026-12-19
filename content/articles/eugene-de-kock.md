@@ -5,7 +5,9 @@ birth: "1949-01-29"
 death: "Unknown"
 nationality: "South Africa"
 occupation: ["Mass Murderer", "Police Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Eugene_de_Kock_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Eugene_de_Kock_(cropped).jpg"
+imageCredit: "George Hallett, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eugene_de_Kock"
 lastUpdated: "2026-02-26"

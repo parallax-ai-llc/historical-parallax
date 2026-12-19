@@ -7,6 +7,8 @@ death: "1919-01-21"
 nationality: "Korean Empire (Joseon Dynasty)"
 occupation: ["Emperor", "Monarch", "Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5a/Portrait_of_Gojong_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portrait_of_Gojong_01.jpg"
+imageCredit: "석지 채용신, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gojong_of_Korea"
 lastUpdated: "2025-12-31"

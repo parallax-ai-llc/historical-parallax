@@ -6,6 +6,8 @@ death: "1990-06-03"
 nationality: "American"
 occupation: ["Physicist", "Inventor", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Robert_Noyce_with_Motherboard_1959.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_Noyce_with_Motherboard_1959.png"
+imageCredit: "Intel Free Press, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Noyce"
 lastUpdated: "2026-02-21"

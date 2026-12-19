@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Syria"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Ahmed_al-Sharaa_in_November_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAhmed_al-Sharaa_in_November_2025.jpg"
+imageCredit: "Lula Oficial, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abu_Mohammed_al-Julani"
 lastUpdated: "2026-02-26"

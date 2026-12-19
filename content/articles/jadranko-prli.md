@@ -5,7 +5,9 @@ birth: "1959-03-29"
 death: "Unknown"
 nationality: "Bosnia and Herzegovina"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/13/Jadranko_Prli%C4%87.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jadranko_Prli%C4%87.jpg"
+imageCredit: "UN International Criminal Tribunal for the former Yugoslavia's photostream, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jadranko_Prli%C4%87"
 lastUpdated: "2026-02-26"

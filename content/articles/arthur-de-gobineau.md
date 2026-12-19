@@ -6,6 +6,8 @@ death: "1882-10-13"
 nationality: "France"
 occupation: ["Racist Ideologue"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9d/Gobineau_-comte-de-Joseph-Arthur.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gobineau_-comte-de-Joseph-Arthur.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arthur_de_Gobineau"
 lastUpdated: "2026-02-26"

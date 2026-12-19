@@ -6,6 +6,8 @@ death: "1942-12-21"
 nationality: "American"
 occupation: ["Anthropologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/62/FranzBoas.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFranzBoas.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Franz_Boas"
 lastUpdated: "2026-03-18"

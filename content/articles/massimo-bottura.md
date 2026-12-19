@@ -6,6 +6,9 @@ occupation: ["Chef", "Restaurateur", "Food Activist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Massimo_Bottura"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Massimo_Bottura_Rimini.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Massimo_Bottura_Rimini.jpg"
+imageCredit: "Pietro Luca Cassarino, CC BY-SA 4.0"
 ---
 
 ## Summary

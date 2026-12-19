@@ -5,6 +5,8 @@ birth: "1981-09-04"
 nationality: "United States"
 occupation: ["Singer", "Songwriter", "Actress", "Businesswoman", "Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/17/Beyonc%C3%A9_at_The_Lion_King_European_Premiere_2019.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABeyonc%C3%A9_at_The_Lion_King_European_Premiere_2019.png"
+imageCredit: "Sassy, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Beyoncé"
 lastUpdated: "2025-12-31"

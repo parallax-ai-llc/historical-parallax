@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indonesia"
 occupation: ["Fraudster"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/20/Rudy_Kurniawan_4-7-21_ICE.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rudy_Kurniawan_4-7-21_ICE.jpg"
+imageCredit: "U.S. Immigration and Customs Enforcement, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rudy_Kurniawan"
 lastUpdated: "2026-02-26"

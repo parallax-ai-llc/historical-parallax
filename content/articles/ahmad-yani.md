@@ -6,6 +6,8 @@ death: "1965-10-01"
 nationality: "Indonesia"
 occupation: ["Military Officer", "Army Chief of Staff"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6f/Ahmad_Yani.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAhmad_Yani.jpg"
+imageCredit: "User Davidelit on en.wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ahmad_Yani"
 lastUpdated: "2025-12-20"

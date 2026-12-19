@@ -5,7 +5,9 @@ birth: "1923-11-04"
 death: "2002-01-03"
 nationality: "Netherlands"
 occupation: ["Kidnap Victim"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/73/Persconferentie_jaarcijfers_Heineken_voorzitter_RvB_A._H._Heineken_%28kop%29%2C_Bestanddeelnr_933-2895.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Persconferentie_jaarcijfers_Heineken_voorzitter_RvB_A._H._Heineken_(kop)%2C_Bestanddeelnr_933-2895.jpg"
+imageCredit: "Rob Croes for Anefo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freddy_Heineken"
 lastUpdated: "2026-02-26"

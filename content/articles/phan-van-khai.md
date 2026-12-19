@@ -5,7 +5,9 @@ birth: "1933-12-25"
 death: "2018-03-17"
 nationality: "Vietnam"
 occupation: ["Prime Minister", "Economist", "Politician", "Government Official"]
-image: "https://www.gettyimages.com/photos/phan-van-khai"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/52/Phanvankhai.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Phanvankhai.jpg"
+imageCredit: "Department of Commerce. Office of the Secretary. 1913, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Phan_Văn_Khải"
 lastUpdated: "2026-01-08"

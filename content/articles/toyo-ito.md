@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Architect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/81/Toyo_Ito_2009.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AToyo_Ito_2009.jpg"
+imageCredit: "Jerome Tobias, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Toyo_Ito"
 lastUpdated: "2026-02-21"

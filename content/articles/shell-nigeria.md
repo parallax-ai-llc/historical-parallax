@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Netherlands"
 occupation: ["Environmental Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Shell_wordmark_2019.svg/960px-Shell_wordmark_2019.svg.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShell_wordmark_2019.svg"
+imageCredit: "Royal Dutch Shell, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shell_Nigeria"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1942-01-25"
 death: "Unknown"
 nationality: "North Korea"
 occupation: ["Commando"]
-image: "https://upload.wikimedia.org/wikipedia/en/9/94/Kim_Shin-jo.png"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/KimShinJo.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:KimShinJo.png"
+imageCredit: "Bureau of Public Information (공보처 홍보국 사진담당관), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Shin-jo"
 lastUpdated: "2026-02-26"

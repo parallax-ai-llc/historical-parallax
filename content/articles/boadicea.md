@@ -5,6 +5,8 @@ death: "c. 61 CE"
 nationality: "British (Iceni)"
 occupation: ["Queen", "Military Leader", "Rebel"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Queen_Boudica_by_John_Opie.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AQueen_Boudica_by_John_Opie.jpg"
+imageCredit: "John Opie, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Boudica"
 lastUpdated: "2025-12-22"

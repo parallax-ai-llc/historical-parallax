@@ -4,6 +4,8 @@ birth: "2000-10-06"
 nationality: "American"
 occupation: ["TikToker", "Content Creator", "Actress"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/LanaWembley030725-144_-_54640470921_%28Addison_Rae%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALanaWembley030725-144_-_54640470921_(Addison_Rae).jpg"
+imageCredit: "Raph_PH, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Addison_Rae"
 lastUpdated: "2026-03-11"

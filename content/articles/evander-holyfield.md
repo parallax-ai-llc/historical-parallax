@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Medalist", "Boxer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Evander_Holyfield_LA_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEvander_Holyfield_LA_2011.jpg"
+imageCredit: "Toglenn, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Evander_Holyfield"
 lastUpdated: "2026-02-26"

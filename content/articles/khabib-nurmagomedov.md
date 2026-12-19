@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russian"
 occupation: ["Athlete", "MMA Fighter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Khabib_nurmagomedov.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKhabib_nurmagomedov.jpg"
+imageCredit: "Airotcivss, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Khabib_Nurmagomedov"
 lastUpdated: "2026-02-26"

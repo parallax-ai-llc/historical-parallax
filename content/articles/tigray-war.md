@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ethiopia"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/45/VOA_Tigray_Children2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVOA_Tigray_Children2.jpg"
+imageCredit: "Yan Boechat/VOA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tigray_War"
 lastUpdated: "2026-02-26"

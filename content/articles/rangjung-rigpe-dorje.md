@@ -5,7 +5,9 @@ birth: "1924-08-16"
 death: "1981-11-05"
 nationality: "Tibetan"
 occupation: ["Buddhist Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/66/Karmapa16_3_gross.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Karmapa16_3_gross.jpg"
+imageCredit: "an employee of the Austrian Buddhist society, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rangjung_Rigpe_Dorje"
 lastUpdated: "2026-02-21"

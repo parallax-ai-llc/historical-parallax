@@ -6,6 +6,8 @@ death: "1786-01-04"
 nationality: "German Jewish"
 occupation: ["Philosopher", "Scholar", "Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Moses_Mendelson_P7160073.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMoses_Mendelson_P7160073.JPG"
+imageCredit: "After Anton Graff, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Moses_Mendelssohn"
 lastUpdated: "2026-02-21"

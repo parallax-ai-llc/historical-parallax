@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Dutch"
 occupation: ["Athlete", "Football Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5d/20160604_AUT_NED_8876_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A20160604_AUT_NED_8876_(cropped).jpg"
+imageCredit: "Ailura, CC BY-SA 3.0 at"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Virgil_van_Dijk"
 lastUpdated: "2026-02-26"

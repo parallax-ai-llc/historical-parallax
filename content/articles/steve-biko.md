@@ -7,6 +7,9 @@ occupation: ["Anti-Apartheid Activist", "Writer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Steve_Biko"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Steve_Biko_on_Flyer_for_Steve_Biko_Memorial_at_the_Carver_Cultural_Center.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Steve_Biko_on_Flyer_for_Steve_Biko_Memorial_at_the_Carver_Cultural_Center.jpg"
+imageCredit: "Cape Argus, Public domain"
 ---
 
 ## Summary

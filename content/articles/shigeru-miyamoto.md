@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Game Designer", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ac/Shigeru_Miyamoto_20150610_%28cropped_4%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShigeru_Miyamoto_20150610_(cropped_4).jpg"
+imageCredit: "Minister's Secretariat Personnel Division, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shigeru_Miyamoto"
 lastUpdated: "2026-02-21"

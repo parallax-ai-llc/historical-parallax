@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korea"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/67/2021_Gwangju_building_collapse_2.webp"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2021_Gwangju_building_collapse_2.webp"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gwangju_Building_Collapse"
 lastUpdated: "2026-02-26"

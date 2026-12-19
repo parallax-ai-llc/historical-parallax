@@ -6,6 +6,8 @@ death: "1336 BC"
 nationality: "Egypt"
 occupation: ["Pharaoh", "Religious Reformer", "Patron of the Arts"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Akhenaten_as_a_Sphinx_%28Kestner_Museum%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAkhenaten_as_a_Sphinx_(Kestner_Museum).jpg"
+imageCredit: "Hans Ollermann, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Akhenaten"
 lastUpdated: "2025-12-20"

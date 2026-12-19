@@ -5,6 +5,8 @@ date: "1960-03-21"
 location: "Sharpeville, South Africa"
 category: ["Historical Event", "Anti-Apartheid", "State Violence", "Civil Rights"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Sharpeville_massacre.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASharpeville_massacre.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sharpeville_massacre"
 lastUpdated: "2026-12-19"

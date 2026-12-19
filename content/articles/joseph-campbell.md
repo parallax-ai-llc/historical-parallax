@@ -5,7 +5,9 @@ birth: "1904-03-26"
 death: "1987-10-30"
 nationality: "American"
 occupation: ["Mythologist", "Author", "Professor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Joseph_Campbell_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joseph_Campbell_(cropped).png"
+imageCredit: "Joan Halifax, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Campbell"
 lastUpdated: "2026-02-21"

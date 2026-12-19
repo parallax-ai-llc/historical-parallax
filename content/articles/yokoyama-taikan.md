@@ -6,6 +6,8 @@ death: "1958-02-26"
 nationality: "Japan"
 occupation: ["Painter", "Artist", "Art Educator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Yokoyama_Taikan.jpg/800px-Yokoyama_Taikan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYokoyama_Taikan.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yokoyama_Taikan"
 lastUpdated: "2026-01-08"

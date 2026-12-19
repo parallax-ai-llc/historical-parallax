@@ -5,7 +5,9 @@ birth: "1910-09-20"
 death: "2008-11-10"
 nationality: "American"
 occupation: ["Mathematician", "Computer Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/98/Dorothy_Vaughan_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dorothy_Vaughan_2.jpg"
+imageCredit: "NASA on The Commons, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dorothy_Vaughan"
 lastUpdated: "2026-02-21"

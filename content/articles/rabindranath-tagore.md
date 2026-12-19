@@ -6,6 +6,8 @@ death: "1941-08-07"
 nationality: "Indian"
 occupation: ["Poet", "Novelist", "Playwright", "Composer", "Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Rabindranath_Tagore_in_1909.jpg/800px-Rabindranath_Tagore_in_1909.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARabindranath_Tagore_in_1909.jpg"
+imageCredit: "Generalstabens litografiska anstalt, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rabindranath_Tagore"
 lastUpdated: "2026-02-21"

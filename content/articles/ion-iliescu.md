@@ -6,6 +6,8 @@ death: "2025-08-05"
 nationality: "Romania"
 occupation: ["Engineer", "Politician", "President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Ion_Iliescu_%282%29.JPG/440px-Ion_Iliescu_%282%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIon_Iliescu_(2).JPG"
+imageCredit: "Razvan Socol, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ion_Iliescu"
 lastUpdated: "2025-12-25"

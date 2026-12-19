@@ -5,7 +5,9 @@ birth: "1967-09-22"
 death: "Unknown"
 nationality: "Cuban"
 occupation: ["Athlete", "Olympic Champion", "Boxer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Bundesarchiv_Bild_183-1987-0319-022%2C_Michael_Ernsz%2C_Felix_Savon.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0319-022%2C_Michael_Ernsz%2C_Felix_Savon.jpg"
+imageCredit: "Thomas Lehmann, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/F%C3%A9lix_Sav%C3%B3n"
 lastUpdated: "2026-02-26"

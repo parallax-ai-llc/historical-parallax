@@ -6,6 +6,8 @@ death: "2566-01-01"
 nationality: "Egypt"
 occupation: ["Pharaoh", "Builder", "Ruler"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/66/Khufu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKhufu.jpg"
+imageCredit: "Osiritkos, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Khufu"
 lastUpdated: "2025-12-20"

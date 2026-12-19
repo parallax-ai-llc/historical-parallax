@@ -6,6 +6,9 @@ occupation: ["Chef", "Author", "Filmmaker"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vikas_Khanna"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5c/Vikas_Khanna_-_1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vikas_Khanna_-_1.jpg"
+imageCredit: "Doctor Deepali, CC BY-SA 4.0"
 ---
 
 ## Summary

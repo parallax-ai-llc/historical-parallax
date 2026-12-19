@@ -6,6 +6,8 @@ death: "1005-10-31"
 nationality: "Japan"
 occupation: ["Onmyōji", "Court Astrologer", "Diviner", "Yin-Yang Master"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Nakifudo_Engi_Abe_no_Seimei.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nakifudo_Engi_Abe_no_Seimei.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abe_no_Seimei"
 lastUpdated: "2026-01-07"

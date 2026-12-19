@@ -6,6 +6,9 @@ occupation: ["Basketball Player", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Caitlin_Clark"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Caitlin_Clark_12_United_States_20260913_%286%29_%28cropped%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Caitlin_Clark_12_United_States_20260913_(6)_(cropped).JPG"
+imageCredit: "User:Zafer, CC BY-SA 4.0"
 ---
 
 ## Summary

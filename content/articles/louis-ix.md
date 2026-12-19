@@ -6,6 +6,8 @@ death: "1270-08-25"
 nationality: "France"
 occupation: ["King of France", "Crusader", "Saint"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/13/El_Greco_013.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEl_Greco_013.jpg"
+imageCredit: "El Greco, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Louis_IX_of_France"
 lastUpdated: "2025-12-21"

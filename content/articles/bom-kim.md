@@ -5,7 +5,9 @@ birth: "1978-05-01"
 death: "Unknown"
 nationality: "Korean-American"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5c/20231102%E9%87%91%E7%AF%84%E9%8C%AB.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:20231102%E9%87%91%E7%AF%84%E9%8C%AB.jpg"
+imageCredit: "桃園市政府, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bom_Kim"
 lastUpdated: "2026-02-21"

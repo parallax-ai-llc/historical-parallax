@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Football Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Cha_Bum_Kun.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACha_Bum_Kun.jpg"
+imageCredit: "Nationaal Archief, Den Haag, Rijksfotoarchief: Fotocollectie Algemeen Nederlands Fotopersbureau (ANEFO), 1945-1989 - neg, CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cha_Bum-kun"
 lastUpdated: "2026-02-26"

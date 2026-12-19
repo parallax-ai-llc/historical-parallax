@@ -6,6 +6,8 @@ death: "2002-09-21"
 nationality: "United States"
 occupation: ["Serial Killer", "Rapist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Angelo_Buono.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAngelo_Buono.jpg"
+imageCredit: "Californian law enforcement, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Angelo_Buono_Jr."
 lastUpdated: "2026-02-26"

@@ -6,6 +6,9 @@ occupation: ["TikToker", "Content Creator", "Influencer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alix_Earle"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/Alix_Earle_in_2023.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alix_Earle_in_2023.png"
+imageCredit: "Sonali Prabhu, CC BY 3.0"
 ---
 
 ## Summary

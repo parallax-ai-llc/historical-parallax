@@ -6,6 +6,9 @@ occupation: ["Rapper", "Singer", "Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Donald_Glover"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2a/Donald_Glover_TIFF_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Donald_Glover_TIFF_2015.jpg"
+imageCredit: "Bill Ingalls, Public domain"
 ---
 
 ## Summary

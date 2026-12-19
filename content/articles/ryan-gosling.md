@@ -4,6 +4,8 @@ birth: "1980-11-12"
 nationality: "Canadian"
 occupation: ["Actor", "Musician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/62/GoslingBFI081223_%2822_of_30%29_%2853388157347%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGoslingBFI081223_(22_of_30)_(53388157347)_(cropped).jpg"
+imageCredit: "Raph_PH, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ryan_Gosling"
 lastUpdated: "2026-03-12"

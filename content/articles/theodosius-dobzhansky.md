@@ -5,7 +5,9 @@ birth: "1900-01-25"
 death: "1975-12-18"
 nationality: "Ukrainian-American"
 occupation: ["Geneticist", "Evolutionary Biologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Dobzhansky_no_Brasil_em_1943.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dobzhansky_no_Brasil_em_1943.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theodosius_Dobzhansky"
 lastUpdated: "2026-02-21"

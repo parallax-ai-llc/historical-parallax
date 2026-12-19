@@ -5,7 +5,9 @@ birth: "1730-07-12"
 death: "1795-01-03"
 nationality: "English"
 occupation: ["Entrepreneur", "Industrialist", "Potter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Josiah_Wedgwood_by_George_Stubbs%2C_1780%2C_enamel_on_a_Wedgwood_ceramic_tablet_-_Wedgwood_Museum_-_Barlaston%2C_Stoke-on-Trent%2C_England_-_DSC09537.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Josiah_Wedgwood_by_George_Stubbs%2C_1780%2C_enamel_on_a_Wedgwood_ceramic_tablet_-_Wedgwood_Museum_-_Barlaston%2C_Stoke-on-Trent%2C_England_-_DSC09537.jpg"
+imageCredit: "Daderot, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Josiah_Wedgwood"
 lastUpdated: "2026-12-19"

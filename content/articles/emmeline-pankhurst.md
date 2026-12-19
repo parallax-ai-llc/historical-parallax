@@ -6,6 +6,8 @@ death: "1928-06-14"
 nationality: "England"
 occupation: ["Political Activist", "Suffragette Leader", "Social Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Emmeline_Pankhurst.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmmeline_Pankhurst.jpg"
+imageCredit: "Maggie Jones, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emmeline_Pankhurst"
 lastUpdated: "2025-12-31"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Mountcarmelfire04-19-93-n.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMountcarmelfire04-19-93-n.jpg"
+imageCredit: "Federal Bureau of investigation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Waco_Siege"
 lastUpdated: "2026-02-26"

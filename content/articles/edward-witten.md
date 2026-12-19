@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Physicist", "Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Edward_Witten.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Edward_Witten.jpg"
+imageCredit: "Ojan, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edward_Witten"
 lastUpdated: "2026-02-21"

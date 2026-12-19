@@ -6,6 +6,8 @@ death: "0333-07-18"
 nationality: "China"
 occupation: ["Historical Criminal", "Warlord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/62/Shi_Le_%28Emperor_Ming_of_Later_Zhao%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShi_Le_(Emperor_Ming_of_Later_Zhao).jpg"
+imageCredit: "Qian Xuan (formerly attributed), Freer Gallery of Art (owner), CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shi_Le"
 lastUpdated: "2026-02-26"

@@ -4,6 +4,8 @@ birth: "1997-10-31"
 nationality: "English"
 occupation: ["Footballer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/11/Marcus_Rashford_in_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMarcus_Rashford_in_2023.jpg"
+imageCredit: "UK Prime Minister, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marcus_Rashford"
 lastUpdated: "2026-03-12"

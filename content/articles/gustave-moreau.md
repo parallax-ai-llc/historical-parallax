@@ -6,6 +6,8 @@ death: "1898-04-18"
 nationality: "French"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b6/GustaveMoreau02.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:GustaveMoreau02.jpg"
+imageCredit: "Gustave Moreau, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gustave_Moreau"
 lastUpdated: "2026-02-21"

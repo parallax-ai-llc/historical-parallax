@@ -6,6 +6,8 @@ death: "1912-07-30"
 nationality: "Japan"
 occupation: ["Emperor", "Military Commander", "Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Meiji_Emperor.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMeiji_Emperor.jpg"
+imageCredit: "Uchida Kuichi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emperor_Meiji"
 lastUpdated: "2025-12-20"

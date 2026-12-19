@@ -5,7 +5,9 @@ birth: "1943-03-09"
 death: "2008-01-17"
 nationality: "American"
 occupation: ["Athlete", "Chess Grandmaster"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Bobby_Fischer_1972.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bobby_Fischer_1972.jpg"
+imageCredit: "Bert Verhoeff for Anefo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bobby_Fischer"
 lastUpdated: "2026-02-26"

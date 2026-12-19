@@ -5,7 +5,9 @@ birth: "1636-11-01"
 death: "1637-02-01"
 nationality: "Netherlands"
 occupation: ["Historical Event", "Economic Crisis", "Financial"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Jan_Brueghel_the_Younger%2C_Satire_on_Tulip_Mania%2C_c._1640.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jan_Brueghel_the_Younger%2C_Satire_on_Tulip_Mania%2C_c._1640.jpg"
+imageCredit: "Jan Brueghel the Younger, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tulip_Mania"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1943-11-22"
 death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Tennis Player", "Activist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Billie_Jean_King_at_the_2026_Sundance_Film_Festival_02_%28crop_2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Billie_Jean_King_at_the_2026_Sundance_Film_Festival_02_(crop_2).jpg"
+imageCredit: "Claire Fridkin, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Billie_Jean_King"
 lastUpdated: "2026-02-26"

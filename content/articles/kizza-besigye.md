@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Uganda"
 occupation: ["Political Figure"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Kizza_Besigye.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKizza_Besigye.png"
+imageCredit: "Urban TV Uganda, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kizza_Besigye"
 lastUpdated: "2026-02-26"

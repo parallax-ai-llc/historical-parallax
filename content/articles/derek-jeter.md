@@ -5,6 +5,8 @@ birth: "1974-06-26"
 nationality: "United States"
 occupation: ["Professional Baseball Player", "Baseball Executive", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9b/Derek_Jeter_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADerek_Jeter_2014.jpg"
+imageCredit: "Keith Allison, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Derek_Jeter"
 lastUpdated: "2025-12-31"

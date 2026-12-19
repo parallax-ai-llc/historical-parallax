@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Biochemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/df/Satoshi_%C5%8Cmura_5040-2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASatoshi_%C5%8Cmura_5040-2015.jpg"
+imageCredit: "Bengt Nyman, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Satoshi_Omura"
 lastUpdated: "2026-02-26"

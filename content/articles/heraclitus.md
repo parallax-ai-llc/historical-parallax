@@ -6,6 +6,8 @@ death: "475-01-01"
 nationality: "Greece"
 occupation: ["Philosopher", "Pre-Socratic Thinker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Sanzio_01_Heraclitus.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASanzio_01_Heraclitus.jpg"
+imageCredit: "Raphael, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Heraclitus"
 lastUpdated: "2025-12-29"

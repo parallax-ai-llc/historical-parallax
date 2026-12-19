@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/DeclassifiedMKULTRA.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:DeclassifiedMKULTRA.jpg"
+imageCredit: "Central Intelligence Agency, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/MKUltra"
 lastUpdated: "2026-02-26"

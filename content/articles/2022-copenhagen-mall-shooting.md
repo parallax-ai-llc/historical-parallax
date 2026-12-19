@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Denmark"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Field%27s_in_Copenhagen_%282014%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AField's_in_Copenhagen_(2014).jpg"
+imageCredit: "Ssu, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2022_Copenhagen_Mall_Shooting"
 lastUpdated: "2026-02-26"

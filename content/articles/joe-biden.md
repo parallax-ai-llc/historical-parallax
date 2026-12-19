@@ -5,6 +5,8 @@ birth: "1942-11-20"
 nationality: "United States"
 occupation: ["Politician", "Lawyer", "46th President of the United States"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Joe_Biden_presidential_portrait.jpg/800px-Joe_Biden_presidential_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJoe_Biden_presidential_portrait.jpg"
+imageCredit: "Adam Schultz, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joe_Biden"
 lastUpdated: "2025-12-20"

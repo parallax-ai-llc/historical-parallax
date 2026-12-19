@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "North Korea"
 occupation: ["Purged Official"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/02/30th_Anniversary_of_the_Publication_of_the_Rural_Theses_Order_ribbon.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A30th_Anniversary_of_the_Publication_of_the_Rural_Theses_Order_ribbon.png"
+imageCredit: "Magnum045, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Won-hong"
 lastUpdated: "2026-02-26"

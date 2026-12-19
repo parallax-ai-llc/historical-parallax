@@ -6,6 +6,8 @@ death: "1812-09-19"
 nationality: "Germany"
 occupation: ["Banker", "Court Agent", "Financier", "Merchant"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/Mayer_Amschel_Rothschild.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMayer_Amschel_Rothschild.jpg"
+imageCredit: "Elbert Hubbard - no picture credit, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mayer_Amschel_Rothschild"
 lastUpdated: "2025-12-31"

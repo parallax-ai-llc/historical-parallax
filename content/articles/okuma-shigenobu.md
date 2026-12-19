@@ -6,6 +6,8 @@ death: "1922-01-10"
 nationality: "Japan"
 occupation: ["Politician", "Statesman", "Prime Minister", "Educator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8b/Okuma_Shigenobu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOkuma_Shigenobu.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ōkuma_Shigenobu"
 lastUpdated: "2026-01-08"

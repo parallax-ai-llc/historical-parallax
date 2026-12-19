@@ -5,7 +5,9 @@ birth: "1807-07-07"
 death: "1807-07-09"
 nationality: "Prussia"
 occupation: ["Historical Event", "Treaty", "Napoleonic"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/95/Tilsitz_1807.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tilsitz_1807.JPG"
+imageCredit: "Adolphe Roehn, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treaty_of_Tilsit"
 lastUpdated: "2026-02-21"

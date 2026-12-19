@@ -6,6 +6,8 @@ death: "1719-04-07"
 nationality: "French"
 occupation: ["Priest", "Educator", "Saint"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Jean_baptiste_de_la_Salle.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJean_baptiste_de_la_Salle.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean-Baptiste_de_la_Salle"
 lastUpdated: "2026-02-21"

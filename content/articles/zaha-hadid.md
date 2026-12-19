@@ -5,7 +5,9 @@ birth: "1950-10-31"
 death: "2016-03-31"
 nationality: "Iraqi-British"
 occupation: ["Architect"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/Zaha_Hadid_-_Presentation_%27What_is_new%3F%27_%28cropped%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zaha_Hadid_-_Presentation_'What_is_new%3F'_(cropped)_(cropped).jpg"
+imageCredit: "Columbia GSAPP, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zaha_Hadid"
 lastUpdated: "2026-02-21"

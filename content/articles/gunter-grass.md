@@ -6,6 +6,8 @@ death: "2015-04-13"
 nationality: "Germany"
 occupation: ["Novelist", "Poet", "Playwright", "Sculptor", "Graphic Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Gunter_Grass.jpg/800px-Gunter_Grass.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gunter_Grass.jpg"
+imageCredit: "Elisa Cabot, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/G%C3%BCnter_Grass"
 lastUpdated: "2025-12-30"

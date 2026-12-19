@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ukraine"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Boeing_777-2H6ER_9M-MRD_Malaysian_%286658105143%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABoeing_777-2H6ER_9M-MRD_Malaysian_(6658105143).jpg"
+imageCredit: "Alan Wilson, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/MH17_Shootdown"
 lastUpdated: "2026-02-26"

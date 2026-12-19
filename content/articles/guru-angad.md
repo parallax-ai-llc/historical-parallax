@@ -6,6 +6,8 @@ death: "1552-03-29"
 nationality: "Indian"
 occupation: ["Sikh Guru"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Guru_Angad_miniature_painting.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Guru_Angad_miniature_painting.jpg"
+imageCredit: "possibly the family workshop (or atelier) of Nainsukh of Guler, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guru_Angad"
 lastUpdated: "2026-02-21"

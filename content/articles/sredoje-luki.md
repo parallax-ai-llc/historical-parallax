@@ -5,7 +5,9 @@ birth: "1961-04-05"
 death: "Unknown"
 nationality: "Bosnia and Herzegovina"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Sredoje_Luki%C4%87.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sredoje_Luki%C4%87.jpg"
+imageCredit: "ICTY, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sredoje_Luki%C4%87"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,9 @@ occupation: ["Comedian", "Actor", "Writer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Steven_Wright"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/68/Steven_Wright_1994.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Steven_Wright_1994.jpg"
+imageCredit: "48states at English Wikipedia, CC BY-SA 3.0"
 ---
 
 ## Summary

@@ -5,7 +5,9 @@ birth: "0778-01-01"
 death: "0897-01-01"
 nationality: "Chinese"
 occupation: ["Chan Master"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Zhaozhou_Congshen-Fozu_zhengzong_daoying37.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zhaozhou_Congshen-Fozu_zhengzong_daoying37.jpg"
+imageCredit: "Artist unknown (Shouyi (守一), Kongcheng (空成) authors), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhaozhou_Congshen"
 lastUpdated: "2026-02-21"

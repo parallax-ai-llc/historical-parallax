@@ -5,7 +5,9 @@ birth: "1810-08-13"
 death: "1863-07-25"
 nationality: "Japanese"
 occupation: ["Physician", "Educator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/86/Koan_Ogata_1901.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Koan_Ogata_1901.jpg"
+imageCredit: "Painted by Goseda Yoshimatsu, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ogata_Koan"
 lastUpdated: "2026-02-21"

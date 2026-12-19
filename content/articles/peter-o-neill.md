@@ -5,7 +5,9 @@ birth: "1965-02-13"
 death: "Unknown"
 nationality: "Papua New Guinea"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Peter_O%27Neill_May_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Peter_O'Neill_May_2015.jpg"
+imageCredit: "Foreign minister, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_O'Neill"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1951-01-01"
 death: "Unknown"
 nationality: "Japan"
 occupation: ["Financial Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/de/Toshihide-Iguchi.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Toshihide-Iguchi.png"
+imageCredit: "Globalkitty, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Toshihide_Iguchi"
 lastUpdated: "2026-02-26"

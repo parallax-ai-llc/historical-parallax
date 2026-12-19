@@ -6,6 +6,8 @@ death: "1978-05-22"
 nationality: "United States"
 occupation: ["Crime Boss", "Mafioso"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/19/Joseph_Colombo_speaking_to_newsmen_1971.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJoseph_Colombo_speaking_to_newsmen_1971.jpg"
+imageCredit: "J. Spencer Jones / Associated Press, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joe_Colombo"
 lastUpdated: "2026-02-21"

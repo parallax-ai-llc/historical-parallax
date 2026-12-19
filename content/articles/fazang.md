@@ -5,7 +5,9 @@ birth: "0643-01-01"
 death: "0712-01-01"
 nationality: "Chinese"
 occupation: ["Monk", "Philosopher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2d/Fazang%2C_buddhist_Monk%2C_Japanese_print%2C_13th_century.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fazang%2C_buddhist_Monk%2C_Japanese_print%2C_13th_century.jpg"
+imageCredit: "Unknown 13th-century artist, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fazang"
 lastUpdated: "2026-02-21"

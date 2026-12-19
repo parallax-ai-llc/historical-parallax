@@ -4,6 +4,8 @@ birth: "1978-10-26"
 nationality: "American"
 occupation: ["Professional Wrestler"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/CM_Punk_WWE_2024_%28close_crop%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACM_Punk_WWE_2024_(close_crop).png"
+imageCredit: "Diego Serrano, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/CM_Punk"
 lastUpdated: "2026-03-12"

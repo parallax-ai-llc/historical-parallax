@@ -5,7 +5,9 @@ birth: "1914-07-28"
 death: "1918-11-11"
 nationality: "Global"
 occupation: ["Historical Event", "War", "World War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Bataille_de_Verdun_1916.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bataille_de_Verdun_1916.jpg"
+imageCredit: "Collection DocAnciens/docpix.fr, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/World_War_I"
 lastUpdated: "2026-02-26"

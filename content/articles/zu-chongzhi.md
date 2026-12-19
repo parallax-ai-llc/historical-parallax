@@ -5,7 +5,9 @@ birth: "0429-01-01"
 death: "0500-01-01"
 nationality: "Chinese"
 occupation: ["Mathematician", "Astronomer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/92/%E7%A5%96%E5%86%B2%E4%B9%8B%E9%93%9C%E5%83%8F.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E7%A5%96%E5%86%B2%E4%B9%8B%E9%93%9C%E5%83%8F.jpg"
+imageCredit: "三猎, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zu_Chongzhi"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1216-10-19"
 nationality: "England"
 occupation: ["King", "Military Commander", "Administrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/42/King_John_from_De_Rege_Johanne.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:King_John_from_De_Rege_Johanne.jpg"
+imageCredit: "See description, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John,_King_of_England"
 lastUpdated: "2025-12-20"

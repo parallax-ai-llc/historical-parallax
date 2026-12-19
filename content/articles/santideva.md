@@ -6,6 +6,8 @@ death: "0763-01-01"
 nationality: "Indian"
 occupation: ["Philosopher", "Poet", "Monk"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/37/Shantideva.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShantideva.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Santideva"
 lastUpdated: "2026-02-21"

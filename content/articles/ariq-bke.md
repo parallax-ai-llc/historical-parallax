@@ -7,6 +7,8 @@ death: "1266"
 nationality: "Mongolia"
 occupation: ["Mongol Prince", "Claimant to Great Khan", "Regent"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/YuanEmperorAlbumKhubilaiPortrait.jpg/250px-YuanEmperorAlbumKhubilaiPortrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYuanEmperorAlbumKhubilaiPortrait.jpg"
+imageCredit: "Araniko, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ariq_B%C3%B6ke"
 lastUpdated: "2026-01-08"

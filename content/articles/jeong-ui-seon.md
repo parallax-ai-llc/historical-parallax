@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Automotive engineer", "Business executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/241014_Roh_Jeong_Eui.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A241014_Roh_Jeong_Eui.jpg"
+imageCredit: "K-POPIT 케이팝잇, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jeong_Ui-seon"
 lastUpdated: "2026-02-21"

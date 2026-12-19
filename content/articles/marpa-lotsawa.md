@@ -5,7 +5,9 @@ birth: "1012-01-01"
 death: "1097-01-01"
 nationality: "Tibetan"
 occupation: ["Translator", "Farmer", "Buddhist Master"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cf/Marpa_painting_Holy_isle.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marpa_painting_Holy_isle.jpg"
+imageCredit: "Unknown author, CC BY 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marpa_Lotsawa"
 lastUpdated: "2026-02-21"

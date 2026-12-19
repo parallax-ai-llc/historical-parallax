@@ -6,6 +6,8 @@ death: "1997-05-22"
 nationality: "American"
 occupation: ["Bacteriologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Alfred_Hershey.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlfred_Hershey.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alfred_Hershey"
 lastUpdated: "2026-02-26"

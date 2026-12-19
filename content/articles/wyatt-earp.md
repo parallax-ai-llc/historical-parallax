@@ -6,6 +6,8 @@ death: "1929-01-13"
 nationality: "United States"
 occupation: ["Lawman", "Gambler", "Saloonkeeper", "Boxing Referee"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Wyatt_Earp_portrait.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWyatt_Earp_portrait.png"
+imageCredit: "unattributed, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wyatt_Earp"
 lastUpdated: "2026-12-19"

@@ -5,7 +5,9 @@ birth: "1994-11-21"
 death: "Unknown"
 nationality: "Japanese"
 occupation: ["Athlete", "Olympic Champion", "Wrestler"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/Risako_Kawai1_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Risako_Kawai1_(cropped).jpg"
+imageCredit: "スポーツ庁, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Risako_Kawai"
 lastUpdated: "2026-02-26"

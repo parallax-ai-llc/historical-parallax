@@ -5,7 +5,9 @@ birth: "1756-01-01"
 death: "1788-04-01"
 nationality: "Taiwan"
 occupation: ["Rebel Leader", "Tiandihui Society Leader", "Anti-Qing Insurgent"]
-image: "https://artsandculture.google.com/asset/pacification-of-taiwan-vii-arrest-of-lin-shuangwen-yao-wen-han-miao-bing-tai-yang-da-zhang-jia-quan-xie-sui-zhuang-yu-de-and-li-ming/8QFkZtXTiZjUJw"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Crossing_the_ocean_and_triumphant_return.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Crossing_the_ocean_and_triumphant_return.jpg"
+imageCredit: "A collaboration between Chinese and European painters. The Jesuit missionaries involved in producing the drawings in Chi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lin_Shuangwen_rebellion"
 lastUpdated: "2026-01-08"

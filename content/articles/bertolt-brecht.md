@@ -6,6 +6,8 @@ death: "1956-08-14"
 nationality: "Germany"
 occupation: ["Playwright", "Poet", "Theatre Director", "Marxist Theorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Bundesarchiv_Bild_183-W0409-300%2C_Bertolt_Brecht.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_183-W0409-300%2C_Bertolt_Brecht.jpg"
+imageCredit: "Kolbe, Jörg, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bertolt_Brecht"
 lastUpdated: "2025-12-30"

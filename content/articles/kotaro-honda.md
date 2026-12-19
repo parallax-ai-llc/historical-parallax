@@ -6,6 +6,8 @@ death: "1954-02-12"
 nationality: "Japanese"
 occupation: ["Physicist", "Metallurgist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/81/Kotaro_Honda.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKotaro_Honda.jpg"
+imageCredit: "共同通信社, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kotaro_Honda"
 lastUpdated: "2026-02-21"

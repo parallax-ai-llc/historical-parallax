@@ -6,6 +6,8 @@ death: "1947-04-16"
 nationality: "Vietnam"
 occupation: ["Religious Leader", "Buddhist Reformer", "Political Activist", "Military Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d8/Huynh_Phu_So.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHuynh_Phu_So.JPG"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Huynh_Phu_So"
 lastUpdated: "2026-01-08"

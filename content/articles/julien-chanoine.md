@@ -5,7 +5,9 @@ birth: "1870-01-01"
 death: "1899-07-16"
 nationality: "France"
 occupation: ["Colonial Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d8/Paul_Voulet.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Paul_Voulet.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Julien_Chanoine"
 lastUpdated: "2026-02-26"

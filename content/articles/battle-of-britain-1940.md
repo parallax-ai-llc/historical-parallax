@@ -7,6 +7,8 @@ coordinates: [-0.1278, 51.5074]
 category: ["WWII", "Europe", "Air War", "Turning Point"]
 outcome: "Decisive British RAF victory; Operation Sea Lion (German invasion) cancelled; First major defeat of Nazi Germany"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Heinkel_He_111_during_the_Battle_of_Britain.jpg/800px-Heinkel_He_111_during_the_Battle_of_Britain.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHeinkel_He_111_during_the_Battle_of_Britain.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Britain"
 lastUpdated: "2025-12-22"

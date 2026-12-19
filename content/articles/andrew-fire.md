@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Biologist", "Geneticist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Andrew_Fire%2C_Stanford_University.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndrew_Fire%2C_Stanford_University.jpg"
+imageCredit: "Linda A. Cicero / Stanford News Service, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andrew_Fire"
 lastUpdated: "2026-02-21"

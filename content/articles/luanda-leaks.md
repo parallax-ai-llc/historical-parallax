@@ -5,7 +5,9 @@ birth: "2020-01-19"
 death: "Unknown"
 nationality: "Angola"
 occupation: ["Financial Scandal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Isabel_dos_Santos_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Isabel_dos_Santos_(cropped).jpg"
+imageCredit: "Nuno Coimbra, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luanda_Leaks"
 lastUpdated: "2026-02-26"

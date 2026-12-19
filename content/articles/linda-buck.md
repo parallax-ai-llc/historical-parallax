@@ -5,7 +5,9 @@ birth: "1947-01-29"
 death: "Unknown"
 nationality: "American"
 occupation: ["Biologist", "Nobel laureate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Dr_Linda_Buck_ForMemRS.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dr_Linda_Buck_ForMemRS.jpg"
+imageCredit: "Royal Society uploader, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Linda_Buck"
 lastUpdated: "2026-02-21"

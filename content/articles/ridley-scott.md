@@ -5,6 +5,8 @@ birth: "1937-11-30"
 nationality: "England"
 occupation: ["Film Director", "Producer", "Commercial Director"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Ridley_Scott_by_Gage_Skidmore.jpg/800px-Ridley_Scott_by_Gage_Skidmore.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARidley_Scott_by_Gage_Skidmore.jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ridley_Scott"
 lastUpdated: "2025-12-31"

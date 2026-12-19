@@ -6,6 +6,8 @@ death: "1939-12-04"
 nationality: "China"
 occupation: ["Military Commander", "Warlord", "Political Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5a/Wu_Peifu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWu_Peifu.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wu_Peifu"
 lastUpdated: "2025-12-20"

@@ -5,7 +5,9 @@ birth: "1960-12-18"
 death: "Unknown"
 nationality: "South Korea"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/South_Korea_President_Yoon_Suk_Yeol_portrait_%28crop%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:South_Korea_President_Yoon_Suk_Yeol_portrait_(crop).jpg"
+imageCredit: "대한민국 대통령실, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yoon_Seok-yeol"
 lastUpdated: "2026-02-21"

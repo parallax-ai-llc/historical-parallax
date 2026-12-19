@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Violinist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Kyung-wha_Chung_at_SSO_%2820151005224117%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKyung-wha_Chung_at_SSO_(20151005224117).jpg"
+imageCredit: "N509FZ, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kyung-wha_Chung"
 lastUpdated: "2026-02-21"

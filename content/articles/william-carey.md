@@ -6,6 +6,8 @@ death: "1834-06-09"
 nationality: "English"
 occupation: ["Missionary", "Translator", "Linguist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/William_Carey.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWilliam_Carey.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_Carey"
 lastUpdated: "2026-02-21"

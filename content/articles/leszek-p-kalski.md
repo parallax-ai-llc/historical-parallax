@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Poland"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/LeszekPekalski.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALeszekPekalski.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leszek_P%C4%99kalski"
 lastUpdated: "2026-02-26"

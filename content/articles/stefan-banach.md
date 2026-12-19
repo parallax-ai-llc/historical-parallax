@@ -5,7 +5,9 @@ birth: "1892-03-30"
 death: "1945-08-31"
 nationality: "Polish"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/51/Stefana_Banach_-_%D8%B3%D8%AA%D9%8A%D9%81%D8%A7%D9%86_%D8%A8%D9%86%D8%A7%D8%AE.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stefana_Banach_-_%D8%B3%D8%AA%D9%8A%D9%81%D8%A7%D9%86_%D8%A8%D9%86%D8%A7%D8%AE.jpg"
+imageCredit: "nieznany/unknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stefan_Banach"
 lastUpdated: "2026-02-21"

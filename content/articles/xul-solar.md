@@ -5,7 +5,9 @@ birth: "1887-12-14"
 death: "1963-04-09"
 nationality: "Argentine"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/XulSolar.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:XulSolar.JPG"
+imageCredit: "unkwon, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Xul_Solar"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Latvian-American"
 occupation: ["Ballet Dancer", "Choreographer", "Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Mikhail_Baryshnikov.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMikhail_Baryshnikov.jpg"
+imageCredit: "Saeima, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mikhail_Baryshnikov"
 lastUpdated: "2026-02-21"

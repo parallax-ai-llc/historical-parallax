@@ -6,6 +6,8 @@ death: "2002-05-23"
 nationality: "American"
 occupation: ["Athlete", "Golfer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Sam_Snead_-_DPLA_-_d59b42eaed0414d60e380647d33d0992.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASam_Snead_-_DPLA_-_d59b42eaed0414d60e380647d33d0992.jpg"
+imageCredit: "David E. Lucas, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sam_Snead"
 lastUpdated: "2026-02-26"

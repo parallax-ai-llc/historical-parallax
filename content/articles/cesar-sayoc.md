@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/52/Suspicious-package-exterior-oct-2018.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASuspicious-package-exterior-oct-2018.jpg"
+imageCredit: "FBI, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cesar_Sayoc"
 lastUpdated: "2026-02-26"

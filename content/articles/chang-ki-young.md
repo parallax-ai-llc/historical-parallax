@@ -6,6 +6,8 @@ death: "1977-01-01"
 nationality: "Korean"
 occupation: ["Economic planner", "Technocrat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/da/20240801_Ji_Chang-wook_%EC%A7%80%EC%B0%BD%EC%9A%B1_02.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A20240801_Ji_Chang-wook_%EC%A7%80%EC%B0%BD%EC%9A%B1_02.jpg"
+imageCredit: "K-POPIT 케이팝잇, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chang_Ki-young"
 lastUpdated: "2026-02-21"

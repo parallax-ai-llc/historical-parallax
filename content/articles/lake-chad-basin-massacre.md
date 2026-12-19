@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Nigeria"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Flag_of_Chad.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFlag_of_Chad.svg"
+imageCredit: "SKopp &amp; others (see upload log), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lake_Chad_Basin_Massacre"
 lastUpdated: "2026-02-26"

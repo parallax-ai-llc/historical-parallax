@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Swiss-Egyptian"
 occupation: ["Scholar", "Author", "Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Tariq_Ramadan%2C_2017_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATariq_Ramadan%2C_2017_(cropped).jpg"
+imageCredit: "Irfan kottaparamban, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tariq_Ramadan"
 lastUpdated: "2026-02-21"

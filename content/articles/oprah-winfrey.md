@@ -7,6 +7,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Media Mogul", "Television Host", "Producer", "Actress", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Oprah_in_2014.jpg/800px-Oprah_in_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOprah_in_2014.jpg"
+imageCredit: "https://www.flickr.com/photos/aphrodite-in-nyc, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oprah_Winfrey"
 lastUpdated: "2026-12-19"

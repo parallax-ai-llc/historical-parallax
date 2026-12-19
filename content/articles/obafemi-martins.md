@@ -5,7 +5,9 @@ birth: "1984-10-28"
 death: "Unknown"
 nationality: "Nigerian"
 occupation: ["Athlete", "Football Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Martins_Llevant.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Martins_Llevant.jpg"
+imageCredit: "Martins_Llevant_UD_-_Valencia_CF.jpg: Carlos RM derivative work: Coentor, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Obafemi_Martins"
 lastUpdated: "2026-02-26"

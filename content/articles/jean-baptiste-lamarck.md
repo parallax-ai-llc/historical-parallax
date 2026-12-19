@@ -6,6 +6,8 @@ death: "1829-12-18"
 nationality: "French"
 occupation: ["Naturalist", "Biologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/Jean-Baptiste_de_Lamarck.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJean-Baptiste_de_Lamarck.jpg"
+imageCredit: "Charles Thévenin, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean-Baptiste_Lamarck"
 lastUpdated: "2026-02-21"

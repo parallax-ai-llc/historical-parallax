@@ -6,6 +6,8 @@ death: "1945-08-18"
 nationality: "India"
 occupation: ["Freedom Fighter", "Politician", "Military Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Subhas_Chandra_Bose_NRB.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASubhas_Chandra_Bose_NRB.jpg"
+imageCredit: "Unknown (Netaji Research Bureau, Calcutta), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Subhas_Chandra_Bose"
 lastUpdated: "2025-12-21"

@@ -6,6 +6,8 @@ death: "1970-02-16"
 nationality: "Indonesia"
 occupation: ["Writer", "Journalist", "Editor", "Teacher", "Translator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Armijn_Pane%2C_around_1953.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Armijn_Pane%2C_around_1953.jpg"
+imageCredit: "Uncredited, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Armijn_Pane"
 lastUpdated: "2026-01-15"

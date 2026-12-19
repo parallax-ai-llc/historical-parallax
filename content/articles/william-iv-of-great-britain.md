@@ -6,6 +6,8 @@ death: "1837-06-20"
 nationality: "Great Britain"
 occupation: ["Monarch", "Naval Officer", "Duke"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b3/William_IV_of_the_United_Kingdom.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWilliam_IV_of_the_United_Kingdom.jpg"
+imageCredit: "The original uploader was Advance at Dutch Wikipedia., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_IV"
 lastUpdated: "2025-12-20"

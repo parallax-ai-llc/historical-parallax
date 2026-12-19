@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Astrophysicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/70/Nobel_Prize_2011-Press_Conference_KVA-DSC_7764.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANobel_Prize_2011-Press_Conference_KVA-DSC_7764.jpg"
+imageCredit: "Holger Motzkau, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adam_Riess"
 lastUpdated: "2026-02-21"

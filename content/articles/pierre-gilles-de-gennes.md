@@ -6,6 +6,8 @@ death: "2007-05-18"
 nationality: "French"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Pierre-Gilles_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APierre-Gilles_crop.jpg"
+imageCredit: "The original uploader was Q1w2e3 at English Wikipedia., CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pierre-Gilles_de_Gennes"
 lastUpdated: "2026-02-26"

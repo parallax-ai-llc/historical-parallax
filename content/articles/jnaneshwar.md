@@ -6,6 +6,8 @@ death: "1296-01-01"
 nationality: "Indian"
 occupation: ["Philosopher", "Poet", "Saint"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Dnyaneshwar2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADnyaneshwar2.jpg"
+imageCredit: "Swapniladitya, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jnaneshwar"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1948-01-11"
 death: "Unknown"
 nationality: "Japan"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/55/Muneo_Suzuki_%282024-07-30%2C_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Muneo_Suzuki_(2024-07-30%2C_cropped).jpg"
+imageCredit: "Federation Council, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Muneo_Suzuki"
 lastUpdated: "2026-02-26"

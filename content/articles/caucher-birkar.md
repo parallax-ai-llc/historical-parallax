@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Kurdish-British"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Birkar.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABirkar.jpg"
+imageCredit: "ICM 2018, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Caucher_Birkar"
 lastUpdated: "2026-02-21"

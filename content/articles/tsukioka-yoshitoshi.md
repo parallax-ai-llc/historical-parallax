@@ -6,6 +6,8 @@ death: "1892-06-09"
 nationality: "Japan"
 occupation: ["Ukiyo-e Artist", "Woodblock Printmaker", "Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/NDL-DC_9369963-110_Tsukioka_Yoshitoshi.jpg/800px-NDL-DC_9369963-110_Tsukioka_Yoshitoshi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANDL-DC_9369963-110_Tsukioka_Yoshitoshi.jpg"
+imageCredit: "Yoshitoshi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tsukioka_Yoshitoshi"
 lastUpdated: "2026-01-08"

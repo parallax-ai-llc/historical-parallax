@@ -5,7 +5,9 @@ birth: "1940-02-28"
 death: "Unknown"
 nationality: "Italian/American"
 occupation: ["Athlete", "Racing Driver"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/49/Mario_Andretti_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8545%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mario_Andretti_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8545).jpg"
+imageCredit: "Yu Chu Chin, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mario_Andretti"
 lastUpdated: "2026-02-26"

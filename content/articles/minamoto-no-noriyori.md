@@ -6,6 +6,8 @@ death: "1193-09-14"
 nationality: "Japan"
 occupation: ["Samurai", "Military Commander", "Daimyo"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Minamoto_no_Noriyori.jpg/800px-Minamoto_no_Noriyori.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMinamoto_no_Noriyori.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Minamoto_no_Noriyori"
 lastUpdated: "2026-01-08"

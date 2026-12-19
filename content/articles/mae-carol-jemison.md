@@ -5,7 +5,9 @@ birth: "1956-10-17"
 death: "living"
 nationality: "American"
 occupation: ["Astronaut"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/55/Mae_Carol_Jemison.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mae_Carol_Jemison.jpg"
+imageCredit: "NASA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mae_Carol_Jemison"
 lastUpdated: "2026-02-26"

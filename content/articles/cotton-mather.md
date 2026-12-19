@@ -6,6 +6,8 @@ death: "1728-02-13"
 nationality: "American"
 occupation: ["Minister", "Author", "Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d9/Cotton_Mather_by_Peter_Pelham.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACotton_Mather_by_Peter_Pelham.jpg"
+imageCredit: "Peter Pelham, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cotton_Mather"
 lastUpdated: "2026-02-21"

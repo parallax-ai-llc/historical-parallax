@@ -6,6 +6,8 @@ death: "1707-09-22"
 nationality: "Taiwan"
 occupation: ["Monarch", "Prince of Yanping", "Military Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/%E9%84%AD%E5%85%8B%E5%A1%BD%E7%95%AB%E5%83%8F.jpg/409px-%E9%84%AD%E5%85%8B%E5%A1%BD%E7%95%AB%E5%83%8F.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%E9%84%AD%E5%85%8B%E5%A1%BD%E7%95%AB%E5%83%8F.jpg"
+imageCredit: "Unknown (不詳), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zheng_Keshuang"
 lastUpdated: "2026-01-08"

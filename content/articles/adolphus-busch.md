@@ -6,6 +6,8 @@ death: "1913-10-10"
 nationality: "German-American"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/30/Adolphus_busch2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAdolphus_busch2.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adolphus_Busch"
 lastUpdated: "2026-02-21"

@@ -5,6 +5,8 @@ death: "425 BC"
 nationality: "Greek"
 occupation: ["Historian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/AGMA_H%C3%A9rodote.jpg/800px-AGMA_H%C3%A9rodote.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAGMA_H%C3%A9rodote.jpg"
+imageCredit: "Unknown author, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Herodotus"
 lastUpdated: "2026-04-22"

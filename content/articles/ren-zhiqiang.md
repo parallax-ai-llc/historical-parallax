@@ -5,7 +5,9 @@ birth: "1951-03-08"
 death: "Unknown"
 nationality: "China"
 occupation: ["Political Prisoner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/49/Ren_zhi_qiang.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ren_zhi_qiang.JPG"
+imageCredit: "Wang65, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ren_Zhiqiang"
 lastUpdated: "2026-02-26"

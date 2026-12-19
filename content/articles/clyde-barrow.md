@@ -6,6 +6,8 @@ death: "1934-05-23"
 nationality: "United States"
 occupation: ["Outlaw", "Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Bonnie_Parker_and_Clyde_Barrow.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABonnie_Parker_and_Clyde_Barrow.jpg"
+imageCredit: "Attributed to Buck Barrow, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Clyde_Barrow"
 lastUpdated: "2026-02-21"

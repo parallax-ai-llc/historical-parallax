@@ -6,6 +6,9 @@ occupation: ["Actress"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lupita_Nyong%27o"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c4/LupitaNyongo-byPhilipRomano3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:LupitaNyongo-byPhilipRomano3.jpg"
+imageCredit: "PhilipRomano, CC BY-SA 4.0"
 ---
 
 ## Summary

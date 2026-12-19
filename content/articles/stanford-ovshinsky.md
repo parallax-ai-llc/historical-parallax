@@ -5,7 +5,9 @@ birth: "1922-11-24"
 death: "2012-10-17"
 nationality: "American"
 occupation: ["Inventor", "Physicist", "Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d9/SRO_Aug_2005.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:SRO_Aug_2005.jpg"
+imageCredit: "Photographed by Glenn Triest, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stanford_Ovshinsky"
 lastUpdated: "2026-02-21"

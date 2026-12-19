@@ -5,7 +5,9 @@ birth: "1980-03-15"
 death: "N/A (Fugitive)"
 nationality: "Austria / Germany"
 occupation: ["Fraudster", "Fugitive"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Prinzregentenstr._61_Muenchen-3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Prinzregentenstr._61_Muenchen-3.jpg"
+imageCredit: "AHert, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jan_Marsalek"
 lastUpdated: "2026-02-21"

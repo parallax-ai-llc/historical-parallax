@@ -6,6 +6,8 @@ death: "1644-04-25"
 nationality: "China"
 occupation: ["Historical Event", "Empire", "Chinese History"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Great_Wall_at_Mutianyu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGreat_Wall_at_Mutianyu.jpg"
+imageCredit: "J. Samuel Burner, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ming_Dynasty_Great_Wall"
 lastUpdated: "2026-02-21"

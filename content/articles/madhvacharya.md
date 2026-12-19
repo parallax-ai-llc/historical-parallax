@@ -5,7 +5,9 @@ birth: "1238-01-01"
 death: "1317-01-01"
 nationality: "Indian"
 occupation: ["Philosopher", "Theologian"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c4/Shri_Madhvacharya_Vigraha%2C_Pajaka%2C_Udupi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Shri_Madhvacharya_Vigraha%2C_Pajaka%2C_Udupi.jpg"
+imageCredit: "AR767, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Madhvacharya"
 lastUpdated: "2026-02-21"

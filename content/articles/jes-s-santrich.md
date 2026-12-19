@@ -6,6 +6,8 @@ death: "2021-05-17"
 nationality: "Colombia"
 occupation: ["Drug Lord", "Rebel Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Jes%C3%BAs_Santrich_%282017%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJes%C3%BAs_Santrich_(2017).jpg"
+imageCredit: "Generacion Paz, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jes%C3%BAs_Santrich"
 lastUpdated: "2026-02-26"

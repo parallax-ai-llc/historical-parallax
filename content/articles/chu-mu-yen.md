@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Taiwanese"
 occupation: ["Athlete", "Olympic Champion", "Taekwondo"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/AdidasRunFor2008OlympicsInTaiwan_Mu-yen_Chu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAdidasRunFor2008OlympicsInTaiwan_Mu-yen_Chu.jpg"
+imageCredit: "Rico Shen, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chu_Mu-yen"
 lastUpdated: "2026-02-26"

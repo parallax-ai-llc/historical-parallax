@@ -6,6 +6,8 @@ death: "1072-01-01"
 nationality: "Persian-Indian"
 occupation: ["Sufi Master", "Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Grave_of_Sayyid_Ali_Hajveri.jpg/1920px-Grave_of_Sayyid_Ali_Hajveri.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGrave_of_Sayyid_Ali_Hajveri.jpg"
+imageCredit: "Shuhid23334, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Data_Ganj_Bakhsh"
 lastUpdated: "2026-02-21"

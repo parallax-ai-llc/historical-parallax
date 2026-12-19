@@ -5,7 +5,9 @@ birth: "1962-07-29"
 death: "Unknown"
 nationality: "Ivorian-French"
 occupation: ["Banker", "Entrepreneur"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Tidjane_Thiam%2C_2015%2C_London_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tidjane_Thiam%2C_2015%2C_London_(cropped).jpg"
+imageCredit: "https://www.flickr.com/photos/financialtimes/, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tidjane_Thiam"
 lastUpdated: "2026-02-21"

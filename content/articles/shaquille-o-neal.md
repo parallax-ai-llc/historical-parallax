@@ -5,6 +5,8 @@ birth: "1972-03-06"
 nationality: "United States"
 occupation: ["Professional Basketball Player", "Sports Analyst", "Entrepreneur", "Rapper", "Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9e/Shaquille_O%27Neal.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShaquille_O'Neal.JPG"
+imageCredit: "Robert H Alpert, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shaquille_O%27Neal"
 lastUpdated: "2026-12-19"

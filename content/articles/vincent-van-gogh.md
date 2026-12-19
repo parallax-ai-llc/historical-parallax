@@ -5,6 +5,8 @@ death: "1890-07-29"
 nationality: "Dutch"
 occupation: ["Painter", "Draftsman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_%28454045%29.jpg/800px-Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_%28454045%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_(454045).jpg"
+imageCredit: "Vincent van Gogh, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vincent_van_Gogh"
 lastUpdated: "2025-12-22"

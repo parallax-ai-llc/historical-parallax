@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Philippines"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Photograph_of_American_Prisoners_Using_Improvised_Litters_to_Carry_Comrades%2C_05-1942_-_NARA_-_535564.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Photograph_of_American_Prisoners_Using_Improvised_Litters_to_Carry_Comrades%2C_05-1942_-_NARA_-_535564.jpg"
+imageCredit: "Unknown authorUnknown author or not provided, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bataan_Death_March"
 lastUpdated: "2026-02-26"

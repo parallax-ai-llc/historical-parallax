@@ -5,7 +5,9 @@ birth: "1877-07-16"
 death: "1967-12-06"
 nationality: "Hungarian-American"
 occupation: ["Pediatrician", "Immunologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/B%C3%A9la_Schick._Photograph_by_Leo_Katz.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:B%C3%A9la_Schick._Photograph_by_Leo_Katz.jpg"
+imageCredit: "Leo Katz, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bela_Schick"
 lastUpdated: "2026-02-21"

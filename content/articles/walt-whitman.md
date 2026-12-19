@@ -6,6 +6,8 @@ death: "1892-03-26"
 nationality: "United States"
 occupation: ["Poet", "Essayist", "Journalist", "Humanist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Walt_Whitman_-_George_Collins_Cox.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Walt_Whitman_-_George_Collins_Cox.jpg"
+imageCredit: "George Collins Cox / Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Walt_Whitman"
 lastUpdated: "2025-12-30"

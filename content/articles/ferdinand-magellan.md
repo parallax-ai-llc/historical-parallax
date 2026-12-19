@@ -5,6 +5,8 @@ death: "1521-04-27"
 nationality: "Portuguese, Spanish service"
 occupation: ["Explorer", "Navigator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Ferdinand_Magellan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFerdinand_Magellan.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ferdinand_Magellan"
 lastUpdated: "2025-12-22"

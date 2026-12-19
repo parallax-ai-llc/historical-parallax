@@ -5,7 +5,9 @@ birth: "1948-12-30"
 death: "Unknown"
 nationality: "American"
 occupation: ["Cell Biologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Randy_Shekman_01.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Randy_Shekman_01.JPG"
+imageCredit: "Bengt Oberger, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Randy_Schekman"
 lastUpdated: "2026-02-26"

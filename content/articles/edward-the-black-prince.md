@@ -6,6 +6,8 @@ death: "1376-06-08"
 nationality: "England"
 occupation: ["Military Commander", "Prince of Wales", "Duke of Cornwall", "Prince of Aquitaine"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Canterbury_Cathedral_-_Portal_Nave_Cross-spire.jpeg/1200px-Canterbury_Cathedral_-_Portal_Nave_Cross-spire.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Canterbury_Cathedral_-_Portal_Nave_Cross-spire.jpeg"
+imageCredit: "Hans Musil, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edward_the_Black_Prince"
 lastUpdated: "2025-12-25"

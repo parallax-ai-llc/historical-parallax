@@ -5,7 +5,9 @@ birth: "1813-01-01"
 death: "1899-12-29"
 nationality: "Tibetan"
 occupation: ["Buddhist Master", "Scholar", "Encyclopedist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Lodro_Thaye.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lodro_Thaye.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jamgon_Kongtrul"
 lastUpdated: "2026-02-21"

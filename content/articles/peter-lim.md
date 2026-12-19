@@ -5,7 +5,9 @@ birth: "1953-01-13"
 death: "Unknown"
 nationality: "Singaporean"
 occupation: ["Entrepreneur", "Investor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Peter_Lim.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Peter_Lim.jpg"
+imageCredit: "Anilmurthy1973, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_Lim"
 lastUpdated: "2026-02-21"

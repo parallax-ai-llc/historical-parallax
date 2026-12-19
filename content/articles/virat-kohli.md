@@ -4,7 +4,9 @@ name: "Virat Kohli"
 birth: "1988-11-05"
 nationality: "India"
 occupation: ["Cricketer", "Business Entrepreneur", "Brand Ambassador"]
-image: "https://commons.wikimedia.org/wiki/Category:Virat_Kohli"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Virat_Kohli_during_the_India_vs_Aus_4th_Test_match_at_Narendra_Modi_Stadium_on_09_March_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Virat_Kohli_during_the_India_vs_Aus_4th_Test_match_at_Narendra_Modi_Stadium_on_09_March_2023.jpg"
+imageCredit: "Prime Minister's Office, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Virat_Kohli"
 lastUpdated: "2025-12-31"

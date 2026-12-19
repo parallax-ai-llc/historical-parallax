@@ -6,6 +6,8 @@ death: "living"
 nationality: "American"
 occupation: ["Marine Biologist", "Oceanographer", "Explorer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Sylvia_Earle_in_2026_02.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASylvia_Earle_in_2026_02.jpg"
+imageCredit: "Cmichel67, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sylvia_Earle"
 lastUpdated: "2026-02-21"

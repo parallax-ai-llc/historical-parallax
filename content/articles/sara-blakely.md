@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Sara_Blakely.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASara_Blakely.jpg"
+imageCredit: "Gillian Zoe Segal, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sara_Blakely"
 lastUpdated: "2026-12-19"

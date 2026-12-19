@@ -5,7 +5,9 @@ birth: "1979-03-15"
 death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Olympic Champion", "Judoka"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/70/Song_daenam.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Song_daenam.jpg"
+imageCredit: "Pink-seoul-judo, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Song_Dae-nam"
 lastUpdated: "2026-02-26"

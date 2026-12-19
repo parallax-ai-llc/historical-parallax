@@ -6,6 +6,9 @@ occupation: ["Footballer", "Midfielder", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Toni_Kroos"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/64/Toni_Kroos_Real_Madrid_2021.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Toni_Kroos_Real_Madrid_2021.jpg"
+imageCredit: "https://www.youtube.com/@realmadrid, CC BY 3.0"
 ---
 
 ## Summary

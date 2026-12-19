@@ -5,7 +5,9 @@ birth: "1932-09-06"
 death: "Unknown"
 nationality: "Austrian-Canadian"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6f/Frank_Stronach_%282013%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Frank_Stronach_(2013)_(cropped).jpg"
+imageCredit: "Gregor Tatschl, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frank_Stronach"
 lastUpdated: "2026-02-21"

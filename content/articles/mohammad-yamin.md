@@ -6,6 +6,8 @@ death: "1962-10-17"
 nationality: "Indonesia"
 occupation: ["Poet", "Politician", "Historian", "Lawyer", "Playwright"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Mohammad_Yamin_Nasional_19_Jul_1960_p2.JPG/356px-Mohammad_Yamin_Nasional_19_Jul_1960_p2.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMohammad_Yamin_Nasional_19_Jul_1960_p2.JPG"
+imageCredit: "Uncredited, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mohammad_Yamin"
 lastUpdated: "2026-01-15"

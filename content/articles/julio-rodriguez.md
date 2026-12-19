@@ -6,6 +6,9 @@ occupation: ["Baseball Player", "Outfielder", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Julio_Rodr%C3%ADguez_(baseball)"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/56/Julio_Rodriguez_%28oFImZG-qsk4%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Julio_Rodriguez_(oFImZG-qsk4).png"
+imageCredit: "Latinos En Pelota, CC BY 3.0"
 ---
 
 ## Summary

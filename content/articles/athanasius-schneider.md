@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Kazakh-German"
 occupation: ["Bishop", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Mgr_Schneider%2C_Chartres_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMgr_Schneider%2C_Chartres_2015.jpg"
+imageCredit: "Monegasque2, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Athanasius_Schneider"
 lastUpdated: "2026-02-21"

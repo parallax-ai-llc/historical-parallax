@@ -6,6 +6,8 @@ death: "1991-06-24"
 nationality: "Mexican"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/12/Rufino_Tamayo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rufino_Tamayo.jpg"
+imageCredit: "User Steve Eifert on en.wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rufino_Tamayo"
 lastUpdated: "2026-02-21"

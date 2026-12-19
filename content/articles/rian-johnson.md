@@ -6,6 +6,9 @@ occupation: ["Film Director", "Screenwriter", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rian_Johnson"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Rian_Johnson_TIFF_2025_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rian_Johnson_TIFF_2025_(cropped).jpg"
+imageCredit: "Max Surprenant, CC BY 4.0"
 ---
 
 ## Summary

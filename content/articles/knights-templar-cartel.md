@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Mexico"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Movimiento_templario.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Movimiento_templario.png"
+imageCredit: "Silenthill02, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Knights_Templar_Cartel"
 lastUpdated: "2026-02-26"

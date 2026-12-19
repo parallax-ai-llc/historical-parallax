@@ -5,7 +5,9 @@ birth: "1868-01-27"
 death: "1869-06-27"
 nationality: "Japan"
 occupation: ["Historical Event", "War", "Japanese History"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/UenoSenso.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:UenoSenso.jpg"
+imageCredit: "Utagawa Yoshimori, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Boshin_War"
 lastUpdated: "2026-02-21"

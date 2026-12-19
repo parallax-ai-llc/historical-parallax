@@ -6,6 +6,8 @@ death: "1957-10-19"
 nationality: "Australian"
 occupation: ["Archaeologist", "Prehistorian", "Philologist", "Political Theorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Gordon_Childe.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGordon_Childe.jpg"
+imageCredit: "Swan Watson, Andrew, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/V._Gordon_Childe"
 lastUpdated: "2026-12-19"

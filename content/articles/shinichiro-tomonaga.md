@@ -6,6 +6,8 @@ death: "1979-07-08"
 nationality: "Japanese"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tomonaga.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATomonaga.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shinichiro_Tomonaga"
 lastUpdated: "2026-02-26"

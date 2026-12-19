@@ -6,6 +6,8 @@ death: "1936-04-16"
 nationality: "American"
 occupation: ["Surgeon", "Cancer Researcher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/William_Coley_1892.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWilliam_Coley_1892.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_Coley"
 lastUpdated: "2026-02-26"

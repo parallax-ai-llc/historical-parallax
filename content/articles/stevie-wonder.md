@@ -6,6 +6,8 @@ death: null
 nationality: "United States"
 occupation: ["Singer", "Songwriter", "Musician", "Record Producer", "Civil Rights Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/43/Stevie_Wonder_1973.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AStevie_Wonder_1973.JPG"
+imageCredit: "Motown Records, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stevie_Wonder"
 lastUpdated: "2025-12-31"

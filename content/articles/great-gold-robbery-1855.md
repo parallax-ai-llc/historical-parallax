@@ -6,7 +6,9 @@ location: "London, England"
 coordinates: [-0.086, 51.5]
 category: ["Crime", "United Kingdom"]
 outcome: "Gold bars worth £12,000 stolen from train"
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Agar_and_Burgess_in_the_Guards%27_Department_of_the_Train.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Agar_and_Burgess_in_the_Guards'_Department_of_the_Train.jpg"
+imageCredit: "Percy Cruikshank, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Great_Gold_Robbery"
 lastUpdated: "2026-02-26"

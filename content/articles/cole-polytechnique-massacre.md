@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Canada"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mtl_dec6_plaque.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMtl_dec6_plaque.jpg"
+imageCredit: "Bobanny, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/%C3%89cole_Polytechnique_Massacre"
 lastUpdated: "2026-02-26"

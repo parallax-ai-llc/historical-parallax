@@ -6,6 +6,8 @@ death: "1896-06-10"
 nationality: "United Kingdom"
 occupation: ["Serial Killer", "Baby Farmer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Amelia_dyer1893.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAmelia_dyer1893.jpg"
+imageCredit: "Wells Asylum authorities, 1893, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Amelia_Dyer"
 lastUpdated: "2026-02-21"

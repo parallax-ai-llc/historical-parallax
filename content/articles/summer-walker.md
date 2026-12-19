@@ -6,6 +6,9 @@ occupation: ["Singer", "Songwriter", "Musician"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Summer_Walker"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/SW2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:SW2025.jpg"
+imageCredit: "Indigault, Public domain"
 ---
 
 ## Summary

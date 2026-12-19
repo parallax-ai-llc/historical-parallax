@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Cybercriminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Jeremy_Hammond_CCCAMP23.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJeremy_Hammond_CCCAMP23.jpg"
+imageCredit: "Shushugah, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jeremy_Hammond"
 lastUpdated: "2026-02-26"

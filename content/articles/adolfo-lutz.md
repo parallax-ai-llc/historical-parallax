@@ -6,6 +6,8 @@ death: "1940-10-06"
 nationality: "Brazilian"
 occupation: ["Physician", "Epidemiologist", "Entomologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c4/Adolfo-Lutz.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAdolfo-Lutz.jpg"
+imageCredit: "Unknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adolfo_Lutz"
 lastUpdated: "2026-02-21"

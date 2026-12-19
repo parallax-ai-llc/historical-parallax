@@ -4,6 +4,8 @@ birth: "1987-03-28"
 nationality: "American"
 occupation: ["Television Personality", "LGBTQ Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Jonathan_Van_Ness%2C_2018-04.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJonathan_Van_Ness%2C_2018-04.jpg"
+imageCredit: "Cntrl+Alt+Delete, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jonathan_Van_Ness"
 lastUpdated: "2026-03-12"

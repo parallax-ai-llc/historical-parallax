@@ -5,7 +5,9 @@ birth: "0316-01-01"
 death: "0396-01-01"
 nationality: "Indian"
 occupation: ["Philosopher", "Buddhist Monk"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/03/Vasubandhu.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vasubandhu.png"
+imageCredit: "Shouyi 首一, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vasubandhu"
 lastUpdated: "2026-02-21"

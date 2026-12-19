@@ -6,6 +6,8 @@ death: "1963-02-11"
 nationality: "United States"
 occupation: ["Poet", "Novelist", "Short Story Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/63/Sylvia_Plath.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASylvia_Plath.jpg"
+imageCredit: "Giovanni Giovannetti/Grazia Neri, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sylvia_Plath"
 lastUpdated: "2025-12-30"

@@ -5,7 +5,9 @@ birth: "1923-07-12"
 death: "2000-07-29"
 nationality: "Argentine"
 occupation: ["Surgeon", "Cardiovascular Surgeon"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Rene_Favaloro.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rene_Favaloro.JPG"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rene_Favaloro"
 lastUpdated: "2026-12-19"

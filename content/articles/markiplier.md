@@ -6,6 +6,9 @@ occupation: ["YouTuber", "Content Creator", "Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Markiplier"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Markiplier_in_Markiplier_Covered_Me_In_His_Glue_at_01_15.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Markiplier_in_Markiplier_Covered_Me_In_His_Glue_at_01_15.png"
+imageCredit: "Ethan Nestor, CC BY 3.0"
 ---
 
 ## Summary

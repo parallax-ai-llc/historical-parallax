@@ -6,6 +6,8 @@ death: "1947-07-19"
 nationality: "Myanmar"
 occupation: ["Lawyer", "Politician", "Independence Leader", "Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Minister_Thakin_Mya.jpg/771px-Minister_Thakin_Mya.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMinister_Thakin_Mya.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thakin_Mya"
 lastUpdated: "2026-01-08"

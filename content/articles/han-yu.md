@@ -6,6 +6,8 @@ death: "0824-12-25"
 nationality: "China"
 occupation: ["Scholar", "Poet", "Essayist", "Government Official", "Philosopher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Han_Yu.jpg/220px-Han_Yu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHan_Yu.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Han_Yu"
 lastUpdated: "2025-12-20"

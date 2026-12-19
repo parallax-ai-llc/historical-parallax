@@ -6,6 +6,8 @@ death: "546 BC"
 nationality: "Greece"
 occupation: ["Philosopher", "Mathematician", "Astronomer", "Statesman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c6/Illustrerad_Verldshistoria_band_I_Ill_107.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIllustrerad_Verldshistoria_band_I_Ill_107.jpg"
+imageCredit: "Wilhelm Meyer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thales_of_Miletus"
 lastUpdated: "2025-12-27"

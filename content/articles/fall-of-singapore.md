@@ -5,7 +5,9 @@ birth: "1942-02-08"
 death: "1942-02-15"
 nationality: "Singapore"
 occupation: ["Historical Event", "Battle", "World War II"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a6/Surrender_Singapore.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Surrender_Singapore.jpg"
+imageCredit: "Photographer not identified. \"Official photograph\". Post-Work: User:W.wolny, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fall_of_Singapore"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1943-10-17"
 nationality: "Thailand"
 occupation: ["War Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Bridge_on_the_River_Kwai_-_tourist_plaza.JPG/3840px-Bridge_on_the_River_Kwai_-_tourist_plaza.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABridge_on_the_River_Kwai_-_tourist_plaza.JPG"
+imageCredit: "PumpkinSky, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Burma_Railway"
 lastUpdated: "2026-02-26"

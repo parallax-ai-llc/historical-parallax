@@ -6,6 +6,8 @@ death: "1832-08-24"
 nationality: "French"
 occupation: ["Physicist", "Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Sadi_Carnot.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASadi_Carnot.jpeg"
+imageCredit: "Louis-Léopold Boilly, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sadi_Carnot"
 lastUpdated: "2026-02-26"

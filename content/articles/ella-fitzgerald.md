@@ -6,6 +6,8 @@ death: "1996-06-15"
 nationality: "United States"
 occupation: ["Jazz Singer", "Musician", "Performer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e7/Ella_Fitzgerald_%281940%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AElla_Fitzgerald_(1940).jpg"
+imageCredit: "Carl Van Vechten, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ella_Fitzgerald"
 lastUpdated: "2025-12-31"

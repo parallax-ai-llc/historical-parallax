@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Australian"
 occupation: ["Athlete", "Olympic Champion", "Swimmer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Leisel_Jones_at_the_Queen%27s_Baton_Relay%2C_Sydney%2C_Australia%2C_2018-02-03.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALeisel_Jones_at_the_Queen's_Baton_Relay%2C_Sydney%2C_Australia%2C_2018-02-03.jpg"
+imageCredit: "Sebastian Reategui, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leisel_Jones"
 lastUpdated: "2026-02-26"

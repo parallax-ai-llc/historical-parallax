@@ -6,6 +6,8 @@ death: "2000-10-10"
 nationality: "Sri Lanka"
 occupation: ["Politician", "Prime Minister", "Social Welfare Worker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/84/Sirimavo_Bandaranaike%2C_Prime_Minister_of_Ceylon_1960.PNG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASirimavo_Bandaranaike%2C_Prime_Minister_of_Ceylon_1960.PNG"
+imageCredit: "United Press International (UPI), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sirimavo_Bandaranaike"
 lastUpdated: "2025-12-21"

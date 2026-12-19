@@ -6,6 +6,8 @@ death: "living"
 nationality: "American"
 occupation: ["Aviator", "Astronaut"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Wally_Funk_2012.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wally_Funk_2012.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wally_Funk"
 lastUpdated: "2026-02-21"

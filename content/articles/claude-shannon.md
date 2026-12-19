@@ -6,6 +6,8 @@ death: "2001-02-24"
 nationality: "United States"
 occupation: ["Mathematician", "Electrical Engineer", "Cryptographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9b/ClaudeShannon_MFO3807.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AClaudeShannon_MFO3807.jpg"
+imageCredit: "Jacobs, Konrad, CC BY-SA 2.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Claude_Shannon"
 lastUpdated: "2025-12-29"

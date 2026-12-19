@@ -5,7 +5,9 @@ birth: "1986-10-09"
 death: "2016-03-22"
 nationality: "Belgium"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5c/Brussels_suspects_CCTV_%28cropped%29%2C_Ibrahim_El_Bakraoui.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Brussels_suspects_CCTV_(cropped)%2C_Ibrahim_El_Bakraoui.jpg"
+imageCredit: "None (CCTV system), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ibrahim_El_Bakraoui"
 lastUpdated: "2026-02-26"

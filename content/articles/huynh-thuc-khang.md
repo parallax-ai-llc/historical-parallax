@@ -6,6 +6,8 @@ death: "1947-04-21"
 nationality: "Vietnam"
 occupation: ["Scholar", "Journalist", "Politician", "Poet", "Revolutionary"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Huynh_Thuc_Khang.jpg/220px-Huynh_Thuc_Khang.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHuynh_Thuc_Khang.jpg"
+imageCredit: "Ngo_Duc_Ke_-_Huynh_Thuc_Khang.jpg: Anh Minh publisher derivative work: Tân, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Huỳnh_Thúc_Kháng"
 lastUpdated: "2026-01-08"

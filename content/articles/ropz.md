@@ -6,6 +6,9 @@ occupation: ["Esports Player", "CS Pro", "Rifler"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ropz"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ropz_at_Blast_Paris_Major_2023_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ropz_at_Blast_Paris_Major_2023_(cropped).jpg"
+imageCredit: "VaKarM.net, CC BY 2.0"
 ---
 
 ## Summary

@@ -5,6 +5,8 @@ death: "1941-01-05"
 nationality: "British"
 occupation: ["Aviator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b0/Amy_Johnson_%28Our_Generation%2C_1938%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAmy_Johnson_(Our_Generation%2C_1938).jpg"
+imageCredit: "Andy Dingley (scanner), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Amy_Johnson"
 lastUpdated: "2026-03-12"

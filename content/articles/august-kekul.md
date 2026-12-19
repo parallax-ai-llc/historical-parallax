@@ -6,6 +6,8 @@ death: "1896-07-13"
 nationality: "German"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Frkekul%C3%A9.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFrkekul%C3%A9.jpg"
+imageCredit: "Unknown authorUnknown author Verlag / publisher: J.F. Lehmann, München, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/August_Kekul%C3%A9"
 lastUpdated: "2026-02-21"

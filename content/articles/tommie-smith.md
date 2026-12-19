@@ -5,7 +5,9 @@ birth: "1944-06-06"
 death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Sprinter", "Civil Rights Activist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fb/Tommie_Smith-modified_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tommie_Smith-modified_(cropped).jpg"
+imageCredit: "Chamber of Fearretouched by Karta24, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tommie_Smith"
 lastUpdated: "2026-02-26"

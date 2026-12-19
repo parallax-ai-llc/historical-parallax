@@ -5,7 +5,9 @@ birth: "1789-07-14"
 death: "1789-07-14"
 nationality: "France"
 occupation: ["Historical Event", "Revolution", "Political"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Anonymous_-_Prise_de_la_Bastille.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Anonymous_-_Prise_de_la_Bastille.jpg"
+imageCredit: "Unidentified painter, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Storming_of_the_Bastille"
 lastUpdated: "2026-02-21"

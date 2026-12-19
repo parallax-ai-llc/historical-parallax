@@ -6,6 +6,8 @@ death: "1614-04-07"
 nationality: "Spain"
 occupation: ["Painter", "Sculptor", "Architect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/eb/El_Greco_-_Portrait_of_a_Man_-_WGA10554.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEl_Greco_-_Portrait_of_a_Man_-_WGA10554.jpg"
+imageCredit: "El Greco, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/El_Greco"
 lastUpdated: "2025-12-29"

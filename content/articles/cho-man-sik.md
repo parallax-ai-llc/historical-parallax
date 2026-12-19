@@ -5,7 +5,9 @@ birth: "1883-02-01"
 death: "1950-10-18"
 nationality: "Korea"
 occupation: ["Independence Activist", "Educator", "Politician", "Christian Leader"]
-image: "https://commons.wikimedia.org/wiki/Category:Cho_Man-sik"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9d/Cho_Man-sik_02.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Cho_Man-sik_02.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cho_Man-sik"
 lastUpdated: "2025-12-31"

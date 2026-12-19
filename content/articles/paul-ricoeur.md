@@ -6,6 +6,8 @@ death: "2005-05-20"
 nationality: "French"
 occupation: ["Philosopher", "Theologian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Paul_Ricoeur_Balzan.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaul_Ricoeur_Balzan.png"
+imageCredit: "Juerg Mueller / Scanpix., CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Ricoeur"
 lastUpdated: "2026-02-21"

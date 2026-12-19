@@ -5,7 +5,9 @@ birth: "1928-09-06"
 death: "Unknown"
 nationality: "Japanese"
 occupation: ["Architect", "Urban planner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cf/Fumihiko_Maki_2010_alt.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fumihiko_Maki_2010_alt.jpg"
+imageCredit: "jeanbaptisteparis derivative work: aghith, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maki_Fumihiko"
 lastUpdated: "2026-02-21"

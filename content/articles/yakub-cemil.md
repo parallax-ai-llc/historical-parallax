@@ -5,7 +5,9 @@ birth: "1882-01-01"
 death: "1916-09-11"
 nationality: "Ottoman Empire"
 occupation: ["Assassin", "Political Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Yakubcemill.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yakubcemill.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yakub_Cemil"
 lastUpdated: "2026-02-26"

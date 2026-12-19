@@ -5,7 +5,9 @@ birth: "1863-12-01"
 death: "1950-08-19"
 nationality: "Oglala Lakota (American)"
 occupation: ["Holy Man", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/98/Black_Elk.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Black_Elk.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Black_Elk"
 lastUpdated: "2026-02-21"

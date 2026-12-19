@@ -5,7 +5,9 @@ birth: "1887-04-10"
 death: "1971-09-21"
 nationality: "Argentine"
 occupation: ["Physiologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Bernardo_Alberto_Houssay.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bernardo_Alberto_Houssay.jpg"
+imageCredit: "Desconocido, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bernardo_Houssay"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1947-07-09"
 death: "2024-04-10"
 nationality: "United States"
 occupation: ["Accused Murderer", "Football Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/O.J._Simpson_1990_%C2%B7_DN-ST-91-03444_crop.JPEG"
+imageSource: "https://commons.wikimedia.org/wiki/File:O.J._Simpson_1990_%C2%B7_DN-ST-91-03444_crop.JPEG"
+imageCredit: "Gerald Johnson, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/O._J._Simpson"
 lastUpdated: "2026-12-19"

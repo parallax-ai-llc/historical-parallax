@@ -5,7 +5,9 @@ birth: "1731-11-09"
 death: "1806-10-09"
 nationality: "American"
 occupation: ["Astronomer", "Mathematician", "Surveyor", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/Benjamin_Banneker_woodcut%2C_age_64.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Benjamin_Banneker_woodcut%2C_age_64.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Benjamin_Banneker"
 lastUpdated: "2026-02-21"

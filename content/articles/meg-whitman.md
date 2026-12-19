@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/58/Meg_Whitman%2C_U.S._Ambassador.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMeg_Whitman%2C_U.S._Ambassador.jpg"
+imageCredit: "United States Department of State, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Meg_Whitman"
 lastUpdated: "2026-02-21"

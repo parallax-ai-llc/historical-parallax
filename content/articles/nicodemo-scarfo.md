@@ -5,7 +5,9 @@ birth: "1929-03-08"
 death: "2017-01-13"
 nationality: "United States"
 occupation: ["Mafia"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicky_Scarfo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nicky_Scarfo.jpg"
+imageCredit: "Federal Bureau of Investigation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nicodemo_Scarfo"
 lastUpdated: "2026-02-26"

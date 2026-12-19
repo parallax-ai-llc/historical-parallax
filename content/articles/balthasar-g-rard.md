@@ -6,6 +6,8 @@ death: "1584-07-14"
 nationality: "France"
 occupation: ["Assassin"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c2/Balthasar_Gerards.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABalthasar_Gerards.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Balthasar_G%C3%A9rard"
 lastUpdated: "2026-02-26"

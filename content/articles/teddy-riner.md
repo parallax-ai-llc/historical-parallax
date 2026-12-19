@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "French"
 occupation: ["Athlete", "Olympic Champion", "Judoka"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7f/Teddy_Riner_Cannes_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATeddy_Riner_Cannes_2016.jpg"
+imageCredit: "Georges Biard, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Teddy_Riner"
 lastUpdated: "2026-02-26"

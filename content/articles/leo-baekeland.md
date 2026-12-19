@@ -6,6 +6,8 @@ death: "1944-02-23"
 nationality: "Belgian-American"
 occupation: ["Chemist", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Leo_Baekeland_ca_1906.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALeo_Baekeland_ca_1906.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leo_Baekeland"
 lastUpdated: "2026-02-26"

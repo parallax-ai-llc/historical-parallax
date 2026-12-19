@@ -5,6 +5,8 @@ death: "1963-08-27"
 nationality: "American"
 occupation: ["Sociologist", "Historian", "Civil Rights Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/W.E.B._Du_Bois_by_James_E._Purdy%2C_1907_%283x4%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AW.E.B._Du_Bois_by_James_E._Purdy%2C_1907_(3x4).jpg"
+imageCredit: "James E. Purdy / Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/W._E._B._Du_Bois"
 lastUpdated: "2026-03-12"

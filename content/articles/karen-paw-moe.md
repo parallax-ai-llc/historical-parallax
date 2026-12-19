@@ -5,7 +5,9 @@ name: "Naw K'nyaw Paw"
 birth: "1980"
 nationality: "Myanmar"
 occupation: ["Human Rights Activist", "Women's Rights Advocate", "Peace Builder", "Indigenous Rights Leader"]
-image: "https://www.flickr.com/photos/statephotos/47257793912"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2a/Naw_K%E2%80%99nyaw_Paw_in_2019.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Naw_K%E2%80%99nyaw_Paw_in_2019.jpg"
+imageCredit: "U.S. Department of State from United States, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Naw_K'nyaw_Paw"
 lastUpdated: "2026-01-08"

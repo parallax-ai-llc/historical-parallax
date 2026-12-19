@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Madagascar"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Andry_Rajoelina_on_April_28%2C_2024_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndry_Rajoelina_on_April_28%2C_2024_(cropped).jpg"
+imageCredit: "外務省, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andry_Rajoelina"
 lastUpdated: "2026-02-26"

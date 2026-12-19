@@ -5,7 +5,9 @@ birth: "0717-01-01"
 death: "0801-01-01"
 nationality: "Iraqi"
 occupation: ["Sufi Mystic", "Saint", "Poet"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/45/Rabia_al-Adawiyya.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rabia_al-Adawiyya.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rabia_of_Basra"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,9 @@ occupation: ["YouTuber", "Beauty Influencer", "Makeup Artist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Charles"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/James_Charles_-_GLAAD_Media_Awards_2024_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:James_Charles_-_GLAAD_Media_Awards_2024_(cropped).png"
+imageCredit: "Stay Tuned, CC BY 3.0"
 ---
 
 ## Summary

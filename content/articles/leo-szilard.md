@@ -6,6 +6,8 @@ death: "1964-05-30"
 nationality: "Hungarian-American"
 occupation: ["Physicist", "Biologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/20/Leo_Szilard-cropped.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALeo_Szilard-cropped.png"
+imageCredit: "unknown photographer Furfur, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leo_Szilard"
 lastUpdated: "2026-02-21"

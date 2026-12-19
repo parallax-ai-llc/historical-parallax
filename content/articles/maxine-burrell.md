@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Fiji"
 occupation: ["Drug Trafficker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/26/Official_portrait_of_Terry_Jermy_MP_crop_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOfficial_portrait_of_Terry_Jermy_MP_crop_2.jpg"
+imageCredit: "©House of Commons / Roger Harris, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maxine_Burrell"
 lastUpdated: "2026-02-26"

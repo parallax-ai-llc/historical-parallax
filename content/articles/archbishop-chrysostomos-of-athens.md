@@ -6,6 +6,8 @@ death: "1938-10-28"
 nationality: "Greek"
 occupation: ["Archbishop", "National Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Archbishop_Chrysostomos_Hatzistavrou_%281880-1968%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AArchbishop_Chrysostomos_Hatzistavrou_(1880-1968).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Archbishop_Chrysostomos_of_Athens"
 lastUpdated: "2026-02-26"

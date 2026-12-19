@@ -6,6 +6,8 @@ death: "1941-09-29"
 nationality: "Singapore"
 occupation: ["Lawyer", "Historian", "Community Leader", "Legislator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Song_Ong_Siang.jpg/800px-Song_Ong_Siang.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Song_Ong_Siang.jpg"
+imageCredit: "J. Wentscher, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Song_Ong_Siang"
 lastUpdated: "2026-01-08"

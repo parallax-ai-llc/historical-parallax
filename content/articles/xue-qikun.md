@@ -5,7 +5,9 @@ birth: "1963-12-18"
 death: "Unknown"
 nationality: "Chinese"
 occupation: ["Physicist", "Materials scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c2/Xue_Qikun_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Xue_Qikun_2023.jpg"
+imageCredit: "中国新闻社, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Xue_Qikun"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1990-10-27"
 death: "N/A (Imprisoned)"
 nationality: "Australia / New Zealand"
 occupation: ["Terrorist", "Mass Murderer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/98/Christchurch_Mosque%2C_New_Zealand.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Christchurch_Mosque%2C_New_Zealand.jpg"
+imageCredit: "Michal Klajban, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Christchurch_mosque_shootings"
 lastUpdated: "2026-02-21"

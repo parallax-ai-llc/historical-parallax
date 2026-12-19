@@ -6,6 +6,8 @@ death: "0762-01-01"
 nationality: "Indian"
 occupation: ["Tantric Master", "Religious Founder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/19/Guru_Rinpoche_in_mist_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Guru_Rinpoche_in_mist_2.jpg"
+imageCredit: "John Hill, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Padmasambhava"
 lastUpdated: "2026-02-21"

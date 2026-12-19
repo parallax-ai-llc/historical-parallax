@@ -5,7 +5,9 @@ birth: "1862-11-19"
 death: "1935-11-06"
 nationality: "American"
 occupation: ["Evangelist", "Preacher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/68/Billy_Sunday_1921.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Billy_Sunday_1921.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Billy_Sunday"
 lastUpdated: "2026-02-21"

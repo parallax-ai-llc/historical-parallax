@@ -6,6 +6,9 @@ occupation: ["Manga Artist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Naoko_Takeuchi"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Naoko_Takeuchi_San_Diego_Comic-Con_1998-08-14.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Naoko_Takeuchi_San_Diego_Comic-Con_1998-08-14.jpg"
+imageCredit: "Christopher Fritz, CC BY-SA 4.0"
 ---
 
 ## Summary

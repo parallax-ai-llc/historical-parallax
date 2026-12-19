@@ -6,6 +6,8 @@ death: "1922-04-10"
 nationality: "Indian"
 occupation: ["Monk", "Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b9/Alambazar_Math_1896.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlambazar_Math_1896.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Swami_Brahmananda"
 lastUpdated: "2026-02-21"

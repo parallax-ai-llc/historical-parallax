@@ -6,6 +6,8 @@ death: "0030-08-01"
 nationality: "Roman Republic"
 occupation: ["Military General", "Politician", "Triumvir", "Consul"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/19/M_Antonius.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:M_Antonius.jpg"
+imageCredit: "Commons member Amadscientist created the file from the book by William Smith, Abel Hendy Jones Greenidge, Andrew Dickson, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mark_Antony"
 lastUpdated: "2025-12-20"

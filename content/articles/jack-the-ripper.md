@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a1/JacktheRipper1888.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:JacktheRipper1888.jpg"
+imageCredit: "R. Taylor (R. &amp; E. Taylor (Firm)), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jack_the_Ripper"
 lastUpdated: "2026-02-21"

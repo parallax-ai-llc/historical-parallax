@@ -6,6 +6,8 @@ death: "1863-07-04"
 nationality: "United States"
 occupation: ["Historical Event", "Siege", "American Civil War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Thure_de_Thulstrup_-_Siege_of_Vicksburg_-_Assault_on_Fort_Hill.jpg/3840px-Thure_de_Thulstrup_-_Siege_of_Vicksburg_-_Assault_on_Fort_Hill.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThure_de_Thulstrup_-_Siege_of_Vicksburg_-_Assault_on_Fort_Hill.jpg"
+imageCredit: "Thure de Thulstrup, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Siege_of_Vicksburg"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "British"
 occupation: ["Sculptor", "Painter", "Installation Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Damien_Hirst_2_-_West_London_studio%2C_Jul_16%2C_2021.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADamien_Hirst_2_-_West_London_studio%2C_Jul_16%2C_2021.jpg"
+imageCredit: "Cointelegraph, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Damien_Hirst"
 lastUpdated: "2026-02-21"

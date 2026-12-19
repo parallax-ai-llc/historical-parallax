@@ -5,7 +5,9 @@ birth: "1867-06-08"
 death: "1959-04-09"
 nationality: "American"
 occupation: ["Architect"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/30/Frank_Lloyd_Wright_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Frank_Lloyd_Wright_portrait.jpg"
+imageCredit: "New York World-Telegram and the Sun staff photographer: Al Ravenna, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frank_Lloyd_Wright"
 lastUpdated: "2026-02-21"

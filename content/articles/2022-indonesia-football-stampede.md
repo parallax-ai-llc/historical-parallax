@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indonesia"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Early_pitch_invasion_at_Kanjuruhan_Stadium_before_stampede_-_ANTARA_TV.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEarly_pitch_invasion_at_Kanjuruhan_Stadium_before_stampede_-_ANTARA_TV.jpg"
+imageCredit: "Antara TV: Achmad Syaiful Afandi/Sandy Arizona/Rinto A Navis/Abdal A. Choirozzad, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2022_Indonesia_Football_Stampede"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1836-09-03"
 nationality: "English"
 occupation: ["Athlete", "Boxer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c6/Mendoza_Boxer.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMendoza_Boxer.jpg"
+imageCredit: "G. Smeeton, St. Martins Lane, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daniel_Mendoza"
 lastUpdated: "2026-02-26"

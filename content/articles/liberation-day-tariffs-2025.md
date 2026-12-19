@@ -6,6 +6,8 @@ death: "2026-02-20"
 nationality: "United States"
 occupation: ["Economic Policy", "Trade War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/Map_of_countries_by_total_tariffs_in_the_second_Trump_administration.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMap_of_countries_by_total_tariffs_in_the_second_Trump_administration.svg"
+imageCredit: "Allice Hunter, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Liberation_Day_tariffs"
 lastUpdated: "2026-10-02"

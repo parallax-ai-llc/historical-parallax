@@ -6,6 +6,8 @@ death: "1834-05-20"
 nationality: "France"
 occupation: ["Military Officer", "Revolutionary Leader", "Statesman", "Abolitionist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/64/Gilbert_du_Motier_Marquis_de_Lafayette.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gilbert_du_Motier_Marquis_de_Lafayette.jpg"
+imageCredit: "Joseph-Désiré Court, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gilbert_du_Motier,_Marquis_de_Lafayette"
 lastUpdated: "2025-12-25"

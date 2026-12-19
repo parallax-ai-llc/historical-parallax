@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Badminton Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Hangzhou_AsianGames_Team_Korea_05_%28An_Se-young%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHangzhou_AsianGames_Team_Korea_05_(An_Se-young).jpg"
+imageCredit: "KOCIS(Korean Culture and Information Service) Official Photographer : Kim Sunjoo, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/An_Se-young"
 lastUpdated: "2026-02-26"

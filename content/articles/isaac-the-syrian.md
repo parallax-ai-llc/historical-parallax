@@ -5,7 +5,9 @@ birth: "0613-01-01"
 death: "0700-01-01"
 nationality: "Syriac"
 occupation: ["Bishop", "Monk", "Mystic"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Issac_Syrus_1389.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Issac_Syrus_1389.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Isaac_the_Syrian"
 lastUpdated: "2026-02-21"

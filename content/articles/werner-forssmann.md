@@ -6,6 +6,8 @@ death: "1979-06-01"
 nationality: "German"
 occupation: ["Physician", "Surgeon"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Werner_Forssmann_nobel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWerner_Forssmann_nobel.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Werner_Forssmann"
 lastUpdated: "2026-02-21"

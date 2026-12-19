@@ -6,6 +6,8 @@ date: "1962-08-05"
 location: "Brentwood, Los Angeles, United States"
 category: ["Historical Mystery", "Celebrity Death", "Suicide vs Murder", "Kennedy Connection"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Marilyn_Monroe_photo_pose_Seven_Year_Itch.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMarilyn_Monroe_photo_pose_Seven_Year_Itch.jpg"
+imageCredit: "Sam Shaw, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Death_of_Marilyn_Monroe"
 lastUpdated: "2025-12-21"

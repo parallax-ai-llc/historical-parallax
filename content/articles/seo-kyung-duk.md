@@ -5,6 +5,8 @@ birth: "1974-05-25"
 nationality: "Korea"
 occupation: ["Professor", "Social Activist", "Public Diplomacy Practitioner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Flag_of_South_Korea.svg/320px-Flag_of_South_Korea.svg.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFlag_of_South_Korea.svg"
+imageCredit: "Original: Government of the Republic of Korea Vector: Great Brightstar and others, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Seo_Kyoung-Duk"
 lastUpdated: "2025-12-31"

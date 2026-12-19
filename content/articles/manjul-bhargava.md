@@ -5,7 +5,9 @@ birth: "1974-08-08"
 death: "Unknown"
 nationality: "Canadian-American"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d1/Manjul_Bhargava_FieldsMedal.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Manjul_Bhargava_FieldsMedal.jpg"
+imageCredit: "IMU, FAL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Manjul_Bhargava"
 lastUpdated: "2026-02-26"

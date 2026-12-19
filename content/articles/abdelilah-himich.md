@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Morocco"
 occupation: ["Terrorist Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Lars_Hedegaard_in_2014.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALars_Hedegaard_in_2014.png"
+imageCredit: "Henrik Clausen, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdelilah_Himich"
 lastUpdated: "2026-02-26"

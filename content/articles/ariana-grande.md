@@ -6,6 +6,9 @@ occupation: ["Singer", "Actress", "Songwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ariana_Grande"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/25/ArianaGrande-byPhilipRomano6_%28crop_1%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:ArianaGrande-byPhilipRomano6_(crop_1).jpg"
+imageCredit: "PhilipRomano, CC BY-SA 4.0"
 ---
 
 ## Summary

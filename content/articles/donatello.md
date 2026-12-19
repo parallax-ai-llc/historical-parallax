@@ -5,7 +5,9 @@ birth: "1386-01-01"
 death: "1466-12-13"
 nationality: "Italian"
 occupation: ["Sculptor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Donatello%2C_miracolo_della_mula%2C_1446-49_ca._%28pd%2C_museo_antoniano%29_37_uomo_che_si_allontana%2C_forse_autoritratto_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Donatello%2C_miracolo_della_mula%2C_1446-49_ca._(pd%2C_museo_antoniano)_37_uomo_che_si_allontana%2C_forse_autoritratto_(cropped).jpg"
+imageCredit: "Francesco Bini, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Donatello"
 lastUpdated: "2026-02-21"

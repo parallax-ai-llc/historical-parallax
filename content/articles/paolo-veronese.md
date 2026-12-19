@@ -6,6 +6,8 @@ death: "1588-04-19"
 nationality: "Italian"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/Paolo_Veronese%2C_avtoportret.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaolo_Veronese%2C_avtoportret.jpg"
+imageCredit: "Paolo Veronese, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paolo_Veronese"
 lastUpdated: "2026-02-21"

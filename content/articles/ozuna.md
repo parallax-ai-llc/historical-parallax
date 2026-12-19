@@ -4,6 +4,8 @@ birth: "1992-03-13"
 nationality: "Puerto Rican"
 occupation: ["Musician", "Singer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9d/Ozuna-2019.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ozuna-2019.jpg"
+imageCredit: "Sony Music Entertainment Sweden via Mynewsdesk, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ozuna_(singer)"
 lastUpdated: "2026-03-12"

@@ -5,7 +5,9 @@ birth: "1928-04-28"
 death: "1962-06-06"
 nationality: "French"
 occupation: ["Painter", "Performance Artist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Yves_Klein_in_front_of_one_of_his_canvases_%281962%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yves_Klein_in_front_of_one_of_his_canvases_(1962)_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yves_Klein"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "Pakistan"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Khalid_Shaikh_Mohammed_2003_after_capture_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKhalid_Shaikh_Mohammed_2003_after_capture_(3x4_cropped).jpg"
+imageCredit: "Central Intelligence Agency, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Khalid_Sheikh_Mohammed"
 lastUpdated: "2026-02-21"

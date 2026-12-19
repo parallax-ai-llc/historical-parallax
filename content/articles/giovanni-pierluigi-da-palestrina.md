@@ -6,6 +6,8 @@ death: "1594-02-02"
 nationality: "Italian"
 occupation: ["Composer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Giovanni_Pierluigi_da_Palestrina.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Giovanni_Pierluigi_da_Palestrina.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giovanni_Pierluigi_da_Palestrina"
 lastUpdated: "2026-12-19"

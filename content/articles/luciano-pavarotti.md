@@ -5,7 +5,9 @@ birth: "1935-10-12"
 death: "2007-09-06"
 nationality: "Italian"
 occupation: ["Tenor", "Opera Singer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Luciano_Pavarotti_2004.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Luciano_Pavarotti_2004.jpg"
+imageCredit: "Kingkongphoto &amp; www.celebrity-photos.com from Laurel Maryland, USA, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luciano_Pavarotti"
 lastUpdated: "2026-02-21"

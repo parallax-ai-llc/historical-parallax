@@ -6,6 +6,9 @@ occupation: ["Political Commentator", "Podcaster", "Author"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ben_Shapiro"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/28/Ben_Shapiro_December_2025_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ben_Shapiro_December_2025_(cropped).jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 4.0"
 ---
 
 ## Summary

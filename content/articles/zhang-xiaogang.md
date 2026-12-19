@@ -5,7 +5,9 @@ birth: "1958-01-01"
 death: "Unknown"
 nationality: "Chinese"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1a/Zhang_Xiaogang_%282018%29_IV.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zhang_Xiaogang_(2018)_IV.jpg"
+imageCredit: "Jindřich Nosek (NoJin), CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhang_Xiaogang"
 lastUpdated: "2026-02-21"

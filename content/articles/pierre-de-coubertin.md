@@ -5,7 +5,9 @@ birth: "1863-01-01"
 death: "1937-09-02"
 nationality: "French"
 occupation: ["Educator", "Sports Administrator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/06/Pierre_de_Coubertin_Anefo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pierre_de_Coubertin_Anefo.jpg"
+imageCredit: "Unknown authorUnknown author (but see here), CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pierre_de_Coubertin"
 lastUpdated: "2026-02-26"

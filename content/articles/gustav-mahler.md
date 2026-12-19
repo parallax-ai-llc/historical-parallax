@@ -6,6 +6,8 @@ death: "1911-05-18"
 nationality: "Austria"
 occupation: ["Composer", "Conductor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Gustav_Mahler_1909.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gustav_Mahler_1909.jpg"
+imageCredit: "Either Aimé Dupont's (1842–1900)[1] wife, Madame Etta Greer, or their son Albert Dupont.[2] Photoprint copyrighted by th, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gustav_Mahler"
 lastUpdated: "2025-12-29"

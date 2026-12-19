@@ -6,6 +6,8 @@ death: "1993-03-03"
 nationality: "Polish-American"
 occupation: ["Virologist", "Physician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b9/Albert_Sabin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlbert_Sabin.jpg"
+imageCredit: "Original uploader was Bobak at the English Wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Albert_Sabin"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1887-02-26"
 nationality: "Indian"
 occupation: ["Physician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Anandibai_joshi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnandibai_joshi.jpg"
+imageCredit: "Dall, Caroline Wells Healey, 1822-1912, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anandi_Gopal_Joshi"
 lastUpdated: "2026-02-21"

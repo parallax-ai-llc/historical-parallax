@@ -5,7 +5,9 @@ birth: "1932-12-14"
 death: "2017-02-01"
 nationality: "DR Congo"
 occupation: ["Political Figure"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/56/Etienne_Tshisekedi_%285811619100%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Etienne_Tshisekedi_(5811619100)_(cropped).jpg"
+imageCredit: "Foreign and Commonwealth Office, OGL v1.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/%C3%89tienne_Tshisekedi"
 lastUpdated: "2026-02-26"

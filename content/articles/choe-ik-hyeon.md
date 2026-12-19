@@ -5,7 +5,9 @@ birth: "1833-12-05"
 death: "1907-01-01"
 nationality: "Korea"
 occupation: ["Scholar", "Politician", "Philosopher", "Military General", "Independence Activist"]
-image: "https://artsandculture.google.com/asset/portrait-of-choe-ik-hyeon/pAHTc0iofBvgqQ"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Portraits_for_Choe_Ik-Hyeon_by_Chae_Yong-sin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portraits_for_Choe_Ik-Hyeon_by_Chae_Yong-sin.jpg"
+imageCredit: "Chae Yong-sin, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Choe_Ik-hyeon"
 lastUpdated: "2025-12-31"

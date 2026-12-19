@@ -5,7 +5,9 @@ birth: "1960-01-01"
 death: "Unknown"
 nationality: "Niger"
 occupation: ["Political Victim"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Mohamed_Bazoum_at_the_European_Commission_-_P060245-844068_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mohamed_Bazoum_at_the_European_Commission_-_P060245-844068_(cropped).jpg"
+imageCredit: "Photographer: Bogdan Hoyaux, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mohamed_Bazoum"
 lastUpdated: "2026-02-26"

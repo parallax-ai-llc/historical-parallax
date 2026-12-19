@@ -4,6 +4,8 @@ birth: "1969-01-27"
 nationality: "Japanese"
 occupation: ["Musician", "Record Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Keigo_Oyamada_and_Ryuichi_Sakamoto_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKeigo_Oyamada_and_Ryuichi_Sakamoto_(cropped).jpg"
+imageCredit: "Joi Ito from Inbamura, Japan, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cornelius_(musician)"
 lastUpdated: "2026-03-12"

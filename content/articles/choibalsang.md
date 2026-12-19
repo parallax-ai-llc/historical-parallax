@@ -7,6 +7,8 @@ death: "1952-01-26"
 nationality: "Mongolia"
 occupation: ["Military Commander", "Political Leader", "Revolutionary"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Horloogiyn_Choybalsan.jpg/439px-Horloogiyn_Choybalsan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHorloogiyn_Choybalsan.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Khorloogiin_Choibalsan"
 lastUpdated: "2026-01-08"

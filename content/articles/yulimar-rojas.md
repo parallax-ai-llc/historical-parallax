@@ -5,7 +5,9 @@ birth: "1995-10-21"
 death: "Unknown"
 nationality: "Venezuelan"
 occupation: ["Athlete", "Olympic Champion", "Triple Jumper"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Yulimar_Rojas_-_Triple_saut_Femmes_%2848614911652%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yulimar_Rojas_-_Triple_saut_Femmes_(48614911652)_(cropped).jpg"
+imageCredit: "Yann Caradec from Paris, France, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yulimar_Rojas"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1608-01-01"
 death: "1649-01-01"
 nationality: "Indian"
 occupation: ["Poet", "Saint"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Tukaram_by_Raja_Ravi_Varma.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tukaram_by_Raja_Ravi_Varma.jpg"
+imageCredit: "Anant Shivaji Desai, Ravi Varma Press, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tukaram"
 lastUpdated: "2026-02-21"

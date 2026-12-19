@@ -6,6 +6,8 @@ death: null
 nationality: "Syria"
 occupation: ["Ophthalmologist", "Military Officer", "Politician", "President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Bashar_al-Assad_in_May_2024.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABashar_al-Assad_in_May_2024.png"
+imageCredit: "khamenei.ir, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bashar_al-Assad"
 lastUpdated: "2025-12-23"

@@ -6,6 +6,8 @@ death: "1994-04-27"
 nationality: "South Africa"
 occupation: ["Historical Event", "Social Movement", "Democracy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/05/63398276-apartheid-flag-ruling-banned.jpg.optimal.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A63398276-apartheid-flag-ruling-banned.jpg.optimal.svg"
+imageCredit: "PW Botha, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/End_of_Apartheid_Elections"
 lastUpdated: "2026-02-21"

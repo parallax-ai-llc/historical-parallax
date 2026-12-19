@@ -5,6 +5,8 @@ birth: "1965-07-31"
 nationality: "England"
 occupation: ["Author", "Screenwriter", "Philanthropist", "Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5d/J._K._Rowling_2010.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJ._K._Rowling_2010.jpg"
+imageCredit: "Daniel Ogren, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/J._K._Rowling"
 lastUpdated: "2025-12-30"

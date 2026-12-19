@@ -6,6 +6,8 @@ death: "2019-09-06"
 nationality: "Zimbabwe"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Robert_Mugabe_May_2015.jpg/800px-Robert_Mugabe_May_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_Mugabe_May_2015.jpg"
+imageCredit: "Press Service of the President of Russia, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Mugabe_Zimbabwe"
 lastUpdated: "2026-02-26"

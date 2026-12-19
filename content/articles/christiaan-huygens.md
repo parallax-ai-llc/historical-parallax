@@ -6,6 +6,8 @@ death: "1695-07-08"
 nationality: "Netherlands"
 occupation: ["Mathematician", "Physicist", "Astronomer", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Christiaan_Huygens-painting.jpeg/800px-Christiaan_Huygens-painting.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChristiaan_Huygens-painting.jpeg"
+imageCredit: "Caspar Netscher, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Christiaan_Huygens"
 lastUpdated: "2025-12-28"

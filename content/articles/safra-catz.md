@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Israeli-American"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1a/Safra_Catz_Oracle_CloudWorld_2024.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASafra_Catz_Oracle_CloudWorld_2024.jpg"
+imageCredit: "Cvdlvp, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Safra_Catz"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1963-11-20"
 death: "Unknown"
 nationality: "British"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/William_Timothy_Gowers_Oslo_2012.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:William_Timothy_Gowers_Oslo_2012.jpg"
+imageCredit: "Gert-Martin Greuel, CC BY-SA 2.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Timothy_Gowers"
 lastUpdated: "2026-02-21"

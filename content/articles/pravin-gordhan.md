@@ -5,7 +5,9 @@ birth: "1949-04-12"
 death: "Unknown"
 nationality: "South Africa"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Pravin_Gordhan_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pravin_Gordhan_2015.jpg"
+imageCredit: "Richter Frank-Jurgen, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pravin_Gordhan"
 lastUpdated: "2026-02-26"

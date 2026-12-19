@@ -5,7 +5,9 @@ birth: "1200-01-19"
 death: "1253-09-22"
 nationality: "Japanese"
 occupation: ["Zen Master", "Philosopher", "Writer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Soto-Zen-Master-Dogen-Zenji-Portrait.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Soto-Zen-Master-Dogen-Zenji-Portrait.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dogen_Zenji"
 lastUpdated: "2026-02-21"

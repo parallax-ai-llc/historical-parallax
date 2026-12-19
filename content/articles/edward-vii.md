@@ -6,6 +6,8 @@ death: "1910-05-06"
 nationality: "Great Britain"
 occupation: ["King", "Diplomat", "Socialite"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Edward_VII_in_coronation_robes.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Edward_VII_in_coronation_robes.jpg"
+imageCredit: "Luke Fildes, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edward_VII"
 lastUpdated: "2025-12-21"

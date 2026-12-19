@@ -6,6 +6,8 @@ death: "2004-11-02"
 nationality: "Netherlands"
 occupation: ["Murder Victim"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/69/TheoVanGogh.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATheoVanGogh.jpg"
+imageCredit: "Thomas Kist, GFDL 1.2"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theo_van_Gogh"
 lastUpdated: "2026-02-26"

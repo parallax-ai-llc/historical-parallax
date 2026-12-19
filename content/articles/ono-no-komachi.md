@@ -6,6 +6,8 @@ death: "900"
 nationality: "Japan"
 occupation: ["Poet", "Courtier", "Waka Master"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Ono_no_Komachi.jpg/800px-Ono_no_Komachi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOno_no_Komachi.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ono_no_Komachi"
 lastUpdated: "2026-01-07"

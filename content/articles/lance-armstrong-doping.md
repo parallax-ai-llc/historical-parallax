@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Sports Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Lance_Armstrong%2C_Tour_de_France_2009_n2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALance_Armstrong%2C_Tour_de_France_2009_n2.jpg"
+imageCredit: "Josh Hallett, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lance_Armstrong_Doping"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1664-03-30"
 nationality: "Indian"
 occupation: ["Sikh Guru"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/61/Painting_depicting_Guru_Har_Krishan_holding_a_sword_whilst_being_accompanied_by_an_armed_Sikh_attendant_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Painting_depicting_Guru_Har_Krishan_holding_a_sword_whilst_being_accompanied_by_an_armed_Sikh_attendant_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guru_Har_Krishan"
 lastUpdated: "2026-02-21"

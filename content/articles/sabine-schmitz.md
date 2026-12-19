@@ -4,6 +4,8 @@ birth: "1969-05-14"
 nationality: "German"
 occupation: ["Racing Driver", "TV Presenter", "Nurburgring Queen"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Sabine_Schmitz_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASabine_Schmitz_(cropped).jpg"
+imageCredit: "The original uploader was Jospi76 at German Wikipedia., CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sabine_Schmitz"
 lastUpdated: "2026-03-12"

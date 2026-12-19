@@ -5,7 +5,9 @@ birth: "1965-04-15"
 death: "Unknown"
 nationality: "Japanese"
 occupation: ["Astronaut", "Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/65/Soichi_Noguchi_at_Ellington_Field%2C_Departing_for_KSC%2C_2020_%28Jsc2020e044848%29_%28cropped%29_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Soichi_Noguchi_at_Ellington_Field%2C_Departing_for_KSC%2C_2020_(Jsc2020e044848)_(cropped)_2.jpg"
+imageCredit: "NASA, Ellington Field, Johnson Space Center, James Blair, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Noguchi_Soichi"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1995-12-18"
 nationality: "German"
 occupation: ["Engineer", "Computer Scientist", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Konrad_Zuse_%281992%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKonrad_Zuse_(1992).jpg"
+imageCredit: "Wolfgang Hunscher, Dortmund, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Konrad_Zuse"
 lastUpdated: "2026-02-21"

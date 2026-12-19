@@ -4,6 +4,8 @@ birth: "1995-01-23"
 nationality: "British"
 occupation: ["MMA Fighter", "Athlete", "Content Creator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d1/UFC_Star_Paddy_The_Baddy_Pimblett_tells_his_story_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:UFC_Star_Paddy_The_Baddy_Pimblett_tells_his_story_(cropped).jpg"
+imageCredit: "James English, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paddy_Pimblett"
 lastUpdated: "2026-03-11"

@@ -6,6 +6,8 @@ death: "1972-05-06"
 nationality: "Turkey"
 occupation: ["Revolutionary"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Deniz_Gezmi%C5%9F_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADeniz_Gezmi%C5%9F_(cropped).png"
+imageCredit: "Associated Press, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deniz_Gezmi%C5%9F"
 lastUpdated: "2026-02-26"

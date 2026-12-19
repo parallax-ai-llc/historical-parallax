@@ -6,6 +6,8 @@ death: "406-12-31"
 nationality: "Greece"
 occupation: ["Playwright", "Poet", "General", "Priest"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Sophocles_pushkin.jpg/800px-Sophocles_pushkin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sophocles_pushkin.jpg"
+imageCredit: "user:shakko, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sophocles"
 lastUpdated: "2025-12-29"

@@ -5,7 +5,9 @@ birth: "1944-10-30"
 death: "2015-11-03"
 nationality: "Iraq"
 occupation: ["Corrupt Politician", "Fraudster"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Chalabi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chalabi.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ahmed_Chalabi"
 lastUpdated: "2026-02-26"

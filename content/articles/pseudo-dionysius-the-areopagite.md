@@ -5,7 +5,9 @@ birth: "0475-01-01"
 death: "0525-01-01"
 nationality: "Syrian"
 occupation: ["Theologian", "Mystic"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Plotin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Plotin.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pseudo-Dionysius_the_Areopagite"
 lastUpdated: "2026-02-26"

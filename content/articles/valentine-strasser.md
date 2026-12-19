@@ -5,7 +5,9 @@ birth: "1967-04-26"
 death: "Unknown"
 nationality: "Sierra Leone"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Valentine_Strasser_illustration.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Valentine_Strasser_illustration.png"
+imageCredit: "Voice of America, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Valentine_Strasser"
 lastUpdated: "2026-02-26"

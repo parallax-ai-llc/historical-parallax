@@ -6,6 +6,8 @@ death: "1192-09-02"
 nationality: "Middle East"
 occupation: ["Historical Event", "Religion", "Crusade"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Reconquista3.jpg/1280px-Reconquista3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AReconquista3.jpg"
+imageCredit: "Arousafoto, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Third_Crusade"
 lastUpdated: "2026-03-11"

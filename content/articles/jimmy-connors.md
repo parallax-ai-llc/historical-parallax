@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Tennis Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Jimmy_Conners_1994.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJimmy_Conners_1994.jpg"
+imageCredit: "John Mathew Smith &amp; www.celebrity-photos.com from Laurel Maryland, USA, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jimmy_Connors"
 lastUpdated: "2026-02-26"

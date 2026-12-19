@@ -6,6 +6,8 @@ death: "1131-12-04"
 nationality: "Persia"
 occupation: ["Mathematician", "Astronomer", "Philosopher", "Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Omar_Khayyam2.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOmar_Khayyam2.JPG"
+imageCredit: "The original uploader was Atilin at French Wikipedia., CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Omar_Khayyam"
 lastUpdated: "2025-12-27"

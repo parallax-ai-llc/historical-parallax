@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Netherlands"
 occupation: ["Swimmer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Inge_de_Bruijn_en_Jacco_Verhaeren_1a.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AInge_de_Bruijn_en_Jacco_Verhaeren_1a.jpg"
+imageCredit: "Inge_de_Bruijn_en_Jacco_Verhaeren_1.jpg: Miho NL derivative work: Materialscientist, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Inge_de_Bruijn"
 lastUpdated: "2026-02-26"

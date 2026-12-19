@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Olympic Champion", "Speed Skater"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Korea_Lee_Sanghwa_Gold_Medal_Ceremony_02.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKorea_Lee_Sanghwa_Gold_Medal_Ceremony_02.jpg"
+imageCredit: "Republic of Korea, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Sang-hwa"
 lastUpdated: "2026-02-26"

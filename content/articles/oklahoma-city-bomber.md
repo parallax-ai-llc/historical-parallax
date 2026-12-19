@@ -5,7 +5,9 @@ birth: "1968-04-23"
 death: "2001-06-11"
 nationality: "United States"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Timothy_McVeigh_FBI_mugshot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Timothy_McVeigh_FBI_mugshot.jpg"
+imageCredit: "Federal Bureau of Investigation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oklahoma_City_bomber"
 lastUpdated: "2026-02-26"

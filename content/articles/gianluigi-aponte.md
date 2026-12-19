@@ -5,7 +5,9 @@ birth: "1940-11-27"
 death: "Unknown"
 nationality: "Italian-Swiss"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/21/Diego_Aponte%2C_Louis_Sola_and_Capt_Gianluigi_Aponte_cropped.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Diego_Aponte%2C_Louis_Sola_and_Capt_Gianluigi_Aponte_cropped.png"
+imageCredit: "Airborne1901, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gianluigi_Aponte"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1995-10-01"
 nationality: "Indian"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/98/Aditya_Vikram_Birla_2013_stamp_of_India.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAditya_Vikram_Birla_2013_stamp_of_India.jpg"
+imageCredit: "India Post, Government of India, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aditya_Birla"
 lastUpdated: "2026-02-21"

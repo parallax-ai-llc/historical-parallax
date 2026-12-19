@@ -7,6 +7,8 @@ death: "737-01-01"
 nationality: "Silla (Korea)"
 occupation: ["Monarch", "Military Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Bell_of_King_Seongdeok.jpg/800px-Bell_of_King_Seongdeok.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bell_of_King_Seongdeok.jpg"
+imageCredit: "Bernard Gagnon, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Seongdeok_of_Silla"
 lastUpdated: "2025-12-31"

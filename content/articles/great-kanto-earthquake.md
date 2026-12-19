@@ -5,7 +5,9 @@ birth: "1923-09-01"
 death: "1923-09-01"
 nationality: "Japan"
 occupation: ["Historical Event", "Disaster", "Natural Disaster"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/26/The_Great_Kanto_Earthquake_%283767766524%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:The_Great_Kanto_Earthquake_(3767766524)_(cropped).jpg"
+imageCredit: "urbzoo, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Great_Kanto_Earthquake"
 lastUpdated: "2026-02-21"

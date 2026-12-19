@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Mexico"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Los_Zetas_Escudo.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Los_Zetas_Escudo.png"
+imageCredit: "José Manuel EW, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Los_Zetas"
 lastUpdated: "2026-02-26"

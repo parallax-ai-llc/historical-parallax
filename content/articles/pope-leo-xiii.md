@@ -6,6 +6,8 @@ death: "1903-07-20"
 nationality: "Italy"
 occupation: ["Pope", "Catholic Bishop", "Diplomat", "Theologian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Pope_Leo_XIII.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APope_Leo_XIII.jpg"
+imageCredit: "After Franz von Lenbach, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pope_Leo_XIII"
 lastUpdated: "2025-12-31"

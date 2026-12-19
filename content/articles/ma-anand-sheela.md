@@ -5,7 +5,9 @@ birth: "1949-12-28"
 death: "Unknown"
 nationality: "India"
 occupation: ["Cult Leader", "Bioterrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/97/David_Woodard%2C_Ma_Anand_Sheela_and_Christian_Kracht_reading_at_Cabaret_Voltaire_at_Z%C3%BCrich_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:David_Woodard%2C_Ma_Anand_Sheela_and_Christian_Kracht_reading_at_Cabaret_Voltaire_at_Z%C3%BCrich_(cropped).jpg"
+imageCredit: "idem, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ma_Anand_Sheela"
 lastUpdated: "2026-02-26"

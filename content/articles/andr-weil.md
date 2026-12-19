@@ -6,6 +6,8 @@ death: "1998-08-06"
 nationality: "French"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Andr%C3%A9_Weil%2C_1968_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndr%C3%A9_Weil%2C_1968_(cropped).jpg"
+imageCredit: "Konrad Jacobs, CC BY-SA 2.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andr%C3%A9_Weil"
 lastUpdated: "2026-02-21"

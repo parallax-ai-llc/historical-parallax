@@ -6,6 +6,9 @@ occupation: ["Singer", "Dancer", "Model"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Winter_(singer)"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Winter_at_Incheon_Airport_on_July_10%2C_2026.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Winter_at_Incheon_Airport_on_July_10%2C_2026.png"
+imageCredit: "K-POPIT 케이팝잇, CC BY 4.0"
 ---
 
 ## Summary

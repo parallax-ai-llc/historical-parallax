@@ -6,6 +6,8 @@ death: "1924-01-21"
 nationality: "Soviet Union"
 occupation: ["Revolutionary", "Politician", "Political Theorist", "Head of Government"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Vladimir_Lenin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVladimir_Lenin.jpg"
+imageCredit: "Pavel Zhukov, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vladimir_Lenin"
 lastUpdated: "2025-12-20"

@@ -5,7 +5,9 @@ birth: "1958-02-28"
 death: "2009-07-15"
 nationality: "Russia"
 occupation: ["Assassination Victim"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/30/Natalia_Estemirova.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Natalia_Estemirova.jpg"
+imageCredit: "Asia Oumarova, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Natalia_Estemirova"
 lastUpdated: "2026-02-26"

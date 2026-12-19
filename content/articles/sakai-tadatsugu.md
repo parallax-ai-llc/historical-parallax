@@ -6,6 +6,8 @@ death: "1596-12-17"
 nationality: "Japan"
 occupation: ["Military Commander", "Daimyo", "Samurai"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Sakai_Tadatsugu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASakai_Tadatsugu.jpg"
+imageCredit: "投稿者が作成, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sakai_Tadatsugu"
 lastUpdated: "2026-01-08"

@@ -6,6 +6,8 @@ death: null
 nationality: "Norway"
 occupation: ["Professional Footballer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Erling_Haaland_2023.jpg/440px-Erling_Haaland_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AErling_Haaland_2023.jpg"
+imageCredit: "Jacek Stanislawek, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Erling_Haaland"
 lastUpdated: "2026-02-26"

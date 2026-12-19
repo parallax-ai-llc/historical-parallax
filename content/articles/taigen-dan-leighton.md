@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "American"
 occupation: ["Zen Priest", "Scholar", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Taigen_Dan_Leighton_2.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATaigen_Dan_Leighton_2.JPG"
+imageCredit: "permission granted by Dan Leighton, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Taigen_Dan_Leighton"
 lastUpdated: "2026-02-21"

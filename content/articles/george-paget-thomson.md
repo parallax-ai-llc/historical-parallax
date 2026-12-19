@@ -6,6 +6,8 @@ death: "1975-09-10"
 nationality: "British"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c2/George_Paget_Thomson.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:George_Paget_Thomson.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Paget_Thomson"
 lastUpdated: "2026-12-19"

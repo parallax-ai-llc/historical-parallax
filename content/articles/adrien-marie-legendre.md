@@ -5,7 +5,9 @@ birth: "1752-09-18"
 death: "1833-01-10"
 nationality: "French"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/03/Legendre.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Legendre.jpg"
+imageCredit: "Julien-Léopold Boilly, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adrien-Marie_Legendre"
 lastUpdated: "2026-02-21"

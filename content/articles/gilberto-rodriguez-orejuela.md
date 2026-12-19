@@ -6,7 +6,9 @@ birth: "1939-01-30"
 death: "N/A (Imprisoned)"
 nationality: "Colombia"
 occupation: ["Drug Lord", "Cartel Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Traqueticogilberticorodriguez.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Traqueticogilberticorodriguez.png"
+imageCredit: "DEA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gilberto_Rodr%C3%ADguez_Orejuela"
 lastUpdated: "2026-12-19"

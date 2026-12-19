@@ -6,6 +6,8 @@ death: "1941-03-28"
 nationality: "England"
 occupation: ["Novelist", "Essayist", "Publisher", "Critic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/92/George_Charles_Beresford_-_Virginia_Woolf_in_1902_-_Restoration.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGeorge_Charles_Beresford_-_Virginia_Woolf_in_1902_-_Restoration.jpg"
+imageCredit: "George Charles Beresford / Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Virginia_Woolf"
 lastUpdated: "2025-12-30"

@@ -6,6 +6,9 @@ occupation: ["Singer", "Songwriter", "LGBTQ Activist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jake_Wesley_Rogers"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Jake_Wesley_Rogers_02_11_2019_-5_%2846285473155%29_%28Cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jake_Wesley_Rogers_02_11_2019_-5_(46285473155)_(Cropped).png"
+imageCredit: "Justin Higuchi, CC BY 2.0"
 ---
 
 ## Summary

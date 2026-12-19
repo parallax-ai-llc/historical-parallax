@@ -5,7 +5,9 @@ birth: "1938-01-23"
 death: "Unknown"
 nationality: "German"
 occupation: ["Painter", "Sculptor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/65/Georg_Baselitz_by_Erling_Mandelmann.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Georg_Baselitz_by_Erling_Mandelmann.jpg"
+imageCredit: "Erling Mandelmann, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Georg_Baselitz"
 lastUpdated: "2026-02-21"

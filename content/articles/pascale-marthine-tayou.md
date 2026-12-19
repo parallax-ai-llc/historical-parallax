@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Cameroonian"
 occupation: ["Sculptor", "Installation Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/17/SUD_Salon_Urbain_de_Douala_2010_-_07.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASUD_Salon_Urbain_de_Douala_2010_-_07.JPG"
+imageCredit: "Chiara Somajni, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pascale_Marthine_Tayou"
 lastUpdated: "2026-02-21"

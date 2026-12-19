@@ -5,7 +5,9 @@ birth: "1976-02-12"
 death: "Unknown"
 nationality: "Australia"
 occupation: ["Financial Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/Nathan_Tinkler_at_ICAC.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nathan_Tinkler_at_ICAC.jpg"
+imageCredit: "Hpeterswald, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nathan_Tinkler"
 lastUpdated: "2026-02-26"

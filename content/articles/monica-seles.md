@@ -5,7 +5,9 @@ birth: "1973-12-02"
 death: "Unknown"
 nationality: "Yugoslav/American"
 occupation: ["Athlete", "Tennis Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/08/Monica_Seles_1999.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Monica_Seles_1999.jpg"
+imageCredit: "Kingkongphoto &amp; www.celebrity-photos.com from Laurel Maryland, USA, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Monica_Seles"
 lastUpdated: "2026-02-26"

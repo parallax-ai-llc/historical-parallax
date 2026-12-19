@@ -6,6 +6,8 @@ death: "1943-02-14"
 nationality: "Germany"
 occupation: ["Mathematician", "Philosopher of Mathematics"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/79/Hilbert.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHilbert.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Hilbert"
 lastUpdated: "2025-12-29"

@@ -6,6 +6,8 @@ death: "1913-09-29"
 nationality: "German"
 occupation: ["Inventor", "Mechanical Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Rudolf_Diesel2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rudolf_Diesel2.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rudolf_Diesel"
 lastUpdated: "2026-02-21"

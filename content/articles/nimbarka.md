@@ -5,7 +5,9 @@ birth: "1130-01-01"
 death: "1200-01-01"
 nationality: "Indian"
 occupation: ["Philosopher", "Theologian"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1a/Nimbarkcharya_from_Kathiababa_Ashram%2C_Vrindavan_%28pradipta%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nimbarkcharya_from_Kathiababa_Ashram%2C_Vrindavan_(pradipta).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nimbarka"
 lastUpdated: "2026-02-21"

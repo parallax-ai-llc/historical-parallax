@@ -6,6 +6,8 @@ death: "1969-12-13"
 nationality: "United States"
 occupation: ["Naval Admiral", "Military Commander", "Ambassador"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Ray_Spruance_%28cropped%29.jpg/800px-Ray_Spruance_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARay_Spruance_(cropped).jpg"
+imageCredit: "U.S. Navy, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Raymond_A._Spruance"
 lastUpdated: "2025-12-27"

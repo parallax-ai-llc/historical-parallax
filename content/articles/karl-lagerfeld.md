@@ -6,6 +6,9 @@ occupation: ["Fashion Designer", "Creative Director", "Photographer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Karl_Lagerfeld"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b9/Fendi_store_opening_-_Karl_Lagerfeld_%2814091153382%29_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fendi_store_opening_-_Karl_Lagerfeld_(14091153382)_crop.jpg"
+imageCredit: "Christopher William Adach from Mexico, CC BY-SA 2.0"
 ---
 
 ## Summary

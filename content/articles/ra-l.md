@@ -5,7 +5,9 @@ birth: "1946-09-30"
 death: "Unknown"
 nationality: "France"
 occupation: ["Cult Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Claude_Vorilhon_%28Ra%C3%ABl%29_%28Santa_Maria_Times%2C_1978%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Claude_Vorilhon_(Ra%C3%ABl)_(Santa_Maria_Times%2C_1978).jpg"
+imageCredit: "Times photo by Ed Beitiks, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ra%C3%ABl"
 lastUpdated: "2026-02-26"

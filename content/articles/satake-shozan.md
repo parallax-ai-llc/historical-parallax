@@ -6,6 +6,8 @@ death: "1785-01-01"
 nationality: "Japanese"
 occupation: ["Feudal lord", "Scientist", "Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/93/Satake_Yoshiatsu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASatake_Yoshiatsu.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Satake_Shozan"
 lastUpdated: "2026-02-21"

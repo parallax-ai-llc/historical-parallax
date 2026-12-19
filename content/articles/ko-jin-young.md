@@ -5,7 +5,9 @@ birth: "1995-07-07"
 death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Golfer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Ko_Jin-young_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ko_Jin-young_(cropped).jpg"
+imageCredit: "LG전자, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ko_Jin-young"
 lastUpdated: "2026-02-26"

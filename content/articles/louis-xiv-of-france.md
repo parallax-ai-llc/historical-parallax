@@ -6,6 +6,8 @@ death: "1715-09-01"
 nationality: "France"
 occupation: ["King of France", "Absolute Monarch", "Military Leader", "Patron of the Arts"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Louis_XIV_of_France.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALouis_XIV_of_France.jpg"
+imageCredit: "Hyacinthe Rigaud, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Louis_XIV"
 lastUpdated: "2025-12-21"

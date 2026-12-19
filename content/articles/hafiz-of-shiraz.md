@@ -6,6 +6,8 @@ death: "1390-01-01"
 nationality: "Persian"
 occupation: ["Poet", "Sufi"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Divan_hafiz.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADivan_hafiz.jpg"
+imageCredit: "Amir Kabir publications, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hafiz_of_Shiraz"
 lastUpdated: "2026-02-21"

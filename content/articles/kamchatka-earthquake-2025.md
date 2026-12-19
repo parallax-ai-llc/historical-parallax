@@ -6,6 +6,8 @@ death: "2025-07-30"
 nationality: "Russia"
 occupation: ["Natural Disaster", "Earthquake"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9c/2025-07-29_Petropavlovsk-Kamchatsky%2C_Russia_M8.8_earthquake_shakemap_%28USGS%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2025-07-29_Petropavlovsk-Kamchatsky%2C_Russia_M8.8_earthquake_shakemap_(USGS).png"
+imageCredit: "United States Geological Survey, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2025_Kamchatka_earthquake"
 lastUpdated: "2026-10-02"

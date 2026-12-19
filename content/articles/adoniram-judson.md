@@ -5,7 +5,9 @@ birth: "1788-08-09"
 death: "1850-04-12"
 nationality: "American"
 occupation: ["Missionary", "Translator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Adoniram_Judson_1846.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Adoniram_Judson_1846.jpg"
+imageCredit: "George Peter Alexander Healy, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adoniram_Judson"
 lastUpdated: "2026-02-21"

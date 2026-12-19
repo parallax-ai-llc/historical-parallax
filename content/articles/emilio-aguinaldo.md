@@ -6,6 +6,8 @@ death: "1964-02-06"
 nationality: "Philippines"
 occupation: ["Revolutionary Leader", "Military General", "President", "Statesman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Emilio_Aguinaldo_%28ca._1898%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmilio_Aguinaldo_(ca._1898).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emilio_Aguinaldo"
 lastUpdated: "2026-01-15"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Sierra Leone"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/44/Flag_of_the_Revolutionary_United_Front.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFlag_of_the_Revolutionary_United_Front.png"
+imageCredit: "The original uploader was Sanbec at Spanish Wikipedia., CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Revolutionary_United_Front"
 lastUpdated: "2026-02-26"

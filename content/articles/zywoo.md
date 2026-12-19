@@ -6,6 +6,9 @@ occupation: ["Esports Player", "CS Pro", "Rifler"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/ZywOo"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Zywoo_in_2022_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zywoo_in_2022_(cropped).jpg"
+imageCredit: "VaKarM.net, CC BY 2.0"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "1994-04-08"
 nationality: "United States"
 occupation: ["Rock Band", "Grunge Musicians", "Alternative Rock Artists"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Nirvana_around_1992.jpg/800px-Nirvana_around_1992.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANirvana_around_1992.jpg"
+imageCredit: "P.B. Rage from USA, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nirvana_(band)"
 lastUpdated: "2025-12-31"

@@ -6,6 +6,8 @@ death: "1630-06-10"
 nationality: "Japan"
 occupation: ["Daimyo", "Samurai", "Military Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Mon-Oda.png/200px-Mon-Oda.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMon-Oda.png"
+imageCredit: "No machine-readable author provided. AlexK~commonswiki assumed (based on copyright claims)., CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oda_Nobukatsu"
 lastUpdated: "2026-01-08"

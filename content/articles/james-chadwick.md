@@ -5,7 +5,9 @@ birth: "1891-10-20"
 death: "1974-07-24"
 nationality: "British"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/James_Chadwick.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:James_Chadwick.jpg"
+imageCredit: "Los Alamos National Laboratory, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Chadwick"
 lastUpdated: "2026-02-21"

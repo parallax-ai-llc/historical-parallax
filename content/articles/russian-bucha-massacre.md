@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ukraine"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/93/The_city_of_Bucha_after_liberation_from_the_Russians_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThe_city_of_Bucha_after_liberation_from_the_Russians_01.jpg"
+imageCredit: "Ukrinform TV, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Russian_Bucha_Massacre"
 lastUpdated: "2026-02-26"

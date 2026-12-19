@@ -6,6 +6,8 @@ death: null
 nationality: "United States"
 occupation: ["Professional Basketball Player", "Author", "Cultural Ambassador", "Social Justice Activist", "Journalist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Kareem-Abdul-Jabbar_Lipofsky.jpg/800px-Kareem-Abdul-Jabbar_Lipofsky.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKareem-Abdul-Jabbar_Lipofsky.jpg"
+imageCredit: "copyright Steve lipofsky www.Basketballphoto.com, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kareem_Abdul-Jabbar"
 lastUpdated: "2025-12-31"

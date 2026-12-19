@@ -6,6 +6,8 @@ death: "2010-11-08"
 nationality: "Argentina"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/42/EmilioMassera1975.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmilioMassera1975.jpg"
+imageCredit: "TELAM, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emilio_Massera"
 lastUpdated: "2026-02-26"

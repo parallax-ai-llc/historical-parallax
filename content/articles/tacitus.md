@@ -7,6 +7,9 @@ occupation: ["Historian", "Senator"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tacitus"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Wien-_Parlament-Tacitus.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wien-_Parlament-Tacitus.jpg"
+imageCredit: "Pe-Jo, Public domain"
 ---
 
 ## Summary

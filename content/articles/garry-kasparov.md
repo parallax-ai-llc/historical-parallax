@@ -5,7 +5,9 @@ birth: "1963-04-13"
 death: "Unknown"
 nationality: "Russian"
 occupation: ["Athlete", "Chess Grandmaster", "Political Activist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b9/Garri_Kasparow_%2818776605665%29_%28cropped%29_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Garri_Kasparow_(18776605665)_(cropped)_2.jpg"
+imageCredit: "Fryta 73 from Strzegom, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Garry_Kasparov"
 lastUpdated: "2026-02-26"

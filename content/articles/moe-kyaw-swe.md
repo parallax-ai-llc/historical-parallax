@@ -6,6 +6,8 @@ birth: "1959-11-27"
 nationality: "Myanmar"
 occupation: ["Military Officer", "Government Minister", "Police Administrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Flag_of_Myanmar.svg/320px-Flag_of_Myanmar.svg.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFlag_of_Myanmar.svg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kyaw_Swe_(minister)"
 lastUpdated: "2026-01-08"

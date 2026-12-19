@@ -6,7 +6,9 @@ location: "Antwerp, Belgium"
 coordinates: [3.57, 51.22]
 category: ["Crime", "Belgium"]
 outcome: "Estimated $100 million stolen"
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/13/Antwerpen_Hoveniersstraat.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Antwerpen_Hoveniersstraat.JPG"
+imageCredit: "Thorsten1997, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Antwerp_diamond_heist"
 lastUpdated: "2026-02-26"

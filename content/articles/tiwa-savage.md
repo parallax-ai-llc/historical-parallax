@@ -6,6 +6,9 @@ occupation: ["Singer", "Songwriter", "Actress"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tiwa_Savage"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Tiwa_Savage%27s_studio_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tiwa_Savage's_studio_portrait.jpg"
+imageCredit: "TCD Photography, CC BY-SA 3.0"
 ---
 
 ## Summary

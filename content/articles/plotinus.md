@@ -6,6 +6,8 @@ death: "270-01-01"
 nationality: "Roman Empire"
 occupation: ["Philosopher", "Mystic", "Founder of Neoplatonism"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/88/Plotinos.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APlotinos.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Plotinus"
 lastUpdated: "2025-12-29"

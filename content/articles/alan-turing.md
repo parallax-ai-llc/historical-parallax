@@ -6,6 +6,8 @@ death: "1954-06-07"
 nationality: "England"
 occupation: ["Mathematician", "Computer Scientist", "Cryptanalyst", "Theoretical Biologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Alan_Turing_Aged_16.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlan_Turing_Aged_16.jpg"
+imageCredit: "Possibly Arthur Reginald Chaffin (1893-1954), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alan_Turing"
 lastUpdated: "2025-12-29"

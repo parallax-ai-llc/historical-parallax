@@ -6,6 +6,8 @@ death: "2021-08-17"
 nationality: "Western Sahara"
 occupation: ["Terrorist Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/42/Adnan_Abu_Walid_al-Sahrawi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAdnan_Abu_Walid_al-Sahrawi.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adnan_Abu_Walid_al-Sahrawi"
 lastUpdated: "2026-02-26"

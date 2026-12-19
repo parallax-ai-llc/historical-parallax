@@ -7,6 +7,9 @@ occupation: ["Esports Player", "CS Pro", "Rifler"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/GeT_RiGhT"
 lastUpdated: "2026-12-19"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Christopher_GetRight_Alesund_2011_-_WCG_World_Finals.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Christopher_GetRight_Alesund_2011_-_WCG_World_Finals.jpg"
+imageCredit: "Paul Chaloner, CC BY 4.0"
 ---
 
 ## Summary

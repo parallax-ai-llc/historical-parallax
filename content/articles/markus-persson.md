@@ -5,7 +5,9 @@ birth: "1979-06-01"
 death: "Unknown"
 nationality: "Swedish"
 occupation: ["Entrepreneur", "Game Designer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/GDC_2016_awards_16-20_42_56-01-7D2_0739_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:GDC_2016_awards_16-20_42_56-01-7D2_0739_(cropped).jpg"
+imageCredit: "Official GDC, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Markus_Persson"
 lastUpdated: "2026-02-21"

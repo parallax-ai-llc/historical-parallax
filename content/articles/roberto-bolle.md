@@ -4,6 +4,8 @@ birth: "1975-03-26"
 nationality: "Italian"
 occupation: ["Ballet Dancer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Roberto_bolle_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARoberto_bolle_2.jpg"
+imageCredit: "Lucy keating, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roberto_Bolle"
 lastUpdated: "2026-03-12"

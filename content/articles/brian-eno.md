@@ -5,7 +5,9 @@ birth: "1948-05-15"
 death: "Unknown"
 nationality: "British"
 occupation: ["Musician", "Producer", "Artist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Brian_Eno_2015.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Brian_Eno_2015.png"
+imageCredit: "How We Get To Next, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brian_Eno"
 lastUpdated: "2026-02-21"

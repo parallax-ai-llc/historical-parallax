@@ -6,6 +6,8 @@ death: "1902-11-22"
 nationality: "American"
 occupation: ["Physician", "Bacteriologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/WalterReed.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:WalterReed.jpeg"
+imageCredit: "Unidentified photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Walter_Reed"
 lastUpdated: "2026-02-21"

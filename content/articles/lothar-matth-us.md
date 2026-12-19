@@ -5,7 +5,9 @@ birth: "1961-03-21"
 death: "Unknown"
 nationality: "German"
 occupation: ["Athlete", "Football Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/84/2019_Lothar_Matth%C3%A4us.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2019_Lothar_Matth%C3%A4us.jpg"
+imageCredit: "Steffen Prößdorf, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lothar_Matth%C3%A4us"
 lastUpdated: "2026-02-26"

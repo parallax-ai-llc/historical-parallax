@@ -6,6 +6,8 @@ death: "1473-05-11"
 nationality: "Japan"
 occupation: ["Military Leader", "Kanrei (Shogunal Deputy)", "Daimyo", "Zen Buddhist Patron"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Hosokawa_Katsumoto.jpg/800px-Hosokawa_Katsumoto.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHosokawa_Katsumoto.jpg"
+imageCredit: "Unknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hosokawa_Katsumoto"
 lastUpdated: "2026-01-07"

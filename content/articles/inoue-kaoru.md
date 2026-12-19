@@ -6,6 +6,8 @@ death: "1915-09-01"
 nationality: "Japan"
 occupation: ["Statesman", "Politician", "Diplomat", "Finance Minister", "Foreign Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Inoue_Kaoru.jpg/220px-Inoue_Kaoru.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AInoue_Kaoru.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Inoue_Kaoru"
 lastUpdated: "2026-01-08"

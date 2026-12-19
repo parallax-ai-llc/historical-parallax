@@ -6,6 +6,9 @@ occupation: ["Chef", "Restaurateur", "Humanitarian"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jos%C3%A9_Andr%C3%A9s"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Jose_Andres_Puerta_2012_Shankbone.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jose_Andres_Puerta_2012_Shankbone.JPG"
+imageCredit: "David Shankbone, CC BY 3.0"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ birth: "1976-11-19"
 nationality: "United States"
 occupation: ["Entrepreneur", "Software Engineer", "Business Executive", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Jack_Dorsey_2014_%28cropped%29.jpg/800px-Jack_Dorsey_2014_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJack_Dorsey_2014_(cropped).jpg"
+imageCredit: "cellanr, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jack_Dorsey"
 lastUpdated: "2026-12-19"

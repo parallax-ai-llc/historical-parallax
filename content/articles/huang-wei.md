@@ -5,7 +5,9 @@ birth: "1960-01-01"
 death: "Unknown"
 nationality: "Chinese"
 occupation: ["Materials scientist", "Organic electronics researcher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/%E9%BB%84%E7%BB%B4.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E9%BB%84%E7%BB%B4.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Huang_Wei"
 lastUpdated: "2026-02-21"

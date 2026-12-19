@@ -5,7 +5,9 @@ birth: "1926-01-01"
 death: "1980-11-23"
 nationality: "Vietnamese-American"
 occupation: ["Zen Master", "Scholar", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b0/Ven._Dr._Thich_Thien-An.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ven._Dr._Thich_Thien-An.jpg"
+imageCredit: "Lawrencegrecco, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thich_Thien-An"
 lastUpdated: "2026-02-21"

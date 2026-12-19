@@ -6,6 +6,8 @@ death: "1941-11-18"
 nationality: "German"
 occupation: ["Chemist", "Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Walther_Nernst_1900s.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Walther_Nernst_1900s.jpg"
+imageCredit: "Unknown (Mondadori Publishers), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Walther_Nernst"
 lastUpdated: "2026-02-21"

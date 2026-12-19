@@ -6,6 +6,8 @@ death: "1882-01-11"
 nationality: "German"
 occupation: ["Physiologist", "Zoologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/Theodor_Schwann_Litho.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATheodor_Schwann_Litho.jpg"
+imageCredit: "Rudolph Hoffmann, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theodor_Schwann"
 lastUpdated: "2026-02-21"

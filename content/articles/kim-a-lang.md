@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Olympic Champion", "Short Track Speed Skater"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Kim_A-Lang.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKim_A-Lang.jpg"
+imageCredit: "Korea.net / Korean Culture and Information Service (Korean Olympic Committee), CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_A-lang"
 lastUpdated: "2026-02-26"

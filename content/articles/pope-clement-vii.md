@@ -6,6 +6,8 @@ death: "1534-09-25"
 nationality: "Italian"
 occupation: ["Pope"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/El_papa_Clemente_VII%2C_por_Sebastiano_del_Piombo.jpg/3840px-El_papa_Clemente_VII%2C_por_Sebastiano_del_Piombo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEl_papa_Clemente_VII%2C_por_Sebastiano_del_Piombo.jpg"
+imageCredit: "Sebastiano del Piombo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pope_Clement_VII"
 lastUpdated: "2026-02-21"

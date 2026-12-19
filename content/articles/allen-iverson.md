@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Basketball Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/21/Allen_Iverson_headshot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAllen_Iverson_headshot.jpg"
+imageCredit: "Keith Allison, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Allen_Iverson"
 lastUpdated: "2026-02-26"

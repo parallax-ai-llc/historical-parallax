@@ -5,7 +5,9 @@ birth: "1955-12-26"
 death: "Unknown"
 nationality: "India"
 occupation: ["Organized Crime"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Dawood_ibrahim.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dawood_ibrahim.png"
+imageCredit: "United States Department of Treasury, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dawood_Ibrahim_Kaskar"
 lastUpdated: "2026-02-26"

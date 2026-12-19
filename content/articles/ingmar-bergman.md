@@ -6,6 +6,8 @@ death: "2007-07-30"
 nationality: "Sweden"
 occupation: ["Film Director", "Screenwriter", "Theatre Director", "Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Ingmar_Bergman_%281966%29.jpg/800px-Ingmar_Bergman_%281966%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIngmar_Bergman_(1966).jpg"
+imageCredit: "Joost Evers / Anefo, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ingmar_Bergman"
 lastUpdated: "2025-12-31"

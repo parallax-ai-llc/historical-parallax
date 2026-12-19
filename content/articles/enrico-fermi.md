@@ -6,6 +6,8 @@ death: "1954-11-28"
 nationality: "Italy"
 occupation: ["Physicist", "Nuclear Scientist", "Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Enrico_Fermi_1943-49.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEnrico_Fermi_1943-49.jpg"
+imageCredit: "Department of Energy-Office of Public Affairs, restored by Yann, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Enrico_Fermi"
 lastUpdated: "2025-12-28"

@@ -6,6 +6,8 @@ death: "1028-03-31"
 nationality: "Vietnam"
 occupation: ["Emperor", "Military Commander", "Buddhist Monk"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Ly_Thai_To.jpg/800px-Ly_Thai_To.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALy_Thai_To.jpg"
+imageCredit: "Neweco at English Wikipedia (Original text: Minh Phượng (Neweco)), GFDL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lý_Thái_Tổ"
 lastUpdated: "2026-01-08"

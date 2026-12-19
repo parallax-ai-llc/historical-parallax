@@ -5,7 +5,9 @@ birth: "1904-02-03"
 death: "1934-10-22"
 nationality: "United States"
 occupation: ["Bank Robber", "Outlaw"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Pretty_Boy_Floyd_FBI.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pretty_Boy_Floyd_FBI.jpg"
+imageCredit: "FBI, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pretty_Boy_Floyd"
 lastUpdated: "2026-02-21"

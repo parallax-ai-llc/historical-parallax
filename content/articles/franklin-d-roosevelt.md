@@ -7,6 +7,8 @@ death: "1945-04-12"
 nationality: "United States"
 occupation: ["President", "Governor", "Lawyer", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/15/Franklin-roosevelt.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFranklin-roosevelt.JPG"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt"
 lastUpdated: "2026-12-19"

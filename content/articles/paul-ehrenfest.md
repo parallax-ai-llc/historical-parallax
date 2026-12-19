@@ -6,6 +6,8 @@ death: "1933-09-25"
 nationality: "Austrian-Dutch"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Paul_Ehrenfest.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaul_Ehrenfest.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Ehrenfest"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "2005-03-06"
 nationality: "German-American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Hans_Bethe.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHans_Bethe.jpg"
+imageCredit: "Los Alamos National Laboratory, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hans_Bethe"
 lastUpdated: "2026-02-21"

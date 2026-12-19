@@ -6,6 +6,8 @@ death: "1923-12-27"
 nationality: "French"
 occupation: ["Engineer", "Architect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Gustave_Eiffel_1888_Nadar2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gustave_Eiffel_1888_Nadar2.jpg"
+imageCredit: "Nadar, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gustave_Eiffel"
 lastUpdated: "2026-02-21"

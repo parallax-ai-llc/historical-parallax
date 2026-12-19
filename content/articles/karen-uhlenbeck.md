@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Karen_Uhlenbeck_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKaren_Uhlenbeck_(cropped).jpg"
+imageCredit: "George Bergman, GFDL 1.2"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Karen_Uhlenbeck"
 lastUpdated: "2026-02-21"

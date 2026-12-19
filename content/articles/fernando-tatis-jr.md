@@ -6,6 +6,9 @@ occupation: ["Baseball Player", "Shortstop", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fernando_Tatis_Jr."
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/13/Padres_Visit_3rd_MAW_Marines_at_Miramar_%282%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Padres_Visit_3rd_MAW_Marines_at_Miramar_(2)_(cropped).jpg"
+imageCredit: "Sgt. Rachelanne Woodward, Public domain"
 ---
 
 ## Summary

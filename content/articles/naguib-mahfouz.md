@@ -5,7 +5,9 @@ birth: "1911-12-11"
 death: "2006-08-30"
 nationality: "Egyptian"
 occupation: ["Novelist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Naguib_Mahfouz_HR.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Naguib_Mahfouz_HR.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Naguib_Mahfouz"
 lastUpdated: "2026-02-21"

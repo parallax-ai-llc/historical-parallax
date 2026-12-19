@@ -5,7 +5,9 @@ birth: "1980-04-06"
 death: "Unknown"
 nationality: "Russia"
 occupation: ["Propagandist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/%D0%9C%D0%B0%D1%80%D0%B3%D0%B0%D1%80%D0%B8%D1%82%D0%B0_%D0%A1%D0%B8%D0%BC%D0%BE%D0%BD%D1%8C%D1%8F%D0%BD_%2812-02-2026%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D0%B3%D0%B0%D1%80%D0%B8%D1%82%D0%B0_%D0%A1%D0%B8%D0%BC%D0%BE%D0%BD%D1%8C%D1%8F%D0%BD_(12-02-2026).jpg"
+imageCredit: "Пресс-служба администрации Краснодарского края, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Margarita_Simonyan"
 lastUpdated: "2026-02-26"

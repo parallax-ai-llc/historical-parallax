@@ -7,6 +7,9 @@ occupation: ["President", "Independence Leader", "Guerrilla Leader", "Resistance
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Xanana_Gusm%C3%A3o"
 lastUpdated: "2026-12-19"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/PM_Kishida_meeting_with_PM_Gusm%C3%A3o_of_Timor-Leste_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:PM_Kishida_meeting_with_PM_Gusm%C3%A3o_of_Timor-Leste_(cropped).jpg"
+imageCredit: "首相官邸ホームページ, CC BY 4.0"
 ---
 
 ## Summary

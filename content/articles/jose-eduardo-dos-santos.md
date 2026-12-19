@@ -5,7 +5,9 @@ birth: "1942-08-28"
 death: "2022-07-08"
 nationality: "Angola"
 occupation: ["Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Jos%C3%A9_Eduardo_dos_Santos_1991.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Eduardo_dos_Santos_1991.jpg"
+imageCredit: "EC, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jos%C3%A9_Eduardo_dos_Santos"
 aliases: ["jos-eduardo-dos-santos"]

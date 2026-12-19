@@ -7,6 +7,8 @@ coordinates: [-0.1130, 51.5152]
 category: ["Historical Trials", "Literature", "LGBTQ", "Victorian"]
 outcome: "Wilde convicted of 'gross indecency'; Sentenced to 2 years hard labor; Ruined his life and health"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Oscar_Wilde_Sarony.jpg/800px-Oscar_Wilde_Sarony.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOscar_Wilde_Sarony.jpg"
+imageCredit: "Napoleon Sarony, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oscar_Wilde"
 lastUpdated: "2025-12-23"

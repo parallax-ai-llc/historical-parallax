@@ -5,7 +5,9 @@ birth: "1953-08-08"
 death: "Unknown"
 nationality: "British"
 occupation: ["Athlete", "Racing Driver"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Nigel_Mansell_-_Mexican_Grand_Prix_01_%28cropped%29.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nigel_Mansell_-_Mexican_Grand_Prix_01_(cropped).jpeg"
+imageCredit: "ProtoplasmaKid, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nigel_Mansell"
 lastUpdated: "2026-02-26"

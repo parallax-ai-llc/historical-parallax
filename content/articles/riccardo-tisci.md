@@ -6,6 +6,9 @@ occupation: ["Fashion Designer", "Creative Director", "Artist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Riccardo_Tisci"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Ricardo_Tisci.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ricardo_Tisci.jpg"
+imageCredit: "Renan Katayama, CC BY-SA 2.0"
 ---
 
 ## Summary

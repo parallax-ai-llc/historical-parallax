@@ -5,6 +5,8 @@ birth: "1969-07-05"
 nationality: "American"
 occupation: ["Rapper", "Record Producer", "Composer", "Actor", "Filmmaker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/RZA_speaking_at_the_2018_San_Diego_Comic_Con_International_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARZA_speaking_at_the_2018_San_Diego_Comic_Con_International_(cropped).jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/RZA"
 lastUpdated: "2026-12-19"

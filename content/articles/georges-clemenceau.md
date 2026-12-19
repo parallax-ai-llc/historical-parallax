@@ -6,6 +6,8 @@ death: "1929-11-24"
 nationality: "France"
 occupation: ["Politician", "Physician", "Journalist", "Statesman", "Prime Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Georges_Clemenceau_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGeorges_Clemenceau_01.jpg"
+imageCredit: "Tux-Man, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Georges_Clemenceau"
 lastUpdated: "2025-12-20"

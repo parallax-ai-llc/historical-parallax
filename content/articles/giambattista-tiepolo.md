@@ -5,7 +5,9 @@ birth: "1696-03-05"
 death: "1770-03-27"
 nationality: "Italian"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Tiepolo%2C_Giovanni_Battista_-_Fresken_Treppenhaus_des_W%C3%BCrzburger_Residenzschlosses%2C_Szenen_zur_Apotheose_des_F%C3%BCrstbischofs%2C_Detail_Giovanni_Battista_Tiepolo_-_1750-1753.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tiepolo%2C_Giovanni_Battista_-_Fresken_Treppenhaus_des_W%C3%BCrzburger_Residenzschlosses%2C_Szenen_zur_Apotheose_des_F%C3%BCrstbischofs%2C_Detail_Giovanni_Battista_Tiepolo_-_1750-1753.jpg"
+imageCredit: "Giovanni Battista Tiepolo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giambattista_Tiepolo"
 lastUpdated: "2026-02-21"

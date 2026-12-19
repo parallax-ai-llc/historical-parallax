@@ -5,7 +5,9 @@ birth: "1930-05-12"
 death: "2008-03-26"
 nationality: "Colombia"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/52/Manuel_Marulanda.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Manuel_Marulanda.png"
+imageCredit: "Malemassi, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Manuel_Marulanda"
 lastUpdated: "2026-02-26"

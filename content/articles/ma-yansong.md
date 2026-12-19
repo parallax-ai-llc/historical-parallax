@@ -5,7 +5,9 @@ birth: "1975-01-01"
 death: "Unknown"
 nationality: "Chinese"
 occupation: ["Architect"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Ma-yan-song.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ma-yan-song.jpg"
+imageCredit: "MAD GaMarry, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ma_Yansong"
 lastUpdated: "2026-02-21"

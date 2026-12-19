@@ -5,6 +5,8 @@ death: "2007-04-27"
 nationality: "Russian"
 occupation: ["Cellist", "Conductor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/RIAN_archive_438589_Mstislav_Rostropovich.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARIAN_archive_438589_Mstislav_Rostropovich.jpg"
+imageCredit: "Vladimir Vyatkin / Владимир Вяткин, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mstislav_Rostropovich"
 lastUpdated: "2026-03-12"

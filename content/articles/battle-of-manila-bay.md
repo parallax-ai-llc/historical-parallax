@@ -5,7 +5,9 @@ birth: "1898-05-01"
 death: "1898-05-01"
 nationality: "Philippines"
 occupation: ["Historical Event", "Battle", "Naval Battle"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Battle_of_Manila_Bay_by_James_Gale_Tyler_%281898%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Battle_of_Manila_Bay_by_James_Gale_Tyler_(1898).jpg"
+imageCredit: "James Gale Tyler (1855–1931), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Manila_Bay"
 lastUpdated: "2026-02-21"

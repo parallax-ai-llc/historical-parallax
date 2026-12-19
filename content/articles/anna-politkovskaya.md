@@ -5,7 +5,9 @@ birth: "1958-08-30"
 death: "2006-10-07"
 nationality: "Russia"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Anna_Politkovskaja_im_Gespr%C3%A4ch_mit_Christhard_L%C3%A4pple.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Anna_Politkovskaja_im_Gespr%C3%A4ch_mit_Christhard_L%C3%A4pple.jpg"
+imageCredit: "Blaues Sofa, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anna_Politkovskaya"
 lastUpdated: "2026-02-26"

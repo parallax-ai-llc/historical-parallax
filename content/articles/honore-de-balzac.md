@@ -6,6 +6,8 @@ death: "1850-08-18"
 nationality: "France"
 occupation: ["Novelist", "Playwright", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Honor%C3%A9_de_Balzac_%281842%29_Detail.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHonor%C3%A9_de_Balzac_(1842)_Detail.jpg"
+imageCredit: "Louis-Auguste Bisson, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Honor%C3%A9_de_Balzac"
 lastUpdated: "2025-12-30"

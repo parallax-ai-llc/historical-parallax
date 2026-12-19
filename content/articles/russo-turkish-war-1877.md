@@ -6,6 +6,8 @@ death: "1878-03-03"
 nationality: "Ottoman Empire"
 occupation: ["Historical Event", "War", "Modern War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/36/MixCollage-15-Jan-2024-08-56-PM-4371.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMixCollage-15-Jan-2024-08-56-PM-4371.jpg"
+imageCredit: "Action off Măcin 1877 - Dimitrie ȘtiubeiBattle of Shipka Pass 1877-1878 - Dimitar GyudjenovSiege of Plevna 1877 - Photo, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Russo-Turkish_War_1877"
 lastUpdated: "2026-02-21"

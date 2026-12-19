@@ -6,6 +6,8 @@ death: "1895-10-08"
 nationality: "Korea"
 occupation: ["Empress Consort", "Political Leader", "Diplomat", "Modernization Advocate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Queen_Min-oval_portrait.jpg/800px-Queen_Min-oval_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AQueen_Min-oval_portrait.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Empress_Myeongseong"
 lastUpdated: "2025-12-20"

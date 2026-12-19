@@ -5,7 +5,9 @@ birth: "1951-09-12"
 death: "1998-03-23"
 nationality: "United States"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Gerald_Stano_1980_mugshot_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gerald_Stano_1980_mugshot_(cropped).png"
+imageCredit: "Daytona Beach Police Department, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gerald_Stano"
 lastUpdated: "2026-02-26"

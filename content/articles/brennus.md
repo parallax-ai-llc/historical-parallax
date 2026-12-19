@@ -6,7 +6,9 @@ birth: "-400-01-01"
 death: "-390-01-01"
 nationality: "Gaul"
 occupation: ["Invader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Celtic_Helmet_from_Satu_Mare%2C_Romania.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Celtic_Helmet_from_Satu_Mare%2C_Romania.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brennus"
 lastUpdated: "2026-02-26"

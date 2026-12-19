@@ -6,6 +6,8 @@ death: "0117-08-09"
 nationality: "Roman Empire"
 occupation: ["Roman Emperor", "Military Commander", "Administrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Traianus_Glyptothek_Munich_72.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATraianus_Glyptothek_Munich_72.jpg"
+imageCredit: "Unknown artistUnknown artist, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trajan"
 lastUpdated: "2025-12-20"

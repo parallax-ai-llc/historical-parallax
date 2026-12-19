@@ -5,6 +5,8 @@ birth: "1947-05-28"
 nationality: "Egypt"
 occupation: ["Archaeologist", "Egyptologist", "Government Minister", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Hawass.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHawass.jpg"
+imageCredit: "The Official White House Photo Stream, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zahi_Hawass"
 lastUpdated: "2026-12-19"

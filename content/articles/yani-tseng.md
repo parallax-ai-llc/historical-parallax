@@ -5,7 +5,9 @@ birth: "1989-01-23"
 death: "Unknown"
 nationality: "Taiwanese"
 occupation: ["Athlete", "Golfer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/76/2011_Women%27s_British_Open_-_Tseng_Yani_%287%29_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2011_Women's_British_Open_-_Tseng_Yani_(7)_cropped.jpg"
+imageCredit: "2011_Women's_British_Open_-_Tseng_Yani_(7).jpg: Wmigda derivative work: SaysWhoWhatWhenWhereWhyHow?, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yani_Tseng"
 lastUpdated: "2026-02-26"

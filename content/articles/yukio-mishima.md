@@ -6,6 +6,8 @@ death: "1970-11-25"
 nationality: "Japanese"
 occupation: ["Novelist", "Playwright", "Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Yukio_Mishima_01.jpg/800px-Yukio_Mishima_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYukio_Mishima_01.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yukio_Mishima"
 lastUpdated: "2026-02-21"

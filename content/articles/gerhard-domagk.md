@@ -5,7 +5,9 @@ birth: "1895-10-30"
 death: "1964-04-24"
 nationality: "German"
 occupation: ["Physician", "Bacteriologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/df/Gerhard_Domagk_nobel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gerhard_Domagk_nobel.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gerhard_Domagk"
 lastUpdated: "2026-02-21"

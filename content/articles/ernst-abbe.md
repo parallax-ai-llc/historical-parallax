@@ -5,7 +5,9 @@ birth: "1840-01-23"
 death: "1905-01-14"
 nationality: "German"
 occupation: ["Physicist", "Optician", "Social Reformer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Ernst_Abbe_%28HeidICON_29803%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ernst_Abbe_(HeidICON_29803)_(cropped).jpg"
+imageCredit: "Bräunlich &amp; Tesch, Inh. Emil Tesch, Hofphotograph Jena, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ernst_Abbe"
 lastUpdated: "2026-02-21"

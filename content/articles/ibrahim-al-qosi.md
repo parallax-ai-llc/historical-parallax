@@ -5,7 +5,9 @@ birth: "1960-02-17"
 death: "Unknown"
 nationality: "Sudan"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/35/ISN_00054%2C_Ibrahim_al_Qosi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:ISN_00054%2C_Ibrahim_al_Qosi.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ibrahim_al-Qosi"
 lastUpdated: "2026-02-26"

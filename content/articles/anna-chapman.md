@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russia"
 occupation: ["Spy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/60/Anna_Chapman_02_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnna_Chapman_02_(cropped).jpg"
+imageCredit: "Dmitry Rozhkov, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anna_Chapman"
 lastUpdated: "2026-02-26"

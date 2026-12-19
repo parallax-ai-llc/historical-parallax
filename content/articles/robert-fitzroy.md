@@ -6,6 +6,8 @@ death: "1865-04-30"
 nationality: "British"
 occupation: ["Meteorologist", "Naval Officer", "Hydrographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/RobertFitzroy_sm.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobertFitzroy_sm.jpg"
+imageCredit: "Unidentified painter, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_FitzRoy"
 lastUpdated: "2026-02-21"

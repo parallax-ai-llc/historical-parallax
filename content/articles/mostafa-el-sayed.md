@@ -5,7 +5,9 @@ birth: "1933-05-08"
 death: "2024-10-15"
 nationality: "Egyptian-American"
 occupation: ["Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/MAE_Profile_I_031516.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:MAE_Profile_I_031516.jpg"
+imageCredit: "Elledw, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mostafa_El-Sayed"
 lastUpdated: "2026-02-21"

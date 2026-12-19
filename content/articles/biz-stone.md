@@ -5,7 +5,9 @@ birth: "1974-03-10"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/Biz_Stone_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Biz_Stone_2025.jpg"
+imageCredit: "Web Summit, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Biz_Stone"
 lastUpdated: "2026-02-21"

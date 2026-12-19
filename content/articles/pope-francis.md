@@ -6,6 +6,8 @@ death: "2025-04-21"
 nationality: "Argentina"
 occupation: ["Pope", "Bishop", "Priest", "Religious Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Pope_Francis_Korea_Haemi_Castle_19.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APope_Francis_Korea_Haemi_Castle_19.jpg"
+imageCredit: "Korea.net / Korean Culture and Information Service (Jeon Han), CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pope_Francis"
 lastUpdated: "2025-12-31"

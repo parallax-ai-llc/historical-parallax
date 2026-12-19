@@ -6,6 +6,8 @@ death: "1956-09-29"
 nationality: "Nicaragua"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/78/Anastasio_Somoza_Garc%C3%ADa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnastasio_Somoza_Garc%C3%ADa.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anastasio_Somoza_Garc%C3%ADa"
 lastUpdated: "2026-02-26"

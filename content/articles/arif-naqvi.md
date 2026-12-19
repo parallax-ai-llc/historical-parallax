@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Pakistan"
 occupation: ["Financial Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Arif_M._Naqvi_-_World_Economic_Forum_on_the_Middle_East_2008.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AArif_M._Naqvi_-_World_Economic_Forum_on_the_Middle_East_2008.jpg"
+imageCredit: "Copyright World Economic Forum, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arif_Naqvi"
 lastUpdated: "2026-02-26"

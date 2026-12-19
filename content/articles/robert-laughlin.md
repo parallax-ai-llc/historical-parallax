@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Robert_Laughlin%2C_Stanford_University.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_Laughlin%2C_Stanford_University.jpg"
+imageCredit: "Linda A. Cicero / Stanford News Service, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Laughlin"
 lastUpdated: "2026-02-26"

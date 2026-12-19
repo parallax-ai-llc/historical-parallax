@@ -5,7 +5,9 @@ birth: "1130-01-01"
 death: "1196-01-01"
 nationality: "Indian"
 occupation: ["Mystic", "Philosopher", "Poet"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/37/SaivismFlag.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:SaivismFlag.svg"
+imageCredit: "Vidaikodiselvar S. Danabala, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Allama_Prabhu"
 lastUpdated: "2026-02-21"

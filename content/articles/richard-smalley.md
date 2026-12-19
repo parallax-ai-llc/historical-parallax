@@ -5,7 +5,9 @@ birth: "1943-06-06"
 death: "2005-10-28"
 nationality: "American"
 occupation: ["Chemist", "Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Richard_Smalley.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Richard_Smalley.png"
+imageCredit: "RonnieV, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Smalley"
 lastUpdated: "2026-02-21"

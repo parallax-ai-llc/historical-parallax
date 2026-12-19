@@ -6,6 +6,9 @@ occupation: ["Fashion Model"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adriana_Lima"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Adriana_Lima_at_80th_Venice_International_Film_Festival.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Adriana_Lima_at_80th_Venice_International_Film_Festival.jpg"
+imageCredit: "LucaFazPhoto, CC BY-SA 4.0"
 ---
 
 ## Summary

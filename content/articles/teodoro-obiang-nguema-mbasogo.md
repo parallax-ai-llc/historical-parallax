@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Equatorial Guinea"
 occupation: ["Dictator", "Kleptocrat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/85/2026_Teodoro_Obiang_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2026_Teodoro_Obiang_(cropped).jpg"
+imageCredit: "U.S. Department of State, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Teodoro_Obiang_Nguema_Mbasogo"
 lastUpdated: "2026-02-21"

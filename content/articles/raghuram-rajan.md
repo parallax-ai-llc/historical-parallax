@@ -6,6 +6,9 @@ occupation: ["Economist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Raghuram_Rajan"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Raghuram_Rajan%2C_IMF_69MS040421048l.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Raghuram_Rajan%2C_IMF_69MS040421048l.jpg"
+imageCredit: "International Monetary Fund, Public domain"
 ---
 
 ## Summary

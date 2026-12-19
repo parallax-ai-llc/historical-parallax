@@ -5,7 +5,9 @@ birth: "1130-10-18"
 death: "1200-04-23"
 nationality: "Chinese"
 occupation: ["Philosopher", "Scientist", "Educator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Zhu_Xi_%28stone_rubbing%2C_Fujian_Museum%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zhu_Xi_(stone_rubbing%2C_Fujian_Museum).jpg"
+imageCredit: "向史公哲曰, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhu_Xi"
 lastUpdated: "2026-02-21"

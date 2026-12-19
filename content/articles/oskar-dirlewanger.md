@@ -6,6 +6,8 @@ death: "1945-06-07"
 nationality: "Germany"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/45/Bundesarchiv_Bild_183-S73495%2C_Oskar_Dirlewanger.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_183-S73495%2C_Oskar_Dirlewanger.jpg"
+imageCredit: "Ahrens, Anton, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oskar_Dirlewanger"
 lastUpdated: "2026-02-26"

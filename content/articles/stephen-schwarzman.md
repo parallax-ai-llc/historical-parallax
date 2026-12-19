@@ -5,7 +5,9 @@ birth: "1947-02-14"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Financier"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/DBT_Magdalen_College%2C_Oxford_%26_Stephen_Schwarzman_19_March_2024-5_-_53600715712_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:DBT_Magdalen_College%2C_Oxford_%26_Stephen_Schwarzman_19_March_2024-5_-_53600715712_(cropped).jpg"
+imageCredit: "UKinUSA, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stephen_Schwarzman"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "India"
 occupation: ["Corrupt Sports Official"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/30/Modi_at_IPL_Players_Auction.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AModi_at_IPL_Players_Auction.jpg"
+imageCredit: "http://www.topnews.in, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lalit_Modi"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "870-01-01"
 death: "950-12-14"
 nationality: "Persia"
 occupation: ["Philosopher", "Logician", "Music Theorist", "Political Philosopher"]
-image: "https://commons.wikimedia.org/wiki/Category:Al-Farabi"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Alpharabius_in_Liber_Chronicarum_1493_AD.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alpharabius_in_Liber_Chronicarum_1493_AD.png"
+imageCredit: "Mr.Nostalgic, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Al-Farabi"
 lastUpdated: "2025-12-29"

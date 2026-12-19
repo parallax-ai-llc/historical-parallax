@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russian-Austrian"
 occupation: ["Soprano", "Opera Singer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Anna_Netrebko_-_Romy_2013_a.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnna_Netrebko_-_Romy_2013_a.jpg"
+imageCredit: "Manfred Werner (Tsui), CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anna_Netrebko"
 lastUpdated: "2026-02-21"

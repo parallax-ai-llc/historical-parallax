@@ -5,6 +5,8 @@ birth: "1965-09-14"
 nationality: "Russia"
 occupation: ["Politician", "Lawyer", "Former President of Russia", "Former Prime Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/48/Dmitry_Medvedev_official_portrait_%2805%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADmitry_Medvedev_official_portrait_(05).jpg"
+imageCredit: "Пресс-служба Правительства России, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dmitry_Medvedev"
 lastUpdated: "2025-12-21"

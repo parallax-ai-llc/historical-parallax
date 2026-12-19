@@ -5,7 +5,9 @@ birth: "1857-03-31"
 death: "1938-08-17"
 nationality: "United States"
 occupation: ["Serial Killer", "Nurse"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/85/Jane_Toppan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jane_Toppan.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jane_Toppan"
 lastUpdated: "2026-02-26"

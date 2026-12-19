@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russia"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/Tamara_Samsonova_Frunze_District_Court_St._Petersburg_2015_6.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATamara_Samsonova_Frunze_District_Court_St._Petersburg_2015_6.jpg"
+imageCredit: "Сергей Николаев .mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--bo, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tamara_Samsonova"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "2001-05-05"
 nationality: "Chinese"
 occupation: ["Biochemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Wang_Yinglai.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wang_Yinglai.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wang_Yinglai"
 lastUpdated: "2026-02-21"

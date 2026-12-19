@@ -5,7 +5,9 @@ birth: "1748-04-13"
 death: "1814-12-09"
 nationality: "English"
 occupation: ["Inventor", "Locksmith", "Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Joseph_Bramah.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joseph_Bramah.jpg"
+imageCredit: "Unidentified painter, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Bramah"
 lastUpdated: "2026-02-21"

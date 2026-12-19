@@ -5,7 +5,9 @@ birth: "1922-01-09"
 death: "2011-11-09"
 nationality: "Indian-American"
 occupation: ["Biochemist", "Molecular Biologist"]
-image: "https://upload.wikimedia.org/wikipedia/en/d/d9/Har_Gobind_Khorana_nobel.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d9/Har_Gobind_Khorana_nobel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Har_Gobind_Khorana_nobel.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Har_Gobind_Khorana"
 lastUpdated: "2026-02-21"

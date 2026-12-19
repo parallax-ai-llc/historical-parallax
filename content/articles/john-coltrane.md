@@ -6,6 +6,8 @@ death: "1967-07-17"
 nationality: "United States"
 occupation: ["Jazz Saxophonist", "Composer", "Bandleader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9d/John_Coltrane_1963.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Coltrane_1963.jpg"
+imageCredit: "Gelderen, Hugo van / Anefo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Coltrane"
 lastUpdated: "2025-12-31"

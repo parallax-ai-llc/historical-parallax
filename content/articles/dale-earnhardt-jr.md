@@ -4,6 +4,8 @@ birth: "1974-10-10"
 nationality: "American"
 occupation: ["Racing Driver", "NASCAR Driver", "TV Analyst"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/26/Dale_Earnhardt_Jr.%2C_2025_Fall_Phoenix.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADale_Earnhardt_Jr.%2C_2025_Fall_Phoenix.jpg"
+imageCredit: "Nascar9919, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dale_Earnhardt_Jr."
 lastUpdated: "2026-03-12"

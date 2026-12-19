@@ -6,6 +6,8 @@ death: "1361-06-16"
 nationality: "German"
 occupation: ["Mystic", "Preacher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/08/St-Pierre-le-Jeune_protestant-Tauler_%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASt-Pierre-le-Jeune_protestant-Tauler_(2).jpg"
+imageCredit: "Ji-Elle, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Johannes_Tauler"
 lastUpdated: "2026-02-21"

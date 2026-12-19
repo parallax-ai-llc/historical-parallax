@@ -5,7 +5,9 @@ birth: "1936-07-14"
 death: "N/A"
 nationality: "American"
 occupation: ["Nun", "Author", "Teacher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Pema_chodron_2007_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pema_chodron_2007_cropped.jpg"
+imageCredit: "https://www.flickr.com/people/64954998@N00, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pema_Chodron"
 lastUpdated: "2026-02-21"

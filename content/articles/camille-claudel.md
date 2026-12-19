@@ -5,7 +5,9 @@ birth: "1864-12-08"
 death: "1943-10-19"
 nationality: "French"
 occupation: ["Sculptor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Camille_Claudel_-_photographie_C%C3%A9sar.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Camille_Claudel_-_photographie_C%C3%A9sar.jpg"
+imageCredit: "César, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Camille_Claudel"
 lastUpdated: "2026-02-21"

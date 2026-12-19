@@ -5,6 +5,8 @@ death: "1978-01-14"
 nationality: "Austrian-American"
 occupation: ["Mathematician", "Logician", "Philosopher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/42/Kurt_g%C3%B6del.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKurt_g%C3%B6del.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kurt_G%C3%B6del"
 lastUpdated: "2026-03-12"

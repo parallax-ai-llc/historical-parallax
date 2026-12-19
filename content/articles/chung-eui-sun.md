@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Automotive engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c0/Chung_Eui-sun_%282025%29_cropped_1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChung_Eui-sun_(2025)_cropped_1.jpg"
+imageCredit: "The White House, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chung_Eui-sun"
 lastUpdated: "2026-02-26"

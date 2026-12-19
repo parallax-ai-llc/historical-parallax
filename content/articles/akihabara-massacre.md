@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japan"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/Akihabara_massacre_02.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAkihabara_massacre_02.JPG"
+imageCredit: "Carpkazu, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Akihabara_Massacre"
 lastUpdated: "2026-02-26"

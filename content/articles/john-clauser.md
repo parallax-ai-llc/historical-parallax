@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/John_Clauser_Updated_2024.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Clauser_Updated_2024.jpg"
+imageCredit: "Christopher Michel, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Clauser"
 lastUpdated: "2026-02-21"

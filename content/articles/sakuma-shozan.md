@@ -6,6 +6,8 @@ death: "1864-08-12"
 nationality: "Japanese"
 occupation: ["Scholar", "Technologist", "Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/44/SakumaShozan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASakumaShozan.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sakuma_Shozan"
 lastUpdated: "2026-02-21"

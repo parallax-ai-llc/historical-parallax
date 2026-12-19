@@ -6,6 +6,8 @@ death: "1940-06-04"
 nationality: "France"
 occupation: ["Historical Event", "Battle", "World War II"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/88/Dunkirk_26-29_May_1940_NYP68075.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADunkirk_26-29_May_1940_NYP68075.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dunkirk_Evacuation"
 lastUpdated: "2026-02-21"

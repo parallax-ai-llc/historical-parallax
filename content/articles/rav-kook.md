@@ -5,7 +5,9 @@ birth: "1865-09-07"
 death: "1935-09-01"
 nationality: "Latvian-Palestinian Jewish"
 occupation: ["Rabbi", "Philosopher", "Mystic"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c9/%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_-_%D7%94%D7%A8%D7%91_%D7%94%D7%9B%D7%94%D7%9F_%D7%A7%D7%95%D7%A7-JNF035679.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_-_%D7%94%D7%A8%D7%91_%D7%94%D7%9B%D7%94%D7%9F_%D7%A7%D7%95%D7%A7-JNF035679.jpeg"
+imageCredit: "צדוק בסן, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rav_Kook"
 lastUpdated: "2026-02-21"

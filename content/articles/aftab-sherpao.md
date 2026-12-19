@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Pakistan"
 occupation: ["Survived Assassination"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d0/Aftab_Ahmad_Sherpao.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAftab_Ahmad_Sherpao.jpg"
+imageCredit: "Voice of America, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aftab_Sherpao"
 lastUpdated: "2026-02-26"

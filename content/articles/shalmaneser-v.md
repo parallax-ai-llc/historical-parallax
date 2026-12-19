@@ -6,6 +6,8 @@ death: "-722-01-01"
 nationality: "Assyria"
 occupation: ["Conqueror"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/df/Shalmaneser_V_crown_prince.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShalmaneser_V_crown_prince.png"
+imageCredit: "Osama Shukir Muhammed Amin FRCP(Glasg), CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shalmaneser_V"
 lastUpdated: "2026-02-26"

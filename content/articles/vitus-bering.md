@@ -6,6 +6,8 @@ death: "1741-12-19"
 nationality: "Denmark"
 occupation: ["Naval Explorer", "Cartographer", "Naval Officer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Vitus_Bering.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVitus_Bering.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vitus_Bering"
 lastUpdated: "2025-12-31"

@@ -5,7 +5,9 @@ birth: "1724-06-08"
 death: "1792-10-28"
 nationality: "British"
 occupation: ["Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6f/John_Smeaton.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:John_Smeaton.jpg"
+imageCredit: "User Magnus Manske on en.wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Smeaton"
 lastUpdated: "2026-02-26"

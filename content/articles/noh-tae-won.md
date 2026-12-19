@@ -5,7 +5,9 @@ birth: "1960-01-01"
 death: "Unknown"
 nationality: "Korean"
 occupation: ["Physicist", "Materials scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Physicist_Noh_Tae-won_%EB%85%B8%ED%83%9C%EC%9B%90_OSS2019.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Physicist_Noh_Tae-won_%EB%85%B8%ED%83%9C%EC%9B%90_OSS2019.jpg"
+imageCredit: "Rickinasia, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Noh_Tae-won"
 lastUpdated: "2026-02-21"

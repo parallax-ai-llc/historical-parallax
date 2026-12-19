@@ -5,7 +5,9 @@ birth: "1911-02-18"
 death: "1984-01-17"
 nationality: "Japan"
 occupation: ["Yakuza Godfather", "Fascist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/16/19460326_kodama_yoshio_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:19460326_kodama_yoshio_(cropped).png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yoshio_Kodama"
 lastUpdated: "2026-02-21"

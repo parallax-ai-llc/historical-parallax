@@ -5,7 +5,9 @@ birth: "-62-01-01"
 death: "-47-01-01"
 nationality: "Ancient Egypt"
 occupation: ["Murderer", "Political Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ptol%C3%A9m%C3%A9e_XIII_%28Torlonia%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ptol%C3%A9m%C3%A9e_XIII_(Torlonia).jpg"
+imageCredit: "Tangopaso, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ptolemy_XIII"
 lastUpdated: "2026-02-26"

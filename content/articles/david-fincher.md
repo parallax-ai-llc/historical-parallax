@@ -6,6 +6,9 @@ occupation: ["Film Director", "Producer", "Music Video Director"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Fincher"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d1/TheKillerBFILFF051023_%288_of_22%29_%2853255176376%29_%28cropped2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:TheKillerBFILFF051023_(8_of_22)_(53255176376)_(cropped2).jpg"
+imageCredit: "Raph_PH, CC BY 2.0"
 ---
 
 ## Summary

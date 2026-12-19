@@ -6,6 +6,8 @@ death: "2016-12-08"
 nationality: "American"
 occupation: ["Astronaut", "Pilot", "Senator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/John_Glenn_Low_Res.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Glenn_Low_Res.jpg"
+imageCredit: "U.S. Senate Historical Office, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Glenn"
 lastUpdated: "2026-02-21"

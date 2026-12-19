@@ -6,6 +6,9 @@ occupation: ["Professional Wrestler", "Business Executive"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Triple_H"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a0/P20250731DT-0076_Paul_Levesque_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:P20250731DT-0076_Paul_Levesque_2025.jpg"
+imageCredit: "The White House, Public domain"
 ---
 
 ## Summary

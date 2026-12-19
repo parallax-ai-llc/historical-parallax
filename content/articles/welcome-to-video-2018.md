@@ -7,6 +7,8 @@ coordinates: [126.9780, 37.5665]
 category: ["Dark Web", "Cybercrime", "South Korea", "Crypto"]
 outcome: "World's largest child sexual exploitation market seized; Operator Son Jong-woo arrested; Tracing Bitcoin led to capture"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Bitcoin_logo.svg/800px-Bitcoin_logo.svg.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABitcoin_logo.svg"
+imageCredit: "Bitboy, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Welcome_to_Video"
 lastUpdated: "2025-12-23"

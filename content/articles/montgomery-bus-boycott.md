@@ -5,7 +5,9 @@ birth: "1955-12-01"
 death: "1956-12-20"
 nationality: "United States"
 occupation: ["Historical Event", "Social Movement", "Civil Rights"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Rosa_Parks_1956.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rosa_Parks_1956.jpg"
+imageCredit: "UPI, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Montgomery_Bus_Boycott"
 lastUpdated: "2026-02-21"

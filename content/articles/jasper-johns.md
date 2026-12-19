@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Painter", "Sculptor", "Printmaker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Jasper_Johns%2C_Medal_of_Freedom%2C_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJasper_Johns%2C_Medal_of_Freedom%2C_2011.jpg"
+imageCredit: "White House videographer for The Obama White House, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jasper_Johns"
 lastUpdated: "2026-02-21"

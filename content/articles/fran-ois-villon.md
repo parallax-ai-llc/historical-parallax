@@ -5,7 +5,9 @@ birth: "1431-01-01"
 death: "1463-01-01"
 nationality: "France"
 occupation: ["Poet", "Murderer", "Thief"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/Francois_Villon_1489.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Francois_Villon_1489.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Villon"
 lastUpdated: "2026-02-26"

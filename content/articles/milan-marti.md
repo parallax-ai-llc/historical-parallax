@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Croatia"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Milan_Martic_ICTY.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMilan_Martic_ICTY.png"
+imageCredit: "International Criminal Tribunal for the former Yugoslavia, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Milan_Marti%C4%87"
 lastUpdated: "2026-02-26"

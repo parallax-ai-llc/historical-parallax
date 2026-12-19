@@ -5,7 +5,9 @@ birth: "1929-07-01"
 death: "Unknown"
 nationality: "Japanese"
 occupation: ["Banker", "Entrepreneur"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Masamoto_Yashiro.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Masamoto_Yashiro.jpg"
+imageCredit: "Joi Ito from Inbamura, Japan, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Masamoto_Yashiro"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "2019-08-04"
 nationality: "United States"
 occupation: ["Mass Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/55/Vigil_for_the_2019_Dayton_shooting_victims_%2848464965257%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVigil_for_the_2019_Dayton_shooting_victims_(48464965257).jpg"
+imageCredit: "Becker1999 from Grove City, OH, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Connor_Betts"
 lastUpdated: "2026-02-26"

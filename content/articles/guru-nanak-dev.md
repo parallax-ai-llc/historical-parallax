@@ -6,6 +6,8 @@ death: "1539-09-22"
 nationality: "Punjabi"
 occupation: ["Prophet", "Poet", "Philosopher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Mural_painting_of_Guru_Nanak_from_Gurdwara_Baba_Atal_Rai.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mural_painting_of_Guru_Nanak_from_Gurdwara_Baba_Atal_Rai.jpg"
+imageCredit: "Amritpal Singh Mann. Painted by Jaimal Singh Naqqash (1860–1916), Mehtab Singh Naqqash (1871–1940), and Hukum Singh., CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guru_Nanak_Dev"
 lastUpdated: "2026-02-21"

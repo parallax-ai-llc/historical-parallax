@@ -5,6 +5,8 @@ death: "2012-06-12"
 nationality: "American"
 occupation: ["Political Economist", "Political Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/65/Nobel_Prize_2009-Press_Conference_KVA-30.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANobel_Prize_2009-Press_Conference_KVA-30.jpg"
+imageCredit: "Holger Motzkau, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elinor_Ostrom"
 lastUpdated: "2026-03-12"

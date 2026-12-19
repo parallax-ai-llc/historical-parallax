@@ -6,6 +6,8 @@ death: "1947-04-07"
 nationality: "United States"
 occupation: ["Industrialist", "Automobile Manufacturer", "Business Magnate", "Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Henry_ford_1919.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHenry_ford_1919.jpg"
+imageCredit: "Fred Hartsook, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_Ford"
 lastUpdated: "2025-12-31"

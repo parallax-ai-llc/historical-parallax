@@ -5,7 +5,9 @@ birth: "1484-11-11"
 death: "1566-07-18"
 nationality: "Spanish"
 occupation: ["Bishop", "Missionary", "Human Rights Advocate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b9/Fray_Bartolom%C3%A9_de_las_Casas.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fray_Bartolom%C3%A9_de_las_Casas.jpg"
+imageCredit: "anonymous / Unidentified painter, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas"
 lastUpdated: "2026-02-21"

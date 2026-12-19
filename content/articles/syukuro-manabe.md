@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese-American"
 occupation: ["Meteorologist", "Climatologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Crafoord_Prize_EM1B0732_%2842329290061%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACrafoord_Prize_EM1B0732_(42329290061).jpg"
+imageCredit: "Bengt Nyman from Vaxholm, Sweden, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Syukuro_Manabe"
 lastUpdated: "2026-02-21"

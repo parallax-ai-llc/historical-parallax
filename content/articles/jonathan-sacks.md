@@ -5,7 +5,9 @@ birth: "1948-03-08"
 death: "2020-11-07"
 nationality: "British"
 occupation: ["Rabbi", "Philosopher", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Rabbi_Jonathan_Sacks_zt%22l.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rabbi_Jonathan_Sacks_zt%22l.jpg"
+imageCredit: "Jgavant, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jonathan_Sacks"
 lastUpdated: "2026-02-21"

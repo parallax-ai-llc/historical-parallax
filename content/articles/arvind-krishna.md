@@ -4,6 +4,8 @@ birth: "1962-01-01"
 nationality: "American"
 occupation: ["Engineer", "CEO"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/30/Arvind_Krishna_in_2025_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Arvind_Krishna_in_2025_(cropped).jpg"
+imageCredit: "首相官邸, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arvind_Krishna_(businessman)"
 lastUpdated: "2026-03-12"

@@ -6,6 +6,8 @@ death: "1991-05-21"
 nationality: "India"
 occupation: ["Politician", "Prime Minister of India", "Commercial Airline Pilot"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Rajiv_Gandhi_%28cropped%29.jpg/800px-Rajiv_Gandhi_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARajiv_Gandhi_(cropped).jpg"
+imageCredit: "Rajiv Gandhi meeting Russian Hare Krishna devotees in New Delhi 1989.jpg: ISKCON Russia derivative work: Indopug, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rajiv_Gandhi"
 lastUpdated: "2025-12-20"

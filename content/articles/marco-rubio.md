@@ -5,6 +5,8 @@ birth: "1971-05-28"
 nationality: "United States"
 occupation: ["Politician", "Lawyer", "72nd United States Secretary of State", "National Security Advisor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f7/Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOfficial_portrait_of_Secretary_Marco_Rubio_(cropped)(2).jpg"
+imageCredit: "U.S. Department of State, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marco_Rubio"
 lastUpdated: "2026-12-19"

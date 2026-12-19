@@ -5,6 +5,8 @@ birth: "1963-06-09"
 nationality: "United States"
 occupation: ["Actor", "Musician", "Producer", "Director"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Johnny_Depp-2757_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohnny_Depp-2757_(cropped).jpg"
+imageCredit: "Harald Krichel, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Johnny_Depp"
 lastUpdated: "2025-12-31"

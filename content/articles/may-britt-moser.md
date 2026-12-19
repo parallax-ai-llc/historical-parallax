@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Norwegian"
 occupation: ["Neuroscientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/May-Britt_Moser_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMay-Britt_Moser_2014.jpg"
+imageCredit: "Foto: Henrik Fjørtoft/NTNU Komm.avd., CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/May-Britt_Moser"
 lastUpdated: "2026-02-26"

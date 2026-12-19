@@ -6,6 +6,8 @@ death: "1967-08-16"
 nationality: "China"
 occupation: ["Politician", "Banker", "Finance Minister", "Businessman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Kong_Xiangxi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKong_Xiangxi.jpg"
+imageCredit: "Unknown; scanned by Internet Archive (https://archive.org/), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kong_Xiangxi"
 lastUpdated: "2026-01-07"

@@ -6,6 +6,8 @@ death: "0373-01-01"
 nationality: "Egyptian"
 occupation: ["Bishop", "Theologian", "Church Father"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b9/Hosios_Loukas_Crypt_%28south_east_groin-vault%29_-_Athanasios.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHosios_Loukas_Crypt_(south_east_groin-vault)_-_Athanasios.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Athanasius_of_Alexandria"
 lastUpdated: "2026-02-21"

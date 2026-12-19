@@ -5,7 +5,9 @@ birth: "1971-01-12"
 death: "N/A (Imprisoned)"
 nationality: "Denmark"
 occupation: ["Murderer", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/PeterMadsen_clipportrait.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:PeterMadsen_clipportrait.png"
+imageCredit: "Joi Ito, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_Madsen"
 lastUpdated: "2026-02-26"

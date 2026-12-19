@@ -6,6 +6,8 @@ death: "1937-12-28"
 nationality: "France"
 occupation: ["Composer", "Pianist", "Conductor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Maurice_Ravel_1925.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMaurice_Ravel_1925.jpg"
+imageCredit: "Unknown authorUnknown author The image holder, the Bibliothèque nationale de France has not identified a photographer. (, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maurice_Ravel"
 lastUpdated: "2025-12-29"

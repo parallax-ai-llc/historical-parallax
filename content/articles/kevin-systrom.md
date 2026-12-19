@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/03/Kevin_Systrom_2018_%2840980041741%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKevin_Systrom_2018_(40980041741)_(cropped).jpg"
+imageCredit: "Christopher Michel from San Francisco, USA, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kevin_Systrom"
 lastUpdated: "2026-12-19"

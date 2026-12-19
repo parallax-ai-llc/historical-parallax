@@ -6,6 +6,9 @@ occupation: ["Baseball Player", "Outfielder", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Juan_Soto"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/df/Mets_Spring_Training%2C_March_23%2C_2025_%28Leo_Altes%29_-_00010_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mets_Spring_Training%2C_March_23%2C_2025_(Leo_Altes)_-_00010_(cropped).jpg"
+imageCredit: "Leo Altes, CC BY-SA 4.0"
 ---
 
 ## Summary

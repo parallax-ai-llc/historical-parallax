@@ -6,6 +6,8 @@ death: "1899-11-28"
 nationality: "Italy"
 occupation: ["Spy", "Political Agent"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/72/Scherzo_di_Follia_-_Pierson_Castiglione_-_1860s.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AScherzo_di_Follia_-_Pierson_Castiglione_-_1860s.jpg"
+imageCredit: "Pierre-Louis Pierson, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Countess_of_Castiglione"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1572-11-24"
 nationality: "Scotland"
 occupation: ["Minister", "Theologian", "Reformer", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/39/The_works_of_John_Knox_%28IA_cu31924092463029%29.pdf"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThe_works_of_John_Knox_(IA_cu31924092463029).pdf"
+imageCredit: "Knox, John, ca. 1514-1572 Laing, David, 1793-1878, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Knox"
 lastUpdated: "2025-12-30"

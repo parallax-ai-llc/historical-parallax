@@ -5,7 +5,9 @@ birth: "1911-03-25"
 death: "1967-01-03"
 nationality: "United States"
 occupation: ["Murderer", "Nightclub Owner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Jack_Ruby_1963_Mugshot_Extracted_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jack_Ruby_1963_Mugshot_Extracted_(3x4_cropped).jpg"
+imageCredit: "Uncredited police photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jack_Ruby"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1889-02-12"
 nationality: "Japan"
 occupation: ["Statesman", "Diplomat", "Education Minister", "Founder of Modern Japanese Education"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Mori_Arinori.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMori_Arinori.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mori_Arinori"
 lastUpdated: "2026-01-08"

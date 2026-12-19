@@ -6,6 +6,8 @@ death: "406-BC-01-01"
 nationality: "Greece"
 occupation: ["Playwright", "Poet", "Tragedian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Euripides_Pio-Clementino_Inv302.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEuripides_Pio-Clementino_Inv302.jpg"
+imageCredit: "Marie-Lan Nguyen, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Euripides"
 lastUpdated: "2025-12-29"

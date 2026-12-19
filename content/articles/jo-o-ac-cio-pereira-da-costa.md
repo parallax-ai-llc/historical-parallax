@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Brazil"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Jo%C3%A3o_Ac%C3%A1cio_Pereira_da_Costa%2C_1967.tif"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJo%C3%A3o_Ac%C3%A1cio_Pereira_da_Costa%2C_1967.tif"
+imageCredit: "UnknownUnknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jo%C3%A3o_Ac%C3%A1cio_Pereira_da_Costa"
 lastUpdated: "2026-02-26"

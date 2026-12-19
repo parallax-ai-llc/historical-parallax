@@ -6,6 +6,8 @@ death: "1982-06-17"
 nationality: "Italy"
 occupation: ["Organized Crime", "Fraudster"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e7/Roberto_Calvi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARoberto_Calvi.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roberto_Calvi"
 lastUpdated: "2026-02-26"

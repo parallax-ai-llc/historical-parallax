@@ -5,7 +5,9 @@ birth: "1801-06-01"
 death: "1877-08-29"
 nationality: "American"
 occupation: ["Religious Leader", "Colonizer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/06/Charles_William_Carter_-_Brigham_Young_-_Google_Art_Project_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Charles_William_Carter_-_Brigham_Young_-_Google_Art_Project_(3x4_cropped).jpg"
+imageCredit: "Charles William Carter (1832 - 1918) Details on Google Art Project, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brigham_Young"
 lastUpdated: "2026-02-21"

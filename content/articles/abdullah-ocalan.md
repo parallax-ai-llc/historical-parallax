@@ -7,6 +7,8 @@ death: "Unknown"
 nationality: "Turkey"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Abdullah_%C3%96calan.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Abdullah_%C3%96calan.png"
+imageCredit: "Halil Uysal, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdullah_%C3%96calan"
 lastUpdated: "2026-12-19"

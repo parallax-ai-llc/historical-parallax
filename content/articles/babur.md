@@ -5,6 +5,8 @@ death: "1530-12-26"
 nationality: "Timurid"
 occupation: ["Military Leader", "Emperor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Humayun_and_Babur_%28Late_Shah_Jahan_Album%29_Babur_detail.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHumayun_and_Babur_(Late_Shah_Jahan_Album)_Babur_detail.jpg"
+imageCredit: "c.1650, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Babur"
 lastUpdated: "2026-03-12"

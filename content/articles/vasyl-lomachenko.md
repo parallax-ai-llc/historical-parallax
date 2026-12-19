@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ukrainian"
 occupation: ["Athlete", "Olympic Champion", "Boxer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/41/Vasyl_Lomachenko_portrait_3%C3%974.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVasyl_Lomachenko_portrait_3%C3%974.jpg"
+imageCredit: "Українські_боксери_олімпійці_-_Шелестюк,_Усик,_Берінчик_(позаду),_Ломаченко,_Гвоздик.JPG: KuRaG derivative work: Ahonc, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vasyl_Lomachenko"
 lastUpdated: "2026-02-26"

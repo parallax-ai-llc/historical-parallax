@@ -5,7 +5,9 @@ birth: "1968-01-21"
 death: "Unknown"
 nationality: "South Korea"
 occupation: ["Criminal Incident"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/BlueHouseRaid5.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:BlueHouseRaid5.png"
+imageCredit: "Bureau of Public Information (공보처 홍보국 사진담당관), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Blue_House_Raid"
 lastUpdated: "2026-02-26"

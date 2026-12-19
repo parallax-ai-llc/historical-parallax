@@ -6,6 +6,9 @@ occupation: ["Mentalist", "Illusionist", "Author"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Derren_Brown"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/2018-09-17_Derren_Brown_at_Foyles_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2018-09-17_Derren_Brown_at_Foyles_(cropped).jpg"
+imageCredit: "Garry Knight, CC BY 2.0"
 ---
 
 ## Summary

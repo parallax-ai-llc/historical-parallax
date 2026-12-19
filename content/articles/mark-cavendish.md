@@ -5,7 +5,9 @@ birth: "1985-05-21"
 death: "Unknown"
 nationality: "British"
 occupation: ["Athlete", "Cyclist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Mark_Cavendish_TDF2012_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mark_Cavendish_TDF2012_(cropped).jpg"
+imageCredit: "Antoine Blondin, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mark_Cavendish"
 lastUpdated: "2026-02-26"

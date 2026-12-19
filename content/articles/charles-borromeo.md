@@ -6,6 +6,8 @@ death: "1584-11-03"
 nationality: "Italian"
 occupation: ["Cardinal", "Archbishop", "Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9d/Carlo_Borromeo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACarlo_Borromeo.jpg"
+imageCredit: "Giovanni Ambrogio Figino, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Borromeo"
 lastUpdated: "2026-02-21"

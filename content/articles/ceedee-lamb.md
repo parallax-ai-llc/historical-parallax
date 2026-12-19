@@ -6,6 +6,9 @@ occupation: ["American Football Player", "Wide Receiver", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/CeeDee_Lamb"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b0/CeeDee_Lamb_by_Gage_Skidmore_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:CeeDee_Lamb_by_Gage_Skidmore_(cropped).jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 3.0"
 ---
 
 ## Summary

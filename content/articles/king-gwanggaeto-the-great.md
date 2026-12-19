@@ -6,6 +6,8 @@ death: "413-01-01"
 nationality: "Goguryeo (Korea)"
 occupation: ["King", "Military Commander", "Conqueror"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Gwanggaeto_Stele.jpg/800px-Gwanggaeto_Stele.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gwanggaeto_Stele.jpg"
+imageCredit: "Straitgate at English Wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gwanggaeto_the_Great"
 lastUpdated: "2025-12-31"

@@ -5,7 +5,9 @@ birth: "1976-01-01"
 death: "Unknown"
 nationality: "Ghanaian"
 occupation: ["Entrepreneur", "Educator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Fred_Swaniker_-_PopTech_2015_-_Camden%2C_Maine.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fred_Swaniker_-_PopTech_2015_-_Camden%2C_Maine.jpg"
+imageCredit: "PopTech, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fred_Swaniker"
 lastUpdated: "2026-02-21"

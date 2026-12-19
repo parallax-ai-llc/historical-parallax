@@ -6,6 +6,8 @@ death: "1968-03-28"
 nationality: "Vietnam"
 occupation: ["Historical Event", "Battle", "Vietnam War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Tet_Offensive_map.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATet_Offensive_map.png"
+imageCredit: "West Point, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tet_Offensive_Vietnam"
 lastUpdated: "2026-02-21"

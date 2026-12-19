@@ -6,6 +6,8 @@ birth: "1964-09-10"
 nationality: "China"
 occupation: ["Entrepreneur", "Businessman", "Philanthropist", "Former Teacher", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Enabling_eCommerce-_Small_Enterprises%2C_Global_Players_%2839008130265%29_%28cropped%29.jpg/440px-Enabling_eCommerce-_Small_Enterprises%2C_Global_Players_%2839008130265%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEnabling_eCommerce-_Small_Enterprises%2C_Global_Players_(39008130265)_(cropped).jpg"
+imageCredit: "Foundations World Economic Forum, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jack_Ma"
 lastUpdated: "2026-12-19"

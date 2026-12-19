@@ -5,7 +5,9 @@ birth: "1394-03-22"
 death: "1449-10-27"
 nationality: "Timurid"
 occupation: ["Astronomer", "Mathematician", "Sultan"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Ulugh_Beg%2C_Timurid_painting_1425-50.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ulugh_Beg%2C_Timurid_painting_1425-50.jpg"
+imageCredit: "Unknown artistUnknown artist, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ulugh_Beg"
 lastUpdated: "2026-02-21"

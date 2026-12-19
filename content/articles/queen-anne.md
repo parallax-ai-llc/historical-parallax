@@ -6,6 +6,8 @@ death: "1714-08-01"
 nationality: "Great Britain"
 occupation: ["Monarch", "Queen of Great Britain"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f1/Queen_Anne_by_John_Closterman.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AQueen_Anne_by_John_Closterman.jpg"
+imageCredit: "Workshop of John Closterman, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anne,_Queen_of_Great_Britain"
 lastUpdated: "2025-12-21"

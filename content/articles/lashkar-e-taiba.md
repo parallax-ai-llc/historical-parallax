@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Pakistan"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Flag_of_Lashkar-e-Taiba.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFlag_of_Lashkar-e-Taiba.svg"
+imageCredit: "Lashkar-e-Taiba, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lashkar-e-Taiba"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1965-01-01"
 death: "1966-12-31"
 nationality: "Indonesia"
 occupation: ["Mass Violence", "Political Repression"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Students_conducting_anti-Sukarno_campaign_violently_-_ca1965.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Students_conducting_anti-Sukarno_campaign_violently_-_ca1965.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Indonesian_mass_killings_of_1965%E2%80%9366"
 lastUpdated: "2026-02-26"

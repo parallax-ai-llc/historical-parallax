@@ -5,7 +5,9 @@ birth: "-0470-01-01"
 death: "-0391-01-01"
 nationality: "Chinese"
 occupation: ["Philosopher", "Engineer", "Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/%D0%A4%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84_%D0%9C%D0%BE-%D0%A6%D0%B7%D1%8B.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84_%D0%9C%D0%BE-%D0%A6%D0%B7%D1%8B.jpg"
+imageCredit: "Vjacheslav Rublevskiy, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mo_Di"
 lastUpdated: "2026-02-21"

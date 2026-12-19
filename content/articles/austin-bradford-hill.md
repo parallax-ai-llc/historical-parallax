@@ -6,6 +6,8 @@ death: "1991-04-18"
 nationality: "English"
 occupation: ["Epidemiologist", "Statistician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Austin_Bradford_Hill.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAustin_Bradford_Hill.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Austin_Bradford_Hill"
 lastUpdated: "2026-02-21"

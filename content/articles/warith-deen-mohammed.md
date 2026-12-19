@@ -6,6 +6,8 @@ death: "2008-09-09"
 nationality: "American"
 occupation: ["Religious Leader", "Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Warith_Deen_Mohammed_holding_Quran_in_1977.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Warith_Deen_Mohammed_holding_Quran_in_1977.jpg"
+imageCredit: "United Press International, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Warith_Deen_Mohammed"
 lastUpdated: "2026-02-21"

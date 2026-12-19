@@ -6,6 +6,8 @@ death: "1797-07-09"
 nationality: "Ireland"
 occupation: ["Philosopher", "Politician", "Political Theorist", "Orator", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Edmund_Burke_by_James_Northcote.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Edmund_Burke_by_James_Northcote.JPG"
+imageCredit: "James Northcote, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edmund_Burke"
 lastUpdated: "2025-12-29"

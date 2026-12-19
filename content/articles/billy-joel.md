@@ -6,6 +6,9 @@ occupation: ["Musician", "Singer", "Pianist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Billy_Joel"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/BillyJoelHydeP070723_%2857_of_112%29_%2853031688782%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:BillyJoelHydeP070723_(57_of_112)_(53031688782)_(cropped).jpg"
+imageCredit: "Raph_PH, CC BY 2.0"
 ---
 
 ## Summary

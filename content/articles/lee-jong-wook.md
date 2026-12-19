@@ -6,6 +6,8 @@ death: "2006-05-22"
 nationality: "Korean"
 occupation: ["Physician", "Public Health Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Dr_Lee_Jong-wook.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADr_Lee_Jong-wook.jpg"
+imageCredit: "Copyright: WHO/P. Virot. - All images are free to download and use, with the mention: copyright: WHO/P. Virot, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Jong-wook"
 lastUpdated: "2026-02-21"

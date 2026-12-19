@@ -6,6 +6,8 @@ death: "1986-12-29"
 nationality: "Russian"
 occupation: ["Film Director", "Screenwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Andrei_tarkovsky_stamp_russia_2007.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndrei_tarkovsky_stamp_russia_2007.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andrei_Tarkovsky"
 lastUpdated: "2026-02-21"

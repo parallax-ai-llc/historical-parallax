@@ -6,6 +6,8 @@ death: "1597-07-16"
 nationality: "Korea"
 occupation: ["Naval Commander", "Military Officer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Won_Gyun.jpg/220px-Won_Gyun.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWon_Gyun.jpg"
+imageCredit: "Template:홍창호 교수, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Won_Gyun"
 lastUpdated: "2025-12-31"

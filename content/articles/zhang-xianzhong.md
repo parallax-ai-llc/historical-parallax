@@ -5,7 +5,9 @@ birth: "1606-09-18"
 death: "1647-01-02"
 nationality: "China"
 occupation: ["Historical Criminal", "Warlord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/64/%E5%BC%B5%E7%8D%BB%E5%BF%A0.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E5%BC%B5%E7%8D%BB%E5%BF%A0.jpg"
+imageCredit: "（清）松排山人（編）；《古本小說集成》編委會, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhang_Xianzhong"
 lastUpdated: "2026-02-26"

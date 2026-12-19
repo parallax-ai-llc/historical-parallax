@@ -6,6 +6,8 @@ death: "2016-08-02"
 nationality: "Egyptian-American"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Ahmed_Zewail_HD2009_Othmer_Gold_Medal_portrait.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAhmed_Zewail_HD2009_Othmer_Gold_Medal_portrait.JPG"
+imageCredit: "Douglas A. Lockard, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ahmed_Hassan_Zewail"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1233-11-27"
 nationality: "China"
 occupation: ["Grand Chancellor", "Politician", "Scholar-Official"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Chinese_guardian_lion.jpg/1200px-Chinese_guardian_lion.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChinese_guardian_lion.jpg"
+imageCredit: "Mdy66, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shi_Miyuan"
 lastUpdated: "2026-01-07"

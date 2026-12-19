@@ -6,6 +6,8 @@ death: "1917-03-31"
 nationality: "German"
 occupation: ["Physician", "Immunologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/52/Emil_von_Behring_sitzend.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmil_von_Behring_sitzend.jpg"
+imageCredit: "Fritz Schuhmann, Hofphotograph Bad Kissingen, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emil_von_Behring"
 lastUpdated: "2026-02-21"

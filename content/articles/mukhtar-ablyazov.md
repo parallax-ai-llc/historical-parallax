@@ -5,7 +5,9 @@ birth: "1963-05-16"
 death: "Unknown"
 nationality: "Kazakhstan"
 occupation: ["Financial Criminal", "Fugitive"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/51/Mukhtar_Ablyazov_%282019-23-10%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mukhtar_Ablyazov_(2019-23-10).jpg"
+imageCredit: "Мухтар Аблязов, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mukhtar_Ablyazov"
 lastUpdated: "2026-02-26"

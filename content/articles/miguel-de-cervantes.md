@@ -6,6 +6,8 @@ death: "1616-04-22"
 nationality: "Spain"
 occupation: ["Novelist", "Poet", "Playwright", "Soldier"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Cervantes_J%C3%A1uregui.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACervantes_J%C3%A1uregui.jpg"
+imageCredit: "Attributed to Juan de Jáuregui, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Miguel_de_Cervantes"
 lastUpdated: "2025-12-29"

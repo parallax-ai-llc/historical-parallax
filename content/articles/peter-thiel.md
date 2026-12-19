@@ -5,7 +5,9 @@ name: Peter Thiel
 birth: "1967-10-11"
 nationality: American-German
 occupation: ["Entrepreneur", "Venture Capitalist", "Author", "Political Activist"]
-image: "https://commons.wikimedia.org/wiki/Category:Peter_Thiel?uselang=ko#/media/File:Peter_Thiel_by_Gage_Skidmore.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Peter_Thiel_on_March_5_2026.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Peter_Thiel_on_March_5_2026.jpg"
+imageCredit: "Kantei (The Prime Minister Office of Japan), CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_Thiel"
 lastUpdated: "2026-12-19"

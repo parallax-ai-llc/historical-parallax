@@ -6,6 +6,9 @@ occupation: ["Singer", "Songwriter", "Model"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dua_Lipa"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/66/Dua_Lipa-69798_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dua_Lipa-69798_(cropped).jpg"
+imageCredit: "Harald Krichel, CC BY-SA 4.0"
 ---
 
 ## Summary

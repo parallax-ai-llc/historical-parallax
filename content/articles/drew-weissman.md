@@ -5,7 +5,9 @@ birth: "1959-09-07"
 death: "Unknown"
 nationality: "American"
 occupation: ["Immunologist", "Physician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Drew_Weissman%2C_2023_Nobel_Laureate_in_Medicine_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Drew_Weissman%2C_2023_Nobel_Laureate_in_Medicine_(cropped).jpg"
+imageCredit: "John Sears, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Drew_Weissman"
 lastUpdated: "2026-02-21"

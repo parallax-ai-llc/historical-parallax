@@ -6,6 +6,8 @@ death: "1948-07-15"
 nationality: "United States"
 occupation: ["Military Officer", "General of the Armies", "Diplomat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/General_John_Joseph_Pershing_head_on_shoulders.jpg/800px-General_John_Joseph_Pershing_head_on_shoulders.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGeneral_John_Joseph_Pershing_head_on_shoulders.jpg"
+imageCredit: "Bain News Service, publisher, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_J._Pershing"
 lastUpdated: "2025-12-27"

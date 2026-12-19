@@ -7,6 +7,8 @@ coordinates: [2.4333, 48.8333]
 category: ["Espionage", "WWI", "France", "Femme Fatale"]
 outcome: "Executed by firing squad"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Mata_Hari_1.jpg/800px-Mata_Hari_1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mata_Hari_1.jpg"
+imageCredit: "Lucien Walery, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mata_Hari"
 lastUpdated: "2025-12-22"

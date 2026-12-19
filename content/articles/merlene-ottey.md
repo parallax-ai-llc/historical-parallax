@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Jamaican/Slovenian"
 occupation: ["Athlete", "Olympic Medalist", "Sprinter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/55/Ottey.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOttey.jpg"
+imageCredit: "File/File:Merlene_Ottey_-_2._Memoriał_Kamili_Skolimowskiej_-_Warszawa,_2011-09-20.jpg: User:Kastom derivative work: Kmhk, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Merlene_Ottey"
 lastUpdated: "2026-02-26"

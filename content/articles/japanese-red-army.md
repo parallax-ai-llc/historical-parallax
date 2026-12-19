@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Japan"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Japanese_Red_Army_flag.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Japanese_Red_Army_flag.png"
+imageCredit: "Japanese Red Army, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Japanese_Red_Army"
 lastUpdated: "2026-02-26"

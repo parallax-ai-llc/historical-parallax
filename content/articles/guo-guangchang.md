@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Chinese"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/61/Guo_Guangchang.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Guo_Guangchang.jpg"
+imageCredit: "Victor Gu, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guo_Guangchang"
 lastUpdated: "2026-02-21"

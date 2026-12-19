@@ -6,6 +6,8 @@ death: "1983-07-16"
 nationality: "Burundi"
 occupation: ["War Criminal", "Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Michel_Micombero_%281966%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMichel_Micombero_(1966).png"
+imageCredit: "Associated Press, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michel_Micombero"
 lastUpdated: "2026-02-26"

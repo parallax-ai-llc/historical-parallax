@@ -5,7 +5,9 @@ birth: "1985-08-01"
 death: "Unknown"
 nationality: "Nigerian-American"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Tope_Awotona%2C_June_2022%2C_Enercare_Centre%2C_CNE_-_SZ9_1364_%2852167112892%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tope_Awotona%2C_June_2022%2C_Enercare_Centre%2C_CNE_-_SZ9_1364_(52167112892).jpg"
+imageCredit: "Collision Conf, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tope_Awotona"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1993-06-08"
 death: "Unknown"
 nationality: "Danish"
 occupation: ["Esports Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/11/The_International_2018_%2842413912070%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:The_International_2018_(42413912070)_(cropped).jpg"
+imageCredit: "Dota 2 The International, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/N0tail"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Architect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Tadao_Ando_2004_%284x5_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATadao_Ando_2004_(4x5_cropped).jpg"
+imageCredit: "Christopher Schriner from Köln, Deutschland, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tadao_Ando"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1964-05-12"
 death: "Unknown"
 nationality: "Sierra Leone"
 occupation: ["Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b0/Julius_Maada_Bio_-_2023_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Julius_Maada_Bio_-_2023_(cropped).jpg"
+imageCredit: "European Commission, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maada_Bio"
 lastUpdated: "2026-02-26"

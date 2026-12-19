@@ -5,7 +5,9 @@ birth: "1924-03-08"
 death: "2013-10-23"
 nationality: "British"
 occupation: ["Sculptor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Anthony_Caro_balanced.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Anthony_Caro_balanced.png"
+imageCredit: "Ruth Gledhill, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anthony_Caro"
 lastUpdated: "2026-02-21"

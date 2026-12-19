@@ -6,6 +6,8 @@ death: "195-BC-06-01"
 nationality: "China"
 occupation: ["Emperor", "Military Commander", "Founding Emperor of Han Dynasty"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/65/Emperor_Gaozu_of_Han.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmperor_Gaozu_of_Han.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emperor_Gaozu_of_Han"
 lastUpdated: "2025-12-20"

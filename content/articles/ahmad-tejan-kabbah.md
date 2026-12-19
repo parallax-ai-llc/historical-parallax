@@ -6,6 +6,8 @@ death: "2014-03-13"
 nationality: "Sierra Leone"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Ahmad_Tejan_Kabbah_2002.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAhmad_Tejan_Kabbah_2002.jpg"
+imageCredit: "Christian Lambiotte / European Communities, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ahmad_Tejan_Kabbah"
 lastUpdated: "2026-02-26"

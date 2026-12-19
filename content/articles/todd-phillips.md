@@ -6,6 +6,9 @@ occupation: ["Film Director", "Screenwriter", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Todd_Phillips"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Todd_Phillips-64847.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Todd_Phillips-64847.jpg"
+imageCredit: "Harald Krichel, CC BY-SA 4.0"
 ---
 
 ## Summary

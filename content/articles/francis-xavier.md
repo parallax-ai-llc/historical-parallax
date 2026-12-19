@@ -5,7 +5,9 @@ birth: "1506-04-07"
 death: "1552-12-03"
 nationality: "Spanish-Basque"
 occupation: ["Missionary", "Priest", "Saint"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/db/Franciscus_de_Xabier.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Franciscus_de_Xabier.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Francis_Xavier"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Chef", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6f/Elizabeth_Falkner_in_NY.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AElizabeth_Falkner_in_NY.jpg"
+imageCredit: "ElizabethFalkner, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elizabeth_Falkner"
 lastUpdated: "2026-02-26"

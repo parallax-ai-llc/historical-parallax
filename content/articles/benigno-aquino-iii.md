@@ -5,7 +5,9 @@ birth: "1960-02-08"
 death: "2021-06-24"
 nationality: "Philippines"
 occupation: ["Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Benigno_%22Noynoy%22_S._Aquino_III_%28face_crop%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Benigno_%22Noynoy%22_S._Aquino_III_(face_crop).jpg"
+imageCredit: "Republic of the Philippines, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Benigno_Aquino_III"
 lastUpdated: "2026-02-26"

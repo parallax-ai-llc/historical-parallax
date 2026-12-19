@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Egypt"
 occupation: ["Terrorist Organization"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/29/Islamic_State_%E2%80%93_Sinai_Province.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIslamic_State_%E2%80%93_Sinai_Province.svg"
+imageCredit: "Islamic State, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wilayat_Sinai"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "living"
 nationality: "American"
 occupation: ["Theoretical Physicist", "Cosmologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b0/Chanda_Prescod-Weinstein%2C_Becoming_Interplanetary.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChanda_Prescod-Weinstein%2C_Becoming_Interplanetary.jpg"
+imageCredit: "United States Library of Congress, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chanda_Prescod-Weinstein"
 lastUpdated: "2026-02-21"

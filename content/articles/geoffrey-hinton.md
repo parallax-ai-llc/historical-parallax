@@ -4,7 +4,9 @@ name: "Geoffrey Hinton"
 birth: "1947-12-06"
 nationality: "British-Canadian"
 occupation: ["Computer Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Geoffrey_Hinton_in_2026.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Geoffrey_Hinton_in_2026.jpg"
+imageCredit: "Cmichel67, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Geoffrey_Hinton"
 lastUpdated: "2026-12-19"

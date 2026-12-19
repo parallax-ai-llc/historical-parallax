@@ -6,6 +6,8 @@ death: "1848-12-19"
 nationality: "England"
 occupation: ["Novelist", "Poet", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8b/Emily_Bront%C3%AB_by_Patrick_Branwell_Bront%C3%AB_restored.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmily_Bront%C3%AB_by_Patrick_Branwell_Bront%C3%AB_restored.jpg"
+imageCredit: "Branwell Brontë, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emily_Bront%C3%AB"
 lastUpdated: "2025-12-30"

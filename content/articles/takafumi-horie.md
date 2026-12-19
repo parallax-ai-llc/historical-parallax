@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japan"
 occupation: ["Financial Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Horie_Takafumi_20211030.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHorie_Takafumi_20211030.jpg"
+imageCredit: "Noukei314, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Takafumi_Horie"
 lastUpdated: "2026-02-26"

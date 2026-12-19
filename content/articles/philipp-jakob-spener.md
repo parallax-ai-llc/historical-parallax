@@ -5,7 +5,9 @@ birth: "1635-01-13"
 death: "1705-02-05"
 nationality: "German"
 occupation: ["Theologian", "Pastor", "Reformer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Philipp_Jakob_Spener.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Philipp_Jakob_Spener.jpg"
+imageCredit: "User Magnus Manske on en.wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Philipp_Jakob_Spener"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1955-08-12"
 nationality: "Germany"
 occupation: ["Novelist", "Essayist", "Literary Critic", "Social Commentator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Thomas_Mann_1937.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThomas_Mann_1937.jpg"
+imageCredit: "Carl Van Vechten, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thomas_Mann"
 lastUpdated: "2025-12-30"

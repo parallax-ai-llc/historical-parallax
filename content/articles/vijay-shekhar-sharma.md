@@ -5,7 +5,9 @@ birth: "1978-07-08"
 death: "Unknown"
 nationality: "Indian"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/86/Vijay_Shekhar_Sharma_%282019%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vijay_Shekhar_Sharma_(2019).jpg"
+imageCredit: "Richter Frank-Jurgen, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vijay_Shekhar_Sharma"
 lastUpdated: "2026-02-21"

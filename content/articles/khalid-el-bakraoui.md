@@ -6,6 +6,8 @@ death: "2016-03-22"
 nationality: "Belgium"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Khalid_El_Bakraoui.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKhalid_El_Bakraoui.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Khalid_El_Bakraoui"
 lastUpdated: "2026-02-26"

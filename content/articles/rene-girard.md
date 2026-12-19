@@ -5,7 +5,9 @@ birth: "1923-12-25"
 death: "2015-11-04"
 nationality: "French-American"
 occupation: ["Philosopher", "Literary Critic", "Theologian"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Ren%C3%A9_Girard.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ren%C3%A9_Girard.jpg"
+imageCredit: "Vicq, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rene_Girard"
 lastUpdated: "2026-02-21"

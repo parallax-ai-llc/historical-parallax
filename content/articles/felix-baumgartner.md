@@ -5,7 +5,9 @@ birth: "1969-04-20"
 death: "Unknown"
 nationality: "Austrian"
 occupation: ["Athlete", "Skydiver"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/db/Felix_Baumgartner_Internationale_Sportnacht_Davos_2014_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Felix_Baumgartner_Internationale_Sportnacht_Davos_2014_(3x4_cropped).jpg"
+imageCredit: "12. Internationale Sportnacht Davos from Davos, Schweiz, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Felix_Baumgartner"
 lastUpdated: "2026-02-26"

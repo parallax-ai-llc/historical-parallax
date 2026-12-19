@@ -6,6 +6,8 @@ death: "2006-12-10"
 nationality: "Chile"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/78/Flag_of_Chile.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFlag_of_Chile.svg"
+imageCredit: "See file history below for details., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Augusto_Pinochet_Military"
 lastUpdated: "2026-02-26"

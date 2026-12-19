@@ -5,7 +5,9 @@ birth: "1902-05-28"
 death: "1979-03-30"
 nationality: "Chinese"
 occupation: ["Biologist", "Embryologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Tong_di_zhou_1955.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tong_di_zhou_1955.jpg"
+imageCredit: "Xin Hua News Agence, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tong_Dizhou"
 lastUpdated: "2026-02-21"

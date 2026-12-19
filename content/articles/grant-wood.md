@@ -5,7 +5,9 @@ birth: "1891-02-13"
 death: "1942-02-12"
 nationality: "American"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/02/Grant_Wood.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Grant_Wood.jpg"
+imageCredit: "Grant Wood, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Grant_Wood"
 lastUpdated: "2026-02-21"

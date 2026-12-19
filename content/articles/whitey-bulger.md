@@ -6,6 +6,8 @@ death: "2018-10-30"
 nationality: "United States"
 occupation: ["Crime Boss", "FBI Informant"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Whitey_Bulger_US_Marshals_Service_Mug1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWhitey_Bulger_US_Marshals_Service_Mug1.jpg"
+imageCredit: "Unknown United States Marshals Service (United States Department of Justice) personnel., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Whitey_Bulger"
 lastUpdated: "2026-02-21"

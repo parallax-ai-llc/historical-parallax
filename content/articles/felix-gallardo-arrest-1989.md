@@ -6,7 +6,9 @@ location: "Guadalajara, Mexico"
 coordinates: [-103.3496, 20.6597]
 category: ["Organized Crime", "Cartel", "Mexico", "DEA"]
 outcome: "Arrested for murder of Kiki Camarena; splintering of Mexican cartels"
-image: "https://upload.wikimedia.org/wikipedia/en/thumb/9/90/Miguel_Angel_Felix_Gallardo.jpg/800px-Miguel_Angel_Felix_Gallardo.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Mugshot_miguel_%C3%A1ngel_f%C3%A9lix_gallardo.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mugshot_miguel_%C3%A1ngel_f%C3%A9lix_gallardo.png"
+imageCredit: "US Federal Government, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Miguel_%C3%81ngel_F%C3%A9lix_Gallardo"
 lastUpdated: "2025-12-22"

@@ -7,6 +7,8 @@ death: "1877-09-24"
 nationality: "Japan"
 occupation: ["Samurai", "Military Leader", "Politician", "Army General"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Saigo_Takamori_Portrait_by_Ishikawa_Shizumasa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASaigo_Takamori_Portrait_by_Ishikawa_Shizumasa.jpg"
+imageCredit: "Ishikawa Shizumasa (1848-1925), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Saig%C5%8D_Takamori"
 lastUpdated: "2026-01-08"

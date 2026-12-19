@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Jamaica"
 occupation: ["Drug Lord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Patrick_Roberts.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APatrick_Roberts.jpg"
+imageCredit: "Madoc1973, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Patrick_Roberts"
 lastUpdated: "2026-02-26"

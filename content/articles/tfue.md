@@ -6,6 +6,9 @@ occupation: ["Esports Player", "Streamer", "Content Creator"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tfue"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/Tfue_in_2026.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tfue_in_2026.jpg"
+imageCredit: "Odablock Variety, CC BY 4.0"
 ---
 
 ## Summary

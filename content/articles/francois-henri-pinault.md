@@ -5,7 +5,9 @@ birth: "1962-05-28"
 death: "Unknown"
 nationality: "French"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Portrait_de_Fran%C3%A7ois-Henri_Pinault_pris_aux_journ%C3%A9e_de_la_terre_en_2011_%C3%A0_l%27unesco_paris.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portrait_de_Fran%C3%A7ois-Henri_Pinault_pris_aux_journ%C3%A9e_de_la_terre_en_2011_%C3%A0_l'unesco_paris.jpg"
+imageCredit: "Leafar, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Francois-Henri_Pinault"
 lastUpdated: "2026-02-21"

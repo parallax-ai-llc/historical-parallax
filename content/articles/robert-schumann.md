@@ -6,6 +6,8 @@ death: "1856-07-29"
 nationality: "Germany"
 occupation: ["Composer", "Pianist", "Music Critic", "Conductor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Portrait_of_Robert_Schumann.jpg/800px-Portrait_of_Robert_Schumann.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_Robert_Schumann.jpg"
+imageCredit: "Adolph von Menzel, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Schumann"
 lastUpdated: "2025-12-29"

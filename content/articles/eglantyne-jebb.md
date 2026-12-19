@@ -6,6 +6,8 @@ death: "1928-12-17"
 nationality: "British"
 occupation: ["Social Reformer", "Humanitarian", "Children's Rights Advocate", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Eglantyne_Jebb.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEglantyne_Jebb.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eglantyne_Jebb"
 lastUpdated: "2026-12-19"

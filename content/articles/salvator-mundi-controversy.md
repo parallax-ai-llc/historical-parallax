@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "International"
 occupation: ["Art Scandal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2a/Christie%27s_King_Street.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChristie's_King_Street.jpg"
+imageCredit: "Christies1766, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Salvator_Mundi_Controversy"
 lastUpdated: "2026-02-26"

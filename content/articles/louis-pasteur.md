@@ -6,6 +6,8 @@ death: "1895-09-28"
 nationality: "France"
 occupation: ["Chemist", "Microbiologist", "Pharmacist", "Biologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Louis_Pasteur%2C_foto_av_Paul_Nadar%2C_Crisco_edit.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALouis_Pasteur%2C_foto_av_Paul_Nadar%2C_Crisco_edit.jpg"
+imageCredit: "Paul Nadar, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Louis_Pasteur"
 lastUpdated: "2025-12-28"

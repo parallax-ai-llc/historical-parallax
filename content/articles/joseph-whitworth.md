@@ -5,7 +5,9 @@ birth: "1803-12-21"
 death: "1887-01-22"
 nationality: "English"
 occupation: ["Engineer", "Inventor", "Entrepreneur"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/64/Joseph_Whitworth.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joseph_Whitworth.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Whitworth"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1693-01-01"
 death: "1721-11-28"
 nationality: "France"
 occupation: ["Gang Leader", "Highwayman"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a3/Birth_and_Throne_cartouches_of_pharaoh_Seti_I%2C_from_KV17_at_the_Valley_of_the_Kings%2C_Egypt._Neues_Museum.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Birth_and_Throne_cartouches_of_pharaoh_Seti_I%2C_from_KV17_at_the_Valley_of_the_Kings%2C_Egypt._Neues_Museum.jpg"
+imageCredit: "Osama Shukir Muhammed Amin FRCP(Glasg), CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cartouche"
 lastUpdated: "2026-02-26"

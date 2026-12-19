@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Olympic Champion", "Judoka"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/15/KOCIS_Korea_Judo_Kim_Jaebum_London_32_%287696362732%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKOCIS_Korea_Judo_Kim_Jaebum_London_32_(7696362732).jpg"
+imageCredit: "Korea.net / Korean Culture and Information Service (Korean Olympic Committee), CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Jae-bum"
 lastUpdated: "2026-02-26"

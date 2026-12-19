@@ -5,7 +5,9 @@ birth: "1800-07-31"
 death: "1882-09-23"
 nationality: "German"
 occupation: ["Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Friedrich_W%C3%B6hler_Litho.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Friedrich_W%C3%B6hler_Litho.jpg"
+imageCredit: "Rudolph Hoffmann, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Friedrich_W%C3%B6hler"
 lastUpdated: "2026-02-21"

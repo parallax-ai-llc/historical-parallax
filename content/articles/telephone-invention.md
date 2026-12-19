@@ -6,6 +6,8 @@ death: "1876-03-10"
 nationality: "United States"
 occupation: ["Historical Event", "Discovery", "Technology"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Telefono_di_Meucci_-_Museo_scienza_tecnologia_Milano_02148-02147_dia.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATelefono_di_Meucci_-_Museo_scienza_tecnologia_Milano_02148-02147_dia.jpg"
+imageCredit: "Meucci Antonio (inventore), Officine Galileo (costruttore), CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Telephone_Invention"
 lastUpdated: "2026-02-21"

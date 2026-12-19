@@ -5,7 +5,9 @@ birth: "1948-09-13"
 death: "Unknown"
 nationality: "Fiji"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/85/2025_Sitiveni_Rabuka_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2025_Sitiveni_Rabuka_(cropped).jpg"
+imageCredit: "Prime Minister's Office, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sitiveni_Rabuka"
 lastUpdated: "2026-02-26"

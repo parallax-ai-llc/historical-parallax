@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japan"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/65/Ensign_of_the_Japanese_National_Railways.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEnsign_of_the_Japanese_National_Railways.svg"
+imageCredit: "Japanese National Railways, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joetsu_Dismemberment_Case"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1941-11-25"
 death: "Unknown"
 nationality: "Egypt"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/20/Ahmed_Shafik_2012_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ahmed_Shafik_2012_(cropped).png"
+imageCredit: "Egypt Today, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ahmed_Shafik"
 lastUpdated: "2026-02-26"

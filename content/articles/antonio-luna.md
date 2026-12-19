@@ -6,6 +6,8 @@ death: "1899-06-05"
 nationality: "Philippines"
 occupation: ["General", "Pharmacist", "Chemist", "Scientist", "Journalist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Antonio_Luna.jpg/800px-Antonio_Luna.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAntonio_Luna.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Antonio_Luna"
 lastUpdated: "2025-01-15"

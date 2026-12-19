@@ -5,7 +5,9 @@ birth: "1952-03-24"
 death: "Unknown"
 nationality: "German"
 occupation: ["Astrophysicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Reinhard_Genzel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Reinhard_Genzel.jpg"
+imageCredit: "MPE, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Reinhard_Genzel"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "living"
 nationality: "Danish"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Professor_Lene_Hau_in_her_laboratory_at_Harvard.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AProfessor_Lene_Hau_in_her_laboratory_at_Harvard.jpg"
+imageCredit: "(Photo courtesy of Justin Ide/Harvard News Office), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lene_Hau"
 lastUpdated: "2026-02-21"

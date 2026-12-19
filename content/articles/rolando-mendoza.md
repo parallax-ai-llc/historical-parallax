@@ -6,6 +6,8 @@ death: "2010-08-23"
 nationality: "Philippines"
 occupation: ["Hostage Taker", "Mass Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6f/2010_Manila_hostage_crisis_bus.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2010_Manila_hostage_crisis_bus.JPG"
+imageCredit: "Sakuradate, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rolando_Mendoza"
 lastUpdated: "2026-02-26"

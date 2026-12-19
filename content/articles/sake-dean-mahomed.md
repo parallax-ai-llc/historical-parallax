@@ -6,6 +6,8 @@ death: "1851-02-24"
 nationality: "Indian"
 occupation: ["Surgeon", "Entrepreneur", "Medical innovator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bb/Sake_Dean_Mahomed.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASake_Dean_Mahomed.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sake_Dean_Mahomed"
 lastUpdated: "2026-02-21"

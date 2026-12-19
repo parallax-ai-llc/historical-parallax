@@ -6,6 +6,8 @@ death: "1901-02-03"
 nationality: "Japan"
 occupation: ["Author", "Educator", "Journalist", "Political Philosopher", "Translator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Fukuzawa_Yukichi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFukuzawa_Yukichi.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fukuzawa_Yukichi"
 lastUpdated: "2026-01-08"

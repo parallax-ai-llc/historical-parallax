@@ -5,7 +5,9 @@ birth: "1587-01-08"
 death: "1629-09-21"
 nationality: "Netherlands"
 occupation: ["Colonial Criminal", "Genocidaire"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Jan_Pieterszoon_Coen_by_Jacob_Waben.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jan_Pieterszoon_Coen_by_Jacob_Waben.jpg"
+imageCredit: "Jacques Waben, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jan_Pieterszoon_Coen"
 lastUpdated: "2026-02-26"

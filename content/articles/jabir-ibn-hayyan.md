@@ -5,7 +5,9 @@ birth: "0721-01-01"
 death: "0815-01-01"
 nationality: "Arab-Persian"
 occupation: ["Chemist", "Alchemist", "Pharmacist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/06/Man_Florence%2C_Ashburnham_1166_fol_12r.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Man_Florence%2C_Ashburnham_1166_fol_12r.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jabir_ibn_Hayyan"
 lastUpdated: "2026-02-21"

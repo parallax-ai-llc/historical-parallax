@@ -6,6 +6,9 @@ occupation: ["American Football Player", "Quarterback", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Josh_Allen_(quarterback)"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/95/Josh_Allen_SEPT2021_%28cropped2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Josh_Allen_SEPT2021_(cropped2).jpg"
+imageCredit: "All-Pro Reels, CC BY-SA 2.0"
 ---
 
 ## Summary

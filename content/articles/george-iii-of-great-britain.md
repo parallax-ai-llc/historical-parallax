@@ -6,6 +6,8 @@ death: "1820-01-29"
 nationality: "Great Britain"
 occupation: ["King", "Monarch", "Head of State"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Allan_Ramsay_-_King_George_III_in_coronation_robes_-_Google_Art_Project.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAllan_Ramsay_-_King_George_III_in_coronation_robes_-_Google_Art_Project.jpg"
+imageCredit: "Allan Ramsay, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_III"
 lastUpdated: "2025-12-20"

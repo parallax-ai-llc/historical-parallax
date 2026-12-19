@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Robotics engineer", "Factory automation specialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ac/Large_format_camera_lens.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALarge_format_camera_lens.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Seo_Jeong-min"
 lastUpdated: "2026-02-21"

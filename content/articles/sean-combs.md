@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Sex Trafficker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Sean_Combs_Cannes_2012_%28cropped%29_4.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASean_Combs_Cannes_2012_(cropped)_4.jpg"
+imageCredit: "Nicolas Richoffer, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sean_Combs"
 lastUpdated: "2026-02-26"

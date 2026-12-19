@@ -6,6 +6,8 @@ death: "1952-05-21"
 nationality: "Japanese"
 occupation: ["Physicist", "Geophysicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a3/Aikitsu_Tanakadate.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAikitsu_Tanakadate.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tanakadate_Aikitsu"
 lastUpdated: "2026-02-21"

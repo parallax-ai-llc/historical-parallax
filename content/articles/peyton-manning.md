@@ -5,7 +5,9 @@ birth: "1976-03-24"
 death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "American Football Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Peyton_Manning_%2851665689271%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Peyton_Manning_(51665689271).jpg"
+imageCredit: "All-Pro Reels, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peyton_Manning"
 lastUpdated: "2026-02-26"

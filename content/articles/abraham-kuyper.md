@@ -6,6 +6,8 @@ death: "1920-11-08"
 nationality: "Dutch"
 occupation: ["Theologian", "Politician", "Journalist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Abraham_Kuyper_1905_%281%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAbraham_Kuyper_1905_(1).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abraham_Kuyper"
 lastUpdated: "2026-02-21"

@@ -8,6 +8,9 @@ occupation: ["Historical Event", "Geopolitics", "Modern Event", "Politics"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brexit"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b6/Location_map_of_the_United_Kingdom_and_the_European_Union.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Location_map_of_the_United_Kingdom_and_the_European_Union.svg"
+imageCredit: "Furfur, Public domain"
 ---
 
 ## Summary

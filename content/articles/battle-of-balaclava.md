@@ -5,7 +5,9 @@ birth: "1854-10-25"
 death: "1854-10-25"
 nationality: "Crimea"
 occupation: ["Historical Event", "Battle", "Crimean War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/03/Charge_of_the_Light_Brigade%2C_Balaclava%2C_25_October_1854.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Charge_of_the_Light_Brigade%2C_Balaclava%2C_25_October_1854.jpg"
+imageCredit: "Richard Caton Woodville Jr., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Balaclava"
 lastUpdated: "2026-02-21"

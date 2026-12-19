@@ -4,6 +4,8 @@ birth: "1992-10-22"
 nationality: "British"
 occupation: ["Rapper", "Songwriter", "Record Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/21_Savage_2018.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A21_Savage_2018.jpg"
+imageCredit: "Ralph Arvesen from Round Mountain, Texas, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/21_Savage"
 lastUpdated: "2026-03-17"

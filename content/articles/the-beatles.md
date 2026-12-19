@@ -6,6 +6,8 @@ death: "1970-04-10"
 nationality: "England"
 occupation: ["Musicians", "Songwriters", "Recording Artists", "Cultural Icons"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/The_Fabs.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThe_Fabs.JPG"
+imageCredit: "United Press International (UPI Telephoto) Cropping and retouching: User:Indopug and User:Misterweiss, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/The_Beatles"
 lastUpdated: "2025-12-31"

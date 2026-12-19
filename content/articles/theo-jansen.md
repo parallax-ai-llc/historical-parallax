@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Dutch"
 occupation: ["Sculptor", "Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Jansen_Theo_Hannover.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJansen_Theo_Hannover.jpg"
+imageCredit: "Axel Hindemith, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theo_Jansen"
 lastUpdated: "2026-02-21"

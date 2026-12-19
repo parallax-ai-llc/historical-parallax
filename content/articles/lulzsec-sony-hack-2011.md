@@ -7,6 +7,8 @@ coordinates: [-0.1278, 51.5074]
 category: ["Cybercrime", "Hacking", "Anonymous", "Trolling"]
 outcome: "Hacked Sony PSN (77 million accounts compromised); Hacked CIA, FBI, Nintendo; Leaders arrested due to betrayal"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Anonymous_emblem.svg/800px-Anonymous_emblem.svg.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnonymous_emblem.svg"
+imageCredit: "Kephir at English Wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/LulzSec"
 lastUpdated: "2025-12-23"

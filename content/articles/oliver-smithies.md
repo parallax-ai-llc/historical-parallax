@@ -5,7 +5,9 @@ birth: "1925-06-23"
 death: "2017-01-10"
 nationality: "British-American"
 occupation: ["Geneticist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/07/Oliver_Smithies_HD2009_AIC_Gold_Medal_portrait_%28cropped%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Oliver_Smithies_HD2009_AIC_Gold_Medal_portrait_(cropped).JPG"
+imageCredit: "Douglas A. Lockard, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oliver_Smithies"
 lastUpdated: "2026-02-21"

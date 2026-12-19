@@ -5,7 +5,9 @@ birth: "1968-08-16"
 death: "Unknown"
 nationality: "German"
 occupation: ["Photographer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/65/Tillmans_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tillmans_crop.jpg"
+imageCredit: "Hpschaefer www.reserv-art.de, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wolfgang_Tillmans"
 lastUpdated: "2026-02-26"

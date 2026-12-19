@@ -6,6 +6,8 @@ death: "2007-07-19"
 nationality: "Japanese"
 occupation: ["Psychologist", "Author", "Cultural Figure"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Hayao_Kawai.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHayao_Kawai.jpg"
+imageCredit: "日本国政府, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kawai_Hayao"
 lastUpdated: "2026-02-21"

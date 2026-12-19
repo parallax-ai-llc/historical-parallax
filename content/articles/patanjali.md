@@ -6,6 +6,8 @@ death: "-0150-01-01"
 nationality: "Indian"
 occupation: ["Philosopher", "Sage"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/85/Pata%C3%B1jali11.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APata%C3%B1jali11.JPG"
+imageCredit: "Lleve, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Patanjali"
 lastUpdated: "2026-02-26"

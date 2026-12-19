@@ -5,6 +5,8 @@ birth: "1940-01-21"
 nationality: "United States"
 occupation: ["Professional Golfer", "Golf Course Designer", "Businessman", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Jack_Nicklaus_2019_Jenkins_Medal_Awards_%28cropped%29.jpg/800px-Jack_Nicklaus_2019_Jenkins_Medal_Awards_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJack_Nicklaus_2019_Jenkins_Medal_Awards_(cropped).jpg"
+imageCredit: "Moody College of Communication from Austin, USA, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jack_Nicklaus"
 lastUpdated: "2025-12-31"

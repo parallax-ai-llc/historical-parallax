@@ -5,7 +5,9 @@ birth: "1945-11-08"
 death: "N/A (Imprisoned)"
 nationality: "United States"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Joseph_DeAngelo_mugshot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joseph_DeAngelo_mugshot.jpg"
+imageCredit: "Sacramento Sheriff, Public domain"
 socialLinks:
   wikipedia: ""
 lastUpdated: "2026-02-21"

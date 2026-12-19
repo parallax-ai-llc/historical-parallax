@@ -6,6 +6,9 @@ occupation: ["Musician", "Singer", "Songwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Natti_Natasha"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/86/Natti_Natasha_2019.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Natti_Natasha_2019.jpg"
+imageCredit: "Adrian Arredondo, CC BY 3.0"
 ---
 
 ## Summary

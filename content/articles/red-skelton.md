@@ -7,6 +7,9 @@ occupation: ["Comedian", "Actor", "Clown"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Red_Skelton"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Red_Skelton_1960_rebalance.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Red_Skelton_1960_rebalance.jpg"
+imageCredit: "Adam Cuerden, Public domain"
 ---
 
 ## Summary

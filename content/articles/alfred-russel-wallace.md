@@ -6,6 +6,8 @@ death: "1913-11-07"
 nationality: "England"
 occupation: ["Naturalist", "Explorer", "Geographer", "Anthropologist", "Biologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Alfred-Russel-Wallace-c1895.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlfred-Russel-Wallace-c1895.jpg"
+imageCredit: "London Stereoscopic and Photographic Company (active 1855-1922), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alfred_Russel_Wallace"
 lastUpdated: "2025-12-28"

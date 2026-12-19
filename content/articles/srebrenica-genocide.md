@@ -5,7 +5,9 @@ birth: "1995-07-11"
 death: "1995-07-22"
 nationality: "Bosnia"
 occupation: ["Genocide"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/07/Srebrenica_massacre_memorial_gravestones_2009_1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Srebrenica_massacre_memorial_gravestones_2009_1.jpg"
+imageCredit: "Michael Büker, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Srebrenica_Genocide"
 lastUpdated: "2026-02-26"

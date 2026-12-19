@@ -6,6 +6,8 @@ death: "0390-01-01"
 nationality: "Indian"
 occupation: ["Philosopher", "Buddhist Monk"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ashtamangala_Lotus.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ashtamangala_Lotus.svg"
+imageCredit: "Christopher J. Fynn, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Asanga"
 lastUpdated: "2026-02-21"

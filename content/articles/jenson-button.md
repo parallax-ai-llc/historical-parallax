@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "British"
 occupation: ["Athlete", "Racing Driver"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Jenson_Button_2024_WEC_Fuji.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jenson_Button_2024_WEC_Fuji.jpg"
+imageCredit: "Morio, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jenson_Button"
 lastUpdated: "2026-02-26"

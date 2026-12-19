@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Kidnapping Victim"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Terry_Anderson.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATerry_Anderson.jpg"
+imageCredit: "Kingkongphoto &amp; www.celebrity-photos.com from Laurel Maryland, USA, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Terry_Anderson"
 lastUpdated: "2026-02-26"

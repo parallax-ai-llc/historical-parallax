@@ -7,6 +7,9 @@ occupation: ["Architect"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andrea_Palladio"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Andrea_Palladio2.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Andrea_Palladio2.jpeg"
+imageCredit: "Alessandro Maganza, Public domain"
 ---
 
 ## Summary

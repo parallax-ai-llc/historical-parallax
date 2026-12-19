@@ -6,6 +6,8 @@ death: "1862-01-10"
 nationality: "American"
 occupation: ["Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c7/Samuel_Colt_engraving_by_John_Chester_Buttre%2C_c1855.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASamuel_Colt_engraving_by_John_Chester_Buttre%2C_c1855.jpg"
+imageCredit: "John Chester Buttre (1821-1893)[1], Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Samuel_Colt"
 lastUpdated: "2026-02-26"

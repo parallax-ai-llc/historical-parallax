@@ -5,7 +5,9 @@ birth: "1963-03-11"
 death: "Unknown"
 nationality: "Brazilian"
 occupation: ["Astronaut", "Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1a/Senadores_da_57%C2%AA_Legislatura_%2852689302869%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Senadores_da_57%C2%AA_Legislatura_(52689302869)_(cropped).jpg"
+imageCredit: "Agência Senado from Brasilia, Brazil, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marcos_Pontes"
 lastUpdated: "2026-02-21"

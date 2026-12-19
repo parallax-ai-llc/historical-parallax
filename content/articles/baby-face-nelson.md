@@ -6,6 +6,8 @@ death: "1934-11-27"
 nationality: "United States"
 occupation: ["Bank Robber", "Outlaw"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/51/Baby_Face_Nelson_1931_mug_shot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABaby_Face_Nelson_1931_mug_shot.jpg"
+imageCredit: "FBI, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Baby_Face_Nelson"
 lastUpdated: "2026-02-21"

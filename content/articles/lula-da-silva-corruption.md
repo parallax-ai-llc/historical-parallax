@@ -5,7 +5,9 @@ birth: "1945-10-27"
 death: "N/A"
 nationality: "Brazil"
 occupation: ["President", "Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/df/Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28mais_estreita%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_(mais_estreita).jpg"
+imageCredit: "Palácio do Planalto from Brasilia, Brasil, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lula_da_Silva"
 lastUpdated: "2026-02-21"

@@ -4,6 +4,8 @@ birth: "1975-07-11"
 nationality: Ukrainian-American
 occupation: ["Entrepreneur", "Computer Scientist", "Investor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/21/Max_Levchin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMax_Levchin.jpg"
+imageCredit: "Morgan Sherwood (flawedartist) from San Francisco (CA), USA, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Max_Levchin"
 lastUpdated: "2025-12-22"

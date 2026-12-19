@@ -6,6 +6,8 @@ death: "1888-08-24"
 nationality: "German"
 occupation: ["Physicist", "Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Rudolf_Clausius_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rudolf_Clausius_01.jpg"
+imageCredit: "Picture taken by Theo Schafgans (1859–1907), Bonn; heliogravüre by Meisenbach, Riffarth &amp; Co. Berlin. Scanned, image, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rudolf_Clausius"
 lastUpdated: "2026-02-21"

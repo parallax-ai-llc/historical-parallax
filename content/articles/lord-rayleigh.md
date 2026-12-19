@@ -5,7 +5,9 @@ birth: "1842-11-12"
 death: "1919-06-30"
 nationality: "British"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/28/John_William_Strutt.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:John_William_Strutt.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lord_Rayleigh"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1199-02-09"
 nationality: "Japan"
 occupation: ["Shogun", "Military Commander", "Feudal Lord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Minamoto_no_Yoritomo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMinamoto_no_Yoritomo.jpg"
+imageCredit: "Fujiwara no Takanobu, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Minamoto_no_Yoritomo"
 lastUpdated: "2025-12-20"

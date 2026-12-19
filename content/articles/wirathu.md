@@ -5,7 +5,9 @@ birth: "1968-07-10"
 death: "Unknown"
 nationality: "Myanmar"
 occupation: ["Hate Preacher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Ashin_Wirathu_%282026%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ashin_Wirathu_(2026).jpg"
+imageCredit: "Zawzawaungthwin, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wirathu"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "India"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Sita_in_exile.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASita_in_exile.jpg"
+imageCredit: "Ravi Varma Press, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Seetha"
 lastUpdated: "2026-02-26"

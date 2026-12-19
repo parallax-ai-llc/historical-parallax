@@ -6,6 +6,8 @@ death: "1997-09-07"
 nationality: "Zaire"
 occupation: ["Military Officer", "President", "Politician", "Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/43/Mobutu_Sese_Seko_1973.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMobutu_Sese_Seko_1973.jpg"
+imageCredit: "Mieremet, Rob / Anefo, CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mobutu_Sese_Seko"
 lastUpdated: "2025-12-24"

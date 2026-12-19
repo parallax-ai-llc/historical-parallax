@@ -6,7 +6,9 @@ birth: "1872-03-25"
 death: "1943-08-22"
 nationality: "Japan"
 occupation: ["Poet", "Novelist", "Writer"]
-image: "https://commons.wikimedia.org/wiki/Category:Tōson_Shimazaki"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6f/Shimazaki_Toson2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Shimazaki_Toson2.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tōson_Shimazaki"
 lastUpdated: "2026-01-08"

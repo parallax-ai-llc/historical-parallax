@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Filipino"
 occupation: ["Film Director"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c6/Lav_Diaz-7798.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALav_Diaz-7798.jpg"
+imageCredit: "Harald Krichel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lav_Diaz"
 lastUpdated: "2026-02-21"

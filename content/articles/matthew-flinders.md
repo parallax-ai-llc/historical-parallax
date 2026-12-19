@@ -5,7 +5,9 @@ birth: "1774-03-16"
 death: "1814-07-19"
 nationality: "British"
 occupation: ["Explorer", "Navigator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Toussaint_Antoine_DE_CHAZAL_DE_Chamerel_-_Portrait_of_Captain_Matthew_Flinders%2C_RN%2C_1774-1814_-_Google_Art_Project.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Toussaint_Antoine_DE_CHAZAL_DE_Chamerel_-_Portrait_of_Captain_Matthew_Flinders%2C_RN%2C_1774-1814_-_Google_Art_Project.jpg"
+imageCredit: "Antoine Toussaint de Chazal, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Matthew_Flinders"
 lastUpdated: "2026-02-26"

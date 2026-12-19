@@ -6,6 +6,9 @@ occupation: ["Film Director", "Screenwriter", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wes_Anderson"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Wes_Anderson-7541_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wes_Anderson-7541_(cropped).jpg"
+imageCredit: "Harald Krichel, CC BY-SA 4.0"
 ---
 
 ## Summary

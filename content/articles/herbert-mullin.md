@@ -5,7 +5,9 @@ birth: "1947-04-18"
 death: "N/A (Imprisoned)"
 nationality: "United States"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Herbert_Mullin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Herbert_Mullin.jpg"
+imageCredit: "California Department of Corrections, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Herbert_Mullin"
 lastUpdated: "2026-02-21"

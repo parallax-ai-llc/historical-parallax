@@ -6,6 +6,8 @@ death: "2013-12-18"
 nationality: "United Kingdom"
 occupation: ["Bank Robber"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Ronnie_Biggs_Buckingham_Constabulary_mugshot_1960s.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ronnie_Biggs_Buckingham_Constabulary_mugshot_1960s.jpg"
+imageCredit: "Buckingham Constabulary, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ronnie_Biggs"
 lastUpdated: "2026-02-21"

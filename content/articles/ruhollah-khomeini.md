@@ -6,6 +6,8 @@ death: "1989-06-03"
 nationality: "Iran"
 occupation: ["Religious Leader", "Revolutionary", "Supreme Leader", "Political Theorist", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Khomeini_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Khomeini_portrait.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ruhollah_Khomeini"
 lastUpdated: "2025-12-23"

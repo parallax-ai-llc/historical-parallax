@@ -6,6 +6,8 @@ death: "1647-06-19"
 nationality: "Korea"
 occupation: ["Politician", "Neo-Confucian Scholar", "Diplomat", "Chief State Councilor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Choi_Myung-gil_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChoi_Myung-gil_(cropped).png"
+imageCredit: "Kinocine PARKJAEHWAN, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Choe_Myeong-gil"
 lastUpdated: "2025-12-31"

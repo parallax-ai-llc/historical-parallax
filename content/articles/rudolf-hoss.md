@@ -7,6 +7,8 @@ death: "1947-04-16"
 nationality: "Germany"
 occupation: ["War Criminal", "Auschwitz Commandant"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Rudolf_Hoess%2C_Auschwitz._Album_H%C3%B6cker_%28cropped%29%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rudolf_Hoess%2C_Auschwitz._Album_H%C3%B6cker_(cropped)(2).jpg"
+imageCredit: "Bernhard Walther or Ernst Hofmann or Karl-Friedrich Höcker, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rudolf_H%C3%B6ss"
 lastUpdated: "2026-12-19"

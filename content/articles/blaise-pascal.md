@@ -6,6 +6,8 @@ death: "1662-08-19"
 nationality: "France"
 occupation: ["Mathematician", "Physicist", "Philosopher", "Theologian", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/98/Blaise_Pascal_Versailles.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABlaise_Pascal_Versailles.JPG"
+imageCredit: "unknown; a copy of the painting of François II Quesnel, which was made for Gérard Edelinck en 1691[réf. nécessaire]., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Blaise_Pascal"
 lastUpdated: "2025-12-28"

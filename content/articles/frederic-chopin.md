@@ -6,6 +6,8 @@ death: "1849-10-17"
 nationality: "Poland"
 occupation: ["Composer", "Pianist", "Music Teacher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Frederic_Chopin_photo.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFrederic_Chopin_photo.jpeg"
+imageCredit: "Louis-Auguste Bisson, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frédéric_Chopin"
 lastUpdated: "2025-12-29"

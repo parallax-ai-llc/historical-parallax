@@ -6,6 +6,9 @@ occupation: ["Actor", "Singer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Xiao_Zhan"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/15/Xiao_Zhan_at_the_Weibo_Night_Ceremony_January_11_2020.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Xiao_Zhan_at_the_Weibo_Night_Ceremony_January_11_2020.jpg"
+imageCredit: "Pobediti丨肖战(Weibo link), CC BY-SA 4.0"
 ---
 
 ## Summary

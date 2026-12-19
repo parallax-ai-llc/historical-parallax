@@ -6,6 +6,8 @@ death: "1700-11-01"
 nationality: "Spain"
 occupation: ["King of Spain", "Monarch"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c9/Juan_de_Miranda_Carreno_002.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJuan_de_Miranda_Carreno_002.jpg"
+imageCredit: "Juan Carreño de Miranda, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_II_of_Spain"
 lastUpdated: "2025-12-20"

@@ -5,7 +5,9 @@ birth: "1878-07-27"
 death: "1948-12-23"
 nationality: "Japan"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e5/%E6%9D%BE%E4%BA%95_%E7%9F%B3%E6%A0%B9.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E6%9D%BE%E4%BA%95_%E7%9F%B3%E6%A0%B9.jpg"
+imageCredit: "上海派遣軍司令部, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Iwane_Matsui"
 lastUpdated: "2026-02-26"

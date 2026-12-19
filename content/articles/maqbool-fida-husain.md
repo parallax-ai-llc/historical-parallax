@@ -5,7 +5,9 @@ birth: "1915-09-17"
 death: "2011-06-09"
 nationality: "Indian"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/99/MFHussain2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:MFHussain2.jpg"
+imageCredit: "Ayaz360, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maqbool_Fida_Husain"
 lastUpdated: "2026-02-21"

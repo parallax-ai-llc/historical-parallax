@@ -5,7 +5,9 @@ birth: "1968-01-11"
 death: "Unknown"
 nationality: "German"
 occupation: ["Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Empfang_f%C3%BCr_Benjamin_List_im_Rathaus_K%C3%B6ln-7597-crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Empfang_f%C3%BCr_Benjamin_List_im_Rathaus_K%C3%B6ln-7597-crop.jpg"
+imageCredit: "Raimond Spekking, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Benjamin_List"
 lastUpdated: "2026-02-21"

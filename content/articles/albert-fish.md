@@ -5,7 +5,9 @@ birth: "1870-05-19"
 death: "1936-01-16"
 nationality: "United States"
 occupation: ["Serial Killer", "Child Rapist", "Cannibal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Albert_Fish_1903_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Albert_Fish_1903_(3x4_cropped).jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Albert_Fish"
 lastUpdated: "2026-02-21"

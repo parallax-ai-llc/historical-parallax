@@ -4,6 +4,8 @@ birth: "1975-09-17"
 nationality: "American"
 occupation: ["Racing Driver", "NASCAR Champion", "Athlete"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/63/Jimmie_Johnson_Sonoma_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJimmie_Johnson_Sonoma_2025.jpg"
+imageCredit: "TaurusEmerald, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jimmie_Johnson"
 lastUpdated: "2026-03-12"

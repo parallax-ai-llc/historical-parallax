@@ -6,6 +6,8 @@ death: "1874-03-08"
 nationality: "United States"
 occupation: ["Lawyer", "Politician", "13th President of the United States"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Millard_Fillmore.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMillard_Fillmore.jpg"
+imageCredit: "Mathew Benjamin Brady, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Millard_Fillmore"
 lastUpdated: "2025-12-20"

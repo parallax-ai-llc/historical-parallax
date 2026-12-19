@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "United States"
 occupation: ["Sex Trafficker", "Cult Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/40/US_v._Raniere_GovtExhibit_GX46.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AUS_v._Raniere_GovtExhibit_GX46.JPG"
+imageCredit: "US Government, Eastern District of NY, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Keith_Raniere"
 lastUpdated: "2026-02-21"

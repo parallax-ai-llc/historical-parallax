@@ -6,6 +6,9 @@ occupation: ["DJ", "Music Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ti%C3%ABsto"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d9/DJ_Ti%C3%ABsto_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:DJ_Ti%C3%ABsto_2011.jpg"
+imageCredit: "Brandon Lim, CC BY-SA 2.0"
 ---
 
 ## Summary

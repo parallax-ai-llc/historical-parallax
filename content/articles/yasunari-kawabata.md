@@ -5,7 +5,9 @@ birth: "1899-06-14"
 death: "1972-04-16"
 nationality: "Japanese"
 occupation: ["Novelist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Yasunari_Kawabata_1938.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yasunari_Kawabata_1938.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yasunari_Kawabata"
 lastUpdated: "2026-02-21"

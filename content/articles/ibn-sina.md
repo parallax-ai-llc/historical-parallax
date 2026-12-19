@@ -5,7 +5,9 @@ birth: "0980-08-01"
 death: "1037-06-01"
 nationality: "Persian"
 occupation: ["Physician", "Philosopher", "Polymath"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1a/Avicenna_Bust%2C_left_profile_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Avicenna_Bust%2C_left_profile_(cropped).jpg"
+imageCredit: "National Library of Medicine, No restrictions"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ibn_Sina"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1960-06-21"
 death: "Unknown"
 nationality: "Chad"
 occupation: ["Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6f/Moussa_Faki_-_2023_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Moussa_Faki_-_2023_(cropped).jpg"
+imageCredit: "European Commission / Photographer: Amanuel Sileshi, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Moussa_Faki_Mahamat"
 lastUpdated: "2026-02-26"

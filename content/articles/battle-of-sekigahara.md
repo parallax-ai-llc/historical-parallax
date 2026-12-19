@@ -6,6 +6,8 @@ death: "1600-10-21"
 nationality: "Japan"
 occupation: ["Historical Event", "Battle", "Japanese History"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Sekigaharascreen.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASekigaharascreen.jpg"
+imageCredit: "User LordAmeth on en.wikipediaCollection of The Town of Sekigahara Archive of History and Cultural Anthropology, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Sekigahara"
 lastUpdated: "2026-02-21"

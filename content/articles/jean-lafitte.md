@@ -6,6 +6,8 @@ death: "1823-01-01"
 nationality: "France / United States"
 occupation: ["Pirate", "Privateer", "Smuggler"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Anonymous_portrait_of_Jean_Lafitte%2C_early_19th_century%2C_Rosenberg_Library%2C_Galveston%2C_Texas.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnonymous_portrait_of_Jean_Lafitte%2C_early_19th_century%2C_Rosenberg_Library%2C_Galveston%2C_Texas.JPG"
+imageCredit: "anonymous, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean_Lafitte"
 lastUpdated: "2026-02-21"

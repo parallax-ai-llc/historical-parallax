@@ -6,6 +6,8 @@ death: "1794-07-28"
 nationality: "France"
 occupation: ["Lawyer", "Revolutionary Leader", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Robespierre_IMG_2303.jpg/800px-Robespierre_IMG_2303.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobespierre_IMG_2303.jpg"
+imageCredit: "Claude-André Deseine, CC BY-SA 2.0 fr"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maximilien_Robespierre"
 lastUpdated: "2025-12-21"

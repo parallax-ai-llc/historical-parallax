@@ -5,7 +5,9 @@ birth: "1786-12-24"
 death: "1845-12-04"
 nationality: "United Kingdom"
 occupation: ["Con Artist", "Fraudster"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dc/George_Watson_Gregor_MacGregor.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:George_Watson_Gregor_MacGregor.jpg"
+imageCredit: "George Watson (†1837), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gregor_MacGregor"
 lastUpdated: "2026-02-21"

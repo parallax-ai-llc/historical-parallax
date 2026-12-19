@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Brazil"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Montagem_Lava_Jato.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMontagem_Lava_Jato.jpg"
+imageCredit: "Bageense, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lava_Jato"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1644-01-01"
 death: "1694-11-28"
 nationality: "Japanese"
 occupation: ["Poet"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Basho_by_Morikawa_Kyoriku_%281656-1715%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Basho_by_Morikawa_Kyoriku_(1656-1715).jpg"
+imageCredit: "Morikawa Kyoriku (1656-1715), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Matsuo_Basho"
 lastUpdated: "2026-02-21"

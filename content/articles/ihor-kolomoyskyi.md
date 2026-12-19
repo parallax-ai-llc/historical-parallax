@@ -5,7 +5,9 @@ birth: "1963-02-13"
 death: "Unknown"
 nationality: "Ukraine"
 occupation: ["Oligarch"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Ihor_Kolomoyskyi2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ihor_Kolomoyskyi2.jpg"
+imageCredit: "Andriy Bashtovyy / RFE/RL, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ihor_Kolomoyskyi"
 lastUpdated: "2026-02-26"

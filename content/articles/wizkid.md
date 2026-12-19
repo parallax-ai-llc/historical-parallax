@@ -6,6 +6,9 @@ occupation: ["Singer", "Songwriter", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wizkid"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b6/Artworks-UWHjOik17qMFy0Sb-64tibA-t500x500.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Artworks-UWHjOik17qMFy0Sb-64tibA-t500x500.jpg"
+imageCredit: "Silas2233, CC BY-SA 4.0"
 ---
 
 ## Summary

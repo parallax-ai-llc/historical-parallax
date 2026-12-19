@@ -6,6 +6,8 @@ death: "508-01-01"
 nationality: "Greece"
 occupation: ["Statesman", "Reformer", "Political Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/68/Cleisthenes.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACleisthenes.jpg"
+imageCredit: "Unknown authorUnknown author, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cleisthenes"
 lastUpdated: "2025-12-20"

@@ -6,6 +6,8 @@ death: "1872-03-12"
 nationality: "China"
 occupation: ["Military General", "Statesman", "Confucian Scholar", "Philosopher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Zeng_Guofan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AZeng_Guofan.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zeng_Guofan"
 lastUpdated: "2026-01-01"

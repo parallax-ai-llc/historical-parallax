@@ -6,6 +6,9 @@ occupation: ["Esports Player", "Fighting Game Pro", "Street Fighter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tokido"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/45/Tokido_at_Combo_Breaker_2018_%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tokido_at_Combo_Breaker_2018_(2).jpg"
+imageCredit: "Echo Fox, CC BY 3.0"
 ---
 
 ## Summary

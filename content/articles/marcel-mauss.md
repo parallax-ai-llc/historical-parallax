@@ -6,6 +6,8 @@ death: "1950-02-10"
 nationality: "France"
 occupation: ["Sociologist", "Anthropologist", "Ethnologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/M.Mauss_1872-1950.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AM.Mauss_1872-1950.jpg"
+imageCredit: "Société des Amis du Centre d'Études Sociologiques (SACES), CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marcel_Mauss"
 lastUpdated: "2026-12-19"

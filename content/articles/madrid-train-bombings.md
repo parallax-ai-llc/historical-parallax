@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Spain"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/19/Atentado_11M.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Atentado_11M.jpg"
+imageCredit: "Ramón Peco (desdetasmania), CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Madrid_Train_Bombings"
 lastUpdated: "2026-02-26"

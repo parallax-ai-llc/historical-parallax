@@ -6,6 +6,8 @@ death: "1949-08-12"
 nationality: "Switzerland"
 occupation: ["Historical Event", "Treaty", "International Law"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Original_Geneva_Conventions.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOriginal_Geneva_Conventions.jpg"
+imageCredit: "Kevin Quinn, Ohio, US, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Geneva_Conventions"
 lastUpdated: "2026-02-21"

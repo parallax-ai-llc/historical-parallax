@@ -5,7 +5,9 @@ birth: "1950-01-01"
 death: "Unknown"
 nationality: "Gulf States"
 occupation: ["Systemic Exploitation"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Crawler_crane_and_tower_cranes._lusail_al_thumama_stadium_-_panoramio.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Crawler_crane_and_tower_cranes._lusail_al_thumama_stadium_-_panoramio.jpg"
+imageCredit: "Suresh Babunair, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kafala_System"
 lastUpdated: "2026-02-26"

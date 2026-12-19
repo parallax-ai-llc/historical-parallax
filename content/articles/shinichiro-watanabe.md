@@ -4,6 +4,8 @@ birth: "1965-05-24"
 nationality: "Japanese"
 occupation: ["Anime Director", "Animator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Shinichiro-Watanabe-20090703-Japan-Expo-01-cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShinichiro-Watanabe-20090703-Japan-Expo-01-cropped.jpg"
+imageCredit: "Georges Seguin (Okki), CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shinichiro_Watanabe"
 lastUpdated: "2026-03-12"

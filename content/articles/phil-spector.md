@@ -6,6 +6,8 @@ death: "2021-01-16"
 nationality: "United States"
 occupation: ["Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Phil_Spector_in_1965.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APhil_Spector_in_1965.jpg"
+imageCredit: "Unknown photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Phil_Spector"
 lastUpdated: "2026-02-26"

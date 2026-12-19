@@ -5,7 +5,9 @@ birth: "1955-09-08"
 death: "Unknown"
 nationality: "Russia"
 occupation: ["Military Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Valery_Gerasimov_official_photo_version_2022-10-03_%28cropped%29%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Valery_Gerasimov_official_photo_version_2022-10-03_(cropped)(2).jpg"
+imageCredit: "Vadim Savitsky, Press and Information Office of Ministy of Defence of the Russian Federation, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Valery_Gerasimov"
 lastUpdated: "2026-02-26"

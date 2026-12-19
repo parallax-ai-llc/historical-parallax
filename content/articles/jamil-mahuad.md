@@ -5,7 +5,9 @@ birth: "1949-07-29"
 death: "Unknown"
 nationality: "Ecuador"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Jamil_Mahuad_01_corte.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jamil_Mahuad_01_corte.png"
+imageCredit: "Pedroparker04, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jamil_Mahuad"
 lastUpdated: "2026-02-26"

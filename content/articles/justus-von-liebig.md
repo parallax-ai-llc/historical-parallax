@@ -6,6 +6,8 @@ death: "1873-04-18"
 nationality: "German"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/87/Justus_von_Liebig_NIH.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJustus_von_Liebig_NIH.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Justus_von_Liebig"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1759-01-01"
 nationality: "Korean"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Jeong_Seon-Taking_a_reast_after_reading_books-d1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJeong_Seon-Taking_a_reast_after_reading_books-d1.jpg"
+imageCredit: "Jeong Seon, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jeong_Seon"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1946-09-13"
 nationality: "Austria"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Amon_goeth_1946_%28cropped%29%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAmon_goeth_1946_(cropped)(2).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Amon_G%C3%B6th"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1953-11-27"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Convicted Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/Steve_Bannon_%2854670596383%29_%28cropped2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Steve_Bannon_(54670596383)_(cropped2).jpg"
+imageCredit: "Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Steve_Bannon"
 lastUpdated: "2026-02-26"

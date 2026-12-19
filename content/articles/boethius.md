@@ -5,7 +5,9 @@ birth: "480-01-01"
 death: "524-10-23"
 nationality: "Roman Empire"
 occupation: ["Philosopher", "Statesman", "Theologian", "Mathematician", "Music Theorist", "Translator"]
-image: "https://commons.wikimedia.org/wiki/File:Boethius.jpeg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Boethius.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Boethius.jpeg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Boethius"
 lastUpdated: "2025-12-29"

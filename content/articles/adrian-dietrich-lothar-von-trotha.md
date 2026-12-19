@@ -6,6 +6,8 @@ death: "1920-03-31"
 nationality: "Germany"
 occupation: ["Genocidaire"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/55/Lothar_von_Trotha.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALothar_von_Trotha.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adrian_Dietrich_Lothar_von_Trotha"
 lastUpdated: "2026-02-26"

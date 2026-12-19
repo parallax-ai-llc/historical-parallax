@@ -6,6 +6,8 @@ death: "living"
 nationality: "German"
 occupation: ["Astronaut", "Materials Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Matthias_Maurer%2C_official_portrait_%282020%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Matthias_Maurer%2C_official_portrait_(2020)_(cropped).jpg"
+imageCredit: "Robert Markowitz, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Matthias_Maurer"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1526-08-04"
 nationality: "Spain"
 occupation: ["Explorer", "Navigator", "Ship Captain", "Naval Officer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Juan_Sebasti%C3%A1n_Elcano.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJuan_Sebasti%C3%A1n_Elcano.jpg"
+imageCredit: "Original:Imprenta de Luis Tasso Photo:Fondo Antiguo de la Biblioteca de la Universidad de Sevilla from Sevilla, España, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Juan_Sebasti%C3%A1n_Elcano"
 lastUpdated: "2025-12-31"

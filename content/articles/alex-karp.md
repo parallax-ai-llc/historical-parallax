@@ -5,6 +5,8 @@ birth: "1967-10-02"
 nationality: "United States"
 occupation: ["Business Executive", "Entrepreneur", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Alex_Karp_attends_AI_Summit_%2853302457013%29_4-5_ratio.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlex_Karp_attends_AI_Summit_(53302457013)_4-5_ratio.jpg"
+imageCredit: "UK Government, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alex_Karp"
 lastUpdated: "2026-12-19"

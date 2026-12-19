@@ -6,6 +6,8 @@ death: "2014-05-18"
 nationality: "India"
 occupation: ["Smuggler"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Brooklyn_Museum_-_Portrait_of_Raja_Sansar_Chand_of_Kangra.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABrooklyn_Museum_-_Portrait_of_Raja_Sansar_Chand_of_Kangra.jpg"
+imageCredit: "Anonymous (Kangra district)Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sansar_Chand"
 lastUpdated: "2026-02-26"

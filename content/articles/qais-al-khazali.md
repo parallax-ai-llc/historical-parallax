@@ -5,7 +5,9 @@ birth: "1974-06-01"
 death: "Unknown"
 nationality: "Iraq"
 occupation: ["Militia Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/26/Qais_Khazali_%2802%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Qais_Khazali_(02).jpg"
+imageCredit: "Meghdad Madadi, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Qais_al-Khazali"
 lastUpdated: "2026-02-26"

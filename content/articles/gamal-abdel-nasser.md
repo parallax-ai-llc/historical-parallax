@@ -6,6 +6,8 @@ death: "1970-09-28"
 nationality: "Egypt"
 occupation: ["Military Officer", "President", "Revolutionary Leader", "Pan-Arab Nationalist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Nasser_portrait2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANasser_portrait2.jpg"
+imageCredit: "Not credited, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gamal_Abdel_Nasser"
 lastUpdated: "2025-12-23"

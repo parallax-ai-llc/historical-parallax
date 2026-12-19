@@ -5,7 +5,9 @@ birth: "1931-04-24"
 death: "Unknown"
 nationality: "British"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Bridget-Riley.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bridget-Riley.jpg"
+imageCredit: "Carolineandrieu, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bridget_Riley"
 lastUpdated: "2026-02-21"

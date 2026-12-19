@@ -6,6 +6,8 @@ death: "1900-06-09"
 nationality: "India"
 occupation: ["Historical Criminal", "Rebel"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Birsa_Munda%2C_photograph_in_Roy_%281912-72%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABirsa_Munda%2C_photograph_in_Roy_(1912-72).JPG"
+imageCredit: "Unknown photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Birsa_Munda"
 lastUpdated: "2026-02-26"

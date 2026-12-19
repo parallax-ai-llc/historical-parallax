@@ -5,7 +5,9 @@ birth: "0378-08-09"
 death: "0378-08-09"
 nationality: "Roman Empire"
 occupation: ["Historical Event", "Battle", "Ancient War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/23/Battle_of_Adrianople_378_en.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Battle_of_Adrianople_378_en.svg"
+imageCredit: "Bitva_u_Adrianopole.gif: Elias84 derivative work: Dipa_1965, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Adrianople"
 lastUpdated: "2026-02-21"

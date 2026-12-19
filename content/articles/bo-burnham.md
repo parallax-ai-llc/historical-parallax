@@ -6,6 +6,9 @@ occupation: ["Comedian", "Singer", "Film Director"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bo_Burnham"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Bo_Burnham_Montaclair_Film_Festival_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bo_Burnham_Montaclair_Film_Festival_(cropped).jpg"
+imageCredit: "Montclair Film, CC BY 2.0"
 ---
 
 ## Summary

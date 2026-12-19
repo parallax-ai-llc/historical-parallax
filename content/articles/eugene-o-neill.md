@@ -5,7 +5,9 @@ birth: "1888-10-16"
 death: "1953-11-27"
 nationality: "American"
 occupation: ["Playwright"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/38/ONeill-Eugene-LOC.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:ONeill-Eugene-LOC.jpg"
+imageCredit: "Alice Boughton, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eugene_O'Neill"
 lastUpdated: "2026-02-21"

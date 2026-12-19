@@ -5,7 +5,9 @@ birth: "1949-09-07"
 death: "N/A (Released)"
 nationality: "Colombia / Germany"
 occupation: ["Drug Lord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Carlos_Lehder.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carlos_Lehder.jpg"
+imageCredit: "U.S. state of Florida, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carlos_Lehder"
 lastUpdated: "2026-02-21"

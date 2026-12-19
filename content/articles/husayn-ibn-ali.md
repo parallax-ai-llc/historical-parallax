@@ -6,6 +6,8 @@ death: "680-10-10"
 nationality: "Arabia"
 occupation: ["Religious Leader", "Political Leader", "Third Shia Imam"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/A_Portrait_of_%27Ali%2C_Hasan%2C_Husayn%2C_and_the_Sufi_Leader_Nur_%27Ali_Shah_Ni_%27matullahi.jpg/800px-A_Portrait_of_%27Ali%2C_Hasan%2C_Husayn%2C_and_the_Sufi_Leader_Nur_%27Ali_Shah_Ni_%27matullahi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AA_Portrait_of_'Ali%2C_Hasan%2C_Husayn%2C_and_the_Sufi_Leader_Nur_'Ali_Shah_Ni_'matullahi.jpg"
+imageCredit: "Isma'il Jalayir, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Husayn_ibn_Ali"
 lastUpdated: "2025-12-31"

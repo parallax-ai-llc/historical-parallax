@@ -7,6 +7,8 @@ coordinates: [-0.0763, 51.5260]
 category: ["Science", "Biology", "19th Century", "Ideas"]
 outcome: "Publication of 'On the Origin of Species'; paradigm shift in biology"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Charles_Darwin_seated_crop.jpg/800px-Charles_Darwin_seated_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_Darwin_seated_crop.jpg"
+imageCredit: "Charles_Darwin_seated.jpg: Henry Maull (1829–1914) and John Fox (1832–1907) (Maull &amp; Fox) [3] derivative work: Beao, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/On_the_Origin_of_Species"
 lastUpdated: "2025-12-22"

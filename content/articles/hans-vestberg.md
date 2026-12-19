@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Swedish"
 occupation: ["Entrepreneur", "Telecom Executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/99/Hans_Vestberg_2018.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHans_Vestberg_2018.jpg"
+imageCredit: "Pombo Photography, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hans_Vestberg"
 lastUpdated: "2026-02-21"

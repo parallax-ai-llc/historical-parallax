@@ -5,7 +5,9 @@ birth: "0035-01-01"
 death: "0108-01-01"
 nationality: "Syrian"
 occupation: ["Bishop", "Church Father", "Martyr"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Hosios_Loukas_%28south_west_chapel%2C_south_side%29_-_Ignatios.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hosios_Loukas_(south_west_chapel%2C_south_side)_-_Ignatios.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ignatius_of_Antioch"
 lastUpdated: "2026-02-21"

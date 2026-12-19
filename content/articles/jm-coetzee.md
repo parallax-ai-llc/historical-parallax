@@ -5,6 +5,8 @@ birth: "1940-02-09"
 nationality: "South Africa / Australia"
 occupation: ["Novelist", "Essayist", "Translator", "Literary Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/66/John_Maxwell_Coetzee_at_Elder_Hall%2C_Adelaide_%28DSCF0416%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Maxwell_Coetzee_at_Elder_Hall%2C_Adelaide_(DSCF0416).jpg"
+imageCredit: "Yu Chu Chin, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/J._M._Coetzee"
 lastUpdated: "2026-12-19"

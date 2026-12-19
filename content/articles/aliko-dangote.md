@@ -6,6 +6,8 @@ death: null
 nationality: "Nigerian"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/99/Al_Shabani_at_the_acquisition_of_Dangote_Cement_by_ICD_in_2014_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAl_Shabani_at_the_acquisition_of_Dangote_Cement_by_ICD_in_2014_(cropped).jpg"
+imageCredit: "Saba Dubai, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aliko_Dangote"
 lastUpdated: "2026-12-19"

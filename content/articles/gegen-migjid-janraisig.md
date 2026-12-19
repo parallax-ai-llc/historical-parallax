@@ -7,6 +7,8 @@ death: "1924-05-20"
 nationality: "Mongolia"
 occupation: ["Theocratic Monarch", "Buddhist Religious Leader", "Khan of Mongolia"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Sharav_bogd_khan.jpg/800px-Sharav_bogd_khan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASharav_bogd_khan.jpg"
+imageCredit: "Marzan Sharav, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bogd_Khan"
 lastUpdated: "2026-01-15"

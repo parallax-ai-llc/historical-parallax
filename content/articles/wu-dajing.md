@@ -5,7 +5,9 @@ birth: "1994-07-24"
 death: "Unknown"
 nationality: "Chinese"
 occupation: ["Athlete", "Olympic Champion", "Short Track Speed Skater"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c7/Moscow_2015_Relay_Men_After_Heat_2_%289%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Moscow_2015_Relay_Men_After_Heat_2_(9).JPG"
+imageCredit: "Voltmetro, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wu_Dajing"
 lastUpdated: "2026-02-26"

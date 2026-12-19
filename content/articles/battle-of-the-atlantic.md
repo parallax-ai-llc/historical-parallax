@@ -5,7 +5,9 @@ birth: "1939-09-03"
 death: "1945-05-08"
 nationality: "Atlantic Ocean"
 occupation: ["Historical Event", "Battle", "World War II"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/af/Officers_on_the_bridge.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Officers_on_the_bridge.jpg"
+imageCredit: "Post-Work: User:W.wolny, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_the_Atlantic"
 lastUpdated: "2026-02-21"

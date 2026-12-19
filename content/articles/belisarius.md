@@ -6,6 +6,8 @@ death: "565-03-01"
 nationality: "Byzantine Empire"
 occupation: ["Military General", "Commander", "Strategist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Meister_von_San_Vitale_in_Ravenna_004.jpg/800px-Meister_von_San_Vitale_in_Ravenna_004.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMeister_von_San_Vitale_in_Ravenna_004.jpg"
+imageCredit: "Meister von San Vitale in Ravenna, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Belisarius"
 lastUpdated: "2025-12-25"

@@ -6,6 +6,8 @@ death: "1282-10-13"
 nationality: "Japan"
 occupation: ["Buddhist Monk", "Religious Reformer", "Philosopher", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Nichiren.jpg/800px-Nichiren.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANichiren.jpg"
+imageCredit: "藤原親安 (伝承 Tradition), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nichiren"
 lastUpdated: "2025-12-31"

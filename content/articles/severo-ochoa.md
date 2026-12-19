@@ -6,6 +6,8 @@ death: "1993-11-01"
 nationality: "Spanish-American"
 occupation: ["Biochemist", "Molecular Biologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b2/Severo_Ochoa_1958b.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASevero_Ochoa_1958b.jpg"
+imageCredit: "Irwin Gooen (NY University), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Severo_Ochoa"
 lastUpdated: "2026-02-21"

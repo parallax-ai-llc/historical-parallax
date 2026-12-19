@@ -6,6 +6,8 @@ death: "1982-03-26"
 nationality: "American"
 occupation: ["Inventor", "Electrical Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Otis_F._Boykin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOtis_F._Boykin.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Otis_Boykin"
 lastUpdated: "2026-02-21"

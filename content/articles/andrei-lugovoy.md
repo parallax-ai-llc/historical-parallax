@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Russia"
 occupation: ["Assassin", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Andrey_Lugovoy_2019.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndrey_Lugovoy_2019.png"
+imageCredit: "duma.gov.ru, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andrei_Lugovoy"
 lastUpdated: "2026-02-26"

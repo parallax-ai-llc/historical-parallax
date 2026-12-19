@@ -6,6 +6,8 @@ death: "2002-04-01"
 nationality: "Argentina"
 occupation: ["Historical Event", "Economic Crisis", "Financial"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Argentinienkrise.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AArgentinienkrise.svg"
+imageCredit: "Max Roser, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Argentine_Default_2001"
 lastUpdated: "2026-02-21"

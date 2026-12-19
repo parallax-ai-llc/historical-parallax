@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Olympic Champion", "Marathon Runner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/29/Hwang_Young-Jo_from_acrofan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHwang_Young-Jo_from_acrofan.jpg"
+imageCredit: "acrofan.com, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hwang_Young-cho"
 lastUpdated: "2026-02-26"

@@ -5,6 +5,8 @@ death: "1975-03-30"
 nationality: "American"
 occupation: ["Aviator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/37/Pancho_Barnes%2C_1931.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APancho_Barnes%2C_1931.jpg"
+imageCredit: "Los Angeles Times, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pancho_Barnes"
 lastUpdated: "2026-03-12"

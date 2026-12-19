@@ -5,7 +5,9 @@ birth: "1961-08-13"
 death: "N/A (Death Row)"
 nationality: "United States"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/56/Stayner_-_mugshot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stayner_-_mugshot.jpg"
+imageCredit: "FBI, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cary_Stayner"
 lastUpdated: "2026-02-21"

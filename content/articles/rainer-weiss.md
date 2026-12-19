@@ -5,7 +5,9 @@ birth: "1932-09-29"
 death: "Unknown"
 nationality: "American"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/41/Rainer_Weiss_EM1B8841_%2824027015857%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rainer_Weiss_EM1B8841_(24027015857).jpg"
+imageCredit: "Bengt Nyman from Vaxholm, Sweden, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rainer_Weiss"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1655-01-06"
 death: "1705-08-16"
 nationality: "Swiss"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/19/Jakob_Bernoulli.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jakob_Bernoulli.jpg"
+imageCredit: "Niklaus Bernoulli (1662-1716), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jacob_Bernoulli"
 lastUpdated: "2026-02-26"

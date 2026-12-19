@@ -6,6 +6,9 @@ occupation: ["Voice Actress", "Singer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nana_Mizuki"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/Nana_Mizuki_2018-2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nana_Mizuki_2018-2.jpg"
+imageCredit: "KniBaron from Bangkok, Thailand, CC BY 2.0"
 ---
 
 ## Summary

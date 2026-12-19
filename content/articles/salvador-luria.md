@@ -6,6 +6,8 @@ death: "1991-02-06"
 nationality: "Italian-American"
 occupation: ["Microbiologist", "Geneticist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Salvador_E._Luria_ca.1969.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASalvador_E._Luria_ca.1969.jpg"
+imageCredit: "Provided by U.S. National Library of Medicine - please see here for more information., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Salvador_Luria"
 lastUpdated: "2026-02-21"

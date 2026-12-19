@@ -6,6 +6,8 @@ death: "2002-12-02"
 nationality: "Italian"
 occupation: ["Designer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/79/Brionvega_RR126%2C_Pier_Giacomo_Castiglioni_-_MNAM.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABrionvega_RR126%2C_Pier_Giacomo_Castiglioni_-_MNAM.jpg"
+imageCredit: "Sandstein, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Achille_Castiglioni"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Biologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Wieschaus_ecal2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWieschaus_ecal2011.jpg"
+imageCredit: "Matthias Kubisch, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eric_Wieschaus"
 lastUpdated: "2026-02-21"

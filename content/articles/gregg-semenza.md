@@ -5,7 +5,9 @@ birth: "1956-07-01"
 death: "Unknown"
 nationality: "American"
 occupation: ["Physician", "Geneticist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/01/Gregg_L._Semenza_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gregg_L._Semenza_(cropped).jpg"
+imageCredit: "US Embassy Sweden, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gregg_Semenza"
 lastUpdated: "2026-02-21"

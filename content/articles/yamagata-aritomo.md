@@ -6,6 +6,8 @@ death: "1922-02-01"
 nationality: "Japan"
 occupation: ["Field Marshal", "Prime Minister", "Politician", "Military Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Yamagata_Aritomo.jpg/800px-Yamagata_Aritomo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYamagata_Aritomo.jpg"
+imageCredit: "Unknown photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yamagata_Aritomo"
 lastUpdated: "2026-01-08"

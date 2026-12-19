@@ -6,6 +6,8 @@ death: "2020-12-30"
 nationality: "United States"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Samuel_Little.webp"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASamuel_Little.webp"
+imageCredit: "LAPD, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Samuel_Little"
 lastUpdated: "2026-02-21"

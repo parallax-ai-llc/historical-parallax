@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Germany"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/FUJI6350_%281%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFUJI6350_(1).jpg"
+imageCredit: "Christopher Glanzl, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2020_Hanau_Shootings"
 lastUpdated: "2026-02-26"

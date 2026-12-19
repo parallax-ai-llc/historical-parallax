@@ -6,6 +6,8 @@ death: "1541-07-04"
 nationality: "Spain"
 occupation: ["Colonial Criminal", "Conquistador"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/Pedro_de_Alvarado_%28Tom%C3%A1s_Povedano%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APedro_de_Alvarado_(Tom%C3%A1s_Povedano).jpg"
+imageCredit: "Tomás Povedano, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pedro_de_Alvarado"
 lastUpdated: "2026-02-26"

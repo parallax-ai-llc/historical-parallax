@@ -6,6 +6,8 @@ death: "1966-02-20"
 nationality: "United States"
 occupation: ["Fleet Admiral", "Naval Commander", "Chief of Naval Operations"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Fleet_Admiral_Chester_W._Nimitz_portrait.jpg/800px-Fleet_Admiral_Chester_W._Nimitz_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fleet_Admiral_Chester_W._Nimitz_portrait.jpg"
+imageCredit: "United States Navy released by original artist, Adrian Lamb., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chester_W._Nimitz"
 lastUpdated: "2025-12-27"

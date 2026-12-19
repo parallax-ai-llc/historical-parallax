@@ -5,7 +5,9 @@ birth: "1836-12-16"
 death: "1918-11-06"
 nationality: "Japanese"
 occupation: ["Religious Founder", "Prophet"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/88/Nao_Deguchi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nao_Deguchi.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nao_Deguchi"
 lastUpdated: "2026-02-21"

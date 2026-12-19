@@ -5,7 +5,9 @@ birth: "1942-11-19"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Fashion Designer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/54/Calvin_Klein_2011_Shankbone.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Calvin_Klein_2011_Shankbone.JPG"
+imageCredit: "David Shankbone, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Calvin_Klein"
 lastUpdated: "2026-02-21"

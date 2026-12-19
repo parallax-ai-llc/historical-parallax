@@ -6,6 +6,8 @@ death: "2013-04-08"
 nationality: "United Kingdom"
 occupation: ["Prime Minister", "Politician", "Chemist", "Barrister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Margaret_Thatcher_cropped1.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMargaret_Thatcher_cropped1.png"
+imageCredit: "Unknown photographer, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Margaret_Thatcher"
 lastUpdated: "2025-12-20"

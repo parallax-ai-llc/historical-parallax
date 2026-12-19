@@ -6,6 +6,9 @@ occupation: ["Fashion Designer", "Activist", "Businesswoman"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vivienne_Westwood"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vivienne_Westwood_by_Mattia_Passeri.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vivienne_Westwood_by_Mattia_Passeri.jpg"
+imageCredit: "Mattia Passeri, CC BY-SA 4.0"
 ---
 
 ## Summary

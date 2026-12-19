@@ -5,7 +5,9 @@ birth: "1776-07-04"
 death: "1776-07-04"
 nationality: "United States"
 occupation: ["Historical Event", "Political", "American History"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_(1819)%2C_by_John_Trumbull.jpg"
+imageCredit: "John Trumbull, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Signing_of_the_Declaration_of_Independence"
 lastUpdated: "2026-02-21"

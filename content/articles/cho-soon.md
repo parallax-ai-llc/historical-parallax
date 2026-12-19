@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Economist", "Policy scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/%EC%A1%B0%EC%88%9C_%EB%B0%95%EC%82%AC.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%EC%A1%B0%EC%88%9C_%EB%B0%95%EC%82%AC.jpg"
+imageCredit: "매일경제, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cho_Soon"
 lastUpdated: "2026-02-21"

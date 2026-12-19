@@ -5,6 +5,8 @@ death: "2007-11-22"
 nationality: "French"
 occupation: ["Dancer", "Choreographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/59/Maurice_B%C3%A9jart_%281988%29_by_Erling_Mandelmann_-_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Maurice_B%C3%A9jart_(1988)_by_Erling_Mandelmann_-_2.jpg"
+imageCredit: "Erling Mandelmann, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maurice_B%C3%A9jart"
 lastUpdated: "2026-03-12"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Italy"
 occupation: ["Fraudster"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/be/MJK_38800_Roberto_Saviano_%28Berlinale_2019%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMJK_38800_Roberto_Saviano_(Berlinale_2019).jpg"
+imageCredit: "Martin Kraft, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roberto_Saviano"
 lastUpdated: "2026-02-26"

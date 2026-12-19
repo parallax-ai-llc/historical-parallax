@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indian"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Shiv_Nadar.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShiv_Nadar.png"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shiv_Nadar"
 lastUpdated: "2026-12-19"

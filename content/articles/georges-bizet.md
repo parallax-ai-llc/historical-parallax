@@ -6,6 +6,9 @@ occupation: ["Composer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Georges_Bizet"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Georges_bizet.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Georges_bizet.jpg"
+imageCredit: "Étienne Carjat, Public domain"
 ---
 
 ## Summary

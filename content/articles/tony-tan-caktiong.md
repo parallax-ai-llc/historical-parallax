@@ -5,7 +5,9 @@ birth: "1953-02-05"
 death: "Unknown"
 nationality: "Filipino"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Tony_Tan_Caktiong_%26_Aquino_2016_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tony_Tan_Caktiong_%26_Aquino_2016_(cropped).jpg"
+imageCredit: "Lauro Montellano Jr./ Malacañang Photo Bureau/PNA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tony_Tan_Caktiong"
 lastUpdated: "2026-02-21"

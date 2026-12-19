@@ -6,6 +6,8 @@ death: "1831-11-14"
 nationality: "Germany"
 occupation: ["Philosopher", "Professor", "University Administrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Hegel_portrait_by_Schlesinger_1831.jpg/800px-Hegel_portrait_by_Schlesinger_1831.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHegel_portrait_by_Schlesinger_1831.jpg"
+imageCredit: "Jakob Schlesinger (1792-1855), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
 lastUpdated: "2025-12-29"

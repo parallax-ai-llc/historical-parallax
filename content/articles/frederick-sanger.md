@@ -6,6 +6,8 @@ death: "2013-11-19"
 nationality: "England"
 occupation: ["Biochemist", "Molecular Biologist", "Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Frederick_Sanger2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFrederick_Sanger2.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frederick_Sanger"
 lastUpdated: "2025-12-28"

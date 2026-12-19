@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Astrophysicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Saul_Perlmutter_375e309_by_Christopher_Michel_8202024_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASaul_Perlmutter_375e309_by_Christopher_Michel_8202024_01.jpg"
+imageCredit: "Christopher Michel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Saul_Perlmutter"
 lastUpdated: "2026-02-21"

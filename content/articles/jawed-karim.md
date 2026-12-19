@@ -4,6 +4,8 @@ birth: "1979-10-28"
 nationality: German American
 occupation: ["Entrepreneur", "Co-founder of YouTube", "Investor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Jawed_Karim_2008.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJawed_Karim_2008.jpg"
+imageCredit: "Picture taken by Robin BrownOriginal uploaded by Jawed (Transfered by Quibik), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jawed_Karim"
 lastUpdated: "2025-12-22"

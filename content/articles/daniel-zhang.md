@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Chinese"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Daniel_Zhang_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADaniel_Zhang_2023.jpg"
+imageCredit: "中国新闻社, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daniel_Zhang"
 lastUpdated: "2026-02-21"

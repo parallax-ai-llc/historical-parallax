@@ -6,6 +6,8 @@ death: "1936-12-18"
 nationality: "Croatian"
 occupation: ["Seismologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Portrait_of_Andria_Mohorovicic.gif"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_Andria_Mohorovicic.gif"
+imageCredit: "Davorka Herak and Marijan Herak, Copyrighted free use"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andrija_Mohorovicic"
 lastUpdated: "2026-02-26"

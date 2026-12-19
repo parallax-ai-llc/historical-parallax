@@ -6,6 +6,8 @@ death: "1564-05-27"
 nationality: "France"
 occupation: ["Theologian", "Protestant Reformer", "Pastor", "Biblical Commentator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f7/John_Calvin_-_best_likeness.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Calvin_-_best_likeness.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Calvin"
 lastUpdated: "2025-12-30"

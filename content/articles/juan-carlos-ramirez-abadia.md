@@ -6,7 +6,9 @@ birth: "1963-02-06"
 death: "Unknown"
 nationality: "Colombia"
 occupation: ["Drug Lord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Juan_Carlos_Ram%C3%ADrez_Abad%C3%ADa_%28before_and_after%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Juan_Carlos_Ram%C3%ADrez_Abad%C3%ADa_(before_and_after).jpg"
+imageCredit: "U.S. Government, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Juan_Carlos_Ram%C3%ADrez_Abad%C3%ADa"
 lastUpdated: "2026-12-19"

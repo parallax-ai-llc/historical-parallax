@@ -6,6 +6,8 @@ death: "1708-12-05"
 nationality: "Japanese"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Seki.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASeki.jpeg"
+imageCredit: "upload by AMorozov, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Seki_Takakazu"
 lastUpdated: "2026-02-21"

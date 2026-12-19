@@ -5,7 +5,9 @@ birth: "1997-10-16"
 death: "Unknown"
 nationality: "Japanese"
 occupation: ["Athlete", "Tennis Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c6/Naomi_Osaka_%282025_DC_Open%29_01_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Naomi_Osaka_(2025_DC_Open)_01_(cropped).jpg"
+imageCredit: "Hameltion, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Naomi_Osaka"
 lastUpdated: "2026-02-26"

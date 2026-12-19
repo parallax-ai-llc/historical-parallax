@@ -5,7 +5,9 @@ birth: "1656-01-01"
 death: "1715-01-01"
 nationality: "Japanese"
 occupation: ["Feudal lord", "Agricultural innovator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Katsukiyo_Itakura.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Katsukiyo_Itakura.jpg"
+imageCredit: "published by 東洋文化協會 (The Eastern Culture Association), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Itakura_Katsukiyo"
 lastUpdated: "2026-02-21"

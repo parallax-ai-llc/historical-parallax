@@ -6,6 +6,8 @@ death: "1826-10-08"
 nationality: "German"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7f/Friedrich_Krupp.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFriedrich_Krupp.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Friedrich_Krupp"
 lastUpdated: "2026-12-19"

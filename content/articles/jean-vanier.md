@@ -6,6 +6,8 @@ death: "2019-05-07"
 nationality: "Canada"
 occupation: ["Philosopher", "Theologian", "Founder of L'Arche", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9e/Jean_Vanier_%282012%2C_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jean_Vanier_(2012%2C_cropped).jpg"
+imageCredit: "Photo by Kotukaran, cropped by Gabriel Sozzi, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean_Vanier"
 lastUpdated: "2026-12-19"

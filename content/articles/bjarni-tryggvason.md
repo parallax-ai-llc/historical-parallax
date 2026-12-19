@@ -5,7 +5,9 @@ birth: "1945-09-21"
 death: "living"
 nationality: "Icelandic-Canadian"
 occupation: ["Astronaut", "Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/af/Bjarni_Tryggvason%2C_Portrait_1997_-_S97-06278_orig.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bjarni_Tryggvason%2C_Portrait_1997_-_S97-06278_orig.jpg"
+imageCredit: "NASA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bjarni_Tryggvason"
 lastUpdated: "2026-02-21"

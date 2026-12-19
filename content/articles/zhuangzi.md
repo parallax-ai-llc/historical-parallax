@@ -6,6 +6,8 @@ death: "286-BC-01-01"
 nationality: "China"
 occupation: ["Philosopher", "Writer", "Government Clerk"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Zhuangzi-Butterfly-Dream.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AZhuangzi-Butterfly-Dream.jpg"
+imageCredit: "Ike no Taiga, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhuang_Zhou"
 lastUpdated: "2025-12-29"

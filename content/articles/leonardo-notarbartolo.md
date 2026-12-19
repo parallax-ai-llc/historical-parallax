@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Italy"
 occupation: ["Thief"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/13/Antwerpen_Hoveniersstraat.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAntwerpen_Hoveniersstraat.JPG"
+imageCredit: "Thorsten1997, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leonardo_Notarbartolo"
 lastUpdated: "2026-02-26"

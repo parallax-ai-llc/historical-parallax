@@ -5,7 +5,9 @@ birth: "1911-05-08"
 death: "1938-08-16"
 nationality: "American"
 occupation: ["Guitarist", "Singer", "Songwriter"]
-image: "https://upload.wikimedia.org/wikipedia/en/b/b3/Robert_Johnson.png"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Robert_Johnson.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Robert_Johnson.png"
+imageCredit: "Hooks Brothers Photographers studio, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Johnson"
 lastUpdated: "2026-02-26"

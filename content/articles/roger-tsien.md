@@ -6,6 +6,8 @@ death: "2016-08-24"
 nationality: "American"
 occupation: ["Biochemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Roger_Tsien-press_conference_Dec_07th%2C_2008-2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARoger_Tsien-press_conference_Dec_07th%2C_2008-2.jpg"
+imageCredit: "Prolineserver, GFDL 1.2"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roger_Tsien"
 lastUpdated: "2026-02-21"

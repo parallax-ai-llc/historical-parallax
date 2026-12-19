@@ -6,6 +6,8 @@ death: "1476-12-01"
 nationality: "Romania"
 occupation: ["War Criminal", "Historical Figure"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c0/Vlad_%C5%A2epe%C5%9F%2C_the_Impaler%2C_Prince_of_Wallachia_%281456-1462%29_%28died_1477%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVlad_%C5%A2epe%C5%9F%2C_the_Impaler%2C_Prince_of_Wallachia_(1456-1462)_(died_1477).jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vlad_Dracula"
 lastUpdated: "2026-02-26"

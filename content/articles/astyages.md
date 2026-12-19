@@ -6,6 +6,8 @@ death: "-585-01-01"
 nationality: "Media"
 occupation: ["Tyrant"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9c/King_Astyages_submitting_to_Cyrus.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKing_Astyages_submitting_to_Cyrus.jpg"
+imageCredit: "Designed by Maximilien de Haese, Woven by Jac. van der Borght (1771-1775), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Astyages"
 lastUpdated: "2026-02-26"

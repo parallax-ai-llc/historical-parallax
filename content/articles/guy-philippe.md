@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Haiti"
 occupation: ["Coup Leader", "Drug Trafficker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/20/Guy_Philippe_2017.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Guy_Philippe_2017.jpg"
+imageCredit: "DEA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guy_Philippe"
 lastUpdated: "2026-02-26"

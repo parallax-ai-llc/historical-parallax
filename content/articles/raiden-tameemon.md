@@ -5,7 +5,9 @@ birth: "1767-01-01"
 death: "1825-02-11"
 nationality: "Japanese"
 occupation: ["Athlete", "Sumo Wrestler"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Raiden_Tameimon.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Raiden_Tameimon.jpg"
+imageCredit: "Unknown artistUnknown artist, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Raiden_Tameemon"
 lastUpdated: "2026-02-26"

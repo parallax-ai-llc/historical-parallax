@@ -6,6 +6,8 @@ death: "1955-02-18"
 nationality: "Korean"
 occupation: ["Industrialist", "Educator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Inchon_Kim_Seongsu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AInchon_Kim_Seongsu.jpg"
+imageCredit: "This file is in the public domain in the Republic of Korea (South Korea) because its term of copyright has expired there, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Seong-su"
 lastUpdated: "2026-02-21"

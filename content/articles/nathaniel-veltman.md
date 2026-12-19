@@ -5,7 +5,9 @@ birth: "1997-01-01"
 death: "Unknown"
 nationality: "Canada"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/London%2C_ON_attack_memorial.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:London%2C_ON_attack_memorial.jpg"
+imageCredit: "AvidLondonerK2001, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nathaniel_Veltman"
 lastUpdated: "2026-02-26"

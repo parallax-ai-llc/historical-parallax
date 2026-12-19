@@ -6,6 +6,9 @@ occupation: ["Esports Player", "CS Pro", "AWPer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/FalleN"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e7/FalleN_IEM_Chicago_%2848353708812%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:FalleN_IEM_Chicago_(48353708812)_(cropped).jpg"
+imageCredit: "Esports Kingdom, CC BY 2.0"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "1405-02-18"
 nationality: "Turco-Mongol (Transoxiana, modern-day Uzbekistan)"
 occupation: ["Military Commander", "Conqueror", "Emperor", "Cultural Patron"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Timur_reconstruction03.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATimur_reconstruction03.jpg"
+imageCredit: "user:shakko, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Timur"
 lastUpdated: "2026-01-08"

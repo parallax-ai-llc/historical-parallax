@@ -5,7 +5,9 @@ birth: "1915-08-27"
 death: "2011-11-04"
 nationality: "American"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Ramsey_Norman_A3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ramsey_Norman_A3.jpg"
+imageCredit: "Credit Line: AIP Emilio Segrè Visual Archives, W. F. Meggers Gallery of Nobel Laureates Collection, Copyrighted free use"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Norman_Ramsey"
 lastUpdated: "2026-02-26"

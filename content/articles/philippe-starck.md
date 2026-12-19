@@ -5,7 +5,9 @@ birth: "1949-01-18"
 death: "Unknown"
 nationality: "French"
 occupation: ["Designer", "Architect"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Phillippe_Starck_2011_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Phillippe_Starck_2011_(3x4_cropped).jpg"
+imageCredit: "jikatu, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Philippe_Starck"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1808-02-26"
 death: "1879-02-10"
 nationality: "French"
 occupation: ["Painter", "Sculptor", "Caricaturist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/Honor%C3%A9_Daumier_c1850_-_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Honor%C3%A9_Daumier_c1850_-_crop.jpg"
+imageCredit: "Victor Laisné or Lainé (1830-1911), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Honore_Daumier"
 lastUpdated: "2026-02-21"

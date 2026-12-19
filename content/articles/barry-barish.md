@@ -5,7 +5,9 @@ birth: "1936-01-27"
 death: "Unknown"
 nationality: "American"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/05-0367-92D.hr.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:05-0367-92D.hr.jpg"
+imageCredit: "R. Hahn, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Barry_Barish"
 lastUpdated: "2026-02-21"

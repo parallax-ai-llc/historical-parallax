@@ -6,6 +6,9 @@ occupation: ["Music Producer", "Record Executive"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rick_Rubin"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/43/RickRubinSept09.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:RickRubinSept09.jpg"
+imageCredit: "jasontheexploder at https://www.flickr.com/photos/26251139@N00/, CC BY 3.0"
 ---
 
 ## Summary

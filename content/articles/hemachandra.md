@@ -6,6 +6,8 @@ death: "1173-01-01"
 nationality: "Indian"
 occupation: ["Mathematician", "Linguist", "Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Hemachandra.gif"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHemachandra.gif"
+imageCredit: "hi:User:अनुनाद सिंह, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hemachandra"
 lastUpdated: "2026-02-21"

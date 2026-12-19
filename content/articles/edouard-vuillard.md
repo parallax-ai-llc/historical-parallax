@@ -6,6 +6,8 @@ death: "1940-06-21"
 nationality: "French"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Self-Portrait%2C_Aged_21_A21192.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Self-Portrait%2C_Aged_21_A21192.jpg"
+imageCredit: "Édouard Vuillard, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edouard_Vuillard"
 lastUpdated: "2026-02-21"

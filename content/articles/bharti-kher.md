@@ -5,7 +5,9 @@ birth: "1969-01-01"
 death: "Unknown"
 nationality: "Indian-British"
 occupation: ["Sculptor", "Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/Bharti_Kher.gif"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bharti_Kher.gif"
+imageCredit: "Caroline perrotin, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bharti_Kher"
 lastUpdated: "2026-02-21"

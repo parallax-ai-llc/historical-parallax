@@ -5,7 +5,9 @@ birth: "1980-12-02"
 death: "Unknown"
 nationality: "Greece"
 occupation: ["Neo-Nazi"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Ilias_Kasidiaris_a_Mar_21016_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ilias_Kasidiaris_a_Mar_21016_(cropped).jpg"
+imageCredit: "DTRocks, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ilias_Kasidiaris"
 lastUpdated: "2026-02-26"

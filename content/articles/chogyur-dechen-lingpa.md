@@ -6,6 +6,8 @@ death: "1870-01-01"
 nationality: "Tibetan"
 occupation: ["Buddhist Master", "Treasure Revealer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/61/ChogyurLingpa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChogyurLingpa.jpg"
+imageCredit: "Sherab, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chogyur_Dechen_Lingpa"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1989-01-25"
 nationality: "Honduras"
 occupation: ["Death Squad Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Gustavo_Adolfo_Alvarez_Martinez.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gustavo_Adolfo_Alvarez_Martinez.jpg"
+imageCredit: "JVC3ETA, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gustavo_%C3%81lvarez_Mart%C3%ADnez"
 lastUpdated: "2026-02-26"

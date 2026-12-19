@@ -6,6 +6,9 @@ occupation: ["Singer", "Songwriter", "Musician"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Clairo"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b2/Clairo_-_Sabrina_Carpenter_at_BST_Hyde_Park_-_20250706_-_100_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Clairo_-_Sabrina_Carpenter_at_BST_Hyde_Park_-_20250706_-_100_(cropped).jpg"
+imageCredit: "Raph_PH, CC BY 4.0"
 ---
 
 ## Summary

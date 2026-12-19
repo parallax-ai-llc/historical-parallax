@@ -6,6 +6,8 @@ death: "1890-10-17"
 nationality: "Bengali"
 occupation: ["Mystic", "Poet", "Philosopher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/19/Fakir_Lalon_Shah.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFakir_Lalon_Shah.jpg"
+imageCredit: "Jyotirindranath Tagore, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lalon_Shah"
 lastUpdated: "2026-02-21"

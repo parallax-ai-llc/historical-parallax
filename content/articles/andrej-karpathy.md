@@ -6,6 +6,8 @@ death: "living"
 nationality: "Slovak-American"
 occupation: ["Computer Scientist", "AI Researcher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c0/Andrej_Karpathy%2C_OpenAI.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndrej_Karpathy%2C_OpenAI.png"
+imageCredit: "Gladwin Analytics, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andrej_Karpathy"
 lastUpdated: "2026-02-21"

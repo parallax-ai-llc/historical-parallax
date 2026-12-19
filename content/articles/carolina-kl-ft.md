@@ -5,7 +5,9 @@ birth: "1983-02-02"
 death: "Unknown"
 nationality: "Swedish"
 occupation: ["Athlete", "Olympic Champion", "Heptathlete"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/Carolina_Kl%C3%BCft_in_2025-4-2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carolina_Kl%C3%BCft_in_2025-4-2.jpg"
+imageCredit: "Frankie Fouganthin, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carolina_Kl%C3%BCft"
 lastUpdated: "2026-02-26"

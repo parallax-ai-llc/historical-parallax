@@ -7,6 +7,9 @@ occupation: ["Prophet", "Lawgiver", "Leader of Exodus"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Moses"
 lastUpdated: "2025-12-22"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Rembrandt_Harmensz._van_Rijn_079.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_079.jpg"
+imageCredit: "Rembrandt, Public domain"
 ---
 
 ## Summary

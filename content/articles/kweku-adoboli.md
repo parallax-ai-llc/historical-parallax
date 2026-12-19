@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Ghana / United Kingdom"
 occupation: ["Rogue Trader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/938149-kweku-adoboli_%287651034606%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A938149-kweku-adoboli_(7651034606).jpg"
+imageCredit: "thetaxhaven, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kweku_Adoboli"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1948-12-23"
 nationality: "Japan"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/MutouAkira_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMutouAkira_(cropped).jpg"
+imageCredit: "The Occupation administration, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Akira_Mut%C5%8D"
 lastUpdated: "2026-02-26"

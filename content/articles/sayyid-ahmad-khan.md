@@ -6,6 +6,8 @@ death: "1898-03-27"
 nationality: "Indian"
 occupation: ["Reformer", "Educator", "Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1a/Syed_Ahmad_Khan_1907.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASyed_Ahmad_Khan_1907.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sayyid_Ahmad_Khan"
 lastUpdated: "2026-02-21"

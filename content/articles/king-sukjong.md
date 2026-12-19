@@ -6,6 +6,8 @@ death: "1720-07-12"
 nationality: "Joseon (Korea)"
 occupation: ["Monarch", "Politician", "Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Sukjong_of_Joseon.png/800px-Sukjong_of_Joseon.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sukjong_of_Joseon.png"
+imageCredit: "河應達, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sukjong_of_Joseon"
 lastUpdated: "2025-12-31"

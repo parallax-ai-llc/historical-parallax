@@ -6,6 +6,9 @@ occupation: ["Racing Driver", "F1 Driver", "IndyCar Champion"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Juan_Pablo_Montoya"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/DSC1509_%2851683678455%29%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:DSC1509_(51683678455)(cropped).jpg"
+imageCredit: "Andrew-44-19, CC0"
 ---
 
 ## Summary

@@ -5,7 +5,9 @@ birth: "1986-03-19"
 death: "N/A"
 nationality: "United States"
 occupation: ["Accused Murderer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/CMA_Memorial_%281_of_1%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:CMA_Memorial_(1_of_1).jpg"
+imageCredit: "Bstodd00, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Death_of_Caylee_Anthony"
 lastUpdated: "2026-02-26"

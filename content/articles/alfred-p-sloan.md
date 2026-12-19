@@ -5,7 +5,9 @@ birth: "1875-05-23"
 death: "1966-02-17"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/78/Alfred_P_Sloan_Bachrach_portrait_%28cropped%29%282%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alfred_P_Sloan_Bachrach_portrait_(cropped)(2).png"
+imageCredit: "Louis Fabian Bachrach, Jr., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alfred_P._Sloan"
 lastUpdated: "2026-02-21"

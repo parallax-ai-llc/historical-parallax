@@ -6,6 +6,8 @@ death: "1164-09-14"
 nationality: "Japan"
 occupation: ["Emperor of Japan", "Poet", "Religious Figure"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Emperor_Sutoku.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmperor_Sutoku.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emperor_Sutoku"
 lastUpdated: "2026-01-07"

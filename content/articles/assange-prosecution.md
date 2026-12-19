@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "International"
 occupation: ["Criminal Case"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c0/Badge_of_the_Supreme_Court_of_the_United_Kingdom.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABadge_of_the_Supreme_Court_of_the_United_Kingdom.svg"
+imageCredit: "Sodacan, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Assange_Prosecution"
 lastUpdated: "2026-02-26"

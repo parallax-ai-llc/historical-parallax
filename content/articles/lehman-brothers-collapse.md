@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Lehman_Brothers_Times_Square_by_David_Shankbone.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALehman_Brothers_Times_Square_by_David_Shankbone.jpg"
+imageCredit: "David Shankbone, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lehman_Brothers_Collapse"
 lastUpdated: "2026-02-26"

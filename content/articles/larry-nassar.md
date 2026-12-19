@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "United States"
 occupation: ["Child Sex Abuser", "Doctor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Larry_Nassar_2018_Voice_of_America.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALarry_Nassar_2018_Voice_of_America.png"
+imageCredit: "https://www.voanews.com/author/jesusemen-oni/pvm_o, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Larry_Nassar"
 lastUpdated: "2026-02-21"

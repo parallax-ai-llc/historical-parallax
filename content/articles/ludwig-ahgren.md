@@ -6,6 +6,9 @@ occupation: ["Streamer", "Content Creator", "Entrepreneur"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ludwig_Ahgren"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ludwig_and_Typical_Gamer_%2852900893088%29_%28Ludwig_crop%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ludwig_and_Typical_Gamer_(52900893088)_(Ludwig_crop).jpg"
+imageCredit: "State Farm, CC BY 2.0"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Unknown"
 occupation: ["Computer Scientist", "Cryptographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Bust_of_Satoshi_Nakamoto_in_Budapest.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABust_of_Satoshi_Nakamoto_in_Budapest.jpg"
+imageCredit: "Fekist, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Satoshi_Nakamoto"
 lastUpdated: "2026-02-26"

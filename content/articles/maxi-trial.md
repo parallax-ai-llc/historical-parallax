@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Italy"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/MaxiprocessoPalermo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMaxiprocessoPalermo.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maxi_Trial"
 lastUpdated: "2026-02-26"

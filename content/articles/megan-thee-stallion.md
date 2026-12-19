@@ -6,6 +6,9 @@ occupation: ["Rapper", "Singer", "Songwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Megan_Thee_Stallion"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a3/Megan_Thee_Stallion_Adweek_pose.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Megan_Thee_Stallion_Adweek_pose.jpg"
+imageCredit: "Adweek, CC BY 3.0"
 ---
 
 ## Summary

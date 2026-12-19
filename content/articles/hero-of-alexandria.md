@@ -5,7 +5,9 @@ birth: "0010-01-01"
 death: "0070-01-01"
 nationality: "Greek-Egyptian"
 occupation: ["Mathematician", "Engineer", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/Heron_Alexandrie.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Heron_Alexandrie.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hero_of_Alexandria"
 lastUpdated: "2026-02-21"

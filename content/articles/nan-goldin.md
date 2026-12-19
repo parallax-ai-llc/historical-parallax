@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Photographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Nan_Goldin_Portrait.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANan_Goldin_Portrait.png"
+imageCredit: "Hazzzzzzi, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nan_Goldin"
 lastUpdated: "2026-02-21"

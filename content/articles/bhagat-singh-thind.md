@@ -5,7 +5,9 @@ birth: "1892-10-03"
 death: "1967-09-15"
 nationality: "Indian-American"
 occupation: ["Author", "Lecturer", "Spiritual Teacher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6f/Bhagatsinghthind.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bhagatsinghthind.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bhagat_Singh_Thind"
 lastUpdated: "2026-02-21"

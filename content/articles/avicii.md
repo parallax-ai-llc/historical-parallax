@@ -7,6 +7,9 @@ occupation: ["DJ", "Music Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Avicii"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Avicii_2014_003cr.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Avicii_2014_003cr.jpg"
+imageCredit: "The Perfect World Foundation, CC BY 3.0"
 ---
 
 ## Summary

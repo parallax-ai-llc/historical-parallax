@@ -6,6 +6,8 @@ death: "1969-09-02"
 nationality: "Vietnam"
 occupation: ["Revolutionary Leader", "President", "Communist Party Founder", "Political Theorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Ho_Chi_Minh_1946.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHo_Chi_Minh_1946.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ho_Chi_Minh"
 lastUpdated: "2025-12-23"

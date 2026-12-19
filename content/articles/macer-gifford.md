@@ -5,7 +5,9 @@ birth: "1990-01-01"
 death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Foreign Fighter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Macer_Gifford_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Macer_Gifford_(cropped).jpg"
+imageCredit: "Jwslubbock, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Macer_Gifford"
 lastUpdated: "2026-02-26"

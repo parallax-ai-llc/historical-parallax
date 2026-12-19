@@ -6,6 +6,8 @@ death: "1888-03-09"
 nationality: "Germany"
 occupation: ["King of Prussia", "German Emperor", "Military Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Wilhelm_I.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWilhelm_I.JPG"
+imageCredit: "gescannt und bearbeitet HieRo GlyPhe, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wilhelm_I"
 lastUpdated: "2025-12-20"

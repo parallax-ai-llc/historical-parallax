@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Germany"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/49/Magdeburg_car_attack.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMagdeburg_car_attack.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2024_Magdeburg_Christmas_Market_Attack"
 lastUpdated: "2026-02-26"

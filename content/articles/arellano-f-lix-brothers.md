@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mexico"
 occupation: ["Organized Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Lithium-carbonate-xtal-1979-Mercury-3D-sf.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALithium-carbonate-xtal-1979-Mercury-3D-sf.png"
+imageCredit: "Ben Mills, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arellano_F%C3%A9lix_Brothers"
 lastUpdated: "2026-02-26"

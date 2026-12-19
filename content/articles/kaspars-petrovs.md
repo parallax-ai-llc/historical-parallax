@@ -5,7 +5,9 @@ birth: "1982-01-01"
 death: "Unknown"
 nationality: "Latvia"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/49/Petrovs_Kaspars.webp"
+imageSource: "https://commons.wikimedia.org/wiki/File:Petrovs_Kaspars.webp"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kaspars_Petrovs"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Nigerian"
 occupation: ["Athlete", "Football Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Match_legends_2017_CC_%285%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMatch_legends_2017_CC_(5).jpg"
+imageCredit: "Кирилл Венедиктов, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jay-Jay_Okocha"
 lastUpdated: "2026-02-26"

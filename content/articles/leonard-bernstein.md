@@ -6,6 +6,8 @@ death: "1990-10-14"
 nationality: "United States"
 occupation: ["Composer", "Conductor", "Pianist", "Educator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Leonard_Bernstein_-_1950s.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALeonard_Bernstein_-_1950s.JPG"
+imageCredit: "Unknown photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leonard_Bernstein"
 lastUpdated: "2025-12-29"

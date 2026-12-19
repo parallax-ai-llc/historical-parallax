@@ -5,7 +5,9 @@ birth: "1962-06-24"
 death: "Unknown"
 nationality: "India"
 occupation: ["Controversial Businessman"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/Gautam_Adani.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gautam_Adani.jpg"
+imageCredit: "Gautam Adani, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gautam_Adani"
 lastUpdated: "2026-02-26"

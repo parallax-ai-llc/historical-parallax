@@ -6,6 +6,8 @@ death: "2025-03-28"
 nationality: "Myanmar"
 occupation: ["Natural Disaster", "Earthquake"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Sein_Pan_fire-affected_area.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASein_Pan_fire-affected_area.jpg"
+imageCredit: "Kofoehtet, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2025_Myanmar_earthquake"
 lastUpdated: "2026-10-02"

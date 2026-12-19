@@ -6,6 +6,8 @@ death: "1940-06-29"
 nationality: "Swiss-German"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Paul_Klee_by_Hugo_Erfurth%2C_1922.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaul_Klee_by_Hugo_Erfurth%2C_1922.jpg"
+imageCredit: "Hugo Erfurth, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Klee"
 lastUpdated: "2026-02-21"

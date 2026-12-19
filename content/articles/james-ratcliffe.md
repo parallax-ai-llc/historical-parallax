@@ -6,7 +6,9 @@ birth: "1952-10-18"
 death: "Unknown"
 nationality: "British"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Jim_Ratcliffe_PET_2013_03_25_DSC_0554.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jim_Ratcliffe_PET_2013_03_25_DSC_0554.JPG"
+imageCredit: "Staff photographer, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Ratcliffe"
 lastUpdated: "2026-02-21"

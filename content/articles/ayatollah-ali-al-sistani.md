@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Iranian-Iraqi"
 occupation: ["Grand Ayatollah", "Marja"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Ali_Sistani_edit1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAli_Sistani_edit1.jpg"
+imageCredit: "IsaKazimi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ayatollah_Ali_al-Sistani"
 lastUpdated: "2026-02-21"

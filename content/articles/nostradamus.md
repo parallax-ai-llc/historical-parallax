@@ -6,6 +6,8 @@ death: "1566-07-02"
 nationality: "France"
 occupation: ["Astrologer", "Physician", "Apothecary", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c6/Nostradamus_by_Cesar.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANostradamus_by_Cesar.jpg"
+imageCredit: "César de Notre-Dame, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nostradamus"
 lastUpdated: "2026-12-19"

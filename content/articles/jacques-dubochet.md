@@ -5,7 +5,9 @@ birth: "1942-06-08"
 death: "Unknown"
 nationality: "Swiss"
 occupation: ["Biophysicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/91/Jacques_Dubochet%2C_2017_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jacques_Dubochet%2C_2017_(cropped).jpg"
+imageCredit: "Félix Imhof ©UNIL, 4 October 2017, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jacques_Dubochet"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1972-12-23"
 nationality: "Polish-American Jewish"
 occupation: ["Rabbi", "Philosopher", "Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/af/Heschel2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHeschel2.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abraham_Joshua_Heschel"
 lastUpdated: "2026-02-21"

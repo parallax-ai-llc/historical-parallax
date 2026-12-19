@@ -6,6 +6,8 @@ death: "1946-07-25"
 nationality: "Chinese"
 occupation: ["Educator", "Social reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Tao_Xing-zhi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATao_Xing-zhi.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tao_Xingzhi"
 lastUpdated: "2026-02-21"

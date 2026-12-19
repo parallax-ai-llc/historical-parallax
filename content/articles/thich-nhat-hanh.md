@@ -6,6 +6,8 @@ death: "2022-01-22"
 nationality: "Vietnam"
 occupation: ["Zen Buddhist Monk", "Peace Activist", "Author", "Poet", "Spiritual Teacher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Thich_Nhat_Hanh.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThich_Nhat_Hanh.JPG"
+imageCredit: "Lưu Ly, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thích_Nhất_Hạnh"
 lastUpdated: "2025-12-31"

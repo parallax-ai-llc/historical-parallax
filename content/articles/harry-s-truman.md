@@ -6,6 +6,8 @@ death: "1972-12-26"
 nationality: "United States"
 occupation: ["President", "Senator", "Farmer", "Vice President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/TRUMAN_58-766-06_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATRUMAN_58-766-06_(cropped).jpg"
+imageCredit: "National Archives and Records Administration. Office of Presidential Libraries. Harry S. Truman Library., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Harry_S._Truman"
 lastUpdated: "2025-12-20"

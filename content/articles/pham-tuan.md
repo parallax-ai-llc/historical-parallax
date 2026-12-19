@@ -5,7 +5,9 @@ birth: "1947-02-14"
 death: "living"
 nationality: "Vietnamese"
 occupation: ["Astronaut", "Pilot"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Ph%E1%BA%A1m_Tu%C3%A2n_.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ph%E1%BA%A1m_Tu%C3%A2n_.JPG"
+imageCredit: "Duyphuong (thảo luận), CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pham_Tuan"
 lastUpdated: "2026-02-21"

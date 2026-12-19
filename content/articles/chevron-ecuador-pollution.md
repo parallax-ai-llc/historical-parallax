@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Environmental Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/86/Chevron_Logo.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chevron_Logo.svg"
+imageCredit: "Chevron Corporation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chevron_Ecuador_pollution"
 lastUpdated: "2026-02-26"

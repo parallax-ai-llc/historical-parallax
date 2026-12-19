@@ -5,7 +5,9 @@ birth: "1894-07-25"
 death: "1918-04-28"
 nationality: "Bosnia / Austria-Hungary"
 occupation: ["Assassin", "Nationalist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a0/Gavrilo_Princip%2C_cell%2C_headshot%2C_bw_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gavrilo_Princip%2C_cell%2C_headshot%2C_bw_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gavrilo_Princip"
 lastUpdated: "2026-02-21"

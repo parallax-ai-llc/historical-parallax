@@ -5,6 +5,8 @@ death: "1977-09-13"
 nationality: "British-American"
 occupation: ["Conductor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/db/Leopold_Stokowski_LOC_26447u.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALeopold_Stokowski_LOC_26447u.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leopold_Stokowski"
 lastUpdated: "2026-03-12"

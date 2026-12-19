@@ -6,6 +6,8 @@ death: "2002-02-02"
 nationality: "Tibetan"
 occupation: ["Nun", "Resistance Fighter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ani_Pachen.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAni_Pachen.jpg"
+imageCredit: "Nicolehood, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ani_Pachen"
 lastUpdated: "2026-02-21"

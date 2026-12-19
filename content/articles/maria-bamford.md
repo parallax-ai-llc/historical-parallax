@@ -6,6 +6,9 @@ occupation: ["Comedian", "Actress"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maria_Bamford"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Mariba.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mariba.JPG"
+imageCredit: "Markla, Public domain"
 ---
 
 ## Summary

@@ -7,6 +7,8 @@ death: "1547-12-02"
 nationality: "Spain"
 occupation: ["Conquistador", "Military Leader", "Colonial Administrator", "War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Retrato_de_Hern%C3%A1n_Cort%C3%A9s.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARetrato_de_Hern%C3%A1n_Cort%C3%A9s.jpg"
+imageCredit: "Unknown artistUnknown artist, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s"
 lastUpdated: "2026-12-19"

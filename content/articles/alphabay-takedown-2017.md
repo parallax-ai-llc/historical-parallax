@@ -6,7 +6,9 @@ location: "Bangkok, Thailand"
 coordinates: [100.5018, 13.7563]
 category: ["Dark Web", "Cybercrime", "Thailand", "Suicide"]
 outcome: "Site seized; Founder Alexandre Cazes arrested and committed suicide"
-image: "https://upload.wikimedia.org/wikipedia/en/thumb/2/26/AlphaBay_Logo.png/800px-AlphaBay_Logo.png"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8b/Alphabaylogin.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alphabaylogin.png"
+imageCredit: "Darkwebhistory, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/AlphaBay"
 lastUpdated: "2025-12-22"

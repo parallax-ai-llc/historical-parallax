@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Golfer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Lee_Trevino.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALee_Trevino.jpg"
+imageCredit: "Keith Allison, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Trevino"
 lastUpdated: "2026-02-26"

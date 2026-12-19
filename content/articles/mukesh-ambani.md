@@ -5,7 +5,9 @@ birth: "1957-04-19"
 death: "Unknown"
 nationality: "Indian"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/69/Mukesh_Ambani.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mukesh_Ambani.jpg"
+imageCredit: "World Economic Forum from Cologny, Switzerland, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mukesh_Ambani"
 lastUpdated: "2026-12-19"

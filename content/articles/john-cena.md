@@ -4,6 +4,8 @@ birth: "1977-04-23"
 nationality: "American"
 occupation: ["Professional Wrestler", "Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/John_Cena_by_Gage_Skidmore.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Cena_by_Gage_Skidmore.jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Cena"
 lastUpdated: "2026-03-12"

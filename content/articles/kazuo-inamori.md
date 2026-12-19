@@ -7,6 +7,8 @@ death: "2022-08-24"
 nationality: "Japanese"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Kazuo_Inamori_2011_Heritage_Day_HD2011-71.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKazuo_Inamori_2011_Heritage_Day_HD2011-71.JPG"
+imageCredit: "Conrad Erb, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kazuo_Inamori"
 lastUpdated: "2026-02-21"

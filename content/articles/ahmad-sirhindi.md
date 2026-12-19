@@ -6,6 +6,8 @@ death: "1624-12-10"
 nationality: "Indian"
 occupation: ["Scholar", "Sufi", "Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/21/Ahmad_Sirhindi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAhmad_Sirhindi.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ahmad_Sirhindi"
 lastUpdated: "2026-02-21"

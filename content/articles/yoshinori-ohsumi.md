@@ -5,7 +5,9 @@ birth: "1945-02-09"
 death: "Unknown"
 nationality: "Japanese"
 occupation: ["Cell Biologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Nobel_Laureates_7428_%2830679389523%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nobel_Laureates_7428_(30679389523)_(cropped).jpg"
+imageCredit: "Bengt Nyman from Vaxholm, Sweden, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yoshinori_Ohsumi"
 lastUpdated: "2026-02-21"

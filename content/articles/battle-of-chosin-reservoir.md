@@ -5,7 +5,9 @@ birth: "1950-11-27"
 death: "1950-12-13"
 nationality: "North Korea"
 occupation: ["Historical Event", "Battle", "Korean War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Chosin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chosin.jpg"
+imageCredit: "Photo by Corporal Peter McDonald, USMC, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Chosin_Reservoir"
 lastUpdated: "2026-02-21"

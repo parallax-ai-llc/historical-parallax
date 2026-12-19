@@ -5,7 +5,9 @@ birth: "1899-06-27"
 death: "1981-04-03"
 nationality: "American"
 occupation: ["Entrepreneur", "Aviation Pioneer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/91/Juan_Trippe_with_Stratocruiser_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Juan_Trippe_with_Stratocruiser_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Juan_Trippe"
 lastUpdated: "2026-02-21"

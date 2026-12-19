@@ -5,7 +5,9 @@ birth: "1944-03-07"
 death: "Unknown"
 nationality: "British"
 occupation: ["Explorer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/51/Ranulph_Fiennes_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ranulph_Fiennes_2014.jpg"
+imageCredit: "David Ward, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ranulph_Fiennes"
 lastUpdated: "2026-02-26"

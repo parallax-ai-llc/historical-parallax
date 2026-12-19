@@ -6,6 +6,8 @@ death: "1841-04-04"
 nationality: "United States"
 occupation: ["Military Officer", "Politician", "9th President of the United States"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/William_Henry_Harrison_daguerreotype_edit.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWilliam_Henry_Harrison_daguerreotype_edit.jpg"
+imageCredit: "Albert Sands Southworth (American, 1811–1894) and Josiah Johnson Hawes (American, 1808–1901). Edited by: Fallschirmjäger, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_Henry_Harrison"
 lastUpdated: "2025-12-21"

@@ -6,6 +6,9 @@ occupation: ["Stand-up Comedian", "Actor", "Podcaster"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tom_Segura"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/60/Tom_segura_%2852703641878%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tom_segura_(52703641878)_(cropped).jpg"
+imageCredit: "Zach Catanzareti Photo, CC BY 2.0"
 ---
 
 ## Summary

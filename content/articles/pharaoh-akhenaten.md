@@ -5,7 +5,9 @@ birth: "-1380-01-01"
 death: "-1336-01-01"
 nationality: "Ancient Egypt"
 occupation: ["Religious Persecutor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/GD-EG-Caire-Mus%C3%A9e061.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:GD-EG-Caire-Mus%C3%A9e061.JPG"
+imageCredit: "Unknown author, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pharaoh_Akhenaten"
 lastUpdated: "2026-02-26"

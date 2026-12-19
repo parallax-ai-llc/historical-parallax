@@ -6,6 +6,8 @@ death: "1989-12-01"
 nationality: "American"
 occupation: ["Dancer", "Choreographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/33/Alvin_Ailey_Ellington_career.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlvin_Ailey_Ellington_career.jpg"
+imageCredit: "Carl Van Vechten, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alvin_Ailey"
 lastUpdated: "2026-02-21"

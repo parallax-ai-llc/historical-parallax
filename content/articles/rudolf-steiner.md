@@ -6,6 +6,8 @@ death: "1925-03-30"
 nationality: "Austrian"
 occupation: ["Philosopher", "Esotericist", "Educator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Steiner_um_1905.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Steiner_um_1905.jpg"
+imageCredit: "Otto Rietmann, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rudolf_Steiner"
 lastUpdated: "2026-02-21"

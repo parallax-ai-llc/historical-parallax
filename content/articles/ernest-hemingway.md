@@ -5,6 +5,8 @@ death: "1961-07-02"
 nationality: "American"
 occupation: ["Novelist", "Journalist", "Short Story Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/ErnestHemingway.jpg/800px-ErnestHemingway.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AErnestHemingway.jpg"
+imageCredit: "Lloyd Arnold, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ernest_Hemingway"
 lastUpdated: "2025-12-22"

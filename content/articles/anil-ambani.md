@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indian"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fb/Anil_Ambani%2C_2012_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnil_Ambani%2C_2012_(cropped).jpg"
+imageCredit: "Sourav Mishra, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anil_Ambani"
 lastUpdated: "2026-02-21"

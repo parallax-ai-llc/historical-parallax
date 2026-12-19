@@ -5,6 +5,8 @@ birth: "1939-04-19"
 nationality: "Iran"
 occupation: ["Supreme Leader of Iran", "Islamic Jurist", "Political Leader", "Former President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Ali_Khamenei_portrait_2019.jpg/640px-Ali_Khamenei_portrait_2019.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAli_Khamenei_portrait_2019.jpg"
+imageCredit: "khamenei.ir, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ali_Khamenei"
 lastUpdated: "2025-12-23"

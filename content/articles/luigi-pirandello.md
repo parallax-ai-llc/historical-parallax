@@ -6,6 +6,8 @@ death: "1936-12-10"
 nationality: "Italian"
 occupation: ["Playwright", "Novelist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/17/Luigi_Pirandello_1932.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALuigi_Pirandello_1932.jpg"
+imageCredit: "Agence de presse Meurisse, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luigi_Pirandello"
 lastUpdated: "2026-02-21"

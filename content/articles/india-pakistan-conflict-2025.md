@@ -6,6 +6,8 @@ death: "2025-05-10"
 nationality: "India / Pakistan"
 occupation: ["Armed Conflict", "Military Operation"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/Pakistan_India_Locator_2.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APakistan_India_Locator_2.png"
+imageCredit: "Grubb at English Wikipedia, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2025_India%E2%80%93Pakistan_conflict"
 lastUpdated: "2026-10-02"

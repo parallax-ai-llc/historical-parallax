@@ -5,7 +5,9 @@ birth: "1938-03-04"
 death: "Unknown"
 nationality: "Guinea"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/51/His_Excellency_President_Alpha_Cond%C3%A9_of_Guinea%2C_speaking_at_the_UK-Africa_Investment_Summit_in_London%2C_20_January_2020_20200120120724ZJW_4283_%2849418933596%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:His_Excellency_President_Alpha_Cond%C3%A9_of_Guinea%2C_speaking_at_the_UK-Africa_Investment_Summit_in_London%2C_20_January_2020_20200120120724ZJW_4283_(49418933596)_(cropped).jpg"
+imageCredit: "DFID - UK Department for International Development, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alpha_Cond%C3%A9"
 lastUpdated: "2026-02-26"

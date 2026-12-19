@@ -5,6 +5,8 @@ birth: "1957-10-23"
 nationality: "Rwanda"
 occupation: ["President of Rwanda", "Military Officer", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d8/Paul_Kagame_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaul_Kagame_2014.jpg"
+imageCredit: "Вени Марковски | Veni Markovski, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Kagame"
 lastUpdated: "2025-12-24"

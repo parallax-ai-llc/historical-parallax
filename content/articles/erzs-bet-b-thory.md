@@ -5,7 +5,9 @@ birth: "1560-08-07"
 death: "1614-08-21"
 nationality: "Hungary"
 occupation: ["Serial Killer", "Torturer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/BathoryErzsebet.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:BathoryErzsebet.jpg"
+imageCredit: "Unidentified painter, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Erzs%C3%A9bet_B%C3%A1thory"
 lastUpdated: "2026-02-26"

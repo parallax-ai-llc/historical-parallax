@@ -6,6 +6,8 @@ death: "2020-01-03"
 nationality: "Iraq"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Abu_Mahdi_al-Muhandis.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAbu_Mahdi_al-Muhandis.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abu_Mahdi_al-Muhandis"
 lastUpdated: "2026-02-26"

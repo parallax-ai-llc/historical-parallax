@@ -6,6 +6,8 @@ death: "1924-02-03"
 nationality: "United States"
 occupation: ["President", "Academic", "Political Scientist", "University President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/President_Woodrow_Wilson_portrait_December_2_1912.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APresident_Woodrow_Wilson_portrait_December_2_1912.jpg"
+imageCredit: "Pach Brothers, New York, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Woodrow_Wilson"
 lastUpdated: "2025-12-21"

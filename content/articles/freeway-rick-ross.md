@@ -5,7 +5,9 @@ birth: "1960-01-26"
 death: "N/A"
 nationality: "United States"
 occupation: ["Drug Lord", "Crack Cocaine Dealer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/33/Freeway_Ricky_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Freeway_Ricky_2025.jpg"
+imageCredit: "BOSS TALK 101, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freeway_Rick_Ross"
 lastUpdated: "2026-02-21"

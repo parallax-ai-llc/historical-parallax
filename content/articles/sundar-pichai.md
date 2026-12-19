@@ -5,6 +5,8 @@ birth: "1972-06-10"
 nationality: "India"
 occupation: ["Business Executive", "CEO of Alphabet Inc.", "CEO of Google"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Sundar_Pichai_-_2023_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASundar_Pichai_-_2023_(cropped).jpg"
+imageCredit: "Photographer: Lukasz Kobus (European Commission), CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sundar_Pichai"
 lastUpdated: "2026-12-19"

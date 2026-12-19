@@ -5,7 +5,9 @@ birth: "1918-06-02"
 death: "1994-01-18"
 nationality: "Korean"
 occupation: ["Theologian", "Democracy activist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Yun_dj_%26_Mun_Ih_%26_Chang_Jh.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yun_dj_%26_Mun_Ih_%26_Chang_Jh.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Moon_Ik-hwan"
 lastUpdated: "2026-02-21"

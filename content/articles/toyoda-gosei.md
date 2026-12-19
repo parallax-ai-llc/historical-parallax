@@ -5,7 +5,9 @@ birth: "1870-01-01"
 death: "1955-01-01"
 nationality: "Japanese"
 occupation: ["Industrial engineer", "Loom inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Toyota_Group_Pavilion.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Toyota_Group_Pavilion.jpg"
+imageCredit: "Gnsin, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Toyoda_Gosei"
 lastUpdated: "2026-02-26"

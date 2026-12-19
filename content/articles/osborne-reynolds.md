@@ -6,6 +6,8 @@ death: "1912-02-21"
 nationality: "Irish-British"
 occupation: ["Engineer", "Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/OsborneReynolds.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOsborneReynolds.jpg"
+imageCredit: "John Collier, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Osborne_Reynolds"
 lastUpdated: "2026-02-21"

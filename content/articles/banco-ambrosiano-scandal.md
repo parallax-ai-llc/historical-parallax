@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Italy"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Palazzo_Sangiuliani.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APalazzo_Sangiuliani.jpg"
+imageCredit: "Boubloub, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Banco_Ambrosiano_Scandal"
 lastUpdated: "2026-02-26"

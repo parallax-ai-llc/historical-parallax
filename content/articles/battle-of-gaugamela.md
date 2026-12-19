@@ -5,7 +5,9 @@ birth: "0331-10-01"
 death: "0331-10-01"
 nationality: "Persia"
 occupation: ["Historical Event", "Battle", "Ancient War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Pietro_da_Cortona_-_Battle_of_Alexander_versus_Darius_-_Google_Art_Project.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pietro_da_Cortona_-_Battle_of_Alexander_versus_Darius_-_Google_Art_Project.jpg"
+imageCredit: "Pietro da Cortona, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Gaugamela"
 lastUpdated: "2026-02-21"

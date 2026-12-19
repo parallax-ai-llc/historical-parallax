@@ -5,7 +5,9 @@ birth: "1935-09-21"
 death: "Unknown"
 nationality: "Russian-American"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Yakov_G_Sinai_photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yakov_G_Sinai_photo.jpg"
+imageCredit: "Unknown author, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yakov_Sinai"
 lastUpdated: "2026-02-21"

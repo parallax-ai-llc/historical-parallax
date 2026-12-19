@@ -5,7 +5,9 @@ birth: "1837-05-21"
 death: "1919-07-16"
 nationality: "Japan"
 occupation: ["Politician", "Military Commander", "Political Activist", "Samurai"]
-image: "https://commons.wikimedia.org/wiki/Category:Portrait_photographs_of_Itagaki_Taisuke"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Itagaki_Taisuke_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Itagaki_Taisuke_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Itagaki_Taisuke"
 lastUpdated: "2026-01-08"

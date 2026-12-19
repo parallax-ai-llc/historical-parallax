@@ -5,7 +5,9 @@ birth: "1856-09-27"
 death: "1918-09-10"
 nationality: "Germany"
 occupation: ["Colonial Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Bundesarchiv_Bild_183-R30019%2C_Dr._Carl_Peters.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R30019%2C_Dr._Carl_Peters.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carl_Peters"
 lastUpdated: "2026-02-26"

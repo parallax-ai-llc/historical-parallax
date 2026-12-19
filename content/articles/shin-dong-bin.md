@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korea"
 occupation: ["Corrupt Businessman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Shin_Dong-Bin.jpg/3840px-Shin_Dong-Bin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShin_Dong-Bin.jpg"
+imageCredit: "World Travel &amp; Tourism Council, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shin_Dong-bin"
 lastUpdated: "2026-02-26"

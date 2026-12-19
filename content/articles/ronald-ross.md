@@ -6,6 +6,8 @@ death: "1932-09-16"
 nationality: "British-Indian"
 occupation: ["Physician", "Parasitologist", "Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Ronald_Ross.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARonald_Ross.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ronald_Ross"
 lastUpdated: "2026-02-21"

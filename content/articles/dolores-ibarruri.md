@@ -5,7 +5,9 @@ birth: "1895-12-09"
 death: "1989-11-12"
 nationality: "Spanish"
 occupation: ["Politician", "Writer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Dolores002.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dolores002.jpg"
+imageCredit: "Nemo, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dolores_Ib%C3%A1rruri"
 lastUpdated: "2026-03-18"

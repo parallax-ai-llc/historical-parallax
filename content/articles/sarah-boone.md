@@ -6,6 +6,8 @@ death: "1904-01-01"
 nationality: "American"
 occupation: ["Inventor", "Dressmaker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/Sarah_Boone.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASarah_Boone.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sarah_Boone"
 lastUpdated: "2026-02-26"

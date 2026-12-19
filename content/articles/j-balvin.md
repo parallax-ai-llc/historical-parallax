@@ -4,6 +4,8 @@ birth: "1985-05-07"
 nationality: "Colombian"
 occupation: ["Musician", "Rapper", "Singer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/J_Balvin%2C_Noisey_Meets%3B_Oct_2018.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJ_Balvin%2C_Noisey_Meets%3B_Oct_2018.jpg"
+imageCredit: "Jeff Pinilla, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/J_Balvin"
 lastUpdated: "2026-03-12"

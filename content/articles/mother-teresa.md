@@ -6,6 +6,8 @@ death: "1997-09-05"
 nationality: "Albania"
 occupation: ["Catholic Nun", "Missionary", "Humanitarian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Mother_Teresa_1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMother_Teresa_1.jpg"
+imageCredit: "Kingkongphoto &amp; www.celebrity-photos.com from Laurel Maryland, USA, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mother_Teresa"
 lastUpdated: "2025-12-31"

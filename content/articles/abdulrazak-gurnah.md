@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Tanzanian-British"
 occupation: ["Novelist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/89/Abdulrazak_Gurnah_2024_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Abdulrazak_Gurnah_2024_(cropped).jpg"
+imageCredit: "flowcomm, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdulrazak_Gurnah"
 lastUpdated: "2026-02-21"

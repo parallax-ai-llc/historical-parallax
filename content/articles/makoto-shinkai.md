@@ -6,6 +6,9 @@ occupation: ["Film Director", "Animator", "Author"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Makoto_Shinkai"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Makoto_Shinkai%2C_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Makoto_Shinkai%2C_2023.jpg"
+imageCredit: "Elena Ternovaja, CC BY-SA 3.0"
 ---
 
 ## Summary

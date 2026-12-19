@@ -6,6 +6,8 @@ death: "2018-03-03"
 nationality: "British"
 occupation: ["Athlete", "Physician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Roger_Bannister_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARoger_Bannister_2.jpg"
+imageCredit: "User:Pruneau, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roger_Bannister"
 lastUpdated: "2026-02-26"

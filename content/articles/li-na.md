@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Chinese"
 occupation: ["Athlete", "Tennis Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Li_Na_January_2015.jpg/960px-Li_Na_January_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALi_Na_January_2015.jpg"
+imageCredit: "Tourism Victoria from Australia, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Li_Na"
 lastUpdated: "2026-02-26"

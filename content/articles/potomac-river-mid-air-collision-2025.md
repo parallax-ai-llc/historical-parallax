@@ -6,6 +6,8 @@ death: "2025-01-29"
 nationality: "United States"
 occupation: ["Aviation Disaster", "Mid-Air Collision"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/34/American_Eagle_CRJ-700_N709PS_at_Charlotte%2C_2022.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAmerican_Eagle_CRJ-700_N709PS_at_Charlotte%2C_2022.jpg"
+imageCredit: "Colin Brown, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2025_Potomac_River_mid-air_collision"
 lastUpdated: "2026-10-02"

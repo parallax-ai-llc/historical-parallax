@@ -5,7 +5,9 @@ birth: "1902-10-11"
 death: "1961-01-01"
 nationality: "Japan"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Tuji_Masanobu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tuji_Masanobu.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Masanobu_Tsuji"
 lastUpdated: "2026-02-26"

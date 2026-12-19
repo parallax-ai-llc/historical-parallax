@@ -5,7 +5,9 @@ birth: "1867-02-14"
 death: "1930-10-30"
 nationality: "Japanese"
 occupation: ["Inventor", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Sakichi_Toyoda.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sakichi_Toyoda.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Toyoda_Sakichi"
 lastUpdated: "2026-02-21"

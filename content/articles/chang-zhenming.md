@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mozambique"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/38._St.Gallen_Symposium-Chang_Zhenming-HSGN_028-01920_%28cropped%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A38._St.Gallen_Symposium-Chang_Zhenming-HSGN_028-01920_(cropped).JPG"
+imageCredit: "Unknown author, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chang_Zhenming"
 lastUpdated: "2026-02-26"

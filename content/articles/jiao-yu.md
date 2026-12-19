@@ -6,6 +6,8 @@ death: "1412"
 nationality: "China"
 occupation: ["Military General", "Artillery Officer", "Philosopher", "Military Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Ming_Dynasty_fragmentation_bomb.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMing_Dynasty_fragmentation_bomb.jpg"
+imageCredit: "Jiao Yu and Liu Ji, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jiao_Yu"
 lastUpdated: "2026-01-07"

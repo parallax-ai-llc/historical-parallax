@@ -6,6 +6,9 @@ occupation: ["Racing Driver", "IndyCar Champion", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Josef_Newgarden"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Josef_Newgarden_100_Days_to_Indy_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Josef_Newgarden_100_Days_to_Indy_(cropped).jpg"
+imageCredit: "Josefnewgardenracing, CC BY-SA 4.0"
 ---
 
 ## Summary

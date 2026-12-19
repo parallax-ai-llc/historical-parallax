@@ -5,7 +5,9 @@ birth: "1951-02-03"
 death: "Unknown"
 nationality: "Burkina Faso"
 occupation: ["Dictator", "Assassin"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Blaise_Compaor%C3%A9_2014-08-05.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Blaise_Compaor%C3%A9_2014-08-05.jpg"
+imageCredit: "Office of the White House (Amanda Lucidon), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Blaise_Compaor%C3%A9"
 lastUpdated: "2026-02-26"

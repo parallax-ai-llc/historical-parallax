@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "China"
 occupation: ["Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Hui_man.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHui_man.jpg"
+imageCredit: "Wlodek Cieciura, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tang_Hui"
 lastUpdated: "2026-02-26"

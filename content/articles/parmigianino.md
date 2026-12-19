@@ -6,6 +6,8 @@ death: "1540-08-24"
 nationality: "Italian"
 occupation: ["Painter", "Printmaker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Parmigianino_Selfportrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AParmigianino_Selfportrait.jpg"
+imageCredit: "Parmigianino, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Parmigianino"
 lastUpdated: "2026-02-21"

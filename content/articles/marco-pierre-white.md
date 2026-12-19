@@ -6,6 +6,9 @@ occupation: ["Chef", "Restaurateur", "Author"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marco_Pierre_White"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/MarcoPierreWhite.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:MarcoPierreWhite.jpg"
+imageCredit: "Dorota Trupp, CC BY-SA 2.0"
 ---
 
 ## Summary

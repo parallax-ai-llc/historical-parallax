@@ -6,6 +6,8 @@ death: "1997-04-05"
 nationality: "United States"
 occupation: ["Poet", "Writer", "Political Activist", "Buddhist Teacher", "Photographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Allen_Ginsberg_1979_-_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAllen_Ginsberg_1979_-_cropped.jpg"
+imageCredit: "Hans van Dijk for Anefo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Allen_Ginsberg"
 lastUpdated: "2025-12-30"

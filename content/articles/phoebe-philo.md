@@ -6,6 +6,9 @@ occupation: ["Fashion Designer", "Creative Director", "Minimalist Icon"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Phoebe_Philo"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c4/Phoebe_Philo_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Phoebe_Philo_2.jpg"
+imageCredit: "Markkapcic at English Wikipedia, CC BY-SA 3.0"
 ---
 
 ## Summary

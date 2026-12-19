@@ -5,7 +5,9 @@ birth: "1820-03-24"
 death: "1915-02-12"
 nationality: "American"
 occupation: ["Hymn Writer", "Poet"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Fanny_Crosby.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fanny_Crosby.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fanny_Crosby"
 lastUpdated: "2026-02-21"

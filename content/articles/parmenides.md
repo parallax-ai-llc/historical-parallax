@@ -6,6 +6,8 @@ death: "450-01-01"
 nationality: "Greece"
 occupation: ["Philosopher", "Poet", "Political Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Parmenides.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AParmenides.jpg"
+imageCredit: "Unknown author, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Parmenides"
 lastUpdated: "2025-12-29"

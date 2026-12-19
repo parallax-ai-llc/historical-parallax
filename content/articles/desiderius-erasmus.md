@@ -6,6 +6,8 @@ death: "1536-07-12"
 nationality: "Netherlands"
 occupation: ["Philosopher", "Theologian", "Humanist Scholar", "Writer", "Classical Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Holbein-erasmus.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Holbein-erasmus.jpg"
+imageCredit: "Hans Holbein the Younger, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Erasmus"
 lastUpdated: "2026-12-19"

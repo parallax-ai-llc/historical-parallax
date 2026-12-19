@@ -5,7 +5,9 @@ birth: "1955-05-16"
 death: "Unknown"
 nationality: "Sri Lankan"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/27/Dhammika_Perera_Founder_and_Chairman_of_DP_Education_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dhammika_Perera_Founder_and_Chairman_of_DP_Education_(cropped).jpg"
+imageCredit: "LDR99SL, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dhammika_Perera"
 lastUpdated: "2026-02-21"

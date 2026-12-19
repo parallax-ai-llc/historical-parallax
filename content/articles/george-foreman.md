@@ -6,6 +6,8 @@ death: "2025-03-21"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Boxer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/George_Foreman_%281973%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:George_Foreman_(1973).jpg"
+imageCredit: "Bert Verhoeff, Nationaal Archief, Den Haag, Rijksfotoarchief: Fotocollectie Algemeen Nederlands Fotopersbureau (ANEFO),, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Foreman"
 lastUpdated: "2026-12-19"

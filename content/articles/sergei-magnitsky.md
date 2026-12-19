@@ -6,6 +6,8 @@ death: "2009-11-16"
 nationality: "Russia"
 occupation: ["Whistleblower"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/MagnitskySergei.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMagnitskySergei.jpg"
+imageCredit: "VOA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sergei_Magnitsky"
 lastUpdated: "2026-02-26"

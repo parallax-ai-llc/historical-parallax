@@ -6,6 +6,8 @@ death: "1855-02-23"
 nationality: "Germany"
 occupation: ["Mathematician", "Physicist", "Astronomer", "Geodesist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9b/Carl_Friedrich_Gauss.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACarl_Friedrich_Gauss.jpg"
+imageCredit: "Gottlieb Biermann / After Christian Albrecht Jensen, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss"
 lastUpdated: "2025-12-28"

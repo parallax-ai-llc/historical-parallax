@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Physicist", "Biochemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/72/Walter_Gilbert_HD2008_portrait.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Walter_Gilbert_HD2008_portrait.JPG"
+imageCredit: "Douglas A. Lockard, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Walter_Gilbert"
 lastUpdated: "2026-02-21"

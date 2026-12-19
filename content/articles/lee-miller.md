@@ -5,6 +5,8 @@ death: "1977-07-21"
 nationality: "American"
 occupation: ["Photographer", "War Correspondent", "Model"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/10/War_correspondents-Lee-Miller.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWar_correspondents-Lee-Miller.jpg"
+imageCredit: "U.S. Army Official Photograph, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Miller"
 lastUpdated: "2026-03-12"

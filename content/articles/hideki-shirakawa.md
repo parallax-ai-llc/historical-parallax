@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Chemist", "Nobel laureate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/Hideki_Shirakawa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHideki_Shirakawa.jpg"
+imageCredit: "日本学士院, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hideki_Shirakawa"
 lastUpdated: "2026-02-21"

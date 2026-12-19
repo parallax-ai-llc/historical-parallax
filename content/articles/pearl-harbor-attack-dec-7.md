@@ -6,6 +6,8 @@ death: "1941-12-07"
 nationality: "United States"
 occupation: ["Historical Event", "Battle", "World War II"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c7/Attack_on_Pearl_Harbor_Japanese_planes_view.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAttack_on_Pearl_Harbor_Japanese_planes_view.jpg"
+imageCredit: "Imperial Japanese Navy, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pearl_Harbor_Attack_Dec_7"
 lastUpdated: "2026-02-21"

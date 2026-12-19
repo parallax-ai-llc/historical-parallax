@@ -7,6 +7,9 @@ occupation: ["Anti-Apartheid Activist", "Politician"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Winnie_Madikizela-Mandela"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Winnie_Mandela.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Winnie_Mandela.jpg"
+imageCredit: "Kingkongphoto &amp; www.celebrity-photos.com from Laurel Maryland, USA, CC BY-SA 2.0"
 ---
 
 ## Summary

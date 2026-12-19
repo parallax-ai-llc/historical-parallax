@@ -7,6 +7,9 @@ occupation: ["Poet", "Philosopher"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lucretius"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2a/Lucretius_pointing_to_the_casus.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lucretius_pointing_to_the_casus.jpg"
+imageCredit: "Designed by “T. C.” (possibly Thomas Creech, died 1700); drawn and engraved by M. Burghers, Public domain"
 ---
 
 ## Summary

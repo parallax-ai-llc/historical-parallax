@@ -7,6 +7,9 @@ occupation: ["Cosmonaut", "Pilot"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gherman_Titov"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/German_Titov_%281995%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:German_Titov_(1995)_(cropped).jpg"
+imageCredit: "Пресс-служба Государственной Думы Российской Федерации, CC BY 4.0"
 ---
 
 ## Summary

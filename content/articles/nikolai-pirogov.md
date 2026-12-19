@@ -5,7 +5,9 @@ birth: "1810-11-25"
 death: "1881-12-05"
 nationality: "Russian"
 occupation: ["Surgeon", "Anatomist", "Educator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/N.I.Pirogov_1870_photo_by_P.S.Zhukov.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:N.I.Pirogov_1870_photo_by_P.S.Zhukov.jpg"
+imageCredit: "UnknownUnknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nikolai_Pirogov"
 lastUpdated: "2026-02-21"

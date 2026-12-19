@@ -5,7 +5,9 @@ birth: "1852-12-15"
 death: "1908-08-25"
 nationality: "French"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Paul_Nadar_-_Henri_Becquerel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Paul_Nadar_-_Henri_Becquerel.jpg"
+imageCredit: "Paul Nadar / Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Antoine-Henri_Becquerel"
 lastUpdated: "2026-02-26"

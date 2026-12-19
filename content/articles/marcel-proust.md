@@ -6,6 +6,8 @@ death: "1922-11-18"
 nationality: "France"
 occupation: ["Novelist", "Critic", "Essayist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Marcel_Proust_1900.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMarcel_Proust_1900.jpg"
+imageCredit: "Otto Wegener, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marcel_Proust"
 lastUpdated: "2025-12-30"

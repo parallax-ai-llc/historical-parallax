@@ -4,6 +4,8 @@ birth: "1981-05-22"
 nationality: "American"
 occupation: ["Professional Wrestler"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/39/Bryan_Danielson_2022-03-23_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABryan_Danielson_2022-03-23_(3x4_cropped).jpg"
+imageCredit: "Ralph Arvesen, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daniel_Bryan"
 lastUpdated: "2026-03-12"

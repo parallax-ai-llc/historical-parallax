@@ -5,7 +5,9 @@ birth: "1983-03-23"
 death: "Unknown"
 nationality: "British"
 occupation: ["Athlete", "Olympic Champion", "Long-Distance Runner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/71/2023_London_Marathon_-_Sir_Mo_Farah_%282%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2023_London_Marathon_-_Sir_Mo_Farah_(2)_(cropped).jpg"
+imageCredit: "Katie Chan, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mo_Farah"
 lastUpdated: "2026-02-26"

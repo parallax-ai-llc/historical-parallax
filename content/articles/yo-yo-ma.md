@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Cellist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/61/Yo-Yo_Ma_in_2018_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYo-Yo_Ma_in_2018_(cropped).jpg"
+imageCredit: "Joi Ito, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yo-Yo_Ma"
 lastUpdated: "2026-02-21"

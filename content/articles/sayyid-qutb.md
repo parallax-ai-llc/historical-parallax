@@ -6,6 +6,8 @@ death: "1966-08-29"
 nationality: "Egypt"
 occupation: ["Islamic Theorist", "Political Philosopher", "Author", "Educator", "Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Sayyid_Qutb.jpg/232px-Sayyid_Qutb.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASayyid_Qutb.jpg"
+imageCredit: "The original uploader was أحمد.غامدي.24 at Arabic Wikipedia., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sayyid_Qutb"
 lastUpdated: "2025-12-31"

@@ -6,6 +6,9 @@ occupation: ["Stand-up Comedian", "Television Host"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nikki_Glaser"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cf/Nikki_Glaser_on_Neal_Brennan_Uploaded_James_Tamim_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nikki_Glaser_on_Neal_Brennan_Uploaded_James_Tamim_(cropped).png"
+imageCredit: "Neal Brennan, CC BY 3.0"
 ---
 
 ## Summary

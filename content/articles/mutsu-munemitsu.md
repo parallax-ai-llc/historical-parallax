@@ -5,7 +5,9 @@ birth: "1844-08-20"
 death: "1897-08-24"
 nationality: "Japanese"
 occupation: ["Diplomat", "Modernizer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/08/Mutsu_Munemitsu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mutsu_Munemitsu.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mutsu_Munemitsu"
 lastUpdated: "2026-02-21"

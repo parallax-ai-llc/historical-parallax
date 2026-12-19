@@ -5,7 +5,9 @@ birth: "1902-03-21"
 death: "1988-10-19"
 nationality: "American"
 occupation: ["Blues Musician", "Singer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d9/Son_House.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Son_House.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Son_House"
 lastUpdated: "2026-02-21"

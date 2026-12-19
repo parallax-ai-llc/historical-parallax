@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japan"
 occupation: ["Gray Market Industry"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/Pachinko_machine_5.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pachinko_machine_5.JPG"
+imageCredit: "User:Piotrus, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pachinko_Industry"
 lastUpdated: "2026-02-26"

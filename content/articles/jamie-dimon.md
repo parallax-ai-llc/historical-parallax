@@ -5,7 +5,9 @@ birth: "1956-03-13"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Banker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/00/Chancellor_Rachel_Reeves_meets_Jamie_Dimon_%2854838700663%29_%28cropped%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chancellor_Rachel_Reeves_meets_Jamie_Dimon_(54838700663)_(cropped)_(cropped).jpg"
+imageCredit: "Lauren Hurley / No 10 Downing Street, OGL 3"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jamie_Dimon"
 lastUpdated: "2026-12-19"

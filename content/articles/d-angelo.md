@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Singer", "Songwriter", "Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/D%27Angelo_Pori_Jazz_2012_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AD'Angelo_Pori_Jazz_2012_(cropped).jpg"
+imageCredit: "Roquai, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/D'Angelo"
 lastUpdated: "2026-02-26"

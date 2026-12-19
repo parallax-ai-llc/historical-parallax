@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Brazilian"
 occupation: ["Athlete", "Football Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Bra-Cos_%2812%29_%28cropped%29.jpg/800px-Bra-Cos_%2812%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABra-Cos_(12)_(cropped).jpg"
+imageCredit: "Кирилл Венедиктов, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Neymar"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1965-04-14"
 death: "Unknown"
 nationality: "Japanese"
 occupation: ["Computer Scientist", "Software Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Yukihiro_Matsumoto_%282018%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yukihiro_Matsumoto_(2018).jpg"
+imageCredit: "Christopher Adams, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yukihiro_Matsumoto"
 lastUpdated: "2026-02-21"

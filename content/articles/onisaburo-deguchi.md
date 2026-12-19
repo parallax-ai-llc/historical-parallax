@@ -5,7 +5,9 @@ birth: "1871-08-27"
 death: "1948-01-19"
 nationality: "Japanese"
 occupation: ["Religious Leader", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Onisaburo_Deguchi_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Onisaburo_Deguchi_2.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Onisaburo_Deguchi"
 lastUpdated: "2026-02-21"

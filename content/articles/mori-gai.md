@@ -7,6 +7,8 @@ death: "1922-07-09"
 nationality: "Japan"
 occupation: ["Writer", "Physician", "Army Surgeon General", "Translator", "Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Mori_Ogai_in_the_atelier_of_Sculptor_Takeishi_Kozaburo_in_1916.jpg/800px-Mori_Ogai_in_the_atelier_of_Sculptor_Takeishi_Kozaburo_in_1916.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMori_Ogai_in_the_atelier_of_Sculptor_Takeishi_Kozaburo_in_1916.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mori_Ōgai"
 lastUpdated: "2026-01-08"

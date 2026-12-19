@@ -5,7 +5,9 @@ birth: "1912-01-02"
 death: "1971-06-03"
 nationality: "Japanese"
 occupation: ["Designer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Kenmochi_Isamu_circa_1931.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kenmochi_Isamu_circa_1931.jpg"
+imageCredit: "Unknown photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Isamu_Kenmochi"
 lastUpdated: "2026-02-21"

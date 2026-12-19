@@ -6,6 +6,8 @@ death: "1926-07-12"
 nationality: "British"
 occupation: ["Explorer", "Writer", "Diplomat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/84/BellK_218_Gertrude_Bell_in_Iraq_in_1909_age_41.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:BellK_218_Gertrude_Bell_in_Iraq_in_1909_age_41.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gertrude_Bell"
 lastUpdated: "2026-12-19"

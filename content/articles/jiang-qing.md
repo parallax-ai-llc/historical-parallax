@@ -6,6 +6,8 @@ death: "1991-05-14"
 nationality: "China"
 occupation: ["Actress", "Communist Revolutionary", "Politician", "Cultural Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Jiang_Qing_1976.jpg/800px-Jiang_Qing_1976.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJiang_Qing_1976.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jiang_Qing"
 lastUpdated: "2026-01-07"

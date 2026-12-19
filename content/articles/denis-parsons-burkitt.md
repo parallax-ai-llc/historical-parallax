@@ -5,7 +5,9 @@ birth: "1911-02-28"
 death: "1993-03-23"
 nationality: "Irish"
 occupation: ["Surgeon"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Denis_Parsons_Burkitt-_Capture.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Denis_Parsons_Burkitt-_Capture.png"
+imageCredit: "Original: NutritionFacts.org Derivative work: علاء (Alaa), CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Denis_Parsons_Burkitt"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Global"
 occupation: ["Hacktivist Collective"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Anonymous_emblem.svg/330px-Anonymous_emblem.svg.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnonymous_emblem.svg"
+imageCredit: "Kephir at English Wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anonymous_(hacker_group)"
 lastUpdated: "2026-02-21"

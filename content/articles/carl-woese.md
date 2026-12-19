@@ -5,7 +5,9 @@ birth: "1928-07-15"
 death: "2012-12-30"
 nationality: "American"
 occupation: ["Microbiologist", "Biophysicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Carl_Woese.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carl_Woese.jpg"
+imageCredit: "Don Hamerman, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carl_Woese"
 lastUpdated: "2026-02-21"

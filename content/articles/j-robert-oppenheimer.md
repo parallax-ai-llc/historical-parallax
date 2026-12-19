@@ -6,6 +6,8 @@ death: "1967-02-18"
 nationality: "United States"
 occupation: ["Theoretical Physicist", "Nuclear Physicist", "Professor", "Scientific Administrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/89/JROppenheimer-LosAlamos.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJROppenheimer-LosAlamos.jpg"
+imageCredit: "Department of Energy, Office of Public Affairs, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer"
 lastUpdated: "2025-12-28"

@@ -5,7 +5,9 @@ birth: "1900-03-19"
 death: "1958-08-14"
 nationality: "French"
 occupation: ["Physicist", "Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/93/Joliot-Curie_Harcourt_1948_3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joliot-Curie_Harcourt_1948_3.jpg"
+imageCredit: "Studio Harcourt, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Joliot-Curie"
 lastUpdated: "2026-02-21"

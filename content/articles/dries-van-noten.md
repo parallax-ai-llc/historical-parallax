@@ -6,6 +6,9 @@ occupation: ["Fashion Designer", "Entrepreneur", "Antwerp Six Member"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dries_Van_Noten"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Blason_Dries_Van_Noten.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Blason_Dries_Van_Noten.svg"
+imageCredit: "Unknown author, CC BY-SA 4.0"
 ---
 
 ## Summary

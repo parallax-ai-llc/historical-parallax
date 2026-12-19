@@ -5,7 +5,9 @@ birth: "1939-12-14"
 death: "Unknown"
 nationality: "American-Canadian"
 occupation: ["Computer Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/68/Prof.Cook.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Prof.Cook.jpg"
+imageCredit: "Jiří Janíček Pokud hodláte některou z mých fotografií použít mimo Wikipedii, budu rád, když mi o tom dáte vědět, a to na, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stephen_Cook"
 lastUpdated: "2026-02-21"

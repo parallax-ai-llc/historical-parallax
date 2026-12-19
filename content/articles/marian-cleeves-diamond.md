@@ -5,7 +5,9 @@ birth: "1926-11-11"
 death: "2017-07-25"
 nationality: "American"
 occupation: ["Neuroscientist", "Anatomist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Marian-Smiling-in-lab-coat_v1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marian-Smiling-in-lab-coat_v1.jpg"
+imageCredit: "DocumentarianX, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marian_Cleeves_Diamond"
 lastUpdated: "2026-02-21"

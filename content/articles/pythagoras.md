@@ -6,6 +6,8 @@ death: "0495-01-01"
 nationality: "Greece"
 occupation: ["Philosopher", "Mathematician", "Religious Leader", "Mystic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1a/Kapitolinischer_Pythagoras_adjusted.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKapitolinischer_Pythagoras_adjusted.jpg"
+imageCredit: "The original uploader was Galilea at German Wikipedia., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pythagoras"
 lastUpdated: "2025-12-27"

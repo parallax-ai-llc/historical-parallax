@@ -7,6 +7,8 @@ death: "1952-03-27"
 nationality: "Japanese"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/af/Kiichiro_Toyoda.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKiichiro_Toyoda.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kiichiro_Toyoda"
 lastUpdated: "2026-02-21"

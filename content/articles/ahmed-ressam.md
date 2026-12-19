@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Algeria"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/08/Ahmed_Ressam.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAhmed_Ressam.jpg"
+imageCredit: "Federal Bureau of Investigation (FBI), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ahmed_Ressam"
 lastUpdated: "2026-02-26"

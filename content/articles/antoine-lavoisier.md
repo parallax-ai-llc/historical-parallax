@@ -6,6 +6,8 @@ death: "1794-05-08"
 nationality: "France"
 occupation: ["Chemist", "Biologist", "Economist", "Tax Collector", "Nobleman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/David_-_Portrait_of_Monsieur_Lavoisier_and_His_Wife.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavid_-_Portrait_of_Monsieur_Lavoisier_and_His_Wife.jpg"
+imageCredit: "Jacques-Louis David, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Antoine_Lavoisier"
 lastUpdated: "2025-12-28"

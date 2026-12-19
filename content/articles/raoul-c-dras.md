@@ -5,7 +5,9 @@ birth: "1949-08-21"
 death: "Unknown"
 nationality: "Haiti"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bb/Raoul_Cedras.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Raoul_Cedras.png"
+imageCredit: "SamGrinch, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Raoul_C%C3%A9dras"
 lastUpdated: "2026-02-26"

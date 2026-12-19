@@ -6,6 +6,8 @@ death: "2010-02-28"
 nationality: "Japanese"
 occupation: ["Astrophysicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Chushiro_Hayashi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChushiro_Hayashi.jpg"
+imageCredit: "日本学士院, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hayashi_Chushiro"
 lastUpdated: "2026-02-21"

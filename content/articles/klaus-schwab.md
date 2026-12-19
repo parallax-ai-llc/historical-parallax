@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "German-Swiss"
 occupation: ["Entrepreneur", "Academic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Klaus_Schwab_-_World_Economic_Forum_Annual_Meeting_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKlaus_Schwab_-_World_Economic_Forum_Annual_Meeting_2011.jpg"
+imageCredit: "World Economic Forum, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Klaus_Schwab"
 lastUpdated: "2026-02-21"

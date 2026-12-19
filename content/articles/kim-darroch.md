@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Diplomat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Sir_Kim_Darroch.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASir_Kim_Darroch.png"
+imageCredit: "UK Government - Open Government Licence v3.0, OGL 3"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Darroch"
 lastUpdated: "2026-02-26"

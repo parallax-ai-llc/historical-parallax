@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russian"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/96/11-03-2020_Leonid_Mikhelson.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A11-03-2020_Leonid_Mikhelson.png"
+imageCredit: "council.gov.ru, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leonid_Mikhelson"
 lastUpdated: "2026-02-21"

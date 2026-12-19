@@ -4,6 +4,8 @@ birth: "2004-05-01"
 nationality: "American"
 occupation: ["TikToker", "Content Creator", "Dancer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Charli_D%27Amelio_3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharli_D'Amelio_3.jpg"
+imageCredit: "Priyanka Pruthi, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charli_D%27Amelio"
 lastUpdated: "2026-03-11"

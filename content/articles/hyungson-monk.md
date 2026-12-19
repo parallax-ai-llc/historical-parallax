@@ -6,7 +6,9 @@ birth: "1520-01-01"
 death: "1604-02-08"
 nationality: "Korea"
 occupation: ["Buddhist Monk", "Seon Master", "Military Commander", "Religious Writer", "Spiritual Teacher"]
-image: "https://www.metmuseum.org/art/collection/search/39889"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Portrait_of_Seosan_Daesa-Cheonghodang.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portrait_of_Seosan_Daesa-Cheonghodang.jpg"
+imageCredit: "Unidentifed artist., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hyujeong"
 lastUpdated: "2026-01-07"

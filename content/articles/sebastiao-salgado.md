@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Brazilian"
 occupation: ["Photographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Sebasti%C3%A3o_Salgado_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASebasti%C3%A3o_Salgado_(cropped).jpg"
+imageCredit: "Fernando Frazão/Agência Brasil, CC BY 3.0 br"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sebastiao_Salgado"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1655-12-17"
 nationality: "Japan"
 occupation: ["Daimyo", "Military Commander", "Council of Five Elders"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Ukita_Hideie.jpg/440px-Ukita_Hideie.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AUkita_Hideie.jpg"
+imageCredit: "市原寿一, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ukita_Hideie"
 lastUpdated: "2026-01-08"

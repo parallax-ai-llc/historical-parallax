@@ -5,7 +5,9 @@ birth: "1839-09-09"
 death: "1915-04-11"
 nationality: "Netherlands"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a2/Maria_Swanenburg.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Maria_Swanenburg.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maria_Swanenburg"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Fashion Designer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/DaymondJohn2023b.jpg/3840px-DaymondJohn2023b.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADaymondJohn2023b.jpg"
+imageCredit: "Philip Romano, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daymond_John"
 lastUpdated: "2026-02-21"

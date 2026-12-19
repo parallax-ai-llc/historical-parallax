@@ -5,6 +5,8 @@ birth: "1983-12-17"
 nationality: "French"
 occupation: ["Rally Driver", "WRC Champion", "Athlete"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/38/2023_Central_European_Rally_-_Ogier_01_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2023_Central_European_Rally_-_Ogier_01_(cropped).jpg"
+imageCredit: "Miloslav Rejha, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/S%C3%A9bastien_Ogier"
 aliases: ["s-bastien-ogier"]

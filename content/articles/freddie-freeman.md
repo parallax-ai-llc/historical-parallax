@@ -6,6 +6,9 @@ occupation: ["Baseball Player", "First Baseman", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freddie_Freeman"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/30/Freddie_Freeman_-_Dodgers_vs_Nationals_4-23-2024.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Freddie_Freeman_-_Dodgers_vs_Nationals_4-23-2024.jpg"
+imageCredit: "All-Pro Reels from District of Columbia, USA, CC BY-SA 2.0"
 ---
 
 ## Summary

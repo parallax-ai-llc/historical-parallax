@@ -6,6 +6,9 @@ occupation: ["DJ", "Music Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zedd"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8b/Zedd_2014_Divergent_Premiere_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zedd_2014_Divergent_Premiere_(cropped).jpg"
+imageCredit: "Mingle Media TV, CC BY-SA 2.0"
 ---
 
 ## Summary

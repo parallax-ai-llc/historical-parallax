@@ -6,6 +6,8 @@ death: "1980-04-29"
 nationality: "England"
 occupation: ["Film Director", "Producer", "Screenwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Hitchcock%2C_Alfred_02.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHitchcock%2C_Alfred_02.jpg"
+imageCredit: "Ante Brkan, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alfred_Hitchcock"
 lastUpdated: "2025-12-31"

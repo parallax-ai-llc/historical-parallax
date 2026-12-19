@@ -6,6 +6,8 @@ death: "0194-01-01"
 nationality: "Greece"
 occupation: ["Mathematician", "Astronomer", "Geographer", "Poet", "Librarian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/60/Eratosthene.01.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEratosthene.01.png"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eratosthenes"
 lastUpdated: "2025-12-27"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Portuguese"
 occupation: ["Architect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/58/Eduardo_Souto_de_Moura.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Eduardo_Souto_de_Moura.jpg"
+imageCredit: "Roberto Santorini, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eduardo_Souto_de_Moura"
 lastUpdated: "2026-02-21"

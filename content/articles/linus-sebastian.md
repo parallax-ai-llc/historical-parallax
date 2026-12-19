@@ -6,6 +6,9 @@ occupation: ["YouTuber", "Tech Reviewer", "Entrepreneur"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Linus_Sebastian"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/47/Linus_Sebastian_Seated_Portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Linus_Sebastian_Seated_Portrait.jpg"
+imageCredit: "Tessa Bury, CC BY 4.0"
 ---
 
 ## Summary

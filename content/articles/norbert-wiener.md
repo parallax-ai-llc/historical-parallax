@@ -5,7 +5,9 @@ birth: "1894-11-26"
 death: "1964-03-18"
 nationality: "American"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/56/Norbert_Wiener.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Norbert_Wiener.png"
+imageCredit: "Garry Olsh, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Norbert_Wiener"
 lastUpdated: "2026-02-21"

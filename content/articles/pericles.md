@@ -6,6 +6,8 @@ death: "429-09-01"
 nationality: "Greece"
 occupation: ["Statesman", "General", "Orator", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Pericles_Pio-Clementino_Inv269_n2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APericles_Pio-Clementino_Inv269_n2.jpg"
+imageCredit: "Copy of Kresilas, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pericles"
 lastUpdated: "2025-12-20"

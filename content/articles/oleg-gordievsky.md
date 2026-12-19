@@ -5,7 +5,9 @@ birth: "1938-10-10"
 death: "Unknown"
 nationality: "Russia"
 occupation: ["Spy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Oleg_Gordievsky_in_2007.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Oleg_Gordievsky_in_2007.jpg"
+imageCredit: "Сергей Кристо, Sergei66 at Russian Wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oleg_Gordievsky"
 lastUpdated: "2026-02-26"

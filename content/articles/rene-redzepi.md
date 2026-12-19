@@ -6,6 +6,9 @@ occupation: ["Chef", "Restaurateur", "Food Innovator"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ren%C3%A9_Redzepi"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Ren%C3%A9_Redzepi_en_la_cena_de_las_14_estrellas_Michel%C3%ADn_del_restaurante_Zaldiar%C3%A1n.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ren%C3%A9_Redzepi_en_la_cena_de_las_14_estrellas_Michel%C3%ADn_del_restaurante_Zaldiar%C3%A1n.jpg"
+imageCredit: "Zaldiaran.jpg: Irekia derivative work: Ecemaml, CC BY-SA 3.0"
 ---
 
 ## Summary

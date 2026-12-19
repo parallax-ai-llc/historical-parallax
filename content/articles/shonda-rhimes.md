@@ -4,6 +4,8 @@ birth: "1970-01-13"
 nationality: "American"
 occupation: ["Television Producer", "Screenwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Shonda_Rhimes_2024.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShonda_Rhimes_2024.jpg"
+imageCredit: "UKinUSA, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shonda_Rhimes"
 lastUpdated: "2026-03-12"

@@ -5,7 +5,9 @@ birth: "1952-11-16"
 death: "2015-12-10"
 nationality: "Nigeria"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/ChiefDiepreyeAlamieyeseigha.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:ChiefDiepreyeAlamieyeseigha.jpg"
+imageCredit: "Department of State (US); en:User:Ergot, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diepreye_Alamieyeseigha"
 lastUpdated: "2026-02-26"

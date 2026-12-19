@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Belarusian"
 occupation: ["Writer", "Journalist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/Svetlana_Alexievich_asv2024-01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASvetlana_Alexievich_asv2024-01.jpg"
+imageCredit: "A.Savin, FAL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Svetlana_Alexievich"
 lastUpdated: "2026-02-21"

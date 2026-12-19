@@ -6,6 +6,8 @@ death: "1995-02-14"
 nationality: "Myanmar"
 occupation: ["Prime Minister", "Political Leader", "Writer", "Buddhist Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/U_Nu_1961.PNG/800px-U_Nu_1961.PNG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AU_Nu_1961.PNG"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/U_Nu"
 lastUpdated: "2026-01-08"

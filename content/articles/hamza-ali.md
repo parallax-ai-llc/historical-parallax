@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Sweden"
 occupation: ["Gang Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Hamza_Ali_Abbasi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHamza_Ali_Abbasi.jpg"
+imageCredit: "VOA Urdu, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hamza_Ali"
 lastUpdated: "2026-02-26"

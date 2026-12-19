@@ -6,6 +6,8 @@ death: "1942-03-12"
 nationality: "English"
 occupation: ["Physicist", "Chemist", "Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/26/Wh-bragg.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWh-bragg.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_Henry_Bragg"
 lastUpdated: "2026-02-21"

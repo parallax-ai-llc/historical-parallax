@@ -6,6 +6,9 @@ occupation: ["Shoe Designer", "Fashion Icon", "Businessman"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Manolo_Blahnik"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Manolo_Blahn%C3%ADk_%282017%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Manolo_Blahn%C3%ADk_(2017).jpg"
+imageCredit: "Jindřich Nosek (NoJin), CC BY-SA 4.0"
 ---
 
 ## Summary

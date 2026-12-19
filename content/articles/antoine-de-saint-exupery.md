@@ -7,6 +7,9 @@ occupation: ["Aviator", "Author"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/72/Antoine_de_Saint-Euxpery_%281920%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Antoine_de_Saint-Euxpery_(1920).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 ---
 
 ## Summary

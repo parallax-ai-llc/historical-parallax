@@ -6,6 +6,8 @@ death: "702"
 nationality: "Silla (Korea)"
 occupation: ["Buddhist Monk", "Scholar", "Philosopher", "Temple Builder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Uisang.jpg/800px-Uisang.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AUisang.jpg"
+imageCredit: "File creator: Dohaeng; Painting author - unknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Uisang"
 lastUpdated: "2025-12-31"

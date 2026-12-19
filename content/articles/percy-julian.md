@@ -5,7 +5,9 @@ birth: "1899-04-11"
 death: "1975-04-19"
 nationality: "American"
 occupation: ["Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Percy_Lavon_Julian_%281899-1975%29_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Percy_Lavon_Julian_(1899-1975)_portrait.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Percy_Julian"
 lastUpdated: "2026-02-21"

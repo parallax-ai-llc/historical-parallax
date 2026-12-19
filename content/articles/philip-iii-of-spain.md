@@ -6,6 +6,8 @@ death: "1621-03-31"
 nationality: "Spain"
 occupation: ["King", "Monarch", "Ruler"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Philip_III_of_Spain.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APhilip_III_of_Spain.jpg"
+imageCredit: "Workshop of Frans Pourbus the Younger, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Philip_III_of_Spain"
 lastUpdated: "2025-12-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Estonian"
 occupation: ["Composer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Arvo_P%C3%A4rt.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Arvo_P%C3%A4rt.jpg"
+imageCredit: "Woesinger, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arvo_Part"
 lastUpdated: "2026-02-21"

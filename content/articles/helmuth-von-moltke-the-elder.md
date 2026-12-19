@@ -6,6 +6,8 @@ death: "1891-04-24"
 nationality: "Germany"
 occupation: ["Military Officer", "Field Marshal", "Military Strategist", "Chief of the Prussian General Staff"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Helmuth_Karl_Bernhard_von_Moltke.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHelmuth_Karl_Bernhard_von_Moltke.jpg"
+imageCredit: "Kunstverlag der Photographischen Gesellschaft Berlin, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Helmuth_von_Moltke_the_Elder"
 lastUpdated: "2025-12-27"

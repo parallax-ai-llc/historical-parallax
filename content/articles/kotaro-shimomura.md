@@ -6,6 +6,8 @@ death: "1940-01-01"
 nationality: "Japanese"
 occupation: ["Seismologist", "Geophysicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d9/Kotaro_Shimomura.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKotaro_Shimomura.jpg"
+imageCredit: "同志社, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kotaro_Shimomura"
 lastUpdated: "2026-02-21"

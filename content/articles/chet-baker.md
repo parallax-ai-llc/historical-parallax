@@ -4,6 +4,8 @@ birth: "1929-12-23"
 nationality: "American"
 occupation: ["Musician", "Trumpeter", "Singer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/73/Chet_Baker_%281955_portrait%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chet_Baker_(1955_portrait).jpg"
+imageCredit: "Distributed by Joe Glaser's Associated Booking Corporation. Photographer uncredited and unknown., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chet_Baker"
 lastUpdated: "2026-03-12"

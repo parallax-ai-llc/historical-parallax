@@ -6,6 +6,8 @@ death: "2002-01-24"
 nationality: "Lebanon"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/64/Elie_Hobeika.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AElie_Hobeika.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elie_Hobeika"
 lastUpdated: "2026-02-26"

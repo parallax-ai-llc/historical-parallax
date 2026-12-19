@@ -5,7 +5,9 @@ birth: "1894-06-25"
 death: "1989-12-28"
 nationality: "Romanian-German"
 occupation: ["Physicist", "Rocket Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Hermann_Oberth_1950s.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hermann_Oberth_1950s.jpg"
+imageCredit: "Unknown (Mondadori Publishers), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hermann_Oberth"
 lastUpdated: "2026-02-21"

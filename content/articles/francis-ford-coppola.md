@@ -5,6 +5,8 @@ birth: "1939-04-07"
 nationality: "United States"
 occupation: ["Film Director", "Screenwriter", "Producer", "Winemaker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Francis_Ford_Coppola_2011_CC.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFrancis_Ford_Coppola_2011_CC.jpg"
+imageCredit: "Gerald Geronimo at https://www.flickr.com/people/25445109@N07, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Francis_Ford_Coppola"
 lastUpdated: "2025-12-31"

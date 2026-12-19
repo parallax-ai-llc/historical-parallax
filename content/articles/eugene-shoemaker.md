@@ -5,7 +5,9 @@ birth: "1928-04-28"
 death: "1997-07-18"
 nationality: "American"
 occupation: ["Geologist", "Planetary Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/77/Eugene_Shoemaker.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Eugene_Shoemaker.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eugene_Shoemaker"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1938-09-30"
 nationality: "China"
 occupation: ["Diplomat", "Statesman", "Prime Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Tang_Shaoyi.jpg/220px-Tang_Shaoyi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATang_Shaoyi.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tang_Shaoyi"
 lastUpdated: "2025-12-20"

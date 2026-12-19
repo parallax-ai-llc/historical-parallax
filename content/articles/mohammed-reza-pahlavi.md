@@ -5,7 +5,9 @@ birth: "1919-10-26"
 death: "1980-07-27"
 nationality: "Iran"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/Mohammad_Reza_Pahlavi_1973_portrait_%284x5_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mohammad_Reza_Pahlavi_1973_portrait_(4x5_cropped).jpg"
+imageCredit: "Ghazarians, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mohammed_Reza_Pahlavi"
 lastUpdated: "2026-02-26"

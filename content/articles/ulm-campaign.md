@@ -5,7 +5,9 @@ birth: "1805-09-25"
 death: "1805-10-20"
 nationality: "Austria"
 occupation: ["Historical Event", "Battle", "Napoleonic War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8b/Charles_Th%C3%A9venin_-_Reddition_de_la_ville_d%27Ulm.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Charles_Th%C3%A9venin_-_Reddition_de_la_ville_d'Ulm.jpg"
+imageCredit: "Charles Thévenin, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ulm_Campaign"
 lastUpdated: "2026-02-21"

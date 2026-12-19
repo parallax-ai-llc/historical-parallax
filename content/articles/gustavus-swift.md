@@ -6,6 +6,8 @@ death: "1903-03-29"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Gustavus_Swift_enlarged.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gustavus_Swift_enlarged.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gustavus_Swift"
 lastUpdated: "2026-02-21"

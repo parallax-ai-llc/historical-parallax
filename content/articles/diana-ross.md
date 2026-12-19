@@ -4,6 +4,8 @@ birth: "1944-03-26"
 nationality: "American"
 occupation: ["Musician", "Singer", "Actress"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/DRossLongleat010722_%289_of_43%29_%2852189231585%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADRossLongleat010722_(9_of_43)_(52189231585)_(cropped).jpg"
+imageCredit: "Raph_PH, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diana_Ross"
 lastUpdated: "2026-03-12"

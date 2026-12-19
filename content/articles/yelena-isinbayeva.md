@@ -5,7 +5,9 @@ birth: "1982-06-03"
 death: "Unknown"
 nationality: "Russian"
 occupation: ["Athlete", "Olympic Champion", "Pole Vaulter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Yelena_Isinbayeva_by_Augustas_Didzgalvis.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yelena_Isinbayeva_by_Augustas_Didzgalvis.jpg"
+imageCredit: "Augustas Didžgalvis, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yelena_Isinbayeva"
 lastUpdated: "2026-02-26"

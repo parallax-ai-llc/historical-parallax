@@ -6,6 +6,9 @@ occupation: ["Author", "Podcaster", "Entrepreneur"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tim_Ferriss"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/78/Tim_Ferriss.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tim_Ferriss.jpg"
+imageCredit: "Todd White, CC BY-SA 4.0"
 ---
 
 ## Summary

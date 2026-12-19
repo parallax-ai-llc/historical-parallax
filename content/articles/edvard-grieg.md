@@ -6,6 +6,8 @@ death: "1907-09-04"
 nationality: "Norwegian"
 occupation: ["Composer", "Pianist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Edvard_Grieg_portrait_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Edvard_Grieg_portrait_(cropped).jpg"
+imageCredit: "Bergen Public Library Norway from Bergen, Norway, No restrictions"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edvard_Grieg"
 lastUpdated: "2026-02-21"

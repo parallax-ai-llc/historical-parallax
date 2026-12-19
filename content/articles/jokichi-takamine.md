@@ -5,7 +5,9 @@ birth: "1854-11-03"
 death: "1922-07-22"
 nationality: "Japanese-American"
 occupation: ["Chemist", "Pharmacologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jokichi_Takamine.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jokichi_Takamine.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jokichi_Takamine"
 lastUpdated: "2026-02-21"

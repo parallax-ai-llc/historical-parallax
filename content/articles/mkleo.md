@@ -6,6 +6,9 @@ occupation: ["Esports Player", "Smash Bros Pro", "Content Creator"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/MkLeo"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/38/MKLeo_at_Frostbite_2020_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:MKLeo_at_Frostbite_2020_(cropped).jpg"
+imageCredit: "Matt Schmucker (@mtschmucker), CC BY-SA 4.0"
 ---
 
 ## Summary

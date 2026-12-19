@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korea"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Leechoonjae.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALeechoonjae.png"
+imageCredit: "14F 일사에프, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Choon-jae"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1962-02-24"
 nationality: "China"
 occupation: ["Philosopher", "Essayist", "Literary Scholar", "Diplomat", "University President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Hu_Shih.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHu_Shih.jpg"
+imageCredit: "Unknown; scanned by 天竺鼠, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hu_Shih"
 lastUpdated: "2026-01-07"

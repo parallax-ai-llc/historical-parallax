@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Thailand"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/51/Tanin2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATanin2011.jpg"
+imageCredit: "thaigov, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thanin_Kraivichien"
 lastUpdated: "2026-02-26"

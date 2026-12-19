@@ -6,6 +6,8 @@ death: "1912-02-10"
 nationality: "England"
 occupation: ["Surgeon", "Medical Scientist", "Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Joseph_Lister_1902.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJoseph_Lister_1902.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Lister"
 lastUpdated: "2025-12-28"

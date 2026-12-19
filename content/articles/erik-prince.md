@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Arms Dealer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Erik_Prince_%2854359572482%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AErik_Prince_(54359572482)_(cropped).jpg"
+imageCredit: "Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Erik_Prince"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1705-09-21"
 death: "1739-04-07"
 nationality: "England"
 occupation: ["Highwayman", "Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Dick_turpin_jumping_hornsey_tollgate.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dick_turpin_jumping_hornsey_tollgate.jpg"
+imageCredit: "George Cruikshank; the book was written by William Harrison Ainsworth, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dick_Turpin"
 lastUpdated: "2026-02-21"

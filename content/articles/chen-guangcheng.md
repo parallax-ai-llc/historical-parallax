@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "China"
 occupation: ["Dissident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Chen_Guangcheng_at_US_Embassy_May_1%2C_2012.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChen_Guangcheng_at_US_Embassy_May_1%2C_2012.jpg"
+imageCredit: "U.S. Department of State from United States, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chen_Guangcheng"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "British"
 occupation: ["Athlete", "Olympic Champion", "Middle-Distance Runner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/06/SteveOvett.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASteveOvett.jpg"
+imageCredit: "Jeremy Gilbert aka Canada Jack, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Steve_Ovett"
 lastUpdated: "2026-02-26"

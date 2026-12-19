@@ -5,7 +5,9 @@ birth: "1949-01-24"
 death: "Unknown"
 nationality: "Uzbekistan"
 occupation: ["Security Criminal", "Human Rights Violator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b9/Zakir_Almatov.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zakir_Almatov.jpg"
+imageCredit: "NOC of Uzbekistan, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zokir_Almatov"
 lastUpdated: "2026-02-26"

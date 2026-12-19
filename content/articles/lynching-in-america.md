@@ -5,7 +5,9 @@ birth: "1877-01-01"
 death: "1950-01-01"
 nationality: "United States"
 occupation: ["Historical Crime"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Lynching-1889.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lynching-1889.jpg"
+imageCredit: "Horgan, J. (John), Jr., 1858-1926, photographer [2], Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lynching_in_America"
 lastUpdated: "2026-02-26"

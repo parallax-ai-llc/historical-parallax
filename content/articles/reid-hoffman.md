@@ -6,6 +6,8 @@ birth: "1967-08-05"
 nationality: American
 occupation: ["Entrepreneur", "Venture Capitalist", "Author", "Podcaster"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Reid_Hoffman_%287982126507%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AReid_Hoffman_(7982126507).jpg"
+imageCredit: "JD Lasica from Pleasanton, CA, US, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Reid_Hoffman"
 lastUpdated: "2026-12-19"

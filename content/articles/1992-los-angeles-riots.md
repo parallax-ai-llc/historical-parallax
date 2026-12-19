@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/65/LA_Riots_-_aftermath_%28159598182%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALA_Riots_-_aftermath_(159598182).jpg"
+imageCredit: "Mick Taylor from Portland, USA, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/1992_Los_Angeles_Riots"
 lastUpdated: "2026-02-26"

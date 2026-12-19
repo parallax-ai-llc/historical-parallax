@@ -6,6 +6,8 @@ death: "1912-01-01"
 nationality: "Tibetan"
 occupation: ["Philosopher", "Scholar", "Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e7/MiphamNew.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMiphamNew.jpg"
+imageCredit: "Adam, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mipham_Rinpoche"
 lastUpdated: "2026-02-21"

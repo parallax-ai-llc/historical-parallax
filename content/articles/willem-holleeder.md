@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Netherlands"
 occupation: ["Crime Boss", "Kidnapper"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/db/Willem_Holleeder_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWillem_Holleeder_(cropped).jpg"
+imageCredit: "Rob Bogaerts for Anefo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Willem_Holleeder"
 lastUpdated: "2026-02-26"

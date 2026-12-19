@@ -6,6 +6,8 @@ death: "1975-02-25"
 nationality: "American"
 occupation: ["Religious Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/72/Elijah_Muhammad_NYWTS-2_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AElijah_Muhammad_NYWTS-2_(3x4_cropped).jpg"
+imageCredit: "New York World-Telegram and the Sun staff photographer: Wolfson, Stanley, photographer., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elijah_Muhammad"
 lastUpdated: "2026-02-21"

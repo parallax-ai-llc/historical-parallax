@@ -5,7 +5,9 @@ birth: "1923-05-05"
 death: "2017-08-08"
 nationality: "Canadian-American"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b6/Cathleen_S_Morawetz.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Cathleen_S_Morawetz.jpg"
+imageCredit: "Wikiijohn, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cathleen_Morawetz"
 lastUpdated: "2026-02-21"

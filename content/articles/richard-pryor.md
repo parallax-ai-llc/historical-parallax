@@ -7,6 +7,9 @@ occupation: ["Comedian", "Actor", "Writer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Pryor"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/64/Richard_Pryor_The_Midnight_Show_in_April_1974.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Richard_Pryor_The_Midnight_Show_in_April_1974.png"
+imageCredit: "NBC Television, Public domain"
 ---
 
 ## Summary

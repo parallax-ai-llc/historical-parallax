@@ -7,6 +7,9 @@ occupation: ["Linguist", "Semiotician"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ferdinand_de_Saussure"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/69/Ferdinand_de_Saussure_by_Jullien_Restored.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ferdinand_de_Saussure_by_Jullien_Restored.png"
+imageCredit: "\"F. Jullien Genève\", maybe Frank-Henri Jullien (1882–1938), CC BY-SA 4.0"
 ---
 
 ## Summary

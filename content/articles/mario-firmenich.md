@@ -5,7 +5,9 @@ birth: "1948-07-02"
 death: "Unknown"
 nationality: "Argentina"
 occupation: ["Guerrilla Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/66/Mario_Eduardo_Firmenich.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mario_Eduardo_Firmenich.png"
+imageCredit: "Eduardo Montes-Bradley, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mario_Firmenich"
 lastUpdated: "2026-02-26"

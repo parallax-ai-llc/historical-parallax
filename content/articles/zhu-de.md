@@ -6,6 +6,8 @@ death: "1976-07-06"
 nationality: "China"
 occupation: ["Military Commander", "Revolutionary Leader", "Statesman", "Marshal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Zhu_De.jpg/220px-Zhu_De.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AZhu_De.jpg"
+imageCredit: "​《新华社》记者 齐观山, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhu_De"
 lastUpdated: "2025-12-27"

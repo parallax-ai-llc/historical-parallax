@@ -6,6 +6,8 @@ death: "1790-07-17"
 nationality: "Scotland"
 occupation: ["Economist", "Philosopher", "Professor", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Adam_Smith_The_Muir_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAdam_Smith_The_Muir_portrait.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adam_Smith"
 lastUpdated: "2025-12-29"

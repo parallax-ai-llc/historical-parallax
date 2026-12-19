@@ -6,6 +6,9 @@ occupation: ["Footballer", "Goalkeeper", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gianluigi_Buffon"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Norway_Italy_-_June_2025_A_44_%28Gianluigi_Buffon%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_A_44_(Gianluigi_Buffon).jpg"
+imageCredit: "MichaelEmilio, CC BY 4.0"
 ---
 
 ## Summary

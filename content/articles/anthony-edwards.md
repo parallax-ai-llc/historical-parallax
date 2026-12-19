@@ -6,6 +6,9 @@ occupation: ["Basketball Player", "Athlete", "Shooting Guard"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anthony_Edwards_(basketball)"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Anthony_Edwards_Argentina_v_Egypt_7_July_2026-069_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Anthony_Edwards_Argentina_v_Egypt_7_July_2026-069_(cropped).jpg"
+imageCredit: "Bryan Berlin, CC BY-SA 4.0"
 ---
 
 ## Summary

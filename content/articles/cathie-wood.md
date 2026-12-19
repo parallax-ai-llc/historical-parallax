@@ -5,7 +5,9 @@ birth: "1955-11-26"
 death: "Unknown"
 nationality: "American"
 occupation: ["Investor", "Entrepreneur"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/44/Cathie_Wood_ARK_Invest_Photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Cathie_Wood_ARK_Invest_Photo.jpg"
+imageCredit: "Caroline Wood, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cathie_Wood"
 lastUpdated: "2026-02-21"

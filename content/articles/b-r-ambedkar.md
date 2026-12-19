@@ -7,6 +7,8 @@ nationality: "India"
 occupation:
   ["Jurist", "Economist", "Social Reformer", "Political Leader", "Politician", "Constitutional Architect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Dr._Bhimrao_Ambedkar.jpg/800px-Dr._Bhimrao_Ambedkar.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADr._Bhimrao_Ambedkar.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/B._R._Ambedkar"
 aliases: ["br-ambedkar"]

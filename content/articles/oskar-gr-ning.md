@@ -6,6 +6,8 @@ death: "2018-03-09"
 nationality: "Germany"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c2/Oskar_Gr%C3%B6ning_SS-Rottenf%C3%BChrer.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOskar_Gr%C3%B6ning_SS-Rottenf%C3%BChrer.png"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oskar_Gr%C3%B6ning"
 lastUpdated: "2026-02-26"

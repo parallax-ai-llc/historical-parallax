@@ -6,6 +6,8 @@ death: "2017-11-19"
 nationality: "United States"
 occupation: ["Cult Leader", "Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/59/Manson1968.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AManson1968.jpg"
+imageCredit: "California Department of Corrections and Rehabilitation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Manson"
 lastUpdated: "2026-02-21"

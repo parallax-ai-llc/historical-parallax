@@ -6,6 +6,9 @@ occupation: ["Author", "Novelist", "Screenwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_R._R._Martin"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/George_R._R._Martin_%2854743316729%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:George_R._R._Martin_(54743316729)_(cropped).jpg"
+imageCredit: "Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 4.0"
 ---
 
 ## Summary

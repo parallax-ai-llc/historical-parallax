@@ -6,6 +6,8 @@ death: "living"
 nationality: "Indian-American"
 occupation: ["Computer Architect", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Ajay_Bhatt_at_Intel_ISEF.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAjay_Bhatt_at_Intel_ISEF.jpg"
+imageCredit: "LepVektor (Uploads), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ajay_Bhatt"
 lastUpdated: "2026-02-21"

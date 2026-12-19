@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Swedish"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/78/Carleson_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACarleson_cropped.jpg"
+imageCredit: "Per Norbäck, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lennart_Carleson"
 lastUpdated: "2026-02-21"

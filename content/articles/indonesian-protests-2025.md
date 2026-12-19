@@ -6,6 +6,8 @@ death: "2025-09-09"
 nationality: "Indonesia"
 occupation: ["Political Protest", "Civil Unrest"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/26/Unjuk_rasa_di_Yogyakarta_pada_01_September_2025_I_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AUnjuk_rasa_di_Yogyakarta_pada_01_September_2025_I_(cropped).jpg"
+imageCredit: "Meniirtjakarintan, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/August_2025_Indonesian_protests"
 lastUpdated: "2026-10-02"

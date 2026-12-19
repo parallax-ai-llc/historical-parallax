@@ -7,6 +7,9 @@ occupation: ["Comedian", "Civil Rights Activist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dick_Gregory"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Dick_Gregory.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dick_Gregory.jpg"
+imageCredit: "Herman Hiller, World Telegram staff photographer, Public domain"
 ---
 
 ## Summary

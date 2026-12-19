@@ -5,7 +5,9 @@ birth: "1947-08-15"
 death: "1947-08-15"
 nationality: "India"
 occupation: ["Historical Event", "Social Movement", "Independence"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/29/A_still_of_Red_Fort%2C_during_the_62nd_Independence_Day_celebrations%2C_in_Delhi_on_August_15%2C_2008.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:A_still_of_Red_Fort%2C_during_the_62nd_Independence_Day_celebrations%2C_in_Delhi_on_August_15%2C_2008.jpg"
+imageCredit: "Ministry of Defence, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Indian_Independence_Day"
 lastUpdated: "2026-02-21"

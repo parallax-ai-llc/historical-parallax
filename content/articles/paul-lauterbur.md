@@ -6,6 +6,8 @@ death: "2007-03-27"
 nationality: "American"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/Paul_Lauterbur_2003_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaul_Lauterbur_2003_cropped.jpg"
+imageCredit: "Bush6NobelLaureates.jpg: Tina Hager derivative work: Elinnea, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Lauterbur"
 lastUpdated: "2026-02-21"

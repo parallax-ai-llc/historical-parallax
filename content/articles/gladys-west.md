@@ -5,7 +5,9 @@ birth: "1930-01-01"
 death: "living"
 nationality: "American"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/181206-F-DT527-087_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:181206-F-DT527-087_(cropped).jpg"
+imageCredit: "Adrian Cadiz, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gladys_West"
 lastUpdated: "2026-02-21"

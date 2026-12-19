@@ -7,6 +7,9 @@ occupation: ["Comedian"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mort_Sahl"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mort_Sahl_-1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mort_Sahl_-1.jpg"
+imageCredit: "NBC Television, Public domain"
 ---
 
 ## Summary

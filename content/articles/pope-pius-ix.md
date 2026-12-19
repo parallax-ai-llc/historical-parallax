@@ -6,6 +6,8 @@ death: "1878-02-07"
 nationality: "Italy"
 occupation: ["Pope", "Religious Leader", "Bishop"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Portrait_Pope_Pio_ix.PNG/1200px-Portrait_Pope_Pio_ix.PNG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_Pope_Pio_ix.PNG"
+imageCredit: "Giovanni Orsi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pope_Pius_IX"
 lastUpdated: "2025-12-31"

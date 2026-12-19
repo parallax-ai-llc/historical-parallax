@@ -5,7 +5,9 @@ birth: "1960-02-29"
 death: "2013-06-07"
 nationality: "United States"
 occupation: ["Serial Killer", "Rapist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Richard_Ramirez_1984_mug_shot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Richard_Ramirez_1984_mug_shot.jpg"
+imageCredit: "Los Angeles Police Department, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Ramirez"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1949-03-10"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Investor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/BarbaraCorcoran2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:BarbaraCorcoran2023.jpg"
+imageCredit: "Philip Romano, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Barbara_Corcoran"
 lastUpdated: "2026-02-21"

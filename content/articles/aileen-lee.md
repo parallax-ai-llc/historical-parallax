@@ -5,7 +5,9 @@ birth: "1970-01-01"
 death: "Unknown"
 nationality: "American"
 occupation: ["Investor", "Entrepreneur"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Aileen_Lee.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Aileen_Lee.jpg"
+imageCredit: "TechCrunch, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aileen_Lee"
 lastUpdated: "2026-02-21"

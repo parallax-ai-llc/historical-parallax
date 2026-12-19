@@ -6,6 +6,9 @@ occupation: ["DJ", "Producer", "Songwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fred_Again"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/31/FredAgainCPBowl100825-21_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:FredAgainCPBowl100825-21_(cropped).jpg"
+imageCredit: "Raph_PH, CC BY 4.0"
 ---
 
 ## Summary

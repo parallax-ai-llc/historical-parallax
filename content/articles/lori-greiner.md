@@ -5,7 +5,9 @@ birth: "1969-12-09"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/LoriGrenier2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:LoriGrenier2023.jpg"
+imageCredit: "Philip Romano, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lori_Greiner"
 lastUpdated: "2026-02-21"

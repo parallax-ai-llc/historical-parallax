@@ -5,7 +5,9 @@ birth: "1941-06-22"
 death: "1941-12-05"
 nationality: "Soviet Union"
 occupation: ["Historical Event", "Battle", "World War II"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Operation_Barbarossa_collage.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Operation_Barbarossa_collage.jpg"
+imageCredit: "Bundesarchiv, Bild 146-1974-099-19 / Kempe / CC-BY-SA 3.0 Samaryi Guraryi / Самарий Гурарий Ustinov / Александр Устинов, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Operation_Barbarossa"
 lastUpdated: "2026-02-21"

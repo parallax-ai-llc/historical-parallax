@@ -6,6 +6,8 @@ death: "1559-01-25"
 nationality: "Denmark"
 occupation: ["Historical Criminal", "Tyrant"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Lucas_Cranach_%28I%29_-_Bildnis_Christians_II.%2C_K%C3%B6nig_von_D%C3%A4nemark_%28MbK%2C_Leipzig%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALucas_Cranach_(I)_-_Bildnis_Christians_II.%2C_K%C3%B6nig_von_D%C3%A4nemark_(MbK%2C_Leipzig).jpg"
+imageCredit: "Lucas Cranach the Elder, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Christian_II_of_Denmark"
 lastUpdated: "2026-02-26"

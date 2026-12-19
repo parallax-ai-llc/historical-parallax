@@ -6,6 +6,8 @@ death: "1996-04-21"
 nationality: "Russia"
 occupation: ["Separatist Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Dzhokhar_Dudayev_%28black_background%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADzhokhar_Dudayev_(black_background).jpg"
+imageCredit: "Dmitry Borko, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dzokhar_Dudayev"
 lastUpdated: "2026-02-26"

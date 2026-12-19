@@ -6,6 +6,9 @@ occupation: ["YouTuber", "Chemist", "Science Communicator"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/NileRed"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Nigel_Braun_at_Open_Sauce_2026_Industry_Day.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nigel_Braun_at_Open_Sauce_2026_Industry_Day.jpg"
+imageCredit: "Tessa Bury, CC BY 4.0"
 ---
 
 ## Summary

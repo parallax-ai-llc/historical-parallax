@@ -5,7 +5,9 @@ birth: "1929-08-08"
 death: "2018-04-29"
 nationality: "Bolivia"
 occupation: ["Dictator", "Drug Trafficker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/LuisGarc%C3%ADaMeza1980.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:LuisGarc%C3%ADaMeza1980.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luis_Garc%C3%ADa_Meza"
 lastUpdated: "2026-02-26"

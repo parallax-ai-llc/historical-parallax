@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Spy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Christopher-Boyce-mugshot15.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChristopher-Boyce-mugshot15.jpg"
+imageCredit: "US Marshals Service, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Christopher_Boyce"
 lastUpdated: "2026-02-26"

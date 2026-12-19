@@ -5,7 +5,9 @@ birth: "1936-10-20"
 death: "Unknown"
 nationality: "Chinese"
 occupation: ["Pulmonologist", "Epidemiologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/de/Zhong_Nanshan_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zhong_Nanshan_(cropped).jpg"
+imageCredit: "东方(美國之音記者), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhong_Nanshan"
 lastUpdated: "2026-02-21"

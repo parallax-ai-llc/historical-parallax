@@ -5,7 +5,9 @@ birth: "1990-01-01"
 death: "Unknown"
 nationality: "International"
 occupation: ["Ongoing Crime"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Coal_mine_in_Dhanbad%2C_India.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Coal_mine_in_Dhanbad%2C_India.jpg"
+imageCredit: "https://www.flickr.com/photos/94088966@N00/182619562/, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Timber_Mafia"
 lastUpdated: "2026-02-26"

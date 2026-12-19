@@ -5,7 +5,9 @@ birth: "0260-01-01"
 death: "0260-01-01"
 nationality: "China"
 occupation: ["Historical Event", "Battle", "Ancient War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Battle_of_Changping.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Battle_of_Changping.png"
+imageCredit: "SY, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Changping"
 lastUpdated: "2026-02-21"

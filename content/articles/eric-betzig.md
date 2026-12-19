@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Eric_Betzig_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEric_Betzig_(cropped).jpg"
+imageCredit: "Ecole polytechnique Université Paris-Saclay, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eric_Betzig"
 lastUpdated: "2026-02-26"

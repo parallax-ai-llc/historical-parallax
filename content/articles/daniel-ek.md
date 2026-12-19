@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Swedish"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/39/Daniel_Ek_EC_2025_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADaniel_Ek_EC_2025_(cropped).jpg"
+imageCredit: "Lukasz Kobus/European Commission, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daniel_Ek"
 lastUpdated: "2026-12-19"

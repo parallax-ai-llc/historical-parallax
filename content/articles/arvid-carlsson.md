@@ -6,6 +6,8 @@ death: "2018-06-29"
 nationality: "Swedish"
 occupation: ["Neuropharmacologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/85/Arvid_Carlsson_2011a_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Arvid_Carlsson_2011a_(3x4_cropped).jpg"
+imageCredit: "Vogler, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arvid_Carlsson"
 lastUpdated: "2026-12-19"

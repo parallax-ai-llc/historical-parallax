@@ -5,7 +5,9 @@ birth: "1890-08-05"
 death: "1977-08-23"
 nationality: "Russian-American"
 occupation: ["Sculptor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a2/NaumGabo1957.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:NaumGabo1957.jpg"
+imageCredit: "Herbert Behrens (ANEFO), CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Naum_Gabo"
 lastUpdated: "2026-02-21"

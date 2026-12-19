@@ -5,7 +5,9 @@ birth: "1925-01-01"
 death: "2003-08-16"
 nationality: "Uganda"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Idi_Amin_at_UN_%28United_Nations%2C_New_York%29_gtfy.00132_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Idi_Amin_at_UN_(United_Nations%2C_New_York)_gtfy.00132_(cropped).jpg"
+imageCredit: "Bernard Gotfryd, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Idi_Amin_Dada"
 lastUpdated: "2026-02-26"

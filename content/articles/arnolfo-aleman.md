@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Nicaragua"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/65/Roma_-_Basilica_di_Santa_Cecilia_in_Trastevere_-_2023-09-10_22-00-42_001.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Roma_-_Basilica_di_Santa_Cecilia_in_Trastevere_-_2023-09-10_22-00-42_001.JPG"
+imageCredit: "Rita batacchi, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arnolfo_Aleman"
 lastUpdated: "2026-02-26"

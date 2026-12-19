@@ -5,7 +5,9 @@ birth: "1534-01-01"
 death: "1572-08-05"
 nationality: "Ottoman Jewish"
 occupation: ["Rabbi", "Kabbalist", "Mystic"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/22/%D7%A8%D7%91%D7%99_%D7%9E%D7%A9%D7%94.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:%D7%A8%D7%91%D7%99_%D7%9E%D7%A9%D7%94.JPG"
+imageCredit: "Louski1, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Isaac_Luria"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1963-11-24"
 nationality: "United States"
 occupation: ["Assassin"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Lee_Harvey_Oswald_1963.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALee_Harvey_Oswald_1963.jpg"
+imageCredit: "Dallas Police; Warren Commission, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Harvey_Oswald"
 lastUpdated: "2026-02-21"

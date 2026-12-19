@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Germany"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/HalleSynagoge_01.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHalleSynagoge_01.JPG"
+imageCredit: "Allexkoch, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2019_Halle_Synagogue_Shooting"
 lastUpdated: "2026-02-26"

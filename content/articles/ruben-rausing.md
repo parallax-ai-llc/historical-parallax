@@ -6,6 +6,8 @@ death: "1983-08-10"
 nationality: "Swedish"
 occupation: ["Entrepreneur", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Rausing384_147506a.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rausing384_147506a.jpg"
+imageCredit: "C.A. Raasum, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ruben_Rausing"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1994-04-26"
 nationality: "Korean/Japanese"
 occupation: ["Martial Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6f/Masutatsu_Oyama_karate.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Masutatsu_Oyama_karate.jpg"
+imageCredit: "日本スポーツ出版社, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mas_Oyama"
 lastUpdated: "2026-02-26"

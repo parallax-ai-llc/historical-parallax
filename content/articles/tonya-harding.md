@@ -5,7 +5,9 @@ birth: "1970-11-12"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Sports Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/db/Tonya_Harding_2006_crop.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tonya_Harding_2006_crop.png"
+imageCredit: "bobgo29, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tonya_Harding"
 lastUpdated: "2026-02-26"

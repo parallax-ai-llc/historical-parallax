@@ -6,6 +6,8 @@ death: "1820-02-03"
 nationality: "Vietnam"
 occupation: ["Emperor", "Military Commander", "Statesman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Emperor_Gia_Long.jpg/800px-Emperor_Gia_Long.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmperor_Gia_Long.jpg"
+imageCredit: "Unknown authorUnknown author, restored by Nguyễn Phước Vĩnh Khánh ([1]), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gia_Long"
 lastUpdated: "2026-01-08"

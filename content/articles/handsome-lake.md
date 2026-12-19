@@ -6,6 +6,8 @@ death: "1815-08-10"
 nationality: "Seneca (American)"
 occupation: ["Prophet", "Religious Founder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Handsome_Lake_cropped_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHandsome_Lake_cropped_portrait.jpg"
+imageCredit: "Jesse Cornplanter, No restrictions"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Handsome_Lake"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1941-03-13"
 death: "2008-08-09"
 nationality: "Palestinian"
 occupation: ["Poet"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2a/MahmoudDarwish.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:MahmoudDarwish.jpg"
+imageCredit: "Amer Shomali, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mahmoud_Darwish"
 lastUpdated: "2026-02-21"

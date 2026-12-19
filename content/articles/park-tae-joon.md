@@ -6,6 +6,8 @@ death: "2011-12-13"
 nationality: "Korean"
 occupation: ["Military officer", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/51/Taejoon_Park_-_Paris_Olympics_2024_%282%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATaejoon_Park_-_Paris_Olympics_2024_(2)_(cropped).jpg"
+imageCredit: "Nicolas22g, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Park_Tae-joon"
 lastUpdated: "2026-02-21"

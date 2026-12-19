@@ -6,6 +6,8 @@ death: "1924-05-20"
 nationality: "Mongolia"
 occupation: ["Monarch", "Buddhist Leader", "Spiritual Leader", "Head of State"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Bogd_Khan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABogd_Khan.jpg"
+imageCredit: "Marzan Sharav, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bogd_Khan"
 lastUpdated: "2026-01-08"

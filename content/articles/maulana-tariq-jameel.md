@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Pakistani"
 occupation: ["Preacher", "Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Maulana_Tariq_Jamil.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Maulana_Tariq_Jamil.png"
+imageCredit: "Lahore News HD, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maulana_Tariq_Jameel"
 lastUpdated: "2026-02-21"

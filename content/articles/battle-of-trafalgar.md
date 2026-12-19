@@ -5,7 +5,9 @@ birth: "1805-10-21"
 death: "1805-10-21"
 nationality: "Europe"
 occupation: ["Historical Event", "Battle", "Naval Battle"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/88/The_Battle_of_Trafalgar_by_William_Clarkson_Stanfield.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:The_Battle_of_Trafalgar_by_William_Clarkson_Stanfield.jpg"
+imageCredit: "Clarkson Frederick Stanfield, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
 lastUpdated: "2026-02-21"

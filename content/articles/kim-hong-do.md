@@ -6,6 +6,8 @@ death: "1806-01-01"
 nationality: "Korean"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/93/Kim_Hongdo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKim_Hongdo.jpg"
+imageCredit: "Kim Hong-do, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Hong-do"
 lastUpdated: "2026-02-21"

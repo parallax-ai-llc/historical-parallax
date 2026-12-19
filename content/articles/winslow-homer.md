@@ -5,7 +5,9 @@ birth: "1836-02-24"
 death: "1910-09-29"
 nationality: "American"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Winslow_Homer_by_Sarony.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Winslow_Homer_by_Sarony.jpeg"
+imageCredit: "Napoleon Sarony, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Winslow_Homer"
 lastUpdated: "2026-02-21"

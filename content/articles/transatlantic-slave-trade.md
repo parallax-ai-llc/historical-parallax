@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "International"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Slave_Auction_Ad.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Slave_Auction_Ad.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Transatlantic_Slave_Trade"
 lastUpdated: "2026-02-26"

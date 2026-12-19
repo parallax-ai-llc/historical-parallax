@@ -6,6 +6,8 @@ death: "1986-06-14"
 nationality: "Argentina"
 occupation: ["Writer", "Poet", "Essayist", "Librarian", "Literary Critic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cf/Jorge_Luis_Borges_1951%2C_by_Grete_Stern.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJorge_Luis_Borges_1951%2C_by_Grete_Stern.jpg"
+imageCredit: "Grete Stern, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jorge_Luis_Borges"
 lastUpdated: "2025-12-30"

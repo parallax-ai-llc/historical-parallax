@@ -6,7 +6,9 @@ birth: "1947-05-02"
 death: "living"
 nationality: "British"
 occupation: ["Inventor", "Industrial Designer", "Entrepreneur"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Sir_James_Dyson_CBE_FREng_FRS.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sir_James_Dyson_CBE_FREng_FRS.jpg"
+imageCredit: "Royal Society uploader, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Dyson"
 lastUpdated: "2026-12-19"

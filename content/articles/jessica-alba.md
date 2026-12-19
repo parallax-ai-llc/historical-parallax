@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Actress"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/81/Jessica_Alba_-_Los_Angeles_Comic_Con_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJessica_Alba_-_Los_Angeles_Comic_Con_2025.jpg"
+imageCredit: "Kevin Paul, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jessica_Alba"
 lastUpdated: "2026-02-21"

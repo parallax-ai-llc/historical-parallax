@@ -5,7 +5,9 @@ birth: "1997-01-01"
 death: "Unknown"
 nationality: "United States"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/17/Blackwater_PMC_logo.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Blackwater_PMC_logo.svg"
+imageCredit: "Jalapeño, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Blackwater_USA"
 lastUpdated: "2026-02-26"

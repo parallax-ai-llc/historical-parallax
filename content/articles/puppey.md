@@ -6,6 +6,9 @@ occupation: ["Esports Player", "Dota 2 Pro", "Team Captain"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Puppey"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/34/The_International_2018_%2843509512714%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:The_International_2018_(43509512714).jpg"
+imageCredit: "Dota 2 The International, CC BY 2.0"
 ---
 
 ## Summary

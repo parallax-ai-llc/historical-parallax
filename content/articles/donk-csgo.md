@@ -6,6 +6,9 @@ occupation: ["Esports Player", "CS2 Pro", "Rifler"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Donk_(gamer)"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Team_spirit_19.01.202531303_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Team_spirit_19.01.202531303_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_(cropped).jpg"
+imageCredit: "TS.BigFARGO, CC BY-SA 4.0"
 ---
 
 ## Summary

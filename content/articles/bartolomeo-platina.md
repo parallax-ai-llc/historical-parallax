@@ -5,7 +5,9 @@ birth: "1421-01-01"
 death: "1481-09-21"
 nationality: "Italian"
 occupation: ["Humanist", "Vatican Librarian", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Portret_van_Bartholomeus_Platina_Bartolomeus_Platina_%28titel_op_object%29%2C_RP-P-1909-4347.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portret_van_Bartholomeus_Platina_Bartolomeus_Platina_(titel_op_object)%2C_RP-P-1909-4347.jpg"
+imageCredit: "Rijksmuseum, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bartolomeo_Platina"
 lastUpdated: "2026-02-21"

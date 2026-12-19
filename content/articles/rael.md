@@ -5,6 +5,8 @@ birth: "1946-09-30"
 nationality: "France"
 occupation: ["Religious Leader", "Founder of Raëlism", "Journalist", "Singer", "Racing Driver"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Claude_Vorilhon_%28Ra%C3%ABl%29_%28Santa_Maria_Times%2C_1978%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AClaude_Vorilhon_(Ra%C3%ABl)_(Santa_Maria_Times%2C_1978).jpg"
+imageCredit: "Times photo by Ed Beitiks, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ra%C3%ABl"
 lastUpdated: "2026-12-19"

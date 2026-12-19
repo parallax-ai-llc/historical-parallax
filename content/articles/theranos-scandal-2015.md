@@ -7,6 +7,8 @@ coordinates: [-122.1430, 37.4419]
 category: ["Fraud", "Tech", "Silicon Valley", "Startup"]
 outcome: "$9 billion valuation to zero; Holmes convicted"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Elizabeth_Holmes_2014.jpg/800px-Elizabeth_Holmes_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AElizabeth_Holmes_2014.jpg"
+imageCredit: "Photo by Max Morse for TechCrunch TechCrunch, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theranos"
 lastUpdated: "2025-12-22"

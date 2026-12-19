@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Bulgarian-American"
 occupation: ["Entrepreneur", "Fintech"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Portrait_of_Vlad_Tenev.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_Vlad_Tenev.jpg"
+imageCredit: "Pierce Larick, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vlad_Tenev"
 lastUpdated: "2026-02-21"

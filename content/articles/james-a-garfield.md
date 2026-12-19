@@ -6,6 +6,8 @@ death: "1881-09-19"
 nationality: "United States"
 occupation: ["President", "Politician", "Union Army General", "Lawyer", "Educator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/James_Abram_Garfield%2C_photo_portrait_seated.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJames_Abram_Garfield%2C_photo_portrait_seated.jpg"
+imageCredit: "Unknown; part of Brady-Handy Photograph Collection., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_A._Garfield"
 lastUpdated: "2025-12-20"

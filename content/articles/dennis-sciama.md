@@ -5,7 +5,9 @@ birth: "1926-11-18"
 death: "1999-12-18"
 nationality: "British"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Dennis_W._Sciama_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dennis_W._Sciama_(cropped).jpg"
+imageCredit: "Rights NRAO/AUI/NSF Photographer Woodruff T. Sullivan III Photo Credit NRAO/AUI Archives, Sullivan Collection, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dennis_Sciama"
 lastUpdated: "2026-02-21"

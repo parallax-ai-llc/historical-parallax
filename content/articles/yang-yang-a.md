@@ -5,7 +5,9 @@ birth: "1976-08-24"
 death: "Unknown"
 nationality: "Chinese"
 occupation: ["Athlete", "Olympic Champion", "Short Track Speed Skater"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/01/25th_Laureus_World_Sports_Awards_-_Yang_Yang_-_240421_153852.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Yang_Yang_-_240421_153852.jpg"
+imageCredit: "Barcex, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yang_Yang_(A)"
 lastUpdated: "2026-02-26"

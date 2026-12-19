@@ -5,7 +5,9 @@ birth: "1592-08-14"
 death: "1592-08-14"
 nationality: "Korea"
 occupation: ["Historical Event", "Battle", "Naval Battle"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/26/Documentary_painting_of_the_Battle_of_Hansan_Island.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Documentary_painting_of_the_Battle_of_Hansan_Island.jpg"
+imageCredit: "War Memorial of Korea Open Archives, KOGL Type 1"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Hansando"
 lastUpdated: "2026-02-21"

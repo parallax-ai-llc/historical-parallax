@@ -6,6 +6,8 @@ death: "1968-04-01"
 nationality: "Soviet"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Landau.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALandau.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lev_Landau"
 lastUpdated: "2026-02-21"

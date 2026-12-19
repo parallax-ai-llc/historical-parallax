@@ -6,7 +6,9 @@ location: "Utoya Island, Norway"
 coordinates: [10.53, 60.02]
 category: ["Terrorism", "Norway"]
 outcome: "69 killed on island (77 total with Oslo bombing)"
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/06/Oslo_view_of_city_after_July_2011_bombing.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Oslo_view_of_city_after_July_2011_bombing.jpg"
+imageCredit: "User:N.Andersen, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2011_Norway_attacks"
 lastUpdated: "2026-02-26"

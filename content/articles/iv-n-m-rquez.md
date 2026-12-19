@@ -5,7 +5,9 @@ birth: "1955-09-29"
 death: "Unknown"
 nationality: "Colombia"
 occupation: ["Rebel Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b9/Ivan-Marquez-GoraHerria.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ivan-Marquez-GoraHerria.jpg"
+imageCredit: "Sortu, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Iv%C3%A1n_M%C3%A1rquez"
 lastUpdated: "2026-02-26"

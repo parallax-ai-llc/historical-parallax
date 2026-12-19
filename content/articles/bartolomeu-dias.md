@@ -5,7 +5,9 @@ birth: "1450-01-01"
 death: "1500-05-29"
 nationality: "Portuguese"
 occupation: ["Explorer", "Navigator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Bartolomeu_Dias%2C_South_Africa_House_%28cut%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bartolomeu_Dias%2C_South_Africa_House_(cut).JPG"
+imageCredit: "Bartolomeu_Dias,_South_Africa_House.JPG: RedCoat (en:User:RedCoat10) derivative work: Biser Todorov, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bartolomeu_Dias"
 lastUpdated: "2026-02-26"

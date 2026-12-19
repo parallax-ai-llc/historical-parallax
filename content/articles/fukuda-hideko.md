@@ -6,6 +6,8 @@ death: "1927-05-02"
 nationality: "Japan"
 occupation: ["Feminist Activist", "Educator", "Socialist", "Writer", "Editor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Fukuda_Hideko.jpg/800px-Fukuda_Hideko.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFukuda_Hideko.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fukuda_Hideko"
 lastUpdated: "2026-01-08"

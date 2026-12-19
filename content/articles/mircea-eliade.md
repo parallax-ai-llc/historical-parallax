@@ -6,6 +6,8 @@ death: "1986-04-22"
 nationality: "Romanian-American"
 occupation: ["Historian of Religion", "Author", "Philosopher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/59/Mircea_Eliade_young.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMircea_Eliade_young.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mircea_Eliade"
 lastUpdated: "2026-02-21"

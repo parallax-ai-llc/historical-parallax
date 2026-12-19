@@ -5,7 +5,9 @@ birth: "1920-01-01"
 death: "1985-01-01"
 nationality: "Sweden"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/42/Tore_hedin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tore_hedin.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tore_Hedin"
 lastUpdated: "2026-02-26"

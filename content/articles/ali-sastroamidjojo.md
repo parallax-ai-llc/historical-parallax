@@ -6,6 +6,8 @@ death: "1975-03-13"
 nationality: "Indonesia"
 occupation: ["Politician", "Diplomat", "Lawyer", "Prime Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Ali_Sastroamidjojo.jpg/220px-Ali_Sastroamidjojo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAli_Sastroamidjojo.jpg"
+imageCredit: "Susi S. Prawirawinata, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ali_Sastroamidjojo"
 lastUpdated: "2026-01-15"

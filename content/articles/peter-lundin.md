@@ -5,7 +5,9 @@ birth: "1971-11-12"
 death: "Unknown"
 nationality: "Denmark"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c2/Peter_Lundin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Peter_Lundin.jpg"
+imageCredit: "Wgyme, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_Lundin"
 lastUpdated: "2026-02-26"

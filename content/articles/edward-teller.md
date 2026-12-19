@@ -6,6 +6,8 @@ death: "2003-09-09"
 nationality: "Hungarian-American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/EdwardTeller1958_fewer_smudges.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:EdwardTeller1958_fewer_smudges.jpg"
+imageCredit: "Lawrence Livermore National Laboratory, restored by w:User:Greg L, Papa Lima Whiskey, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edward_Teller"
 lastUpdated: "2026-02-21"

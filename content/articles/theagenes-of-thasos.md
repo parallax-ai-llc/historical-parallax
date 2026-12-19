@@ -6,6 +6,8 @@ death: "0435-01-01"
 nationality: "Greek"
 occupation: ["Athlete", "Boxer", "Ancient Olympic Champion"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bb/Boxer_of_Quirinal_%28Mys_from_Taranto%29_-_Lateral_View.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABoxer_of_Quirinal_(Mys_from_Taranto)_-_Lateral_View.jpg"
+imageCredit: "Livioandronico2013, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theagenes_of_Thasos"
 lastUpdated: "2026-02-26"

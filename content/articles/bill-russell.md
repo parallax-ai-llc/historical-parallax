@@ -5,7 +5,9 @@ birth: "1934-02-12"
 death: "2022-07-31"
 nationality: "American"
 occupation: ["Athlete", "Basketball Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Bill_russell_dribbling_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bill_russell_dribbling_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bill_Russell"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1983-01-01"
 nationality: "Guatemala"
 occupation: ["Genocide"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ac/Exhumation_in_San_Juan_Comalapa_Guatemala_03.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AExhumation_in_San_Juan_Comalapa_Guatemala_03.jpg"
+imageCredit: "JGarzon/USAID, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guatemala_Genocide"
 lastUpdated: "2026-02-26"

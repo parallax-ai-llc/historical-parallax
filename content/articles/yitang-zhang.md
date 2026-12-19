@@ -5,7 +5,9 @@ birth: "1955-02-01"
 death: "Unknown"
 nationality: "Chinese-American"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/01/Yitang_Zhang.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yitang_Zhang.jpg"
+imageCredit: "VOA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yitang_Zhang"
 lastUpdated: "2026-02-21"

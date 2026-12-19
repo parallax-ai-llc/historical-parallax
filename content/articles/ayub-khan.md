@@ -6,6 +6,8 @@ death: "1974-04-19"
 nationality: "Pakistan"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Muhammed_Ayub_Khan.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMuhammed_Ayub_Khan.JPG"
+imageCredit: "Steiner, Egon, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ayub_Khan"
 lastUpdated: "2026-02-26"

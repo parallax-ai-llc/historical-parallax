@@ -6,6 +6,8 @@ death: "1973-01-01"
 nationality: "Laos"
 occupation: ["War Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Laos%2C_administrative_divisions_%28districts%29_2015.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALaos%2C_administrative_divisions_(districts)_2015.svg"
+imageCredit: "Anonimu, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Laos_Bombing"
 lastUpdated: "2026-02-26"

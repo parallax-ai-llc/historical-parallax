@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Libya"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Abu_Faraj_al-Libbi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAbu_Faraj_al-Libbi.jpg"
+imageCredit: "U.S. Department of Defense, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abu_Faraj_al-Libi"
 lastUpdated: "2026-02-26"

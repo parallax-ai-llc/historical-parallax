@@ -6,6 +6,9 @@ occupation: ["Chef", "Restaurateur", "Culinary Icon"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Bocuse"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f1/Paul_Bocuse2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Paul_Bocuse2.jpg"
+imageCredit: "Jarvin, CC BY-SA 3.0"
 ---
 
 ## Summary

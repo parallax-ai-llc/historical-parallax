@@ -6,6 +6,8 @@ death: "1947-09-11"
 nationality: "Indonesia (West Java)"
 occupation: ["Educator", "Women's Rights Activist", "Pioneer of Women's Education"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Dewi_Sartika.jpg/800px-Dewi_Sartika.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADewi_Sartika.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dewi_Sartika"
 lastUpdated: "2026-01-08"

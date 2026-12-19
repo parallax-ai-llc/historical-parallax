@@ -5,7 +5,9 @@ birth: "1967-02-24"
 death: "Unknown"
 nationality: "American-Australian"
 occupation: ["Astrophysicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d0/Brian_Schmidt.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Brian_Schmidt.jpg"
+imageCredit: "Markus Pössel (User name: Mapos), CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brian_Schmidt"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1677-02-21"
 nationality: "Netherlands"
 occupation: ["Philosopher", "Lens Grinder", "Theologian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Spinoza.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASpinoza.jpg"
+imageCredit: "anonymous, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Baruch_Spinoza"
 lastUpdated: "2025-12-29"

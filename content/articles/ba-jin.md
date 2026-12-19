@@ -6,6 +6,8 @@ death: "2005-10-17"
 nationality: "China"
 occupation: ["Novelist", "Anarchist", "Translator", "Essayist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/%E5%B7%B4%E9%87%911938.jpg/440px-%E5%B7%B4%E9%87%911938.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%E5%B7%B4%E9%87%911938.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ba_Jin"
 lastUpdated: "2026-01-07"

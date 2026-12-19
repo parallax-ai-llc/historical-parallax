@@ -6,6 +6,8 @@ death: "1944-02-01"
 nationality: "Netherlands"
 occupation: ["Painter", "Art Theorist", "Teacher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e5/Piet_Mondriaan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APiet_Mondriaan.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Piet_Mondrian"
 lastUpdated: "2025-12-29"

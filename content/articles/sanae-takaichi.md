@@ -5,6 +5,8 @@ birth: "1961-03-07"
 nationality: "Japan"
 occupation: ["Politician", "Prime Minister of Japan", "Former Television Presenter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Official_portrait_of_Sanae_Takaichi%2C_Prime_Minister_of_Japan_%28HD%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOfficial_portrait_of_Sanae_Takaichi%2C_Prime_Minister_of_Japan_(HD).jpg"
+imageCredit: "Immediate source: MOFA/Japanese Embassy to South Africa, probable source: Cabinet Public Affairs Office, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sanae_Takaichi"
 lastUpdated: "2026-12-19"

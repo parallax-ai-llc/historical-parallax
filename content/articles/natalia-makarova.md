@@ -6,6 +6,9 @@ occupation: ["Ballet Dancer", "Choreographer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Natalia_Makarova"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/28/Natalia_Makarova_2012.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Natalia_Makarova_2012.jpg"
+imageCredit: "U.S. federal government, Public domain"
 ---
 
 ## Summary

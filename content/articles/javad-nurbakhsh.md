@@ -6,6 +6,8 @@ death: "2008-10-10"
 nationality: "Iranian-British"
 occupation: ["Sufi Master", "Psychiatrist", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/%D8%AC%D9%88%D8%A7%D8%AF_%D9%86%D9%88%D8%B1%D8%A8%D8%AE%D8%B4.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%D8%AC%D9%88%D8%A7%D8%AF_%D9%86%D9%88%D8%B1%D8%A8%D8%AE%D8%B4.jpg"
+imageCredit: "Dr. Alireza Nurbakhsh, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Javad_Nurbakhsh"
 lastUpdated: "2026-02-21"

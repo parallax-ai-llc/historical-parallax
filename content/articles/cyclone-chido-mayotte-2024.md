@@ -6,6 +6,8 @@ death: "2024-12-16"
 nationality: "France (Mayotte)"
 occupation: ["Natural Disaster", "Tropical Cyclone"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/66/Chido_2024-12-12_1000Z.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChido_2024-12-12_1000Z.jpg"
+imageCredit: "VIIRS imagery from NOAA's NOAA-21 Satellite, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cyclone_Chido"
 lastUpdated: "2026-10-02"

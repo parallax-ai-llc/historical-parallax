@@ -6,6 +6,8 @@ death: "1942-03-01"
 nationality: "American"
 occupation: ["Socialite", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Cornelius_Vanderbilt_III_%28American_engineer_and_military_officer%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACornelius_Vanderbilt_III_(American_engineer_and_military_officer).jpg"
+imageCredit: "Bertie Charles Forbes, author. B. C. Forbes Publishing (New York, NY), publisher., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cornelius_Vanderbilt_III"
 lastUpdated: "2026-02-21"

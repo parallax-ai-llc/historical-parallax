@@ -6,6 +6,9 @@ occupation: ["Rapper", "Singer", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/J._Cole"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/82/HOTSPOTATL_-_21_Savage_%26_J.Cole_Light_Birthday_Bash_ATL_2023_On_FIRE_%28xu6HKf40MX0_-_2m38s%29_%28cropped%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:HOTSPOTATL_-_21_Savage_%26_J.Cole_Light_Birthday_Bash_ATL_2023_On_FIRE_(xu6HKf40MX0_-_2m38s)_(cropped)_(cropped).jpg"
+imageCredit: "HOTSPOTATL, CC BY 3.0"
 ---
 
 ## Summary

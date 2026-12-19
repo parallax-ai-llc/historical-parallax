@@ -5,7 +5,9 @@ birth: "1913-10-16"
 death: "1992-06-28"
 nationality: "Chinese"
 occupation: ["Nuclear Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/%E9%92%B1%E4%B8%89%E5%BC%BA%E4%BD%95%E6%B3%BD%E6%85%A7.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E9%92%B1%E4%B8%89%E5%BC%BA%E4%BD%95%E6%B3%BD%E6%85%A7.jpg"
+imageCredit: "Fotobaby, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Qian_Sanqiang"
 lastUpdated: "2026-02-21"

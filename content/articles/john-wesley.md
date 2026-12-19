@@ -6,6 +6,8 @@ death: "1791-03-02"
 nationality: "England"
 occupation: ["Cleric", "Theologian", "Evangelist", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Portrait_of_John_Wesley_%28by_George_Romney%29.jpg/800px-Portrait_of_John_Wesley_%28by_George_Romney%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_John_Wesley_(by_George_Romney).jpg"
+imageCredit: "George Romney, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Wesley"
 lastUpdated: "2025-12-30"

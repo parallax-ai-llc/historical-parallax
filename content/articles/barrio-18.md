@@ -5,7 +5,9 @@ birth: "1960-01-01"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Organization"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fa/18th_Street_gang_graffiti.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:18th_Street_gang_graffiti.jpg"
+imageCredit: "U.S. Immigration and Customs Enforcement, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Barrio_18"
 lastUpdated: "2026-02-26"

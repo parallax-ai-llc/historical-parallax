@@ -5,7 +5,9 @@ birth: "1994-01-14"
 death: "Unknown"
 nationality: "Kenyan"
 occupation: ["Athlete", "Olympic Champion", "Middle-Distance Runner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c2/Faith_Kipyegon_London_2017_%28cropped2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Faith_Kipyegon_London_2017_(cropped2).jpg"
+imageCredit: "Erik van Leeuwen, attribution: Erik van Leeuwen (bron: Wikipedia)., GFDL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Faith_Kipyegon"
 lastUpdated: "2026-02-26"

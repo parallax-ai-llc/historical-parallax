@@ -6,6 +6,8 @@ death: "1993-06-19"
 nationality: "England"
 occupation: ["Novelist", "Poet", "Playwright", "Schoolteacher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/84/William_Golding_1983.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWilliam_Golding_1983.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_Golding"
 lastUpdated: "2025-12-30"

@@ -6,6 +6,8 @@ death: "1909-12-17"
 nationality: "Belgium"
 occupation: ["King", "Colonial Ruler", "Monarch"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Leopold_II_of_Belgium.jpg/800px-Leopold_II_of_Belgium.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALeopold_II_of_Belgium.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leopold_II_of_Belgium"
 lastUpdated: "2025-12-25"

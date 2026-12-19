@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Uganda"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Yoweri_Museveni_September_2015.jpg/800px-Yoweri_Museveni_September_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYoweri_Museveni_September_2015.jpg"
+imageCredit: "U.S. Department of State, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yoweri_Museveni"
 lastUpdated: "2026-02-21"

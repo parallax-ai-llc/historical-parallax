@@ -5,7 +5,9 @@ birth: "0904-01-01"
 death: "0975-01-01"
 nationality: "Chinese"
 occupation: ["Chan Master", "Scholar"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c9/Yongming_Yanshou_Image.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yongming_Yanshou_Image.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yongming_Yanshou"
 lastUpdated: "2026-02-21"

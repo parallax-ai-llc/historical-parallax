@@ -6,6 +6,8 @@ death: "1682-01-01"
 nationality: "Tibetan"
 occupation: ["Spiritual Leader", "Political Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Thangka_of_the_5th_Dalai_Lama.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThangka_of_the_5th_Dalai_Lama.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/5th_Dalai_Lama"
 lastUpdated: "2026-02-21"

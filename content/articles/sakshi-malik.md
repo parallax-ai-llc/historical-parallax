@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indian"
 occupation: ["Athlete", "Olympic Medalist", "Wrestler"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Sakshi_Malik_in_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASakshi_Malik_in_2016.jpg"
+imageCredit: "Bollywood Hungama, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sakshi_Malik"
 lastUpdated: "2026-02-26"

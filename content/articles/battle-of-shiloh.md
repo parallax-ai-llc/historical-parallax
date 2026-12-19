@@ -5,7 +5,9 @@ birth: "1862-04-06"
 death: "1862-04-07"
 nationality: "United States"
 occupation: ["Historical Event", "Battle", "American Civil War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/Thure_de_Thulstrup_-_Battle_of_Shiloh_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_Battle_of_Shiloh_(cropped).jpg"
+imageCredit: "Thure de Thulstrup / Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Shiloh"
 lastUpdated: "2026-02-21"

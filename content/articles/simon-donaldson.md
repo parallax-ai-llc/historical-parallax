@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "British"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Simon_Donaldson.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASimon_Donaldson.jpg"
+imageCredit: "Greuel, Gert-Martin, CC BY-SA 2.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Simon_Donaldson"
 lastUpdated: "2026-02-21"

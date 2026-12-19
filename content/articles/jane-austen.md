@@ -6,6 +6,8 @@ death: "1817-07-18"
 nationality: "England"
 occupation: ["Novelist", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/CassandraAusten-JaneAusten%28c.1810%29_hires.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACassandraAusten-JaneAusten(c.1810)_hires.jpg"
+imageCredit: "Cassandra Austen, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jane_Austen"
 lastUpdated: "2025-12-30"

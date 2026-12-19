@@ -5,7 +5,9 @@ birth: "1855-05-10"
 death: "1936-03-09"
 nationality: "Indian"
 occupation: ["Yogi", "Author", "Educator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Swami_Sri_Yukteswar_Pose.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Swami_Sri_Yukteswar_Pose.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sri_Yukteswar_Giri"
 lastUpdated: "2026-02-21"

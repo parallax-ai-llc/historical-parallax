@@ -5,7 +5,9 @@ birth: "1918-02-12"
 death: "1994-07-16"
 nationality: "American"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Schwinger.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Schwinger.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Julian_Schwinger"
 lastUpdated: "2026-02-21"

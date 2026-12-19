@@ -5,7 +5,9 @@ birth: "1768-03-21"
 death: "1830-05-16"
 nationality: "French"
 occupation: ["Mathematician", "Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/df/Fourier2_-_restoration1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fourier2_-_restoration1.jpg"
+imageCredit: "Julien-Léopold Boilly, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Fourier"
 lastUpdated: "2026-02-21"

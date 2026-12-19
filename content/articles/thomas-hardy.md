@@ -6,6 +6,8 @@ death: "1928-01-11"
 nationality: "England"
 occupation: ["Novelist", "Poet", "Architect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Thomas_Hardy_by_William_Strang_1893.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThomas_Hardy_by_William_Strang_1893.jpg"
+imageCredit: "William Strang, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thomas_Hardy"
 lastUpdated: "2025-12-30"

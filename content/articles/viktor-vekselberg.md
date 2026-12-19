@@ -5,7 +5,9 @@ birth: "1957-04-14"
 death: "Unknown"
 nationality: "Russian-Ukrainian"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80_%D0%92%D0%B5%D0%BA%D1%81%D0%B5%D0%BB%D1%8C%D0%B1%D0%B5%D1%80%D0%B3_%28cropped%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80_%D0%92%D0%B5%D0%BA%D1%81%D0%B5%D0%BB%D1%8C%D0%B1%D0%B5%D1%80%D0%B3_(cropped).JPG"
+imageCredit: "Jürg Vollmer / Maiakinfo, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Viktor_Vekselberg"
 lastUpdated: "2026-02-21"

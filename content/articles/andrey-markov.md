@@ -6,6 +6,8 @@ death: "1922-07-20"
 nationality: "Russian"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Andrei_Markov.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndrei_Markov.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andrey_Markov"
 lastUpdated: "2026-02-21"

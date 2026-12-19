@@ -6,6 +6,8 @@ death: "0370-01-01"
 nationality: "Greece"
 occupation: ["Philosopher", "Mathematician", "Natural Scientist", "Ethicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Democritus2.jpg/800px-Democritus2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADemocritus2.jpg"
+imageCredit: "Unidentified engraver, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Democritus"
 lastUpdated: "2025-12-27"

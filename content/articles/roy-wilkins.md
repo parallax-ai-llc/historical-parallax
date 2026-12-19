@@ -6,6 +6,8 @@ death: "1981-09-08"
 nationality: "United States"
 occupation: ["Civil rights leader", "Journalist", "Editor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Roy_Wilkins_at_the_White_House%2C_30_April%2C_1968.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Roy_Wilkins_at_the_White_House%2C_30_April%2C_1968.jpg"
+imageCredit: "Yoichi Okamoto, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roy_Wilkins"
 lastUpdated: "2026-12-19"

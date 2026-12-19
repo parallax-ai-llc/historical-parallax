@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Peru"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Pedro_Castillo_2021_%28cropped%29.jpg/800px-Pedro_Castillo_2021_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APedro_Castillo_2021_(cropped).jpg"
+imageCredit: "Cheep, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pedro_Castillo"
 lastUpdated: "2026-02-26"

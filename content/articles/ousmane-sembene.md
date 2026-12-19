@@ -6,6 +6,8 @@ death: "2007-06-09"
 nationality: "Senegalese"
 occupation: ["Film Director", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1a/Ousmane_Semb%C3%A8ne_%281987%29_by_Guenter_Prust.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOusmane_Semb%C3%A8ne_(1987)_by_Guenter_Prust.jpg"
+imageCredit: "Günter Prust, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ousmane_Sembene"
 lastUpdated: "2026-02-21"

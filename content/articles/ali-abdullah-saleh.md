@@ -5,7 +5,9 @@ birth: "1942-03-21"
 death: "2017-12-04"
 nationality: "Yemen"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Nicole_Fontaine_and_Ali_Abdullah_Saleh%2C_2000_%281%29_%28cropped2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nicole_Fontaine_and_Ali_Abdullah_Saleh%2C_2000_(1)_(cropped2).jpg"
+imageCredit: "European Union, European Parliament"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ali_Abdullah_Saleh"
 lastUpdated: "2026-02-26"

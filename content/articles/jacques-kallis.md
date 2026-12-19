@@ -5,7 +5,9 @@ birth: "1975-10-16"
 death: "Unknown"
 nationality: "South African"
 occupation: ["Athlete", "Cricket Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Jacques_Kallis_6.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jacques_Kallis_6.jpg"
+imageCredit: "Kolkata Knight Riders - Official, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jacques_Kallis"
 lastUpdated: "2026-02-26"

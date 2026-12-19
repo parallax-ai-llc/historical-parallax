@@ -6,6 +6,8 @@ death: "2022-01-10"
 nationality: "United States"
 occupation: ["Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a0/Robert_Durst_CDCR.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_Durst_CDCR.jpg"
+imageCredit: "California Department of Corrections and Rehabilitation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Durst"
 lastUpdated: "2026-02-26"

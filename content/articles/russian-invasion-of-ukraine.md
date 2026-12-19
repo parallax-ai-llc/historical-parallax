@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ukraine"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/2022_Russian_invasion_of_Ukraine.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2022_Russian_invasion_of_Ukraine.svg"
+imageCredit: "Viewsridge, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Russian_Invasion_of_Ukraine"
 lastUpdated: "2026-02-26"

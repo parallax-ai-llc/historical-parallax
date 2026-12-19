@@ -6,6 +6,8 @@ death: "1817-10-26"
 nationality: "Japanese"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Aida_Yasuaki.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAida_Yasuaki.jpeg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aida_Yasuaki"
 lastUpdated: "2026-02-21"

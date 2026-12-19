@@ -5,7 +5,9 @@ birth: "1946-07-05"
 death: "Unknown"
 nationality: "Dutch"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Gerard_%27t_Hooft.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gerard_'t_Hooft.jpg"
+imageCredit: "Wammes Waggel, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gerard_'t_Hooft"
 lastUpdated: "2026-02-21"

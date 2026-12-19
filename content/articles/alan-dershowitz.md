@@ -6,6 +6,9 @@ occupation: ["Lawyer", "Legal Scholar", "Author", "Law Professor Emeritus"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alan_Dershowitz"
 lastUpdated: "2025-12-22"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5a/Alan_Dershowitz_in_2024_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alan_Dershowitz_in_2024_(cropped).jpg"
+imageCredit: "news.flcourts.gov, Public domain"
 ---
 
 ## Summary

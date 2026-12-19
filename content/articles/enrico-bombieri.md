@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Italian"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/08/Enrico_Bombieri.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEnrico_Bombieri.jpg"
+imageCredit: "\"copyright C. J. Mozzochi, Princeton N.J\", Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Enrico_Bombieri"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "International"
 occupation: ["Ongoing Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/Young_defender_of_Petrograd_1919.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Young_defender_of_Petrograd_1919.jpg"
+imageCredit: "Yakov Vladimirovich Steinberg, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_Soldier_Recruitment"
 lastUpdated: "2026-02-26"

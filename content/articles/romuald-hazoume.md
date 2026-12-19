@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Beninese"
 occupation: ["Sculptor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/65/2010-08-09_Marrakech_54_Romuald_Hazum%C3%A8.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2010-08-09_Marrakech_54_Romuald_Hazum%C3%A8.jpg"
+imageCredit: "Saâd A. Tazi, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Romuald_Hazoume"
 lastUpdated: "2026-02-21"

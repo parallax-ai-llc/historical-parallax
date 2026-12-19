@@ -5,7 +5,9 @@ birth: "1966-10-10"
 death: "Unknown"
 nationality: "American"
 occupation: ["Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/30/Carolyn_Bertozzi_by_Christopher_Michel_in_2022_4.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carolyn_Bertozzi_by_Christopher_Michel_in_2022_4.jpg"
+imageCredit: "Christopher Michel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carolyn_Bertozzi"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "India"
 occupation: ["Controversial Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/P.Chidambaram_in_a_press_conference.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:P.Chidambaram_in_a_press_conference.jpg"
+imageCredit: "Deccan Herald, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/P._Chidambaram"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1959-02-09"
 death: "Unknown"
 nationality: "Gabon"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9d/President_Bongo_Ondimba_%2852054341321%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:President_Bongo_Ondimba_(52054341321)_(cropped).jpg"
+imageCredit: "U.S. Department of State from United States, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ali_Bongo"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1958-01-01"
 death: "Unknown"
 nationality: "China"
 occupation: ["Organized Crime", "Human Trafficker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Zhao_Wei.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zhao_Wei.jpg"
+imageCredit: "Chinese Aladdin, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhao_Wei"
 lastUpdated: "2026-02-26"

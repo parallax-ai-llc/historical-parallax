@@ -5,7 +5,9 @@ birth: "1928-02-15"
 death: "2018-05-23"
 nationality: "Cuba"
 occupation: ["Terrorist", "Assassin"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Luis_Posada_Carriles_-_1963.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Luis_Posada_Carriles_-_1963.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luis_Posada_Carriles"
 lastUpdated: "2026-02-21"

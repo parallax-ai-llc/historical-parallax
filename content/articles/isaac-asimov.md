@@ -6,6 +6,9 @@ occupation: ["Author", "Novelist", "Biochemist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Isaac_Asimov"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Isaac.Asimov01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Isaac.Asimov01.jpg"
+imageCredit: "Phillip Leonian [1] from New York World-Telegram &amp; Sun.[2], Public domain"
 ---
 
 ## Summary

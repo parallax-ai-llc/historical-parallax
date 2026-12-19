@@ -6,6 +6,8 @@ death: "0083-01-01"
 nationality: "Indian"
 occupation: ["Jain Philosopher", "Monk"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Acharya_KundaKunda.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAcharya_KundaKunda.jpg"
+imageCredit: "Jain cloud, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Acharya_Kundakunda"
 lastUpdated: "2026-02-21"

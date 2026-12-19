@@ -6,6 +6,8 @@ death: "1894-01-06"
 nationality: "Russian"
 occupation: ["Bishop", "Theologian", "Translator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Theophan_the_Recluse.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATheophan_the_Recluse.jpg"
+imageCredit: "P.F. Borel, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theophan_the_Recluse"
 lastUpdated: "2026-02-21"

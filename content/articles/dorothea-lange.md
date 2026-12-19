@@ -5,7 +5,9 @@ birth: "1895-05-26"
 death: "1965-10-11"
 nationality: "American"
 occupation: ["Photographer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Dorothea_Lange_atop_automobile_in_California_%28restored%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dorothea_Lange_atop_automobile_in_California_(restored)_(cropped).jpg"
+imageCredit: "Rondal Partridge, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dorothea_Lange"
 lastUpdated: "2026-02-21"

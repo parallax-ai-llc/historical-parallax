@@ -5,6 +5,8 @@ birth: "1990-07-18"
 nationality: "Mexican"
 occupation: ["Boxer", "Athlete"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Sa%C3%BAl_%C3%81lvarez.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASa%C3%BAl_%C3%81lvarez.png"
+imageCredit: "Box Azteca, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Canelo_%C3%81lvarez"
 lastUpdated: "2026-12-19"

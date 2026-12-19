@@ -6,6 +6,8 @@ death: "1248-01-01"
 nationality: "Persian"
 occupation: ["Sufi Mystic", "Wandering Dervish"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/Miniature_of_Shams_Tabrizi_by_Hossein_Behzad%2C_dated_1963.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMiniature_of_Shams_Tabrizi_by_Hossein_Behzad%2C_dated_1963.jpg"
+imageCredit: "Hossein Behzad, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shams_Tabrizi"
 lastUpdated: "2026-02-21"

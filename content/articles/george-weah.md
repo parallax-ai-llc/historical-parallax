@@ -5,7 +5,9 @@ birth: "1966-10-01"
 death: "Unknown"
 nationality: "Liberia"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Clar_Weah%2C_George_Weah%2C_Joe_Biden%2C_Jill_Biden_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Clar_Weah%2C_George_Weah%2C_Joe_Biden%2C_Jill_Biden_(cropped).jpg"
+imageCredit: "United States Department of State Africa U.S.-Africa Leaders Summit: Photos and Videos, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Weah"
 lastUpdated: "2026-02-26"

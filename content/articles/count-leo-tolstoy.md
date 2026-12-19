@@ -6,6 +6,8 @@ death: "1910-11-20"
 nationality: "Russian"
 occupation: ["Author", "Religious Thinker", "Social Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Leo_Tolstoy_1908_Portrait_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALeo_Tolstoy_1908_Portrait_(3x4_cropped).jpg"
+imageCredit: "Sergei Prokudin-Gorskii, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Count_Leo_Tolstoy"
 lastUpdated: "2026-02-21"

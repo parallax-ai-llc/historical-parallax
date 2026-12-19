@@ -6,6 +6,8 @@ death: "1892-12-06"
 nationality: "Germany"
 occupation: ["Inventor", "Electrical Engineer", "Industrialist", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Werner_von_Siemens.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWerner_von_Siemens.jpg"
+imageCredit: "HermannHesse at German Wikipedia, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Werner_von_Siemens"
 lastUpdated: "2025-12-31"

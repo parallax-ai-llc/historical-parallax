@@ -5,7 +5,9 @@ birth: "1986-09-18"
 death: "Unknown"
 nationality: "French"
 occupation: ["Athlete", "Olympic Champion", "Pole Vaulter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9e/Renaud_Lavillenie_at_the_2026_Wanda_Diamond_League_Athletissima_athletics_competition._06.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Renaud_Lavillenie_at_the_2026_Wanda_Diamond_League_Athletissima_athletics_competition._06.jpg"
+imageCredit: "Quejaytee, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Renaud_Lavillenie"
 lastUpdated: "2026-02-26"

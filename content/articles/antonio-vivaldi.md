@@ -6,6 +6,8 @@ death: "1741-07-28"
 nationality: "Italy"
 occupation: ["Composer", "Violinist", "Priest", "Music Teacher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/65/Antonio_Vivaldi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAntonio_Vivaldi.jpg"
+imageCredit: "François Morellon la Cave, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Antonio_Vivaldi"
 lastUpdated: "2025-12-29"

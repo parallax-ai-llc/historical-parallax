@@ -6,6 +6,8 @@ death: "1882-06-02"
 nationality: "Italy"
 occupation: ["General", "Revolutionary", "Politician", "Military Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Giuseppe_Garibaldi_%281866%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGiuseppe_Garibaldi_(1866).jpg"
+imageCredit: "Fratelli Alinari, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giuseppe_Garibaldi"
 lastUpdated: "2025-12-21"

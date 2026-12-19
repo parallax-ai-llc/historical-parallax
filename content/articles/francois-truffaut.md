@@ -5,7 +5,9 @@ birth: "1932-02-06"
 death: "1984-10-21"
 nationality: "French"
 occupation: ["Film Director", "Screenwriter", "Critic", "Actor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fran%C3%A7ois_Truffaut_%281965%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Truffaut_(1965).jpg"
+imageCredit: "Jack de Nijs for Anefo, CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Francois_Truffaut"
 lastUpdated: "2026-02-21"

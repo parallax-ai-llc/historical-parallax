@@ -6,6 +6,8 @@ death: "2011-05-02"
 nationality: "Saudi Arabia"
 occupation: ["Terrorist", "Al-Qaeda Founder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Osama_bin_Laden_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOsama_bin_Laden_portrait.jpg"
+imageCredit: "Hamid Mir, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Osama_bin_Laden"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1978-01-09"
 death: "1979-04-01"
 nationality: "Iran"
 occupation: ["Historical Event", "Revolution", "Political"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Mass_demonstration_in_Iran%2C_date_unknown.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mass_demonstration_in_Iran%2C_date_unknown.jpg"
+imageCredit: "Unknown authorUnknown author, GFDL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Iranian_Revolution"
 lastUpdated: "2026-02-21"

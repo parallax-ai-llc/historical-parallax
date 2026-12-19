@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Gambia"
 occupation: ["Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Adama_Barrow_at_the_15th_OIC_Summit.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAdama_Barrow_at_the_15th_OIC_Summit.jpg"
+imageCredit: "Марсель Бадышкин, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adama_Barrow"
 lastUpdated: "2026-02-26"

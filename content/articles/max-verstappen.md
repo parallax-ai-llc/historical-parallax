@@ -5,6 +5,8 @@ birth: "1997-09-30"
 nationality: "Netherlands"
 occupation: ["Racing Driver", "Formula One World Champion"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Max_Verstappen_2017_Malaysia_3.jpg/800px-Max_Verstappen_2017_Malaysia_3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMax_Verstappen_2017_Malaysia_3.jpg"
+imageCredit: "Morio, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Max_Verstappen"
 lastUpdated: "2025-12-31"

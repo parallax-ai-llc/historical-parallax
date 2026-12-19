@@ -5,7 +5,9 @@ birth: "1949-12-12"
 death: "Unknown"
 nationality: "Madagascar"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/40/Marc_Ravalomanana_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marc_Ravalomanana_(cropped).jpg"
+imageCredit: "Mogens Engelund, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marc_Ravalomanana"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Designer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Joe-gebbia-2024.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJoe-gebbia-2024.png"
+imageCredit: "Ryan Lowry, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joe_Gebbia"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1256-01-06"
 death: "1302-11-17"
 nationality: "German"
 occupation: ["Mystic", "Nun", "Theologian"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Santa_Giustina_%28Padua%29_-_Ecstasy_of_St._Gertrude_by_Pietro_Liberi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Santa_Giustina_(Padua)_-_Ecstasy_of_St._Gertrude_by_Pietro_Liberi.jpg"
+imageCredit: "Didier Descouens, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gertrude_the_Great"
 lastUpdated: "2026-02-21"

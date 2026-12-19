@@ -5,7 +5,9 @@ birth: "0614-01-01"
 death: "0680-11-17"
 nationality: "Anglo-Saxon"
 occupation: ["Abbess", "Educator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/df/St_Hilda_%28Stained_glass%2C_Chester_Cathedral%29_%28cropped%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:St_Hilda_(Stained_glass%2C_Chester_Cathedral)_(cropped).JPG"
+imageCredit: "Mum's taxi, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hild_of_Whitby"
 lastUpdated: "2026-02-21"

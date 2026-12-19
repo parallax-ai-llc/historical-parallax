@@ -5,7 +5,9 @@ birth: "1966-08-10"
 death: "Unknown"
 nationality: "Egyptian"
 occupation: ["Athlete", "Football Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/Hossam_Hassan.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hossam_Hassan.png"
+imageCredit: "Al AHLY TV, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hossam_Hassan"
 lastUpdated: "2026-02-26"

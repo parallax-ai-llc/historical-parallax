@@ -5,7 +5,9 @@ birth: "1941-04-07"
 death: "2019-09-12"
 nationality: "Tonga"
 occupation: ["Political Activist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Akilisi_Pohiva_ITU_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Akilisi_Pohiva_ITU_2016.jpg"
+imageCredit: "ITU Pictures, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Akilisi_Pohiva"
 lastUpdated: "2026-02-26"

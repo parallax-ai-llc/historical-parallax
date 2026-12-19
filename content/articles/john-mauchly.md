@@ -6,6 +6,8 @@ death: "1980-01-08"
 nationality: "American"
 occupation: ["Physicist", "Computer Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Dr._J._W._Mauchly_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADr._J._W._Mauchly_(cropped).jpg"
+imageCredit: "U.S. Army photo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Mauchly"
 lastUpdated: "2026-02-21"

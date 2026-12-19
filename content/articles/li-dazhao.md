@@ -6,6 +6,8 @@ death: "1927-04-28"
 nationality: "China"
 occupation: ["Political Philosopher", "Writer", "Professor", "Revolutionary", "Marxist Theorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Li_Dazhao.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALi_Dazhao.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Li_Dazhao"
 lastUpdated: "2026-01-07"

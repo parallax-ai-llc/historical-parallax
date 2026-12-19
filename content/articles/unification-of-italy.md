@@ -6,6 +6,8 @@ death: "1871-01-01"
 nationality: "Italy"
 occupation: ["Historical Event", "Political", "Modern History"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/92/Episodio_delle_cinque_giornate_%28Baldassare_Verazzi%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEpisodio_delle_cinque_giornate_(Baldassare_Verazzi).jpg"
+imageCredit: "Baldassare Verazzi (1819-1886), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Unification_of_Italy"
 lastUpdated: "2026-02-21"

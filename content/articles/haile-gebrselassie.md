@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ethiopian"
 occupation: ["Athlete", "Olympic Champion", "Long-Distance Runner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f7/Olympic_great_Haile_Gebrselassie_speaking_at_the_Olympic_hunger_summit_in_Downing_Street%2C_12_August_2012_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOlympic_great_Haile_Gebrselassie_speaking_at_the_Olympic_hunger_summit_in_Downing_Street%2C_12_August_2012_(cropped).jpg"
+imageCredit: "Foreign and Commonwealth Office, OGL v1.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Haile_Gebrselassie"
 lastUpdated: "2026-02-26"

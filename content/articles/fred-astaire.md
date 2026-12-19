@@ -6,6 +6,9 @@ occupation: ["Actor", "Dancer", "Singer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fred_Astaire"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/69/Astaire%2C_Fred_-_Never_Get_Rich.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Astaire%2C_Fred_-_Never_Get_Rich.jpg"
+imageCredit: "Studio publicity still, Public domain"
 ---
 
 ## Summary

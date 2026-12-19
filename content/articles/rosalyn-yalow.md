@@ -6,6 +6,8 @@ death: "2011-05-30"
 nationality: "American"
 occupation: ["Physicist", "Medical Researcher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Rosalyn_Yalow.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rosalyn_Yalow.jpg"
+imageCredit: "US Information Agency (see image credits at the end), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rosalyn_Yalow"
 lastUpdated: "2026-02-21"

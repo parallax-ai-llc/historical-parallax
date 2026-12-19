@@ -5,7 +5,9 @@ birth: "1837-12-09"
 death: "1922-02-08"
 nationality: "Japan"
 occupation: ["Military Officer", "Admiral", "General", "Governor-General", "Politician"]
-image: "https://commons.wikimedia.org/wiki/Category:Photographs_of_Kabayama_Sukenori"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Kabayama_Sukenori.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kabayama_Sukenori.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kabayama_Sukenori"
 lastUpdated: "2026-01-08"

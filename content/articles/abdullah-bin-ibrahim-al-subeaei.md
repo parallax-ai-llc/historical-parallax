@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Saudi Arabian"
 occupation: ["Entrepreneur", "Financier"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bank_Albilad_-_ATM.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bank_Albilad_-_ATM.jpg"
+imageCredit: "Brandcode, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdullah_bin_Ibrahim_Al_Subeaei"
 lastUpdated: "2026-02-21"

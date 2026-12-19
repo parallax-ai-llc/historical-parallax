@@ -6,6 +6,8 @@ death: "1984-06-25"
 nationality: "France"
 occupation: ["Philosopher", "Historian", "Social Theorist", "Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Michel_Foucault.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMichel_Foucault.jpg"
+imageCredit: "Nemomain, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michel_Foucault"
 lastUpdated: "2025-12-29"

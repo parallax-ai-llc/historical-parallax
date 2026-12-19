@@ -6,6 +6,8 @@ death: "1807-08-05"
 nationality: "French"
 occupation: ["Explorer", "Botanist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Jeanne_Barret.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jeanne_Barret.jpg"
+imageCredit: "Unkwown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jeanne_Baret"
 lastUpdated: "2026-02-26"

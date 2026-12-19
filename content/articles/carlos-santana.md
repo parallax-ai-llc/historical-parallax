@@ -6,6 +6,9 @@ occupation: ["Musician", "Guitarist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carlos_Santana"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Santana_Acer_Arena_%285558151833%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Santana_Acer_Arena_(5558151833)_(cropped).jpg"
+imageCredit: "Eva Rinaldi, CC BY-SA 2.0"
 ---
 
 ## Summary

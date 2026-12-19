@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "India"
 occupation: ["Financial Scandal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Adani_logo_2012.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAdani_logo_2012.svg"
+imageCredit: "Adani Group, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adani_Group_Scandal"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1941-07-01"
 death: "Unknown"
 nationality: "American"
 occupation: ["Dancer", "Choreographer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/42/Twyla_Tharp.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Twyla_Tharp.jpg"
+imageCredit: "Susan Sterner.〔The original uploader was Emerson7 at English Wikipedia.〕, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Twyla_Tharp"
 lastUpdated: "2026-02-21"

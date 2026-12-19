@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/83/151001_%EC%84%B1%EB%8F%99%EC%9D%BC.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A151001_%EC%84%B1%EB%8F%99%EC%9D%BC.jpg"
+imageCredit: "kimmimi.net, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kwon_Sung-dong"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1960-12-26"
 nationality: "Japanese"
 occupation: ["Philosopher", "Ethicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/84/Tetsuro_Watsuji_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATetsuro_Watsuji_01.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tetsuro_Watsuji"
 lastUpdated: "2026-02-21"

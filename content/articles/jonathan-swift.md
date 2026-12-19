@@ -6,6 +6,8 @@ death: "1745-10-19"
 nationality: "Ireland"
 occupation: ["Writer", "Satirist", "Poet", "Anglican Cleric", "Dean of St Patrick's Cathedral"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/44/Jonathan_Swift_by_Rupert_Barber%2C_1745%2C_National_Portrait_Gallery%2C_London.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJonathan_Swift_by_Rupert_Barber%2C_1745%2C_National_Portrait_Gallery%2C_London.JPG"
+imageCredit: "Rupert Barber, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jonathan_Swift"
 lastUpdated: "2025-12-29"

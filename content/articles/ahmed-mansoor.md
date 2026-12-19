@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "UAE"
 occupation: ["Political Prisoner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Ahmed_Mansoor_Al_Shehhi_EFF.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAhmed_Mansoor_Al_Shehhi_EFF.png"
+imageCredit: "Unknown person; Electronic Frontier Foundation., CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ahmed_Mansoor"
 lastUpdated: "2026-02-26"

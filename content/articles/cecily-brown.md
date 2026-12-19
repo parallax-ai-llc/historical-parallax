@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "British"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/21/Cecily_Brown_2012.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACecily_Brown_2012.jpg"
+imageCredit: "Christian Zürn, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cecily_Brown"
 lastUpdated: "2026-02-21"

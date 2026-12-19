@@ -6,6 +6,8 @@ death: "1859-05-06"
 nationality: "Germany"
 occupation: ["Naturalist", "Explorer", "Geographer", "Scientific Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/Alexander_von_Humboldt_Portrait.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlexander_von_Humboldt_Portrait.JPG"
+imageCredit: "Mathew Benjamin Brady, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alexander_von_Humboldt"
 lastUpdated: "2025-12-31"

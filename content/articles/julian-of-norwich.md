@@ -5,7 +5,9 @@ birth: "1342-11-08"
 death: "1416-01-01"
 nationality: "English"
 occupation: ["Mystic", "Anchoress", "Theologian"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/12/Statue_of_Dame_Julian_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Statue_of_Dame_Julian_crop.jpg"
+imageCredit: "User:Poliphilo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Julian_of_Norwich"
 lastUpdated: "2026-02-21"

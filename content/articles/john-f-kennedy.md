@@ -6,6 +6,8 @@ death: "1963-11-22"
 nationality: "United States"
 occupation: ["President", "Politician", "Naval Officer", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/John_F._Kennedy%2C_White_House_color_photo_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_F._Kennedy%2C_White_House_color_photo_portrait.jpg"
+imageCredit: "Cecil W. Stoughton, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_F._Kennedy"
 lastUpdated: "2025-12-21"

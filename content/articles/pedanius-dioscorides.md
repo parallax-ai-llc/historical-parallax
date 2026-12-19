@@ -6,6 +6,8 @@ death: "0090-01-01"
 nationality: "Roman-Greek"
 occupation: ["Physician", "Pharmacologist", "Botanist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Dioscorides_Vienna_%28detail%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADioscorides_Vienna_(detail)_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pedanius_Dioscorides"
 lastUpdated: "2026-02-26"

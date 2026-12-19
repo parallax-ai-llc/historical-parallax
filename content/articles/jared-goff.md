@@ -6,6 +6,9 @@ occupation: ["American Football Player", "Quarterback", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jared_Goff"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/48/Jared_Goff_by_Gage_Skidmore.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jared_Goff_by_Gage_Skidmore.jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 3.0"
 ---
 
 ## Summary

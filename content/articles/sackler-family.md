@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Corporate Criminals"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d0/Between_the_Door_and_the_Street%2C_Suzanne_Lacy%2C_Installation_at_the_Brooklyn_Museum.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABetween_the_Door_and_the_Street%2C_Suzanne_Lacy%2C_Installation_at_the_Brooklyn_Museum.jpg"
+imageCredit: "Brooklyn Museum, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sackler_Family"
 lastUpdated: "2026-02-26"

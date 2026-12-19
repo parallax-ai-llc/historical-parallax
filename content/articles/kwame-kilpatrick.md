@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "United States"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Kwame-2006_%281%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKwame-2006_(1).jpg"
+imageCredit: "Symphy, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kwame_Kilpatrick"
 lastUpdated: "2026-02-21"

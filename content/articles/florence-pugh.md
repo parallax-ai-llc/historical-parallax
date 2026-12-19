@@ -6,6 +6,9 @@ occupation: ["Actress"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Florence_Pugh"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Florence_Pugh_2026.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Florence_Pugh_2026.jpg"
+imageCredit: "Marlene Landu, CC BY-SA 4.0"
 ---
 
 ## Summary

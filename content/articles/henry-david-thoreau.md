@@ -6,6 +6,8 @@ death: "1862-05-06"
 nationality: "United States"
 occupation: ["Philosopher", "Writer", "Naturalist", "Abolitionist", "Transcendentalist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Henry_David_Thoreau.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHenry_David_Thoreau.jpg"
+imageCredit: "B. D. Maxham, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_David_Thoreau"
 lastUpdated: "2025-12-29"

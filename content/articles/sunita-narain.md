@@ -5,7 +5,9 @@ birth: "1961-01-01"
 death: "living"
 nationality: "Indian"
 occupation: ["Environmental Scientist", "Activist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/90/Sunita_Narain_CSE.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sunita_Narain_CSE.jpg"
+imageCredit: "Center for Science and Education, CC BY-SA 2.5 in"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sunita_Narain"
 lastUpdated: "2026-02-21"

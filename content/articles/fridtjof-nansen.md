@@ -6,6 +6,8 @@ death: "1930-05-13"
 nationality: "Norwegian"
 occupation: ["Explorer", "Scientist", "Diplomat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9b/Fridtjof_Nansen_LOC_03377u-3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFridtjof_Nansen_LOC_03377u-3.jpg"
+imageCredit: "Henry Van der Weyde, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fridtjof_Nansen"
 lastUpdated: "2026-12-19"

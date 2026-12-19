@@ -5,7 +5,9 @@ birth: "1926-06-19"
 death: "living"
 nationality: "American"
 occupation: ["Mathematician", "Computer Scientist", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Erna_Schneider_1944_yearbook_photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Erna_Schneider_1944_yearbook_photo.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Erna_Schneider_Hoover"
 lastUpdated: "2026-02-21"

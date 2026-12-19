@@ -5,7 +5,9 @@ birth: "1925-05-23"
 death: "2008-02-02"
 nationality: "American"
 occupation: ["Molecular Biologist", "Geneticist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Joshua_Lederberg_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joshua_Lederberg_crop.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joshua_Lederberg"
 lastUpdated: "2026-02-21"

@@ -9,6 +9,9 @@ casualties: "200,000-300,000+ deaths"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
 lastUpdated: "2025-12-22"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/54/Atomic_bombing_of_Japan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Atomic_bombing_of_Japan.jpg"
+imageCredit: "George R. Caron / Charles Levy, Public domain"
 ---
 
 ## Summary

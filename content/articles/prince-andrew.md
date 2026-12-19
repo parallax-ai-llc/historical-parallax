@@ -6,6 +6,9 @@ occupation: ["British Royal Family", "Duke of York"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prince_Andrew,_Duke_of_York"
 lastUpdated: "2025-12-22"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/24/The_Duke_of_York_in_Belfast_%28cropped_3%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:The_Duke_of_York_in_Belfast_(cropped_3).jpg"
+imageCredit: "Titanic Belfast, CC BY 2.0"
 ---
 
 ## Summary

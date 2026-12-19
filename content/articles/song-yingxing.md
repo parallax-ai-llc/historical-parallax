@@ -5,7 +5,9 @@ birth: "1587-01-01"
 death: "1666-01-01"
 nationality: "Chinese"
 occupation: ["Scientist", "Encyclopedist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Chinese_Fining_and_Blast_Furnace.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chinese_Fining_and_Blast_Furnace.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Song_Yingxing"
 lastUpdated: "2026-02-21"

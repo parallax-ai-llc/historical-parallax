@@ -5,7 +5,9 @@ birth: "1943-11-07"
 death: "Unknown"
 nationality: "Canadian"
 occupation: ["Singer", "Songwriter", "Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Joni_Mitchell_2021_Kennedy_Center_Honors_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joni_Mitchell_2021_Kennedy_Center_Honors_(cropped).jpg"
+imageCredit: "Library of Congress Life, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joni_Mitchell"
 lastUpdated: "2026-02-21"

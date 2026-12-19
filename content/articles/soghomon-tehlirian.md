@@ -5,7 +5,9 @@ birth: "1896-04-02"
 death: "1960-05-23"
 nationality: "Armenia"
 occupation: ["Assassin", "Historical Figure"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/51/Soghomon_Tehlirian_1921.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Soghomon_Tehlirian_1921.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Soghomon_Tehlirian"
 lastUpdated: "2026-02-26"

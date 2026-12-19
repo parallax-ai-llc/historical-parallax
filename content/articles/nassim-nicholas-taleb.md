@@ -6,6 +6,9 @@ occupation: ["Economist", "Essayist", "Statistician"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nassim_Nicholas_Taleb"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9b/Taleb_mug.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Taleb_mug.JPG"
+imageCredit: "Sarah Josephine Taleb, Attribution"
 ---
 
 ## Summary

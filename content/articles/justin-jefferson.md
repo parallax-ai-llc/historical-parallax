@@ -6,6 +6,9 @@ occupation: ["American Football Player", "Wide Receiver", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Justin_Jefferson"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Jefferson_2022.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jefferson_2022.jpg"
+imageCredit: "All-Pro Reels, CC BY-SA 2.0"
 ---
 
 ## Summary

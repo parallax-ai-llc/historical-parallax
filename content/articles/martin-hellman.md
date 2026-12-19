@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Computer Scientist", "Cryptographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Martin-Hellman.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Martin-Hellman.jpg"
+imageCredit: "User .:Ajvol:. on en.wikipedia, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Martin_Hellman"
 lastUpdated: "2026-02-21"

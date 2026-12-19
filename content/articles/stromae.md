@@ -6,6 +6,9 @@ occupation: ["Singer", "Songwriter", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stromae"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Stromae_2011_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stromae_2011_cropped.jpg"
+imageCredit: "Georges Biard → Derivative work: Steffen Schmitz (Carschten), CC BY-SA 3.0"
 ---
 
 ## Summary

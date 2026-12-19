@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Turkey"
 occupation: ["Political Prisoner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Osman_Kavala_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOsman_Kavala_2015.jpg"
+imageCredit: "Janbazian, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Osman_Kavala"
 lastUpdated: "2026-02-26"

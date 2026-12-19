@@ -6,6 +6,8 @@ death: "1920-01-24"
 nationality: "Italian"
 occupation: ["Artist", "Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/db/Amedeo_Modigliani_in_his_studio.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAmedeo_Modigliani_in_his_studio.jpg"
+imageCredit: "French art dealer Paul Guillaume (1891–1934), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Amedeo_Modigliani"
 lastUpdated: "2026-02-26"

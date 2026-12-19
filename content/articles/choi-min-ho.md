@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Olympic Champion", "Judoka"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/54/2025-09-26_Choi_Min-ho_for_Marie_Claire_Korea_02_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2025-09-26_Choi_Min-ho_for_Marie_Claire_Korea_02_(cropped).jpg"
+imageCredit: "Marie Claire Korea, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Choi_Min-ho"
 lastUpdated: "2026-02-26"

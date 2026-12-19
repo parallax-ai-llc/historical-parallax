@@ -5,7 +5,9 @@ birth: "1923-05-27"
 death: "2020-08-11"
 nationality: "American"
 occupation: ["Entrepreneur", "Media Mogul"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Sumner_Redstone_%28cropped%29%28b%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sumner_Redstone_(cropped)(b).jpg"
+imageCredit: "Kingkongphoto &amp; www.celebrity-photos.com from Laurel Maryland, USA, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sumner_Redstone"
 lastUpdated: "2026-02-21"

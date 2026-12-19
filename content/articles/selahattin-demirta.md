@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Turkey"
 occupation: ["Political Prisoner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/85/Selahattin_Demirta%C5%9F_2015-12-18_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASelahattin_Demirta%C5%9F_2015-12-18_(cropped).jpg"
+imageCredit: "Mahmut Bozarslan, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Selahattin_Demirta%C5%9F"
 lastUpdated: "2026-02-26"

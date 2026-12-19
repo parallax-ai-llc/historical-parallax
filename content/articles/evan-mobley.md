@@ -3,7 +3,9 @@ name: "Evan Mobley"
 birth: "2001-06-18"
 nationality: "American"
 occupation: ["Athlete", "NBA Center"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/89/Evan_Mobley_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Evan_Mobley_(cropped).jpg"
+imageCredit: "Erik Drost, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Evan_Mobley"
 lastUpdated: "2026-03-18"

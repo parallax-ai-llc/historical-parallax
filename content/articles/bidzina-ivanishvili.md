@@ -5,7 +5,9 @@ birth: "1956-02-18"
 death: "Unknown"
 nationality: "Georgia"
 occupation: ["Oligarch", "Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Bidzina_Ivanishvili_and_Ekaterine_Khvedelidze_at_Ilia_II_state_funeral_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bidzina_Ivanishvili_and_Ekaterine_Khvedelidze_at_Ilia_II_state_funeral_(cropped).png"
+imageCredit: "President of Georgia, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bidzina_Ivanishvili"
 lastUpdated: "2026-02-26"

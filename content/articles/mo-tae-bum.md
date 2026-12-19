@@ -5,7 +5,9 @@ birth: "1989-02-15"
 death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Olympic Champion", "Speed Skater"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Victory_Ceremony_-_BC_Place_-_Vancouver_British_Columbia_Mo_Tae-Bum.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Victory_Ceremony_-_BC_Place_-_Vancouver_British_Columbia_Mo_Tae-Bum.jpg"
+imageCredit: "kris krüg, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mo_Tae-bum"
 lastUpdated: "2026-02-26"

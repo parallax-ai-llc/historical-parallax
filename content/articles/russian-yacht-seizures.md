@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "International"
 occupation: ["Law Enforcement Action"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Nord_IMO_9853785_S_Hamburg_19-09-2021.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANord_IMO_9853785_S_Hamburg_19-09-2021.jpg"
+imageCredit: "Wolfgang Fricke, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Russian_Yacht_Seizures"
 lastUpdated: "2026-02-26"

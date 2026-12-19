@@ -6,6 +6,8 @@ death: "1979-04-04"
 nationality: "Pakistan"
 occupation: ["Politician", "Statesman", "Barrister", "President", "Prime Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Zulfikar_Ali_Bhutto_Portrait_%28cropped_2%29.jpg/440px-Zulfikar_Ali_Bhutto_Portrait_%28cropped_2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AZulfikar_Ali_Bhutto_Portrait_(cropped_2).jpg"
+imageCredit: "Bernard Gotfryd, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zulfikar_Ali_Bhutto"
 lastUpdated: "2025-12-20"

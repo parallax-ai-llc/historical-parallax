@@ -5,7 +5,9 @@ birth: "1682-05-17"
 death: "1722-02-10"
 nationality: "Wales"
 occupation: ["Pirate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/BartholomewRoberts.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:BartholomewRoberts.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bartholomew_Roberts"
 lastUpdated: "2026-02-21"

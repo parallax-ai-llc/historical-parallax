@@ -5,7 +5,9 @@ birth: "1940-07-24"
 death: "N/A"
 nationality: "American"
 occupation: ["Theologian", "Ethicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Stanley_Hauerwas_%284x5_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stanley_Hauerwas_(4x5_cropped).jpg"
+imageCredit: "Benjamin Payne, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stanley_Hauerwas"
 lastUpdated: "2026-02-21"

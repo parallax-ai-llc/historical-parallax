@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Haiti"
 occupation: ["Drug Trafficker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/Jean-Baptiste_de_Lamarck.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jean-Baptiste_de_Lamarck.jpg"
+imageCredit: "Charles Thévenin, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean-Pierre_Baptiste"
 lastUpdated: "2026-02-26"

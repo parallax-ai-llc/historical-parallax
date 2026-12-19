@@ -5,7 +5,9 @@ birth: "1964-03-05"
 death: "Unknown"
 nationality: "Canadian"
 occupation: ["Computer Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/11/ICLR_2025_-_Yoshua_Bengio_02.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:ICLR_2025_-_Yoshua_Bengio_02.jpg"
+imageCredit: "Xuthoria, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yoshua_Bengio"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1852-11-27"
 nationality: "British"
 occupation: ["Mathematician", "Computer Pioneer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Ada_Lovelace_portrait.jpg/800px-Ada_Lovelace_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAda_Lovelace_portrait.jpg"
+imageCredit: "Alfred Edward Chalon, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ada_Lovelace"
 lastUpdated: "2026-02-21"

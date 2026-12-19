@@ -7,6 +7,9 @@ occupation: ["Civil Rights Activist", "Political Organizer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bayard_Rustin"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/92/BayardRustinAug1963-LibraryOfCongress_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:BayardRustinAug1963-LibraryOfCongress_crop.jpg"
+imageCredit: "Leffler, Warren K., photographer; cropped by Beyond My Ken 09:59, 25 November 2010 (UTC), Public domain"
 ---
 
 ## Summary

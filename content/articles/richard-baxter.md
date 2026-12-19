@@ -5,7 +5,9 @@ birth: "1615-11-12"
 death: "1691-12-08"
 nationality: "English"
 occupation: ["Pastor", "Theologian", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Richard_Baxter_by_Robert_White.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Richard_Baxter_by_Robert_White.jpg"
+imageCredit: "Robert White, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Baxter"
 lastUpdated: "2026-02-21"

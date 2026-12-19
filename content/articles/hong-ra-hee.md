@@ -5,7 +5,9 @@ birth: "1945-06-15"
 death: "Unknown"
 nationality: "South Korean"
 occupation: ["Art Collector", "Philanthropist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/87/Hong_Ra-hee%2C_Edaily_TV%2C_2021-09-27.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hong_Ra-hee%2C_Edaily_TV%2C_2021-09-27.png"
+imageCredit: "이데일리TV (@Edaily_TV), CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hong_Ra-hee"
 lastUpdated: "2026-02-21"

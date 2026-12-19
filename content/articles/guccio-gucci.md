@@ -6,6 +6,8 @@ death: "1953-01-02"
 nationality: "Italian"
 occupation: ["Entrepreneur", "Fashion Designer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Guccio_Gucci_c.1940.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGuccio_Gucci_c.1940.JPG"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guccio_Gucci"
 lastUpdated: "2026-02-21"

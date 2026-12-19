@@ -5,7 +5,9 @@ birth: "1976-08-21"
 death: "Unknown"
 nationality: "South Korea"
 occupation: ["Military Incident"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/North_Korean_Axe_Murderers_at_DMZ_-_1976.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:North_Korean_Axe_Murderers_at_DMZ_-_1976.jpg"
+imageCredit: "Originally uploaded by DoubleBlue (Transferred by Grondemar), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Operation_Paul_Bunyan"
 lastUpdated: "2026-02-26"

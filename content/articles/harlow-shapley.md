@@ -6,6 +6,8 @@ death: "1972-10-20"
 nationality: "American"
 occupation: ["Astronomer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/HarlowShapley-crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHarlowShapley-crop.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Harlow_Shapley"
 lastUpdated: "2026-02-21"

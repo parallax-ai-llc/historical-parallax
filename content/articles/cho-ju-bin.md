@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korea"
 occupation: ["Sex Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Chojubin.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChojubin.png"
+imageCredit: "14F 일사에프, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cho_Ju-bin"
 lastUpdated: "2026-02-26"

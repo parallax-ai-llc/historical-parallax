@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Bangladesh"
 occupation: ["Ongoing Crisis"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/93/Kutupalong_Refugee_Camp_%28John_Owens-VOA%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKutupalong_Refugee_Camp_(John_Owens-VOA).jpg"
+imageCredit: "John Owens (VOA), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rohingya_Refugee_Crisis"
 lastUpdated: "2026-02-26"

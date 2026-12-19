@@ -6,6 +6,8 @@ death: "1944-01-27"
 nationality: "Soviet Union"
 occupation: ["Historical Event", "Siege", "World War II"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/91/Anti_aircraft_Leningrad_1941.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnti_aircraft_Leningrad_1941.JPG"
+imageCredit: "Boris Kudoyarov, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Siege_of_Leningrad"
 lastUpdated: "2026-02-21"

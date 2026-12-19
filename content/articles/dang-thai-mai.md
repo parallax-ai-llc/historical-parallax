@@ -6,6 +6,8 @@ death: "1984-09-25"
 nationality: "Vietnam"
 occupation: ["Literary Critic", "Educator", "Writer", "Marxist Theorist", "Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/B%C3%A1nh_Tr%C3%B4i_N%C6%B0%E1%BB%9Bc.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AB%C3%A1nh_Tr%C3%B4i_N%C6%B0%E1%BB%9Bc.png"
+imageCredit: "Lachy70, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vietnamese_literature"
 lastUpdated: "2026-01-08"

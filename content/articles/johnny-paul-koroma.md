@@ -5,7 +5,9 @@ birth: "1960-01-01"
 death: "2003-06-01"
 nationality: "Sierra Leone"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/Johnny_Paul_Koroma%2C_head_of_the_Armed_Forces_Revolutionary_Council_in_Sierra_Leone_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Johnny_Paul_Koroma%2C_head_of_the_Armed_Forces_Revolutionary_Council_in_Sierra_Leone_(cropped).jpg"
+imageCredit: "Eric Beauchemin, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Johnny_Paul_Koroma"
 lastUpdated: "2026-02-26"

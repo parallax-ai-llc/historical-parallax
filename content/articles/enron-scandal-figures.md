@@ -6,6 +6,8 @@ death: "2006-01-01"
 nationality: "United States"
 occupation: ["Fraudster"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/10/Houston%2C_Texas_%282024%29_-_09.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHouston%2C_Texas_(2024)_-_09.jpg"
+imageCredit: "Another Believer, CC BY-SA 4.0"
 socialLinks:
   wikipedia: ""
 lastUpdated: "2026-02-21"

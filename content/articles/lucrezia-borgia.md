@@ -5,7 +5,9 @@ birth: "1480-04-18"
 death: "1519-06-24"
 nationality: "Italy"
 occupation: ["Suspected Poisoner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b6/Dosso_DOSSI_%2C_Battista_DOSSI_%28attributed_to%29_-_Lucrezia_Borgia%2C_Duchess_of_Ferrara_-_Google_Art_Project.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dosso_DOSSI_%2C_Battista_DOSSI_(attributed_to)_-_Lucrezia_Borgia%2C_Duchess_of_Ferrara_-_Google_Art_Project.jpg"
+imageCredit: "Attributed to Dosso Dossi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lucrezia_Borgia"
 lastUpdated: "2026-02-26"

@@ -5,6 +5,8 @@ death: "642"
 nationality: "Arab"
 occupation: ["Military Leader", "General"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bb/Khalid_ibn_al-Walid_Mosque.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKhalid_ibn_al-Walid_Mosque.jpg"
+imageCredit: "Abdulhadi Najjar, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Khalid_ibn_al-Walid"
 lastUpdated: "2026-03-12"

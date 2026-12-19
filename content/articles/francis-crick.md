@@ -5,7 +5,9 @@ birth: "1916-06-08"
 death: "2004-07-28"
 nationality: "England"
 occupation: ["Molecular Biologist", "Biophysicist", "Neuroscientist"]
-image: "https://upload.wikimedia.org/wikipedia/en/d/d3/Francis_Crick.png"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/99/Francis_Crick_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Francis_Crick_crop.jpg"
+imageCredit: "Francis_Crick.png: Photo: Marc Lieberman, per ticket:2015100910022707 derivative work: Materialscientist, CC BY 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Francis_Crick"
 lastUpdated: "2025-12-28"

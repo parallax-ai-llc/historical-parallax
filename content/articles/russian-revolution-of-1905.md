@@ -6,6 +6,8 @@ death: "1905-10-30"
 nationality: "Russia"
 occupation: ["Historical Event", "Revolution", "Political"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/Bloody_Sunday_in_1905_by_Wojciech_Kossak.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABloody_Sunday_in_1905_by_Wojciech_Kossak.png"
+imageCredit: "Wojciech Kossak, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Russian_Revolution_of_1905"
 lastUpdated: "2026-02-21"

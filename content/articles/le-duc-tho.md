@@ -6,6 +6,8 @@ death: "1990-10-13"
 nationality: "Vietnam"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/Le_Duc_Tho_at_Orly_Field_1972_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALe_Duc_Tho_at_Orly_Field_1972_(cropped).jpg"
+imageCredit: "Associated Press, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Le_Duc_Tho"
 lastUpdated: "2026-02-26"

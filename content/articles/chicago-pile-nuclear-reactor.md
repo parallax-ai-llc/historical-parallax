@@ -6,6 +6,8 @@ death: "1942-12-02"
 nationality: "United States"
 occupation: ["Historical Event", "Discovery", "Nuclear"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Stagg_Field_reactor.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stagg_Field_reactor.jpg"
+imageCredit: "Melvin A. Miller of the Argonne National Laboratory, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chicago_Pile_Nuclear_Reactor"
 lastUpdated: "2026-02-21"

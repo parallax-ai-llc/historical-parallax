@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japan"
 occupation: ["Political Scandal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Shinz%C5%8D_Abe_20120501.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Shinz%C5%8D_Abe_20120501.jpg"
+imageCredit: "Prime Minister of Japan Official, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abenomics_Controversies"
 lastUpdated: "2026-02-26"

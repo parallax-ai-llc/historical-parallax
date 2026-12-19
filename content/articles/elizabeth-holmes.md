@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "United States"
 occupation: ["Fraudster", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Elizabeth_Holmes_2014_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AElizabeth_Holmes_2014_cropped.jpg"
+imageCredit: "Photo by Max Morse for TechCrunch TechCrunch, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elizabeth_Holmes"
 lastUpdated: "2026-02-21"

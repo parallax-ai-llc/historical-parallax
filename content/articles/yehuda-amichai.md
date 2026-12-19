@@ -5,7 +5,9 @@ birth: "1924-05-03"
 death: "2000-09-22"
 nationality: "Israeli"
 occupation: ["Poet"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/58/%D7%A2%D7%9E%D7%99%D7%97%D7%99_%D7%A7%D7%95%D7%A8%D7%90_%D7%91%D7%AA%D7%9E%D7%95%D7%9C.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%D7%A2%D7%9E%D7%99%D7%97%D7%99_%D7%A7%D7%95%D7%A8%D7%90_%D7%91%D7%AA%D7%9E%D7%95%D7%9C.jpg"
+imageCredit: "Yair Medina (יאיר מדינה) The original uploader was Karlo681 at Hebrew Wikipedia., CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yehuda_Amichai"
 lastUpdated: "2026-02-21"

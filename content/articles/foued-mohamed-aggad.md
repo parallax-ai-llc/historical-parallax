@@ -5,7 +5,9 @@ birth: "1992-11-02"
 death: "2015-11-13"
 nationality: "France"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/58/Islamic_State_flag.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Islamic_State_flag.svg"
+imageCredit: "Yo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foued_Mohamed-Aggad"
 lastUpdated: "2026-02-26"

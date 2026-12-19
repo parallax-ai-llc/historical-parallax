@@ -7,6 +7,9 @@ occupation: ["Comedian", "Actor", "Author"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jonathan_Winters"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/Jonathan_Winters_-_publicity.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jonathan_Winters_-_publicity.jpg"
+imageCredit: "Unknown photographer, Public domain"
 ---
 
 ## Summary

@@ -5,6 +5,8 @@ death: "1946-04-21"
 nationality: "British"
 occupation: ["Economist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/John_Maynard_Keynes_%281929%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Maynard_Keynes_(1929).jpg"
+imageCredit: "Unknown, dedicated to Bettmann Archive, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Maynard_Keynes"
 lastUpdated: "2026-03-12"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Brazilian"
 occupation: ["Athlete", "Paralympic Champion", "Sprinter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b0/Meeting_d%27Athl%C3%A9tisme_Paralympique_de_Paris_-_Terezinha_Guilhermina_03.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMeeting_d'Athl%C3%A9tisme_Paralympique_de_Paris_-_Terezinha_Guilhermina_03.jpg"
+imageCredit: "Pierre-Yves Beaudouin, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Terezinha_Guilhermina"
 lastUpdated: "2026-02-26"

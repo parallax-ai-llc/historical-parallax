@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mexico"
 occupation: ["Drug Lord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/41/Fausto_Isidro_Meza-Flores_Top_Ten_Wanted_Poster_%28cropped%29.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFausto_Isidro_Meza-Flores_Top_Ten_Wanted_Poster_(cropped).svg"
+imageCredit: "FBI, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/El_Chapo_Isidro"
 lastUpdated: "2026-02-26"

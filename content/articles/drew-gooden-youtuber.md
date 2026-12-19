@@ -6,6 +6,9 @@ occupation: ["YouTuber", "Comedian", "Content Creator"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Drew_Gooden_(YouTuber)"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c6/Drew_Gooden_-_We_Are_Two_Different_People_Tour_%282019%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Drew_Gooden_-_We_Are_Two_Different_People_Tour_(2019).jpg"
+imageCredit: "2 Danny 2 Furious, CC BY 3.0"
 ---
 
 ## Summary

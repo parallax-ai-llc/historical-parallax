@@ -4,6 +4,8 @@ birth: "1533-09-07"
 nationality: "British"
 occupation: ["Monarch"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Darnley_stage_3.jpg/800px-Darnley_stage_3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADarnley_stage_3.jpg"
+imageCredit: "Unidentified painter, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elizabeth_I"
 lastUpdated: "2026-03-12"

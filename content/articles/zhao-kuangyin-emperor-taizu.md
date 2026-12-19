@@ -6,6 +6,8 @@ death: "976-11-14"
 nationality: "China"
 occupation: ["Emperor", "Military Commander", "Statesman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Song_Taizu.jpg/800px-Song_Taizu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASong_Taizu.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emperor_Taizu_of_Song"
 lastUpdated: "2026-01-07"

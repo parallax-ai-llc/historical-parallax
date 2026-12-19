@@ -5,7 +5,9 @@ birth: "1815-06-18"
 death: "1815-06-18"
 nationality: "Europe"
 occupation: ["Historical Event", "Battle", "Napoleonic War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/72/Battle_of_Waterloo_1815.PNG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Battle_of_Waterloo_1815.PNG"
+imageCredit: "William Sadler, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Waterloo"
 lastUpdated: "2026-02-21"

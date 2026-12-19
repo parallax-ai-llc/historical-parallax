@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Australian"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Mike_Cannon-Brookes_Australian_businessman.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMike_Cannon-Brookes_Australian_businessman.jpg"
+imageCredit: "Atlassian, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mike_Cannon-Brookes"
 lastUpdated: "2026-02-21"

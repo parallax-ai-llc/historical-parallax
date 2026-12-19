@@ -5,7 +5,9 @@ birth: "1933-09-07"
 death: "Unknown"
 nationality: "Japanese"
 occupation: ["Evolutionary biologist", "Geneticist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Tomoko_Harada_cropped_1_Tomoko_Harada_201611.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tomoko_Harada_cropped_1_Tomoko_Harada_201611.png"
+imageCredit: "大臣官房人事課, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tomoko_Ohta"
 lastUpdated: "2026-02-21"

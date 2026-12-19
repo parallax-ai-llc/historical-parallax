@@ -5,7 +5,9 @@ birth: "1954-08-07"
 death: "Unknown"
 nationality: "Ukraine"
 occupation: ["Treason"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/59/Medvedchuk_in_Duma.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Medvedchuk_in_Duma.jpg"
+imageCredit: "duma.gov.ru, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Viktor_Medvedchuk"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1992-10-08"
 nationality: "Germany"
 occupation: ["Politician", "Statesman", "Chancellor", "Mayor", "Journalist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Bundesarchiv_B_145_Bild-F057884-0009%2C_Willy_Brandt.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_B_145_Bild-F057884-0009%2C_Willy_Brandt.jpg"
+imageCredit: "Engelbert Reineke, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Willy_Brandt"
 lastUpdated: "2025-12-21"

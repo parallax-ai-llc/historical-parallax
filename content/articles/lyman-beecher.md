@@ -5,7 +5,9 @@ birth: "1775-10-12"
 death: "1863-01-10"
 nationality: "American"
 occupation: ["Minister", "Reformer", "Educator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a2/James_Henry_Beard_-_Lyman_Beecher_-_NPG.75.5.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:James_Henry_Beard_-_Lyman_Beecher_-_NPG.75.5.jpg"
+imageCredit: "James Henry Beard, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lyman_Beecher"
 lastUpdated: "2026-02-21"

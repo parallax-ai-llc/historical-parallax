@@ -7,6 +7,9 @@ occupation: ["Explorer", "Aviator"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lincoln_Ellsworth"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Lincoln_ellsworth.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lincoln_ellsworth.jpg"
+imageCredit: "George Grantham Bain, Public domain"
 ---
 
 ## Summary

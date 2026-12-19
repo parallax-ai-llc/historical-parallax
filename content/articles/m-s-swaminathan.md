@@ -5,7 +5,9 @@ birth: "1925-08-07"
 death: "2023-09-28"
 nationality: "Indian"
 occupation: ["Geneticist", "Agricultural Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/37/Monkombu_Sambasivan_Swaminathan_-_Kolkata_2013-01-07_2674.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Monkombu_Sambasivan_Swaminathan_-_Kolkata_2013-01-07_2674.JPG"
+imageCredit: "Biswarup Ganguly, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/M._S._Swaminathan"
 lastUpdated: "2026-02-21"

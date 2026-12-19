@@ -5,7 +5,9 @@ birth: "1955-10-01"
 death: "Unknown"
 nationality: "Bosnia and Herzegovina"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/77/Du%C5%A1ko_Tadi%C4%87_at_the_ICTY.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Du%C5%A1ko_Tadi%C4%87_at_the_ICTY.png"
+imageCredit: "United Nations, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Du%C5%A1ko_Tadi%C4%87"
 lastUpdated: "2026-02-26"

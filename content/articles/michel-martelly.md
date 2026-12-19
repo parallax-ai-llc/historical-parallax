@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Haiti"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Michel_Martelly_on_April_20%2C_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMichel_Martelly_on_April_20%2C_2011.jpg"
+imageCredit: "US Department of State, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michel_Martelly"
 lastUpdated: "2026-02-26"

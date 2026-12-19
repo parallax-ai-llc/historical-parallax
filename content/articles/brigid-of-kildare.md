@@ -5,7 +5,9 @@ birth: "0451-01-01"
 death: "0525-02-01"
 nationality: "Irish"
 occupation: ["Abbess", "Saint"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Cong_St._Mary_of_the_Rosary_Window_St._Brigid_Detail_St._Brigid_holding_her_Lamp_II_2019_09_04.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Cong_St._Mary_of_the_Rosary_Window_St._Brigid_Detail_St._Brigid_holding_her_Lamp_II_2019_09_04.jpg"
+imageCredit: "Andreas F. Borchert, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brigid_of_Kildare"
 lastUpdated: "2026-02-21"

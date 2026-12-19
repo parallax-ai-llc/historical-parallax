@@ -5,7 +5,9 @@ birth: "2000-01-01"
 death: "Unknown"
 nationality: "International"
 occupation: ["Ongoing Crime"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Maps_Global_Slavery_Index_2024.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Maps_Global_Slavery_Index_2024.svg"
+imageCredit: "SurrogateSlav, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Modern_Slavery"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1827-08-12"
 nationality: "British"
 occupation: ["Painter", "Poet", "Printmaker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/00/William_Blake_by_Thomas_Phillips.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWilliam_Blake_by_Thomas_Phillips.jpg"
+imageCredit: "Thomas Phillips, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_Blake"
 lastUpdated: "2026-02-21"

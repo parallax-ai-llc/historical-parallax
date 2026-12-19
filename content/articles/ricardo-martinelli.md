@@ -5,7 +5,9 @@ birth: "1952-03-11"
 death: "Unknown"
 nationality: "Panama"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Accelerating_Infrastructure_Development_Ricardo_Martinelli_%288410953465%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Accelerating_Infrastructure_Development_Ricardo_Martinelli_(8410953465).jpg"
+imageCredit: "World Economic Forum from Cologny, Switzerland, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ricardo_Martinelli"
 lastUpdated: "2026-02-26"

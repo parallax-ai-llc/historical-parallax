@@ -7,6 +7,8 @@ death: "Unknown"
 nationality: "Hungary"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/B%C3%A9la_Kiss.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:B%C3%A9la_Kiss.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/B%C3%A9la_Kiss"
 lastUpdated: "2026-12-19"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mexico"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2a/Elba_Esther_Gordillo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AElba_Esther_Gordillo.jpg"
+imageCredit: "Gustavo Benítez (Presidencia de la República), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elba_Esther_Gordillo"
 lastUpdated: "2026-02-26"

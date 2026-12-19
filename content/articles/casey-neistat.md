@@ -6,6 +6,9 @@ occupation: ["YouTuber", "Filmmaker", "Entrepreneur"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Casey_Neistat"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Casey_Neistat.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Casey_Neistat.jpg"
+imageCredit: "Tessa Bury, CC BY 4.0"
 ---
 
 ## Summary

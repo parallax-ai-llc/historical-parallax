@@ -5,7 +5,9 @@ birth: "1895-04-17"
 death: "1895-04-17"
 nationality: "Japan"
 occupation: ["Historical Event", "Treaty", "Diplomacy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Japan_China_Peace_Treaty_17_April_1895.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Japan_China_Peace_Treaty_17_April_1895.jpg"
+imageCredit: "World Imaging, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treaty_of_Shimonoseki"
 lastUpdated: "2026-02-21"

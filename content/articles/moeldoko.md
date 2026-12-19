@@ -5,7 +5,9 @@ birth: "1957-07-12"
 death: "Unknown"
 nationality: "Indonesia"
 occupation: ["Controversial Military Figure"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/df/Moeldoko-Portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Moeldoko-Portrait.jpg"
+imageCredit: "Fuad Basiya, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Moeldoko"
 lastUpdated: "2026-02-26"

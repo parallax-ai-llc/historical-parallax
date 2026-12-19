@@ -5,7 +5,9 @@ birth: "1823-12-21"
 death: "1885-12-06"
 nationality: "Chinese"
 occupation: ["Merchant", "Banker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/19/%E8%83%A1%E9%9B%AA%E5%B2%A9%E5%83%8F.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E8%83%A1%E9%9B%AA%E5%B2%A9%E5%83%8F.jpg"
+imageCredit: "Gisling, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hu_Xueyan"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1962-07-29"
 nationality: "British"
 occupation: ["Statistician", "Geneticist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Youngronaldfisher2.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYoungronaldfisher2.JPG"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ronald_Fisher"
 lastUpdated: "2026-02-21"

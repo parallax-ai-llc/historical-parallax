@@ -5,7 +5,9 @@ birth: "1066-10-14"
 death: "1066-10-14"
 nationality: "England"
 occupation: ["Historical Event", "Battle", "Medieval War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bb/Bayeux_Tapestry_scene57_Harold_death.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_scene57_Harold_death.jpg"
+imageCredit: "Myrabella, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Hastings"
 lastUpdated: "2026-02-21"

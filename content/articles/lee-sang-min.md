@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korea"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a6/%EC%9D%B4%EC%83%81%EB%AF%BC_%EA%B4%91%EA%B3%A0%EC%B4%AC%EC%98%81_%ED%98%84%EC%9E%A5_21s.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%EC%9D%B4%EC%83%81%EB%AF%BC_%EA%B4%91%EA%B3%A0%EC%B4%AC%EC%98%81_%ED%98%84%EC%9E%A5_21s.jpg"
+imageCredit: "Dmost Entertainment, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Sang-min"
 lastUpdated: "2026-02-26"

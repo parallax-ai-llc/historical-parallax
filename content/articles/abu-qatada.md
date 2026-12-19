@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Jordan"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Abu_Qatada_and_escort_prior_to_take_off_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAbu_Qatada_and_escort_prior_to_take_off_(cropped).jpg"
+imageCredit: "UK Home Office, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abu_Qatada"
 lastUpdated: "2026-02-26"

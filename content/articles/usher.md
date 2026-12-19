@@ -6,6 +6,9 @@ occupation: ["Musician", "Singer", "Dancer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Usher_(musician)"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/Usher_Milan_2026.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Usher_Milan_2026.jpg"
+imageCredit: "US Embassy Italy, Public domain"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "1947-06-01"
 nationality: "Vietnam"
 occupation: ["Spy", "Traitor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9b/Lai_Teck.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALai_Teck.jpg"
+imageCredit: "Unknown photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lai_Teck"
 lastUpdated: "2026-02-26"

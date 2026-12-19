@@ -5,7 +5,9 @@ birth: "1552-10-06"
 death: "1610-05-11"
 nationality: "Italian"
 occupation: ["Missionary", "Scientist", "Cartographer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/16/%E5%88%A9%E7%8E%9B%E7%AA%A6%E5%83%8F%EF%BC%8C%E6%B8%B8%E6%96%87%E8%BE%89%E7%BB%98.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E5%88%A9%E7%8E%9B%E7%AA%A6%E5%83%8F%EF%BC%8C%E6%B8%B8%E6%96%87%E8%BE%89%E7%BB%98.jpg"
+imageCredit: "Chinese brother Emmanuel Pereira (born Yu Wen-hui 游文辉), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Matteo_Ricci"
 lastUpdated: "2026-02-21"

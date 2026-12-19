@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Nigeria"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/40/Abdullahi_Adamu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Abdullahi_Adamu.jpg"
+imageCredit: "Samuel W. Jimba, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdullahi_Adamu"
 lastUpdated: "2026-02-26"

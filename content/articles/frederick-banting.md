@@ -5,7 +5,9 @@ birth: "1891-11-14"
 death: "1941-02-21"
 nationality: "Canadian"
 occupation: ["Physician", "Medical Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/57/F._G._Banting_1923.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:F._G._Banting_1923.jpg"
+imageCredit: "Louis Schmidt, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frederick_Banting"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mozambique"
 occupation: ["Terrorist Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/20131203_Istanbul_091.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A20131203_Istanbul_091.jpg"
+imageCredit: "Mark Ahsmann, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abu_Taubah"
 lastUpdated: "2026-02-26"

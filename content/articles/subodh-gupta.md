@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indian"
 occupation: ["Sculptor", "Painter", "Installation Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/15/Subodh_Gupta%2C_2020.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASubodh_Gupta%2C_2020.jpg"
+imageCredit: "Prateek Gupta, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Subodh_Gupta"
 lastUpdated: "2026-02-21"

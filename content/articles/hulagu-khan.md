@@ -6,6 +6,8 @@ death: "1265-02-08"
 nationality: "Mongolia"
 occupation: ["Military Commander", "Khan", "Founder of the Ilkhanate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Hulagu_Khan.jpg/800px-Hulagu_Khan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHulagu_Khan.jpg"
+imageCredit: "Rashid-al-Din Hamadani, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hulegu_Khan"
 lastUpdated: "2026-01-08"

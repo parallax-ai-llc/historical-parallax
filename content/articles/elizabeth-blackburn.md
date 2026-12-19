@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Australian-American"
 occupation: ["Molecular Biologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1e/Elizabeth_Blackburn_in_2024_by_Christopher_Michel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AElizabeth_Blackburn_in_2024_by_Christopher_Michel.jpg"
+imageCredit: "Christopher Michel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elizabeth_Blackburn"
 lastUpdated: "2026-02-21"

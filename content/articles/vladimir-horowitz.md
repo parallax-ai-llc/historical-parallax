@@ -6,6 +6,8 @@ death: "1989-11-05"
 nationality: "Russian-American"
 occupation: ["Pianist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/df/HorowitzBain.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHorowitzBain.jpg"
+imageCredit: "Bain News Service, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vladimir_Horowitz"
 lastUpdated: "2026-02-21"

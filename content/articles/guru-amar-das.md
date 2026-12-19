@@ -6,6 +6,8 @@ death: "1574-09-01"
 nationality: "Indian"
 occupation: ["Sikh Guru", "Social Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/18th_century_painting_of_Guru_Amar_Das.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:18th_century_painting_of_Guru_Amar_Das.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guru_Amar_Das"
 lastUpdated: "2026-02-21"

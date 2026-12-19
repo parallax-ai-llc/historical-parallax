@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mexico"
 occupation: ["Drug Trafficker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/99/Jessica_Johanna_Oseguera_Gonzalez_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJessica_Johanna_Oseguera_Gonzalez_portrait.jpg"
+imageCredit: "United States Drug Enforcement Administration, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jessica_Johanna_Oseguera_Gonz%C3%A1lez"
 lastUpdated: "2026-02-26"

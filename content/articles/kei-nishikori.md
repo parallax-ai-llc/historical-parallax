@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Athlete", "Tennis Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Nishikori_RG18_%2856%29_%2842077294635%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANishikori_RG18_(56)_(42077294635).jpg"
+imageCredit: "si.robi, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kei_Nishikori"
 lastUpdated: "2026-02-26"

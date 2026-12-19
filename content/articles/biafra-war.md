@@ -5,7 +5,9 @@ birth: "1967-07-06"
 death: "1970-01-15"
 nationality: "Nigeria"
 occupation: ["Criminal Conflict"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Godwin_Alabi-Isama1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Godwin_Alabi-Isama1.jpg"
+imageCredit: "Godwin Alabi-Isama, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Biafra_War"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/View_from_the_Foundation_Room_%2824089601122%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:View_from_the_Foundation_Room_(24089601122).jpg"
+imageCredit: "Jennifer Morrow from San Francisco, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Route_91_Harvest_Festival_Shooting"
 lastUpdated: "2026-02-26"

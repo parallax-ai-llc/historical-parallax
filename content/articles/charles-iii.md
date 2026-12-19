@@ -6,6 +6,8 @@ death: null
 nationality: "Great Britain"
 occupation: ["Monarch", "Environmental Activist", "Philanthropist", "Architect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/King_Charles_III_%28July_2023%29.jpg/800px-King_Charles_III_%28July_2023%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKing_Charles_III_(July_2023).jpg"
+imageCredit: "White House, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_III"
 lastUpdated: "2025-12-20"

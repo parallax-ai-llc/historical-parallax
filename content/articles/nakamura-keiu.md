@@ -6,6 +6,8 @@ death: "1891-06-07"
 nationality: "Japan"
 occupation: ["Educator", "Translator", "Philosopher", "Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/90/Masanao_Nakamura.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMasanao_Nakamura.JPG"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nakamura_Masanao"
 lastUpdated: "2026-01-08"

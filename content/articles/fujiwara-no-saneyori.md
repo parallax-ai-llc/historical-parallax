@@ -6,6 +6,8 @@ death: "970-06-24"
 nationality: "Japan"
 occupation: ["Regent", "Chief Advisor", "Statesman", "Poet", "Musician", "Court Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Fujiwara_no_Saneyori.jpg/220px-Fujiwara_no_Saneyori.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFujiwara_no_Saneyori.jpg"
+imageCredit: "Kikuchi Yōsai, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fujiwara_no_Saneyori"
 lastUpdated: "2026-01-07"

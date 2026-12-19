@@ -5,7 +5,9 @@ birth: "1993-03-10"
 death: "Unknown"
 nationality: "Iraqi"
 occupation: ["Human Rights Activist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Nadia_Murad_in_Washington_-_2018_%2842733243785%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nadia_Murad_in_Washington_-_2018_(42733243785)_(cropped).jpg"
+imageCredit: "U.S. Department of State from United States, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nadia_Murad"
 lastUpdated: "2026-02-26"

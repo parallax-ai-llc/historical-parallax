@@ -6,6 +6,8 @@ death: "1960-10-12"
 nationality: "Japan"
 occupation: ["Assassination Victim"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Inejiro_Asanuma_Salvaged_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AInejiro_Asanuma_Salvaged_(cropped).jpg"
+imageCredit: "FPG Staff, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Inejiro_Asanuma"
 lastUpdated: "2026-02-26"

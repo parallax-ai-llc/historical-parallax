@@ -6,6 +6,8 @@ death: "1883-11-26"
 nationality: "United States"
 occupation: ["Abolitionist", "Women's Rights Activist", "Evangelist", "Preacher", "Civil Rights Pioneer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Sojourner_truth_c1870.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sojourner_truth_c1870.jpg"
+imageCredit: "Randall Studio, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sojourner_Truth"
 lastUpdated: "2025-12-31"

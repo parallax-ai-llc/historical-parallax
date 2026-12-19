@@ -6,6 +6,8 @@ death: "1996-11-21"
 nationality: "Pakistani"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Abdus_Salam_1987.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Abdus_Salam_1987.jpg"
+imageCredit: "Molendijk, Bart / Anefo, CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdus_Salam"
 lastUpdated: "2026-02-21"

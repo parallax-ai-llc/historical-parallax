@@ -5,7 +5,9 @@ birth: "1551-01-01"
 death: "1636-01-01"
 nationality: "Indian"
 occupation: ["Scholar", "Poet", "Theologian"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/10/Bhai_Gurdas_scribing_Adi_Granth.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bhai_Gurdas_scribing_Adi_Granth.jpg"
+imageCredit: "Painted by Jaimal Singh Naqqash, Mehtab Singh Naqqash, and Hukum Singh., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bhai_Gurdas"
 lastUpdated: "2026-02-21"

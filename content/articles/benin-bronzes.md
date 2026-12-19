@@ -5,7 +5,9 @@ birth: "1200-01-01"
 death: "Ongoing"
 nationality: "Nigeria"
 occupation: ["Cultural Artifacts"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/73/Benin_brass_plaque_03_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Benin_brass_plaque_03_(cropped).jpg"
+imageCredit: "Unknown author, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Benin_Bronzes"
 lastUpdated: "2026-02-26"

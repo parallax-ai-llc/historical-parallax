@@ -5,7 +5,9 @@ birth: "1952-07-06"
 death: "Unknown"
 nationality: "Liberia"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/73/Prince_Yormie_Johnson_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Prince_Yormie_Johnson_(cropped).jpg"
+imageCredit: "European Union Election Observation Mission Liberia 2023, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prince_Johnson"
 lastUpdated: "2026-02-26"

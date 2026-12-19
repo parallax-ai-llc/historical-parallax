@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Australia"
 occupation: ["Unsolved Case"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5c/SomertonMan2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:SomertonMan2.jpg"
+imageCredit: "Australian police. File originally uploaded on English Wikipedia in November 30, 2008 by Bletchley, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Somerton_Man"
 lastUpdated: "2026-02-26"

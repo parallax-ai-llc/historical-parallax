@@ -5,7 +5,9 @@ birth: "1982-03-27"
 death: "Unknown"
 nationality: "Rwanda"
 occupation: ["Political Prisoner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/10/Diane_Rwigara.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Diane_Rwigara.png"
+imageCredit: "VOA Africa, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diane_Rwigara"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1904-05-01"
 nationality: "Czech Republic"
 occupation: ["Composer", "Conductor", "Music Educator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Dvorak.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADvorak.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Antonín_Dvořák"
 lastUpdated: "2025-12-29"

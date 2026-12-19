@@ -5,6 +5,8 @@ death: null
 nationality: "American"
 occupation: ["Tennis Player", "Entrepreneur", "Investor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Serena_Williams_at_2013_US_Open.jpg/800px-Serena_Williams_at_2013_US_Open.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASerena_Williams_at_2013_US_Open.jpg"
+imageCredit: "Edwin Martinez, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Serena_Williams"
 lastUpdated: "2025-12-22"

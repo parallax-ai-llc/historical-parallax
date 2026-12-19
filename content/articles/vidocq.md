@@ -5,7 +5,9 @@ birth: "1775-07-24"
 death: "1857-05-11"
 nationality: "France"
 occupation: ["Criminal Turned Detective"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Achille_Dev%C3%A9ria_-_Vidocq.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Achille_Dev%C3%A9ria_-_Vidocq.jpg"
+imageCredit: "Achille Devéria, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vidocq"
 lastUpdated: "2026-02-26"

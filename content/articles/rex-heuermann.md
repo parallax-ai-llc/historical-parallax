@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Suspected Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Ocean_Parkway_Road_on_Long_Island_2021.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOcean_Parkway_Road_on_Long_Island_2021.jpg"
+imageCredit: "jphillipobrien2006, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rex_Heuermann"
 lastUpdated: "2026-02-26"

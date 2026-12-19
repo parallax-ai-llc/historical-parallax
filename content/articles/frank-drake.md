@@ -5,7 +5,9 @@ birth: "1930-05-28"
 death: "2022-09-02"
 nationality: "American"
 occupation: ["Astronomer", "Astrophysicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f1/Frank_Drake_2012.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Frank_Drake_2012.jpg"
+imageCredit: "Raphael Perrino, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frank_Drake"
 lastUpdated: "2026-02-21"

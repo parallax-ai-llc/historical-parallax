@@ -5,7 +5,9 @@ birth: "1954-10-14"
 death: "Unknown"
 nationality: "Israel"
 occupation: ["Spy", "Whistleblower"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Mordechai_Vanunu_2009.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mordechai_Vanunu_2009.jpg"
+imageCredit: "Eileen Fleming, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mordechai_Vanunu"
 lastUpdated: "2026-02-26"

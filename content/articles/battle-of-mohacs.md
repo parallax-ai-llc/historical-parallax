@@ -5,7 +5,9 @@ birth: "1526-08-29"
 death: "1526-08-29"
 nationality: "Hungary"
 occupation: ["Historical Event", "Battle", "Early Modern War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/95/A_moh%C3%A1csi_csata_%28Des_T%C3%BCrckischen_Keysers_Solymon_schlacht_-_So_mit_dem_K%C3%BCnig_von_Hungern_gethan%2C_Bamberg%2C_1526%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:A_moh%C3%A1csi_csata_(Des_T%C3%BCrckischen_Keysers_Solymon_schlacht_-_So_mit_dem_K%C3%BCnig_von_Hungern_gethan%2C_Bamberg%2C_1526).jpg"
+imageCredit: "unknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Mohacs"
 lastUpdated: "2026-02-21"

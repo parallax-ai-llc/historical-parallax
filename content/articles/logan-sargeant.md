@@ -6,6 +6,9 @@ occupation: ["Racing Driver", "F1 Driver", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Logan_Sargeant"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/02/Logan_Sargeant_NYC_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Logan_Sargeant_NYC_(cropped).jpg"
+imageCredit: "JazzyJoeyD, CC BY-SA 4.0"
 ---
 
 ## Summary

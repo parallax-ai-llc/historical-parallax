@@ -6,6 +6,8 @@ death: "1880-05-08"
 nationality: "France"
 occupation: ["Novelist", "Writer", "Literary Realist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Gustave_flaubert.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gustave_flaubert.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gustave_Flaubert"
 lastUpdated: "2025-12-30"

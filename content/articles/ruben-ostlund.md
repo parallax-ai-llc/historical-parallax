@@ -6,6 +6,9 @@ occupation: ["Film Director", "Screenwriter", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ruben_%C3%96stlund"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/62/Ruben_%C3%96stlund_in_Aug_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ruben_%C3%96stlund_in_Aug_2014.jpg"
+imageCredit: "Frankie Fouganthin, CC BY-SA 4.0"
 ---
 
 ## Summary

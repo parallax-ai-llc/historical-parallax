@@ -6,6 +6,8 @@ death: "1973-09-23"
 nationality: "Chile"
 occupation: ["Poet", "Diplomat", "Politician", "Senator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Pablo_Neruda_1963.jpg/800px-Pablo_Neruda_1963.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pablo_Neruda_1963.jpg"
+imageCredit: "Unknown (Mondadori Publishers), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pablo_Neruda"
 lastUpdated: "2025-12-30"

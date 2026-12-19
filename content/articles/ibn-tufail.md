@@ -5,7 +5,9 @@ birth: "1105-01-01"
 death: "1185-01-01"
 nationality: "Andalusian"
 occupation: ["Philosopher", "Physician", "Novelist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Ibn_%E1%B9%ACufail%2C_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ibn_%E1%B9%ACufail%2C_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ibn_Tufail"
 lastUpdated: "2026-02-21"

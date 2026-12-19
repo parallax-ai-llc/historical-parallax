@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South African-American"
 occupation: ["Entrepreneur", "Surgeon"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Dr_Patrick_Soon-Shiong_%2814212355607%29_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADr_Patrick_Soon-Shiong_(14212355607)_cropped.jpg"
+imageCredit: "NHS Confederation, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Patrick_Soon-Shiong"
 lastUpdated: "2026-02-21"

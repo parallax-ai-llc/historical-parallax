@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ghana"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/63/John_Kufuor_080915-A-8817J-090.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Kufuor_080915-A-8817J-090.JPG"
+imageCredit: "U.S. Army photo by Gregory Jones/Released, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Agyekum_Kufuor"
 lastUpdated: "2026-02-26"

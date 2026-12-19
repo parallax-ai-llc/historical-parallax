@@ -6,6 +6,8 @@ death: "1897-05-10"
 nationality: "Philippines"
 occupation: ["Revolutionary Leader", "Warehouse Keeper", "Founder of the Katipunan"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Andres_Bonifacio.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndres_Bonifacio.jpg"
+imageCredit: "La Ilustración Española y Americana, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andrés_Bonifacio"
 lastUpdated: "2026-01-15"

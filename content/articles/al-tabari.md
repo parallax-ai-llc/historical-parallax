@@ -5,7 +5,9 @@ birth: "0839-01-01"
 death: "0923-01-17"
 nationality: "Persian"
 occupation: ["Historian", "Quran Commentator", "Jurist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/72/%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A.png"
+imageCredit: "السيف ذو الوشاح, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Al-Tabari"
 lastUpdated: "2026-02-21"

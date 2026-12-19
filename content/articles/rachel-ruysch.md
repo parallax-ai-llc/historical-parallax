@@ -5,7 +5,9 @@ birth: "1664-06-03"
 death: "1750-10-12"
 nationality: "Dutch"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Portrait_of_Rachel_Ruysch_by_Godfried_Schalcken.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portrait_of_Rachel_Ruysch_by_Godfried_Schalcken.jpg"
+imageCredit: "Godfried Schalcken, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rachel_Ruysch"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: null
 nationality: "Australia"
 occupation: ["Politician", "Lawyer", "Businessman", "Journalist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Malcolm_Turnbull_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMalcolm_Turnbull_2014.jpg"
+imageCredit: "Вени Марковски | Veni Markovski, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Malcolm_Turnbull"
 lastUpdated: "2025-12-25"

@@ -6,6 +6,8 @@ death: "1939-02-11"
 nationality: "Japanese"
 occupation: ["Botanist", "Plant physiologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Miyoshi_Manabu_02.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMiyoshi_Manabu_02.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Miyoshi_Manabu"
 lastUpdated: "2026-02-21"

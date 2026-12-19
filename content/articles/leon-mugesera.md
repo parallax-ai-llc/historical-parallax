@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Rwanda"
 occupation: ["Genocide Inciter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/50/L%C3%A9on_Mugesera.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AL%C3%A9on_Mugesera.jpg"
+imageCredit: "Eric Bagiruwabasa for Voice of America, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leon_Mugesera"
 lastUpdated: "2026-02-26"

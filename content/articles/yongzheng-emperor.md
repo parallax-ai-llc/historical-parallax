@@ -6,6 +6,8 @@ death: "1735-10-08"
 nationality: "China"
 occupation: ["Emperor", "Military Commander", "Administrator", "Art Collector"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Emperor_Yongzheng.PNG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmperor_Yongzheng.PNG"
+imageCredit: "anonymous, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yongzheng_Emperor"
 lastUpdated: "2025-12-20"

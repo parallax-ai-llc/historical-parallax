@@ -5,7 +5,9 @@ birth: "1966-06-06"
 death: "Unknown"
 nationality: "Togo"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Fumio_Kishida_and_Faure_Gnassingb%C3%A9_before_the_funeral_of_Shinzo_Abe_%281%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fumio_Kishida_and_Faure_Gnassingb%C3%A9_before_the_funeral_of_Shinzo_Abe_(1)_(cropped).jpg"
+imageCredit: "内閣官房内閣広報室, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Faure_Gnassingb%C3%A9"
 lastUpdated: "2026-02-26"

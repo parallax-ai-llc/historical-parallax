@@ -6,6 +6,8 @@ death: "1918-10-15"
 nationality: "Indian"
 occupation: ["Saint", "Fakir"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/df/Shirdi_Sai_Baba_3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShirdi_Sai_Baba_3.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shirdi_Sai_Baba"
 lastUpdated: "2026-02-21"

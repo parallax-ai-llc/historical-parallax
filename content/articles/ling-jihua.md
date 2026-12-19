@@ -5,7 +5,9 @@ birth: "1956-02-01"
 death: "Unknown"
 nationality: "China"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/10/Ling_Jihua_in_2009.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ling_Jihua_in_2009.jpg"
+imageCredit: "The White House from Washington, DC, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ling_Jihua"
 lastUpdated: "2026-02-26"

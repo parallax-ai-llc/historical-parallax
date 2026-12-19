@@ -5,7 +5,9 @@ birth: "1490-01-01"
 death: "1558-01-01"
 nationality: "Spain"
 occupation: ["Conquistador", "Slaver"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/17/NunoBeltranGuzman-1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:NunoBeltranGuzman-1.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nu%C3%B1o_de_Guzm%C3%A1n"
 lastUpdated: "2026-02-26"

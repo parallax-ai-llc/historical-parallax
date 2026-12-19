@@ -6,7 +6,9 @@ location: "Lockerbie, Scotland"
 coordinates: [-3.35, 55.12]
 category: ["Terrorism", "United Kingdom"]
 outcome: "270 killed; Libyan intelligence officer convicted"
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/Pan_Am_Flight_103._Crashed_Lockerbie%2C_Scotland%2C_21_December_1988.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pan_Am_Flight_103._Crashed_Lockerbie%2C_Scotland%2C_21_December_1988.jpg"
+imageCredit: "Air Accident Investigation Branch, OGL 2"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pan_Am_Flight_103"
 lastUpdated: "2026-02-26"

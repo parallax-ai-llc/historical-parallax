@@ -6,6 +6,8 @@ death: "1926-12-25"
 nationality: "Japan"
 occupation: ["Emperor of Japan", "Monarch"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/52/Emperor_Taish%C5%8D.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmperor_Taish%C5%8D.jpg"
+imageCredit: "Ministry of the Imperial Household, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emperor_Taish%C5%8D"
 lastUpdated: "2025-12-21"

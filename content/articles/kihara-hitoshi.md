@@ -6,6 +6,8 @@ death: "1986-07-27"
 nationality: "Japanese"
 occupation: ["Geneticist", "Cytologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d8/Kihara_Hitoshi_photographed_by_Shigeru_Tamura.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKihara_Hitoshi_photographed_by_Shigeru_Tamura.jpg"
+imageCredit: "Shigeru Tamura, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kihara_Hitoshi"
 lastUpdated: "2026-02-21"

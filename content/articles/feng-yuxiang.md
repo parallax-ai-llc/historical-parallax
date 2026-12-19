@@ -6,6 +6,8 @@ death: "1948-09-01"
 nationality: "China"
 occupation: ["Warlord", "General", "Vice Premier"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Feng_Yuxiang.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFeng_Yuxiang.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Feng_Yuxiang"
 lastUpdated: "2025-12-20"

@@ -6,6 +6,8 @@ death: "1495-10-25"
 nationality: "Portugal"
 occupation: ["King of Portugal", "Military Commander", "Statesman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/D._Jo%C3%A3o_II_%28Colec%C3%A7%C3%A3o_de_Reis_e_Rainhas_de_Portugal%2C_s%C3%A9c._XIX%29.png/800px-D._Jo%C3%A3o_II_%28Colec%C3%A7%C3%A3o_de_Reis_e_Rainhas_de_Portugal%2C_s%C3%A9c._XIX%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AD._Jo%C3%A3o_II_(Colec%C3%A7%C3%A3o_de_Reis_e_Rainhas_de_Portugal%2C_s%C3%A9c._XIX).png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_II_of_Portugal"
 lastUpdated: "2025-12-20"

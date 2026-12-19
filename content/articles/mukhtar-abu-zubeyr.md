@@ -5,7 +5,9 @@ birth: "1977-07-10"
 death: "2014-09-01"
 nationality: "Somalia"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Godane_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Godane_(3x4_cropped).jpg"
+imageCredit: "BBC Somali, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mukhtar_Abu_Zubeyr"
 lastUpdated: "2026-02-26"

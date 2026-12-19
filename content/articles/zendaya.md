@@ -6,6 +6,9 @@ occupation: ["Actress", "Singer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zendaya"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5a/Zendaya-byPhilipRomano.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zendaya-byPhilipRomano.jpg"
+imageCredit: "PhilipRomano, CC BY-SA 4.0"
 ---
 
 ## Summary

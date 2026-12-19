@@ -5,7 +5,9 @@ birth: "2014-04-25"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Environmental Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Flint%2C_Michigan_%282022%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Flint%2C_Michigan_(2022).jpg"
+imageCredit: "WeaponizingArchitecture, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Flint_water_crisis"
 lastUpdated: "2026-02-26"

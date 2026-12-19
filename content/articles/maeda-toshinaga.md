@@ -6,6 +6,8 @@ death: "1614-05-20"
 nationality: "Japan"
 occupation: ["Daimyo", "Military Commander", "Feudal Lord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Maeda_Toshinaga.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMaeda_Toshinaga.jpg"
+imageCredit: "不詳, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maeda_Toshinaga"
 lastUpdated: "2026-01-08"

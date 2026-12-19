@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Australian"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/29/Scott_Farquhar.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AScott_Farquhar.png"
+imageCredit: "Atlassian, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Scott_Farquhar"
 lastUpdated: "2026-02-21"

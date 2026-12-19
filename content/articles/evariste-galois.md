@@ -6,7 +6,9 @@ birth: "1811-10-25"
 death: "1832-05-31"
 nationality: "French"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Evariste_galois.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Evariste_galois.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/%C3%89variste_Galois"
 lastUpdated: "2026-12-19"

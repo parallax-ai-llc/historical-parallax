@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Jesse_Jackson%2C_Jr.%2C_official_photo_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJesse_Jackson%2C_Jr.%2C_official_photo_portrait.jpg"
+imageCredit: "United States Congress, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jesse_Jackson_Jr._Corruption"
 lastUpdated: "2026-02-21"

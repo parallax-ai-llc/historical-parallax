@@ -5,7 +5,9 @@ birth: "1798-08-01"
 death: "1798-08-02"
 nationality: "Egypt"
 occupation: ["Historical Event", "Battle", "Naval Battle"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/The_Battle_of_the_Nile.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:The_Battle_of_the_Nile.jpg"
+imageCredit: "George Arnald, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_the_Nile"
 lastUpdated: "2026-02-21"

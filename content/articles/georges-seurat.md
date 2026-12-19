@@ -6,6 +6,8 @@ death: "1891-03-29"
 nationality: "France"
 occupation: ["Painter", "Artist", "Pioneer of Neo-Impressionism"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Georges_Seurat_031.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGeorges_Seurat_031.jpg"
+imageCredit: "Georges Seurat, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Georges_Seurat"
 lastUpdated: "2025-12-29"

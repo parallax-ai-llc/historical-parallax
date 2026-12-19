@@ -5,7 +5,9 @@ birth: "1968-01-02"
 death: "Unknown"
 nationality: "Russia"
 occupation: ["Oligarch"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/Deripaska_Oleg_September_2020_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Deripaska_Oleg_September_2020_(cropped).jpg"
+imageCredit: "AntonPopper777, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oleg_Deripaska"
 lastUpdated: "2026-02-26"

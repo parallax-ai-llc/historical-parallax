@@ -5,7 +5,9 @@ birth: "1944-04-13"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Philanthropist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5d/John_Paul_DeJoria_by_Gage_Skidmore.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:John_Paul_DeJoria_by_Gage_Skidmore.jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Paul_DeJoria"
 lastUpdated: "2026-02-21"

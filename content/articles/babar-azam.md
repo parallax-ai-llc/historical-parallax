@@ -4,6 +4,8 @@ birth: "1994-10-15"
 nationality: "Pakistani"
 occupation: ["Cricketer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/43/Babar_azam_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABabar_azam_2023.jpg"
+imageCredit: "ICNA, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Babar_Azam"
 lastUpdated: "2026-03-12"

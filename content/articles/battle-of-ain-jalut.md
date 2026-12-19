@@ -5,7 +5,9 @@ birth: "1260-09-03"
 death: "1260-09-03"
 nationality: "Palestine"
 occupation: ["Historical Event", "Battle", "Medieval War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Campaign_of_the_Battle_of_Ain_Jalut_1260.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Campaign_of_the_Battle_of_Ain_Jalut_1260.svg"
+imageCredit: "MapMaster, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Ain_Jalut"
 lastUpdated: "2026-02-21"

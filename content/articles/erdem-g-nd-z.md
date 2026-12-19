@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Turkey"
 occupation: ["Protester"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Erdem_Gunduz_during_the_Standing_Man_protest.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AErdem_Gunduz_during_the_Standing_Man_protest.jpg"
+imageCredit: "Jwslubbock, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Erdem_G%C3%BCnd%C3%BCz"
 lastUpdated: "2026-02-26"

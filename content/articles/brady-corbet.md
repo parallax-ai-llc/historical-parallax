@@ -6,6 +6,9 @@ occupation: ["Film Director", "Screenwriter", "Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brady_Corbet"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9b/Brady_Corbet_at_Berlinale_2024.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Brady_Corbet_at_Berlinale_2024.jpg"
+imageCredit: "Elena Ternovaja, CC BY-SA 3.0"
 ---
 
 ## Summary

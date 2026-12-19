@@ -6,6 +6,8 @@ death: "1756-01-01"
 nationality: "Korean"
 occupation: ["Government official", "Investigator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Emblem_of_North_Korea.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Emblem_of_North_Korea.svg"
+imageCredit: "Redrawn to SVG by DasREDeemr, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pak_Mun-su"
 lastUpdated: "2026-02-21"

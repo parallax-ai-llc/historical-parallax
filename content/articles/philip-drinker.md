@@ -5,7 +5,9 @@ birth: "1894-12-12"
 death: "1972-10-19"
 nationality: "American"
 occupation: ["Engineer", "Public Health Researcher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/Philip_Drinker_1939.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Philip_Drinker_1939.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Philip_Drinker"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1910-01-01"
 nationality: "Belgium"
 occupation: ["Colonial Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Sir_Arthur_Hodgson_-_Queensland_politician.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sir_Arthur_Hodgson_-_Queensland_politician.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arthur_Hodgson"
 lastUpdated: "2026-02-26"

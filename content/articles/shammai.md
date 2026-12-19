@@ -6,6 +6,8 @@ death: "0030-01-01"
 nationality: "Jewish"
 occupation: ["Rabbi", "Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Shamai.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShamai.jpg"
+imageCredit: "No machine-readable author provided. Amoruso~commonswiki assumed (based on copyright claims)., CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shammai"
 lastUpdated: "2026-02-21"

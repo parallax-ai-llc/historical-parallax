@@ -5,7 +5,9 @@ birth: "1955-05-19"
 death: "Unknown"
 nationality: "Canadian"
 occupation: ["Computer Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/14/James_Gosling_2008.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:James_Gosling_2008.jpg"
+imageCredit: "Peter Campbell, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Gosling"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1877-05-26"
 death: "1927-09-14"
 nationality: "American"
 occupation: ["Dancer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Isadora_Duncan_portrait_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Isadora_Duncan_portrait_cropped.jpg"
+imageCredit: "Isadora_Duncan_portrait.jpg: Dover Street Studios, 38 Dover Street, Mayfair, London, UK. Active 1906–c.1912.[1] Distribu, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Isadora_Duncan"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,9 @@ occupation: ["Film Director", "Screenwriter", "Actress"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Greta_Gerwig"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/78/Greta_Gerwig_at_Barbie_Movie_Reception_%28headshot%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Greta_Gerwig_at_Barbie_Movie_Reception_(headshot).jpg"
+imageCredit: "UKinUSA, CC BY-SA 2.5"
 ---
 
 ## Summary

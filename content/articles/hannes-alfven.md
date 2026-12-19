@@ -6,6 +6,8 @@ death: "1995-04-02"
 nationality: "Swedish"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b9/YoungAlfven.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYoungAlfven.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hannes_Alfven"
 lastUpdated: "2026-12-19"

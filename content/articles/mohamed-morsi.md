@@ -6,6 +6,8 @@ death: "2019-06-17"
 nationality: "Egypt"
 occupation: ["Politician", "Engineer", "Professor", "President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Mohamed_Morsi-05-2013.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMohamed_Morsi-05-2013.jpg"
+imageCredit: "Wilson Dias/ABr, CC BY 3.0 br"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mohamed_Morsi"
 lastUpdated: "2025-12-23"

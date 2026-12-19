@@ -5,7 +5,9 @@ birth: "1934-09-11"
 death: "2022-08-24"
 nationality: "British"
 occupation: ["Bishop", "Theologian", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Kallistos_Ware%2C_Oakland%2C_CA%2C_2008.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kallistos_Ware%2C_Oakland%2C_CA%2C_2008.jpg"
+imageCredit: "Narsil, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kallistos_Ware"
 lastUpdated: "2026-02-21"

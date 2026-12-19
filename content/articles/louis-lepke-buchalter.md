@@ -5,7 +5,9 @@ birth: "1897-02-06"
 death: "1944-03-04"
 nationality: "United States"
 occupation: ["Crime Boss", "Labor Racketeer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/15/Louis_Buchalter.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Louis_Buchalter.jpg"
+imageCredit: "Al Aumuller, World Telegram staff photographer, Copyrighted free use"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Louis_Buchalter"
 lastUpdated: "2026-02-21"

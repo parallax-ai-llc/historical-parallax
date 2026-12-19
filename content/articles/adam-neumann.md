@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Israel"
 occupation: ["Controversial Businessman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Mr._Adam_Neumann%2C_Founder_WeWork_%28Start_Up_India_Participant%29_call_on_the_Prime_Minister%2C_Shri_Narendra_Modi%2C_in_New_Delhi_on_January_15%2C_2016_-_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMr._Adam_Neumann%2C_Founder_WeWork_(Start_Up_India_Participant)_call_on_the_Prime_Minister%2C_Shri_Narendra_Modi%2C_in_New_Delhi_on_January_15%2C_2016_-_cropped.jpg"
+imageCredit: "Anna Frodesiak, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adam_Neumann"
 lastUpdated: "2026-02-26"

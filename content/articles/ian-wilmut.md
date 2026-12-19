@@ -5,7 +5,9 @@ birth: "1944-07-07"
 death: "2023-09-10"
 nationality: "British"
 occupation: ["Embryologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1e/Ian_Wilmut_at_1997_Senate_hearing_on_clones.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ian_Wilmut_at_1997_Senate_hearing_on_clones.png"
+imageCredit: "Cathy Shaw, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ian_Wilmut"
 lastUpdated: "2026-02-21"

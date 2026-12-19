@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Kenyan"
 occupation: ["Athlete", "Olympic Champion", "Middle-Distance Runner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/14-01-10-tbh-012-kipchoge-keino.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:14-01-10-tbh-012-kipchoge-keino.jpg"
+imageCredit: "Ralf Roletschek, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kipchoge_Keino"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1982-06-22"
 death: "Unknown"
 nationality: "French-Senegalese"
 occupation: ["Film Director", "Actress"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Mati_Diop_with_Golden_Bear_of_Berlinale_2024-2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mati_Diop_with_Golden_Bear_of_Berlinale_2024-2.jpg"
+imageCredit: "Elena Ternovaja, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mati_Diop"
 lastUpdated: "2026-02-26"

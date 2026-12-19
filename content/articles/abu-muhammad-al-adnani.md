@@ -5,7 +5,9 @@ birth: "1977-01-01"
 death: "2016-08-30"
 nationality: "Syria"
 occupation: ["Terrorist"]
-image: "https://upload.wikimedia.org/wikipedia/en/c/ce/Abu_Mohammed_al-Adnani.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b0/90973249_mediaitem90973247.webp"
+imageSource: "https://commons.wikimedia.org/wiki/File:90973249_mediaitem90973247.webp"
+imageCredit: "Islamic State, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abu_Muhammad_al-Adnani"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: null
 nationality: "Argentina"
 occupation: ["Professional Footballer", "Sports Icon", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lionel-Messi-Argentina-2022-FIFA-World-Cup_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALionel-Messi-Argentina-2022-FIFA-World-Cup_(cropped).jpg"
+imageCredit: "Hossein Zohrevand, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lionel_Messi"
 lastUpdated: "2025-12-31"

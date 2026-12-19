@@ -6,6 +6,8 @@ death: "1708-10-07"
 nationality: "Indian"
 occupation: ["Sikh Guru", "Warrior", "Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2d/Painting_of_Guru_Gobind_Singh%2C_found_within_the_Anandpuri_Hazuri_Bir_codex_of_the_Dasam_Granth%2C_ca.1690%27s%E2%80%931700%27s_%28detail%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Painting_of_Guru_Gobind_Singh%2C_found_within_the_Anandpuri_Hazuri_Bir_codex_of_the_Dasam_Granth%2C_ca.1690's%E2%80%931700's_(detail).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guru_Gobind_Singh"
 lastUpdated: "2026-02-21"

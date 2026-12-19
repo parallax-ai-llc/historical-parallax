@@ -5,6 +5,8 @@ birth: "1968-04-24"
 nationality: "Kosovo"
 occupation: ["War Criminal", "Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/49/Hashim_Tha%C3%A7i_official_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHashim_Tha%C3%A7i_official_portrait.jpg"
+imageCredit: "Presidency of Kosovo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hashim_Tha%C3%A7i"
 lastUpdated: "2026-12-19"

@@ -5,7 +5,9 @@ birth: "1853-01-01"
 death: "1927-07-19"
 nationality: "Senegalese"
 occupation: ["Sufi Master", "Scholar", "Religious Founder"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/18/AhmaduBamba.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:AhmaduBamba.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Amadou_Bamba"
 lastUpdated: "2026-02-21"

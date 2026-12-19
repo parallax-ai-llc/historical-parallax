@@ -5,7 +5,9 @@ birth: "0830-01-01"
 death: "0910-01-01"
 nationality: "Iraqi"
 occupation: ["Sufi Master", "Theologian"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/72/Junayd_Baghd%C4%81d%C4%AB_%28835-910%29_invites_the_Christian_youth_to_accept_Islam_at_the_Sufi_meeting%2C_witnessed_by_Saqati%2C_from_Breaths_of_intimacy_%28Nafa%E1%B8%A5%C4%81t_al-uns%29%2C_by_J%C4%81m%C4%AB_%28d._1492%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Junayd_Baghd%C4%81d%C4%AB_(835-910)_invites_the_Christian_youth_to_accept_Islam_at_the_Sufi_meeting%2C_witnessed_by_Saqati%2C_from_Breaths_of_intimacy_(Nafa%E1%B8%A5%C4%81t_al-uns)%2C_by_J%C4%81m%C4%AB_(d._1492).jpg"
+imageCredit: "viewer.cbl.ie, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Junayd_al-Baghdadi"
 lastUpdated: "2026-02-21"

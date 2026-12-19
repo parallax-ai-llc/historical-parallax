@@ -5,6 +5,8 @@ birth: "1991-02-17"
 nationality: "England"
 occupation: ["Singer-Songwriter", "Musician", "Record Producer", "Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/Ed_Sheeran-6886_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEd_Sheeran-6886_(cropped).jpg"
+imageCredit: "Harald Krichel, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ed_Sheeran"
 lastUpdated: "2025-12-31"

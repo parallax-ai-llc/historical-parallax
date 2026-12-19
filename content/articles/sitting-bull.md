@@ -6,6 +6,8 @@ death: "1890-12-15"
 nationality: "United States"
 occupation: ["Hunkpapa Lakota Leader", "Spiritual Leader", "War Chief", "Tribal Chief"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Sitting_Bull_by_D_F_Barry_ca_1883_Dakota_Territory.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASitting_Bull_by_D_F_Barry_ca_1883_Dakota_Territory.jpg"
+imageCredit: "David F. Barry, Photographer, Bismarck, Dakota Territory, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sitting_Bull"
 lastUpdated: "2025-12-27"

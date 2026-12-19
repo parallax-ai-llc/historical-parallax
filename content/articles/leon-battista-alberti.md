@@ -7,6 +7,9 @@ occupation: ["Architect", "Writer", "Humanist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leon_Battista_Alberti"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Leon_Battista_Alberti%2C_Self-Portrait%2C_c._1435%2C_NGA_43845.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Leon_Battista_Alberti%2C_Self-Portrait%2C_c._1435%2C_NGA_43845.jpg"
+imageCredit: "Leon Battista Alberti, CC0"
 ---
 
 ## Summary

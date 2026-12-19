@@ -5,6 +5,8 @@ birth: "1962-11-23"
 nationality: "Venezuela"
 occupation: ["Politician", "President of Venezuela", "Former Bus Driver", "Trade Union Leader", "Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/12/Nicol%C3%A1s_Maduro_in_2023_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANicol%C3%A1s_Maduro_in_2023_(cropped).jpg"
+imageCredit: "Ricardo Stuckert, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nicol%C3%A1s_Maduro"
 lastUpdated: "2026-12-19"

@@ -6,6 +6,8 @@ death: "1929-05-06"
 nationality: "Denmark"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/Dagmar_Overby_politimuseet.1920.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADagmar_Overby_politimuseet.1920.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dagmar_Overbye"
 lastUpdated: "2026-02-26"

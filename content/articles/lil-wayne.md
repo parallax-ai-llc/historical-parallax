@@ -4,6 +4,8 @@ birth: "1982-09-27"
 nationality: "American"
 occupation: ["Rapper", "Musician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/12/Lil_Wayne_Feb._2020.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALil_Wayne_Feb._2020.jpg"
+imageCredit: "Chris Allmeid, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lil_Wayne"
 lastUpdated: "2026-03-12"

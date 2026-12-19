@@ -6,6 +6,8 @@ death: "1906-05-23"
 nationality: "Norway"
 occupation: ["Playwright", "Poet", "Theatre Director"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Ibsen_by_Olrik.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIbsen_by_Olrik.jpg"
+imageCredit: "Henrik Olrik, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henrik_Ibsen"
 lastUpdated: "2025-12-30"

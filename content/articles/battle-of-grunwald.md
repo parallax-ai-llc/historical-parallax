@@ -5,7 +5,9 @@ birth: "1410-07-15"
 death: "1410-07-15"
 nationality: "Poland"
 occupation: ["Historical Event", "Battle", "Medieval War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Jan_Matejko%2C_Bitwa_pod_Grunwaldem.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jan_Matejko%2C_Bitwa_pod_Grunwaldem.jpg"
+imageCredit: "Jan Matejko, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Grunwald"
 lastUpdated: "2026-02-21"

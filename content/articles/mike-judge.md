@@ -4,6 +4,8 @@ birth: "1962-10-17"
 nationality: "American"
 occupation: ["Television Producer", "Animator", "Comedian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Mike_Judge_by_Gage_Skidmore_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMike_Judge_by_Gage_Skidmore_2.jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mike_Judge"
 lastUpdated: "2026-03-12"

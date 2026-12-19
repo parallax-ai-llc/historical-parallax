@@ -5,7 +5,9 @@ birth: "1924-06-25"
 death: "1986-07-29"
 nationality: "Chinese"
 occupation: ["Nuclear Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Deng_Jiaxian_1949.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Deng_Jiaxian_1949.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deng_Jiaxian"
 lastUpdated: "2026-02-21"

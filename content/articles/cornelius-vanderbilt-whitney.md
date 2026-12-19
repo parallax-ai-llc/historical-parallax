@@ -6,6 +6,8 @@ death: "1992-12-13"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/C.V._Whitney.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AC.V._Whitney.jpg"
+imageCredit: "Kimnelson46, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cornelius_Vanderbilt_Whitney"
 lastUpdated: "2026-12-19"

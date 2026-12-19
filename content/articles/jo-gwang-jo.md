@@ -6,6 +6,8 @@ death: "1520-01-10"
 nationality: "Korea"
 occupation: ["Neo-Confucian Scholar", "Government Official", "Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Cho_Kwang-jo_in_1750.jpg/550px-Cho_Kwang-jo_in_1750.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACho_Kwang-jo_in_1750.jpg"
+imageCredit: "National oh Jung Hong-rae, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jo_Gwang-jo"
 lastUpdated: "2025-12-31"

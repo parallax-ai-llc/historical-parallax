@@ -6,6 +6,8 @@ death: "1953-03-05"
 nationality: "Russia"
 occupation: ["Composer", "Pianist", "Conductor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Sergei_Prokofiev_circa_1918_over_Chair_Bain.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASergei_Prokofiev_circa_1918_over_Chair_Bain.jpg"
+imageCredit: "Bain News Service, publisher, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sergei_Prokofiev"
 lastUpdated: "2025-12-29"

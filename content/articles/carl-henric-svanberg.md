@@ -5,7 +5,9 @@ birth: "1952-03-29"
 death: "Unknown"
 nationality: "Swedish"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Carl-Henric_Svanberg.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carl-Henric_Svanberg.jpg"
+imageCredit: "Carl-Henric_Svanberg_and_Torben_Grael.jpg: Bengt Nyman, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carl-Henric_Svanberg"
 lastUpdated: "2026-02-21"

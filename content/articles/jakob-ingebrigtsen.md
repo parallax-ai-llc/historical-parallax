@@ -5,7 +5,9 @@ birth: "2000-09-19"
 death: "Unknown"
 nationality: "Norwegian"
 occupation: ["Athlete", "Olympic Champion", "Middle-Distance Runner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/67/2018_European_Athletics_Championships_Day_5_%2830%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2018_European_Athletics_Championships_Day_5_(30)_(cropped).jpg"
+imageCredit: "Erik van Leeuwen, attribution: Erik van Leeuwen (bron: Wikipedia)., GFDL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jakob_Ingebrigtsen"
 lastUpdated: "2026-02-26"

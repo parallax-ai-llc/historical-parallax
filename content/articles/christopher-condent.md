@@ -6,6 +6,8 @@ death: "1770-01-01"
 nationality: "England"
 occupation: ["Pirate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Captain_Condent%2C_Shooting_the_Indian%2C_from_the_Pirates_of_the_Spanish_Main_series_%28N19%29_for_Allen_%26_Ginter_Cigarettes_MET_DP835009.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACaptain_Condent%2C_Shooting_the_Indian%2C_from_the_Pirates_of_the_Spanish_Main_series_(N19)_for_Allen_%26_Ginter_Cigarettes_MET_DP835009.jpg"
+imageCredit: "Geo. S. Harris and Sons / Allen &amp; Ginter, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Christopher_Condent"
 lastUpdated: "2026-02-26"

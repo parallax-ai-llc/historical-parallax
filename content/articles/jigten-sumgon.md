@@ -6,6 +6,8 @@ death: "1217-01-01"
 nationality: "Tibetan"
 occupation: ["Buddhist Master", "Founder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Jigten_Sumgon.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJigten_Sumgon.jpg"
+imageCredit: "treasuryoflives.org, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jigten_Sumgon"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Japan"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5a/Yamabishi.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yamabishi.svg"
+imageCredit: "Alexander Krivács Schrøder (DarkPhoenix), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yamaguchi-gumi"
 lastUpdated: "2026-02-26"

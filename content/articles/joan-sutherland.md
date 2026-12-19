@@ -5,6 +5,8 @@ death: "2010-10-10"
 nationality: "Australian"
 occupation: ["Opera Singer", "Soprano"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Dame_Joan_Sutherland%2C_by_Allan_Warren.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADame_Joan_Sutherland%2C_by_Allan_Warren.jpg"
+imageCredit: "Allan Warren, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joan_Sutherland"
 lastUpdated: "2026-03-12"

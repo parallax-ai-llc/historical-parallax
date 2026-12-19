@@ -5,7 +5,9 @@ birth: "1624-08-27"
 death: "1662-06-23"
 nationality: "China / Japan"
 occupation: ["Pirate", "Military Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/09/The_Portrait_of_Koxinga.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:The_Portrait_of_Koxinga.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Koxinga"
 lastUpdated: "2026-02-21"

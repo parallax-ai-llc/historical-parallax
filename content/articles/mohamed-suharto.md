@@ -5,7 +5,9 @@ birth: "1921-06-08"
 death: "2008-01-27"
 nationality: "Indonesia"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/27/Official_portrait_of_Soeharto_%281980s%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Soeharto_(1980s).jpg"
+imageCredit: "Government of Indonesia (uncredited), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mohamed_Suharto"
 lastUpdated: "2026-02-26"

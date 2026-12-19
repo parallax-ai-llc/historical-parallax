@@ -6,6 +6,8 @@ death: "1938-02-07"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Harvey_Samuel_Firestone_by_Underwood_c1910.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHarvey_Samuel_Firestone_by_Underwood_c1910.jpeg"
+imageCredit: "Underwood &amp; Underwood, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Harvey_Firestone"
 lastUpdated: "2026-02-21"

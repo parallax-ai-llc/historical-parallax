@@ -6,6 +6,8 @@ death: "0048-08-09"
 nationality: "Greece"
 occupation: ["Historical Event", "Battle", "Roman Civil War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/Battle_of_Pharsalus%2C_48_BC.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABattle_of_Pharsalus%2C_48_BC.png"
+imageCredit: "The Department of History, United States Military Academy, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Pharsalus"
 lastUpdated: "2026-02-21"

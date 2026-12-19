@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South African"
 occupation: ["Athlete", "Olympic Champion", "Swimmer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/02/Chad_le_Clos_2013_3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChad_le_Clos_2013_3.jpg"
+imageCredit: "Doha Stadium Plus Qatar, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chad_le_Clos"
 lastUpdated: "2026-02-26"

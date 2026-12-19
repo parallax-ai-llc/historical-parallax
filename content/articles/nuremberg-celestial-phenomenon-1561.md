@@ -5,6 +5,8 @@ date: "1561-04-14"
 location: "Nuremberg, Holy Roman Empire (Germany)"
 category: ["Historical Anomaly", "Celestial Phenomenon", "UFO Battle", "Woodcut Art"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f7/Himmelserscheinung_%C3%BCber_N%C3%BCrnberg_vom_14._April_1561.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHimmelserscheinung_%C3%BCber_N%C3%BCrnberg_vom_14._April_1561.jpg"
+imageCredit: "Hanns Glaser (print), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/1561_celestial_phenomenon_over_Nuremberg"
 lastUpdated: "2025-12-21"

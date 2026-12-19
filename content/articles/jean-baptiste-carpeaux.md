@@ -6,6 +6,8 @@ death: "1875-10-12"
 nationality: "French"
 occupation: ["Sculptor", "Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/64/Jean-Baptiste_Carpeaux.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJean-Baptiste_Carpeaux.png"
+imageCredit: "Uncredited, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean-Baptiste_Carpeaux"
 lastUpdated: "2026-02-21"

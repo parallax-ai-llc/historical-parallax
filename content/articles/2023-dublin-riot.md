@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ireland"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/71/2023_Dublin_riots_-_bus_burning_%28cropped%29.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2023_Dublin_riots_-_bus_burning_(cropped).jpeg"
+imageCredit: "CanalEnthusiast, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2023_Dublin_Riot"
 lastUpdated: "2026-02-26"

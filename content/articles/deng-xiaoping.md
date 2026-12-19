@@ -6,6 +6,8 @@ death: "1997-02-19"
 nationality: "China"
 occupation: ["Political Leader", "Revolutionary", "Statesman", "Economic Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Deng_Xiaoping.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADeng_Xiaoping.jpg"
+imageCredit: "Unknown or not provided, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deng_Xiaoping"
 lastUpdated: "2025-12-20"

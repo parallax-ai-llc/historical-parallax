@@ -5,7 +5,9 @@ birth: "1907-08-13"
 death: "1967-07-30"
 nationality: "German"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d0/Alfried_Felix_Alwyn_Krupp_von_Bohlen_und_Halbach_-_DPLA_-_a18034112d49bfa195f8ba7093f5a597.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alfried_Felix_Alwyn_Krupp_von_Bohlen_und_Halbach_-_DPLA_-_a18034112d49bfa195f8ba7093f5a597.jpg"
+imageCredit: "Department of Defense. European Command. Office of Military Government for Germany (U.S.). Office of the Chief of Counse, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alfried_Krupp"
 lastUpdated: "2026-02-21"

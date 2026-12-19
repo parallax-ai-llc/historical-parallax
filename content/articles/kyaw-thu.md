@@ -5,6 +5,8 @@ birth: "1960-03-25"
 nationality: "Myanmar"
 occupation: ["Actor", "Humanitarian", "Social Activist", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Kyaw_Thu.jpg/440px-Kyaw_Thu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKyaw_Thu.jpg"
+imageCredit: "VOA Burmese, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kyaw_Thu"
 lastUpdated: "2026-01-08"

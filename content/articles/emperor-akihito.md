@@ -6,6 +6,8 @@ death: null
 nationality: "Japan"
 occupation: ["Emperor of Japan", "Marine Biologist", "Ichthyologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Emperor_Akihito_cropped_2_Barack_Obama_Emperor_Akihito_and_Empress_Michiko_20140424_1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmperor_Akihito_cropped_2_Barack_Obama_Emperor_Akihito_and_Empress_Michiko_20140424_1.jpg"
+imageCredit: "State Department photo by William Ng / Public domainEast Asia and Pacific Media Hub, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Akihito"
 lastUpdated: "2025-12-20"

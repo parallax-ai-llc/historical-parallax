@@ -6,6 +6,8 @@ death: "c. 700 BC"
 nationality: "Greece"
 occupation: ["Epic Poet", "Bard"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Homer_British_Museum.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHomer_British_Museum.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Homer"
 lastUpdated: "2025-12-29"

@@ -5,6 +5,8 @@ birth: "1951-12-18"
 nationality: "American"
 occupation: ["Economist", "Game Theorist", "University Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/37/Alvin_E._Roth_3_2012.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlvin_E._Roth_3_2012.jpg"
+imageCredit: "Bengt Nyman, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alvin_E._Roth"
 lastUpdated: "2026-12-19"

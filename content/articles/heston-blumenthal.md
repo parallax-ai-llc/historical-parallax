@@ -6,6 +6,9 @@ occupation: ["Chef", "Restaurateur", "Food Scientist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Heston_Blumenthal"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Hestonregentspark.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hestonregentspark.jpg"
+imageCredit: "Brian Minkoff- London Pixels, CC BY-SA 3.0"
 ---
 
 ## Summary

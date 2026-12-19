@@ -6,6 +6,8 @@ death: "1565-12-13"
 nationality: "Swiss"
 occupation: ["Naturalist", "Physician", "Bibliographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Conrad_Gesner_by_Tobias_Stimmer2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AConrad_Gesner_by_Tobias_Stimmer2.jpg"
+imageCredit: "Tobias Stimmer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Konrad_Gesner"
 lastUpdated: "2026-02-21"

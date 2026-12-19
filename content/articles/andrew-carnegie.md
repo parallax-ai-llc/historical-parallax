@@ -6,6 +6,8 @@ death: "1919-08-11"
 nationality: "United States"
 occupation: ["Industrialist", "Philanthropist", "Steel Magnate", "Business Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/85/Andrew_Carnegie%2C_three-quarter_length_portrait%2C_seated%2C_facing_slightly_left%2C_1913.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndrew_Carnegie%2C_three-quarter_length_portrait%2C_seated%2C_facing_slightly_left%2C_1913.jpg"
+imageCredit: "Theodore C. Marceau, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andrew_Carnegie"
 lastUpdated: "2025-12-31"

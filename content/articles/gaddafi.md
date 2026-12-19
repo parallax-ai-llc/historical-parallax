@@ -6,6 +6,8 @@ death: "2011-10-20"
 nationality: "Libya"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e5/Moamer_el_Gadafi_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMoamer_el_Gadafi_(cropped).jpg"
+imageCredit: "Stevan Kragujević, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gaddafi"
 lastUpdated: "2026-02-26"

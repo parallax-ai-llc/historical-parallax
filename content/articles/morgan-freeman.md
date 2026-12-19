@@ -5,6 +5,8 @@ birth: "1937-06-01"
 nationality: "United States"
 occupation: ["Actor", "Producer", "Director", "Narrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Morgan_Freeman_Deauville_2018.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMorgan_Freeman_Deauville_2018.jpg"
+imageCredit: "Georges Biard, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Morgan_Freeman"
 lastUpdated: "2025-12-31"

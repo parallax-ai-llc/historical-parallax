@@ -5,7 +5,9 @@ birth: "1805-11-19"
 death: "1894-12-07"
 nationality: "French"
 occupation: ["Diplomat", "Engineer", "Developer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Ferdinand_de_Lesseps_by_Nadar.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ferdinand_de_Lesseps_by_Nadar.jpg"
+imageCredit: "Nadar, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ferdinand_de_Lesseps"
 lastUpdated: "2026-02-21"

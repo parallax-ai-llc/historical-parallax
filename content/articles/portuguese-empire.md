@@ -6,6 +6,8 @@ death: "1999-12-20"
 nationality: "Portugal"
 occupation: ["Historical Event", "Empire", "Colonial"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Portuguese_empire_1800.svg/1280px-Portuguese_empire_1800.svg.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortuguese_empire_1800.svg"
+imageCredit: "Luis wiki This is a retouched picture, which means that it has been digitally altered from its original version. Modific, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Portuguese_Empire"
 lastUpdated: "2026-02-21"

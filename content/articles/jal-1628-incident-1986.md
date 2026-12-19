@@ -4,7 +4,9 @@ name: "Japan Air Lines Flight 1628"
 date: "1986-11-17"
 location: "Alaska, USA"
 category: ["Pilot Sighting", "Mothership", "Radar Confirmation", "FAA Whistleblower"]
-image: "https://upload.wikimedia.org/wikipedia/en/e/e8/JAL1628_computer_simulation.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/03/Boeing_747-221F-SCD%2C_Japan_Air_Lines_-_JAL_Cargo_AN0666027.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Boeing_747-221F-SCD%2C_Japan_Air_Lines_-_JAL_Cargo_AN0666027.jpg"
+imageCredit: "Michel Gilliand, GFDL 1.2"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Japan_Air_Lines_flight_1628_incident"
 lastUpdated: "2025-12-21"

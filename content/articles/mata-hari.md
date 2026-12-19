@@ -5,7 +5,9 @@ birth: "1876-08-07"
 death: "1917-10-15"
 nationality: "Netherlands"
 occupation: ["Spy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/MataHari15.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:MataHari15.jpg"
+imageCredit: "Unknown photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mata_Hari"
 lastUpdated: "2026-02-26"

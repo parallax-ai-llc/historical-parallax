@@ -6,6 +6,8 @@ death: "1941-01-13"
 nationality: "Ireland"
 occupation: ["Novelist", "Poet", "Literary Modernist", "Short Story Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1e/Revolutionary_Joyce_Better_Contrast.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARevolutionary_Joyce_Better_Contrast.jpg"
+imageCredit: "Camille Ruf, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Joyce"
 lastUpdated: "2025-12-30"

@@ -6,6 +6,8 @@ death: "1948-12-23"
 nationality: "Japan"
 occupation: ["Military Officer", "Prime Minister", "War Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Hideki_Tojo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHideki_Tojo.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hideki_Tojo"
 lastUpdated: "2025-12-21"

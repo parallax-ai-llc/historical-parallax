@@ -5,7 +5,9 @@ birth: "1863-07-01"
 death: "1863-07-03"
 nationality: "United States"
 occupation: ["Historical Event", "Battle", "American Civil War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden_(cropped).jpg"
+imageCredit: "Thure de Thulstrup / Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Gettysburg"
 lastUpdated: "2026-02-21"

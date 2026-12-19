@@ -5,7 +5,9 @@ birth: "1965-01-01"
 death: "Unknown"
 nationality: "El Salvador"
 occupation: ["Organized Crime"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c9/B%C3%B6rge_Ring_%281988%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:B%C3%B6rge_Ring_(1988)_(cropped).jpg"
+imageCredit: "Rob Bogaerts for Anefo, CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Borge_Ring"
 lastUpdated: "2026-02-26"

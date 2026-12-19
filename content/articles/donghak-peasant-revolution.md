@@ -6,6 +6,8 @@ death: "1894-12-01"
 nationality: "Korea"
 occupation: ["Historical Event", "Revolution", "Korean History"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/73/Jeon_Bong-jun.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJeon_Bong-jun.JPG"
+imageCredit: "Murakami Tenshin (村上天眞), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Donghak_Peasant_Revolution"
 lastUpdated: "2026-02-21"

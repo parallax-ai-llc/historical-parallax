@@ -6,6 +6,8 @@ death: "1989-12-22"
 nationality: "Ireland"
 occupation: ["Playwright", "Novelist", "Poet", "Literary Critic", "Theatre Director"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/37/Samuel_Beckett%2C_Pic%2C_1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASamuel_Beckett%2C_Pic%2C_1.jpg"
+imageCredit: "Roger Pic, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Samuel_Beckett"
 lastUpdated: "2025-12-30"

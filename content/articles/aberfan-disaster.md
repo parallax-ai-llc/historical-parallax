@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Criminal Negligence"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Rescuers_searching_through_demolished_school_after_Aberfan_disaster.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rescuers_searching_through_demolished_school_after_Aberfan_disaster.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aberfan_Disaster"
 lastUpdated: "2026-02-26"

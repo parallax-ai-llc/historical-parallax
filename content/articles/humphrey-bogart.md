@@ -6,6 +6,8 @@ death: "1957-01-14"
 nationality: "United States"
 occupation: ["Actor", "Producer", "Theater Performer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Humphrey_Bogart_1940.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHumphrey_Bogart_1940.jpg"
+imageCredit: "Published by The Minneapolis Tribune-photo from Warner Bros., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Humphrey_Bogart"
 lastUpdated: "2025-12-31"

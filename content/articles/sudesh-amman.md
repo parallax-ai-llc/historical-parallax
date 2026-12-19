@@ -5,7 +5,9 @@ birth: "1998-01-01"
 death: "2020-02-02"
 nationality: "United Kingdom"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/80/A23%2C_Streatham_High_Road_-_geograph.org.uk_-_1379768.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:A23%2C_Streatham_High_Road_-_geograph.org.uk_-_1379768.jpg"
+imageCredit: "Oxyman, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sudesh_Amman"
 lastUpdated: "2026-02-26"

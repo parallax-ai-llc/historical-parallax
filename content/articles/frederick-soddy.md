@@ -5,7 +5,9 @@ birth: "1877-09-02"
 death: "1956-09-22"
 nationality: "British"
 occupation: ["Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5c/Frederick_Soddy.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Frederick_Soddy.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frederick_Soddy"
 lastUpdated: "2026-02-21"

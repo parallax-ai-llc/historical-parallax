@@ -7,6 +7,8 @@ death: "1946-02-20"
 nationality: "China"
 occupation: ["Military General", "Revolutionary Leader", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Li_lie_jun.jpg/440px-Li_lie_jun.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALi_lie_jun.jpg"
+imageCredit: "The original uploader was Hayashika at Chinese Wikipedia., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Li_Liejun"
 lastUpdated: "2025-01-07"

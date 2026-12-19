@@ -4,6 +4,8 @@ birth: "1948-07-16"
 nationality: "Panamanian"
 occupation: ["Singer", "Songwriter", "Actor", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Ruben_Blades_%2848403756251%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ruben_Blades_(48403756251)_(cropped).jpg"
+imageCredit: "Gage Skidmore from Peoria, AZ, United States of America, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rub%C3%A9n_Blades"
 lastUpdated: "2026-03-12"

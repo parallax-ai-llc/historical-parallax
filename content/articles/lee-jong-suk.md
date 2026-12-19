@@ -4,6 +4,8 @@ birth: "1989-09-14"
 nationality: "South Korean"
 occupation: ["Actor", "Model"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/57/240725_Lee_Jong-suk.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A240725_Lee_Jong-suk.png"
+imageCredit: "K-POPIT 케이팝잇, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Jong-suk"
 lastUpdated: "2026-03-12"

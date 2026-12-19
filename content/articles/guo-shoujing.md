@@ -6,6 +6,8 @@ death: "1316-01-01"
 nationality: "Chinese"
 occupation: ["Astronomer", "Mathematician", "Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Guo_Shoujing-beijing.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Guo_Shoujing-beijing.JPG"
+imageCredit: "Shizhao, CC BY 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guo_Shoujing"
 lastUpdated: "2026-02-21"

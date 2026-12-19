@@ -6,6 +6,8 @@ death: "1684-01-11"
 nationality: "Netherlands"
 occupation: ["Colonial Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/Portrait_of_Cornelis_Speelman_001.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_Cornelis_Speelman_001.jpg"
+imageCredit: "Attributed to Martin Palin, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cornelis_Speelman"
 lastUpdated: "2026-02-26"

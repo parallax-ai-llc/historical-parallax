@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "India"
 occupation: ["Financial Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Chanda_Kochhar_at_the_India_Economic_Summit_2009_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChanda_Kochhar_at_the_India_Economic_Summit_2009_cropped.jpg"
+imageCredit: "World Economic Forum on Flickr, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chanda_Kochhar"
 lastUpdated: "2026-02-26"

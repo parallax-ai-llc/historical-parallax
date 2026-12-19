@@ -7,6 +7,8 @@ nationality: "United States"
 occupation:
   ["Engineer", "Businessman", "Humanitarian", "Politician", "31st President of the United States"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/57/President_Hoover_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APresident_Hoover_portrait.jpg"
+imageCredit: "Underwood &amp; Underwood, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Herbert_Hoover"
 lastUpdated: "2025-12-21"

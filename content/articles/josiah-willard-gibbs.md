@@ -5,7 +5,9 @@ birth: "1839-02-11"
 death: "1903-04-28"
 nationality: "American"
 occupation: ["Physicist", "Mathematician", "Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c7/Josiah_Willard_Gibbs_-from_MMS-.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Josiah_Willard_Gibbs_-from_MMS-.jpg"
+imageCredit: "Unknown. Uploaded by Serge Lachinov (обработка для wiki), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Josiah_Willard_Gibbs"
 lastUpdated: "2026-02-21"

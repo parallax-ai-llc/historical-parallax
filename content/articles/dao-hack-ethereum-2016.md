@@ -7,6 +7,8 @@ coordinates: [47.1662, 8.5155]
 category: ["Cybercrime", "Crypto", "Ethereum", "Smart Contracts"]
 outcome: "Theft of $50 million (3.6m ETH); Ethereum Hard Fork (creating Ethereum Classic); End of 'Code is Law' idealism"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Ethereum-icon-purple.svg/800px-Ethereum-icon-purple.svg.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEthereum-icon-purple.svg"
+imageCredit: "GitR0n1n, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/The_DAO_(organization)"
 lastUpdated: "2025-12-23"

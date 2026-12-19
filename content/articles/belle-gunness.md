@@ -5,7 +5,9 @@ birth: "1859-11-11"
 death: "1908 (disputed)"
 nationality: "Norway / United States"
 occupation: ["Serial Killer", "Black Widow"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/BelleGunness.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:BelleGunness.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Belle_Gunness"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Olympic Champion", "Short Track Speed Skater"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/92/Shim_Suk-Hee.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShim_Suk-Hee.jpg"
+imageCredit: "Ralf Roletschek - Fahrradtechnik auf fahrradmonteur.de, CC BY-SA 3.0 at"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shim_Suk-hee"
 lastUpdated: "2026-02-26"

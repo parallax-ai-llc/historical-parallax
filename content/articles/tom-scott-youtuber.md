@@ -6,6 +6,9 @@ occupation: ["YouTuber", "Presenter", "Content Creator"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tom_Scott_(YouTuber)"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e7/Tom_Scott_in_2026_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tom_Scott_in_2026_(cropped).jpg"
+imageCredit: "Mateusz Malta, CC BY-SA 4.0"
 ---
 
 ## Summary

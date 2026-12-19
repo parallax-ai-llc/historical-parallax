@@ -7,6 +7,8 @@ death: "1933-03-18"
 nationality: "Japan"
 occupation: ["Political Theorist", "Professor", "Historian", "Journalist", "Democracy Advocate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Yoshino_Sakuzo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYoshino_Sakuzo.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sakuz%C5%8D_Yoshino"
 lastUpdated: "2026-01-08"

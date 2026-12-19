@@ -6,6 +6,8 @@ death: "1600-02-17"
 nationality: "Italy"
 occupation: ["Philosopher", "Mathematician", "Poet", "Cosmologist", "Theologian", "Dominican Friar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/78/Giordano_Bruno.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGiordano_Bruno.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giordano_Bruno"
 lastUpdated: "2025-12-27"

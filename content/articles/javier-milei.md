@@ -5,6 +5,8 @@ birth: "1970-10-22"
 nationality: "Argentina"
 occupation: ["Economist", "Politician", "Author", "Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/91/Javier_Milei_2023_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJavier_Milei_2023_(cropped).jpg"
+imageCredit: "Senado de la Nación Argentina, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Javier_Milei"
 lastUpdated: "2026-12-19"

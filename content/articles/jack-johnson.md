@@ -6,6 +6,8 @@ death: "1946-06-10"
 nationality: "American"
 occupation: ["Athlete", "Boxer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Jack_Johnson%2C_1915_%28edit%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJack_Johnson%2C_1915_(edit).jpg"
+imageCredit: "File:Jack Johnson LCCN2001704425.jpg: George Grantham Bain Collection, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jack_Johnson"
 lastUpdated: "2026-02-21"

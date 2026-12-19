@@ -6,6 +6,8 @@ death: "1902-07-04"
 nationality: "India"
 occupation: ["Hindu Monk", "Philosopher", "Spiritual Teacher", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Swami_Vivekananda-1893-09-signed.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASwami_Vivekananda-1893-09-signed.jpg"
+imageCredit: "The original uploader was Dziewa at English Wikipedia., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Swami_Vivekananda"
 lastUpdated: "2025-12-31"

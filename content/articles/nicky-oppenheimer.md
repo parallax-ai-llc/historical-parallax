@@ -5,7 +5,9 @@ birth: "1945-06-08"
 death: "Unknown"
 nationality: "South African"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/NickyOppenheimer.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:NickyOppenheimer.jpg"
+imageCredit: "Presidential Press and Information Office, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nicky_Oppenheimer"
 lastUpdated: "2026-12-19"

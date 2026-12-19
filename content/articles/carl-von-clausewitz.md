@@ -6,6 +6,8 @@ death: "1831-11-16"
 nationality: "Prussia"
 occupation: ["Military Theorist", "General", "Philosopher of War", "Military Educator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Carl_von_Clausewitz.PNG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACarl_von_Clausewitz.PNG"
+imageCredit: "Wilhelm Wach, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carl_von_Clausewitz"
 lastUpdated: "2025-12-20"

@@ -6,6 +6,8 @@ death: "1979-12-03"
 nationality: "Indian"
 occupation: ["Athlete", "Field Hockey Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/Dhyan_Chand_closeup.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADhyan_Chand_closeup.jpg"
+imageCredit: "The original uploader was Faizhaider at English Wikipedia., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dhyan_Chand"
 lastUpdated: "2026-02-26"

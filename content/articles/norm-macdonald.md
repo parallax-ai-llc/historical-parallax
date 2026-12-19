@@ -7,6 +7,9 @@ occupation: ["Comedian", "Actor", "Writer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Norm_Macdonald"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Norm_MacDonald_%2826378045703%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Norm_MacDonald_(26378045703)_(cropped).jpg"
+imageCredit: "Greg2600, CC BY-SA 2.0"
 ---
 
 ## Summary

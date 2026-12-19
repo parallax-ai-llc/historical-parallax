@@ -5,7 +5,9 @@ birth: "1779-08-20"
 death: "1848-08-07"
 nationality: "Swedish"
 occupation: ["Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/J%C3%B6ns_Jacob_Berzelius_1826.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:J%C3%B6ns_Jacob_Berzelius_1826.jpg"
+imageCredit: "John Way [1], Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/J%C3%B6ns_Jacob_Berzelius"
 lastUpdated: "2026-02-21"

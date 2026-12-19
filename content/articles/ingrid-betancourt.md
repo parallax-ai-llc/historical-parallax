@@ -5,7 +5,9 @@ birth: "1961-12-25"
 death: "Unknown"
 nationality: "Colombia"
 occupation: ["Kidnapping Victim"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2d/INGRID_BETANCOURT_IN_PISA.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:INGRID_BETANCOURT_IN_PISA.jpg"
+imageCredit: "Fabio Gismondi, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ingrid_Betancourt"
 lastUpdated: "2026-02-26"

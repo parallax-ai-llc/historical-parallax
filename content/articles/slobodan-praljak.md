@@ -5,7 +5,9 @@ birth: "1945-01-02"
 death: "2017-11-29"
 nationality: "Croatia"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Slobodan_Praljak.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Slobodan_Praljak.jpg"
+imageCredit: "UN International Criminal Tribunal for the former Yugoslavia's photostream, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Slobodan_Praljak"
 lastUpdated: "2026-02-26"

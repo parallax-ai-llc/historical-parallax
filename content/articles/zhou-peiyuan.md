@@ -5,7 +5,9 @@ birth: "1902-08-28"
 death: "1993-11-24"
 nationality: "Chinese"
 occupation: ["Physicist", "Applied mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/%E4%B8%AD%E5%B9%B4%E5%91%A8%E5%9F%B9%E6%BA%90.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%B9%B4%E5%91%A8%E5%9F%B9%E6%BA%90.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhou_Peiyuan"
 lastUpdated: "2026-02-21"

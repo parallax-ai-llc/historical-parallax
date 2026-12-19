@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Italian"
 occupation: ["Athlete", "Motorcycle Racer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/51/Giacomo_Agostini_%281968%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGiacomo_Agostini_(1968).jpg"
+imageCredit: "Jack de Nijs for Anefo, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giacomo_Agostini"
 lastUpdated: "2026-02-26"

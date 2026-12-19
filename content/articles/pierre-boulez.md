@@ -5,7 +5,9 @@ birth: "1925-03-26"
 death: "2016-01-05"
 nationality: "French"
 occupation: ["Composer", "Conductor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/df/Pierre_Boulez_%281968%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pierre_Boulez_(1968).jpg"
+imageCredit: "Joost Evers / Anefo, CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pierre_Boulez"
 lastUpdated: "2026-02-21"

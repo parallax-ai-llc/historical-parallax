@@ -5,7 +5,9 @@ birth: "1962-07-09"
 death: "N/A"
 nationality: "United States"
 occupation: ["Fraudster", "Stockbroker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/JordanBelfort2017.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:JordanBelfort2017.png"
+imageCredit: "Tai Lopez, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jordan_Belfort"
 lastUpdated: "2026-02-21"

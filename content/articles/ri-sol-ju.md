@@ -5,7 +5,9 @@ birth: "1985-01-01"
 death: "Unknown"
 nationality: "North Korea"
 occupation: ["Political Figure"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Ri_Sol-ju_%28April_27%2C_2018%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ri_Sol-ju_(April_27%2C_2018).png"
+imageCredit: "Blue House (Republic of Korea), KOGL Type 1"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ri_Sol-ju"
 lastUpdated: "2026-02-26"

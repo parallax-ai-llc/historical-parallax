@@ -6,6 +6,8 @@ death: "1803-01-23"
 nationality: "Irish"
 occupation: ["Entrepreneur", "Brewer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/Arthur_Guinness.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Arthur_Guinness.jpg"
+imageCredit: "User Morrison1917 on en.wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arthur_Guinness"
 lastUpdated: "2026-02-21"

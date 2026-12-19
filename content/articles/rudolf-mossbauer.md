@@ -6,6 +6,8 @@ death: "2011-09-14"
 nationality: "German"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Mossbauer.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mossbauer.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rudolf_Mossbauer"
 lastUpdated: "2026-02-26"

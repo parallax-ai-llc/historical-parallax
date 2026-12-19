@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Map_of_Ireland%27s_capitals.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMap_of_Ireland's_capitals.png"
+imageCredit: "The original uploader was Jonto at English Wikipedia., CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/The_Troubles"
 lastUpdated: "2026-02-26"

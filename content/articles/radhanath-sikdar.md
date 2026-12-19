@@ -5,7 +5,9 @@ birth: "1813-10-01"
 death: "1870-05-17"
 nationality: "Indian"
 occupation: ["Mathematician", "Surveyor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/41/Radhanath_Sikdar%2C_the_Mathematician_who_calculated_the_height_of_Mount_Everest.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Radhanath_Sikdar%2C_the_Mathematician_who_calculated_the_height_of_Mount_Everest.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Radhanath_Sikdar"
 lastUpdated: "2026-02-21"

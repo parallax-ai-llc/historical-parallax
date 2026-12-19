@@ -6,6 +6,9 @@ occupation: ["Actress", "Model"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pen%C3%A9lope_Cruz"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/15/Penelope_Cruz_Venice_Film_Festival.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Penelope_Cruz_Venice_Film_Festival.jpg"
+imageCredit: "Colleen Sturtevant, CC BY-SA 4.0"
 ---
 
 ## Summary

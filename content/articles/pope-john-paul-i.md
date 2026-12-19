@@ -6,6 +6,8 @@ death: "1978-09-28"
 nationality: "Italy"
 occupation: ["Pope", "Cardinal", "Archbishop", "Theologian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Ioannes_Paulus_I%2C_at_the_window%2C_1978_%28retouched%29_%28cropped%29.jpg/800px-Ioannes_Paulus_I%2C_at_the_window%2C_1978_%28retouched%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIoannes_Paulus_I%2C_at_the_window%2C_1978_(retouched)_(cropped).jpg"
+imageCredit: "Sentinelle del mattino International, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pope_John_Paul_I"
 lastUpdated: "2025-12-31"

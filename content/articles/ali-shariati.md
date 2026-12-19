@@ -6,6 +6,8 @@ death: "1977-06-18"
 nationality: "Iranian"
 occupation: ["Sociologist", "Philosopher", "Revolutionary"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Dr_Ali_Shariati.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADr_Ali_Shariati.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ali_Shariati"
 lastUpdated: "2026-02-21"

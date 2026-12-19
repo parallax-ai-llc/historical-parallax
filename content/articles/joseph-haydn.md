@@ -6,6 +6,8 @@ death: "1809-05-31"
 nationality: "Austria"
 occupation: ["Composer", "Conductor", "Kapellmeister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Joseph_Haydn.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJoseph_Haydn.jpg"
+imageCredit: "Thomas Hardy, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Haydn"
 lastUpdated: "2025-12-29"

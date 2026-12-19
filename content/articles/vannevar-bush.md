@@ -5,7 +5,9 @@ birth: "1890-03-11"
 death: "1974-06-28"
 nationality: "American"
 occupation: ["Engineer", "Inventor", "Science Administrator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Vannevar_Bush%2C_1938%2C_Harris_%26_Ewing_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vannevar_Bush%2C_1938%2C_Harris_%26_Ewing_(cropped).jpg"
+imageCredit: "Harris &amp; Ewing, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vannevar_Bush"
 lastUpdated: "2026-02-21"

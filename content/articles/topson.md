@@ -6,6 +6,9 @@ occupation: ["Esports Player", "Dota 2 Pro", "Mid Laner"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Topson"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/87/Topson_at_The_International_2018_%28color_corrected%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Topson_at_The_International_2018_(color_corrected).jpg"
+imageCredit: "File:The International 2018 (44212230801).jpg: Dota 2 The International derivative work: Pbrks, CC BY 2.0"
 ---
 
 ## Summary

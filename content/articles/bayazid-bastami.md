@@ -5,7 +5,9 @@ birth: "0804-01-01"
 death: "0874-01-01"
 nationality: "Persian"
 occupation: ["Sufi Mystic", "Ascetic"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/93/A_polychrome_lacquer_mirror_case%2C_attributed_to_Muhammad_Isma%27il%2C_Persia%2C_Qajar%2C_second_half_19th_century.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:A_polychrome_lacquer_mirror_case%2C_attributed_to_Muhammad_Isma'il%2C_Persia%2C_Qajar%2C_second_half_19th_century.jpg"
+imageCredit: "Sotheby's, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bayazid_Bastami"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "2025-01-16"
 nationality: "American"
 occupation: ["Film Director", "Screenwriter", "Painter", "Musician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/David_Lynch_%281990%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavid_Lynch_(1990).jpg"
+imageCredit: "Alan Light, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Lynch"
 lastUpdated: "2026-02-21"

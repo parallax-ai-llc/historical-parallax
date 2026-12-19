@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mexican"
 occupation: ["Athlete", "Boxer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Sa%C3%BAl_%C3%81lvarez.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASa%C3%BAl_%C3%81lvarez.png"
+imageCredit: "Box Azteca, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Saul_Alvarez"
 lastUpdated: "2026-02-26"

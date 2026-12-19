@@ -5,7 +5,9 @@ birth: "1989-11-09"
 death: "1989-11-09"
 nationality: "Germany"
 occupation: ["Historical Event", "Revolution", "Political"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg"
+imageCredit: "Unknown photographer, Reproduction by Lear 21 at English Wikipedia., CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall"
 lastUpdated: "2026-02-21"

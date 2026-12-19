@@ -6,6 +6,8 @@ death: "1987-04-04"
 nationality: "Tibetan-American"
 occupation: ["Meditation Master", "Author", "Educator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Chogyam_Trungpa_Rinpoche.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChogyam_Trungpa_Rinpoche.jpg"
+imageCredit: "Meet the People, Witness the Events Big Mind Zen Center, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chogyam_Trungpa"
 lastUpdated: "2026-02-21"

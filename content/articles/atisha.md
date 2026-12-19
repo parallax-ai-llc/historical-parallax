@@ -6,6 +6,8 @@ death: "1054-01-01"
 nationality: "Indian-Bengali"
 occupation: ["Scholar", "Monk", "Missionary"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Atisha.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAtisha.jpg"
+imageCredit: "Unknown不具名 [Tibet (a Kadampa monastery)], Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Atisha"
 lastUpdated: "2026-02-21"

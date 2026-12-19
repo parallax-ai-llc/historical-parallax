@@ -6,6 +6,8 @@ death: "1968-10-27"
 nationality: "Austrian-Swedish"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Lise_Meitner_NatGeo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALise_Meitner_NatGeo.jpg"
+imageCredit: "Harris &amp; Ewing, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lise_Meitner"
 lastUpdated: "2026-02-21"

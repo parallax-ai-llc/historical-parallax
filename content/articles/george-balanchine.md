@@ -5,7 +5,9 @@ birth: "1904-01-22"
 death: "1983-04-30"
 nationality: "Russian-American"
 occupation: ["Choreographer", "Ballet Director"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/33/George_Balanchine_%281965%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:George_Balanchine_(1965).jpg"
+imageCredit: "Jack de Nijs for Anefo / Anefo, CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Balanchine"
 lastUpdated: "2026-02-21"

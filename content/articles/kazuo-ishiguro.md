@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese-British"
 occupation: ["Novelist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/86/MKr377543_Kazuo_Ishiguro_%28A_Pale_View_of_Hills%2C_Cannes_2025%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMKr377543_Kazuo_Ishiguro_(A_Pale_View_of_Hills%2C_Cannes_2025).jpg"
+imageCredit: "Martin Kraft, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kazuo_Ishiguro"
 lastUpdated: "2026-02-21"

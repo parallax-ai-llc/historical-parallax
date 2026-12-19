@@ -6,6 +6,8 @@ death: "1937-04-29"
 nationality: "American"
 occupation: ["Chemist", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Wallace_Carothers%2C_in_the_lab.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wallace_Carothers%2C_in_the_lab.jpg"
+imageCredit: "Unknown photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wallace_Carothers"
 lastUpdated: "2026-02-21"

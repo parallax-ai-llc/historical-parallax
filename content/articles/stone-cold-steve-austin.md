@@ -6,6 +6,9 @@ occupation: ["Professional Wrestler", "Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Steve_Austin_(wrestler)"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/89/Stone_Cold_Steve_Austin_%284840047167%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stone_Cold_Steve_Austin_(4840047167)_(cropped).jpg"
+imageCredit: "Gage Skidmore from Peoria, AZ, United States of America, CC BY-SA 2.0"
 ---
 
 ## Summary

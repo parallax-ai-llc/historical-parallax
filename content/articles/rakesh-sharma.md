@@ -5,7 +5,9 @@ birth: "1949-01-13"
 death: "living"
 nationality: "Indian"
 occupation: ["Astronaut", "Pilot"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Rakesh_Sharma.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rakesh_Sharma.jpg"
+imageCredit: "Subhav Sharma, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rakesh_Sharma"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1886-07-31"
 nationality: "Hungary"
 occupation: ["Composer", "Pianist", "Conductor", "Teacher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Franz_Liszt_photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFranz_Liszt_photo.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Franz_Liszt"
 lastUpdated: "2025-12-29"

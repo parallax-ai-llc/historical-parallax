@@ -6,6 +6,9 @@ occupation: ["Author", "Novelist", "Essayist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ursula_K._Le_Guin"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Ursula_Le_Guin_%283551195631%29_-_Restoration.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ursula_Le_Guin_(3551195631)_-_Restoration.jpg"
+imageCredit: "Marian Wood Kolisch, Oregon State University Restored by Adam Cuerden, CC BY-SA 2.0"
 ---
 
 ## Summary

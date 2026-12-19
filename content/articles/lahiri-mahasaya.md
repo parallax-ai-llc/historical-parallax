@@ -6,6 +6,8 @@ death: "1895-09-26"
 nationality: "Indian"
 occupation: ["Yogi", "Teacher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Lahiri_Mahasaya.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALahiri_Mahasaya.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lahiri_Mahasaya"
 lastUpdated: "2026-02-21"

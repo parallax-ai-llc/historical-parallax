@@ -5,7 +5,9 @@ birth: "1941-03-26"
 death: "Unknown"
 nationality: "British"
 occupation: ["Evolutionary Biologist", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Dinner_with_Richard_Dawkins_and_CFI..._like_a_candle_in_the_dark.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dinner_with_Richard_Dawkins_and_CFI..._like_a_candle_in_the_dark.jpg"
+imageCredit: "Steve Jurvetson, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Dawkins"
 lastUpdated: "2026-02-21"

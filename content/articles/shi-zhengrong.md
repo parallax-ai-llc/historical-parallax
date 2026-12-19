@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Chinese-Australian"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/62/Shi_Zhengrong_-_World_Economic_Forum_Annual_Meeting_2012.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShi_Zhengrong_-_World_Economic_Forum_Annual_Meeting_2012.jpg"
+imageCredit: "World Economic Forum, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shi_Zhengrong"
 lastUpdated: "2026-02-21"

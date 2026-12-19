@@ -6,6 +6,8 @@ death: "2011-09-25"
 nationality: "Kenya"
 occupation: ["Environmental Activist", "Political Leader", "Nobel Peace Prize Laureate", "Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Wangari_Maathai_in_Nairobi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wangari_Maathai_in_Nairobi.jpg"
+imageCredit: "Fredrick Onyango, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wangari_Maathai"
 lastUpdated: "2025-12-31"

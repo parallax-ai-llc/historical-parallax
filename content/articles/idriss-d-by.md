@@ -5,7 +5,9 @@ birth: "1952-06-18"
 death: "2021-04-20"
 nationality: "Chad"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cf/Idriss_D%C3%A9by_at_the_White_House_in_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Idriss_D%C3%A9by_at_the_White_House_in_2014.jpg"
+imageCredit: "Office of the White House (Amanda Lucidon), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Idriss_D%C3%A9by"
 lastUpdated: "2026-02-26"

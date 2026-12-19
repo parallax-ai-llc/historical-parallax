@@ -5,7 +5,9 @@ birth: "1688-01-25"
 death: "1713-03-17"
 nationality: "Slovakia"
 occupation: ["Highwayman"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/Janosik_-_Wladyslaw_Skoczylas_%2877104868%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Janosik_-_Wladyslaw_Skoczylas_(77104868)_(cropped).jpg"
+imageCredit: "Władysław Skoczylas, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Juraj_J%C3%A1no%C5%A1%C3%ADk"
 lastUpdated: "2026-02-26"

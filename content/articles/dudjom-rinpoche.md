@@ -5,7 +5,9 @@ birth: "1904-06-10"
 death: "1987-01-17"
 nationality: "Tibetan"
 occupation: ["Buddhist Master", "Scholar", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/Dudjom_Rinpoche_with_Prince_Paljor_Namgyal_and_Maharani_Kunzang_Dechen_Tshomo_Namgyal.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dudjom_Rinpoche_with_Prince_Paljor_Namgyal_and_Maharani_Kunzang_Dechen_Tshomo_Namgyal.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dudjom_Rinpoche"
 lastUpdated: "2026-02-21"

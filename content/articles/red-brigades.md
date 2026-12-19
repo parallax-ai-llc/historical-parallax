@@ -5,7 +5,9 @@ birth: "1970-01-01"
 death: "Unknown"
 nationality: "Italy"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1e/Flag_of_the_Brigate_Rosse.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Flag_of_the_Brigate_Rosse.svg"
+imageCredit: "F l a n k e r, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Red_Brigades"
 lastUpdated: "2026-02-26"

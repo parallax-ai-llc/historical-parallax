@@ -5,7 +5,9 @@ birth: "1934-03-31"
 death: "Unknown"
 nationality: "Italian"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a0/Carlo_Rubbia_2012.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carlo_Rubbia_2012.jpg"
+imageCredit: "Markus Pössel (user name: Mapos), CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carlo_Rubbia"
 lastUpdated: "2026-02-21"

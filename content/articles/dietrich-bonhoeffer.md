@@ -5,7 +5,9 @@ birth: "1906-02-04"
 death: "1945-04-09"
 nationality: "German"
 occupation: ["Theologian", "Pastor", "Martyr"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Bundesarchiv_Bild_146-1987-074-16%2C_Dietrich_Bonhoeffer.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1987-074-16%2C_Dietrich_Bonhoeffer.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dietrich_Bonhoeffer"
 lastUpdated: "2026-02-21"

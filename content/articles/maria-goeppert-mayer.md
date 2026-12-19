@@ -6,6 +6,8 @@ death: "1972-02-20"
 nationality: "German-American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Maria_Goeppert-Mayer.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMaria_Goeppert-Mayer.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maria_Goeppert_Mayer"
 lastUpdated: "2026-02-26"

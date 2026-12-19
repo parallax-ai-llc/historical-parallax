@@ -5,7 +5,9 @@ birth: "1878-11-28"
 death: "1935-12-31"
 nationality: "Japanese"
 occupation: ["Physicist", "Essayist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bb/Torahiko_Terada_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Torahiko_Terada_01.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Torahiko_Terada"
 lastUpdated: "2026-02-21"

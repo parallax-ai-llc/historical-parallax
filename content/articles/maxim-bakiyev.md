@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Kyrgyzstan"
 occupation: ["Corrupt Oligarch", "Fugitive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/81/Maxim_Bakijev.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMaxim_Bakijev.jpg"
+imageCredit: "User Французик of Russian Wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maxim_Bakiyev"
 lastUpdated: "2026-02-26"

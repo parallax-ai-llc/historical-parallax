@@ -5,6 +5,8 @@ birth: "1986-08-21"
 nationality: "Jamaica"
 occupation: ["Sprinter", "Athlete", "Entrepreneur", "Music Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Usain_Bolt_smiling_Berlin_2009.JPG/1200px-Usain_Bolt_smiling_Berlin_2009.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AUsain_Bolt_smiling_Berlin_2009.JPG"
+imageCredit: "Erik van Leeuwen, GFDL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Usain_Bolt"
 lastUpdated: "2025-12-31"

@@ -5,7 +5,9 @@ birth: "1921-02-22"
 death: "1996-11-03"
 nationality: "Central African Republic"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e5/Bokassa_with_Ceausescu_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bokassa_with_Ceausescu_(cropped).jpg"
+imageCredit: "unknown, image comes from the National Archives, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bokassa"
 lastUpdated: "2026-02-26"

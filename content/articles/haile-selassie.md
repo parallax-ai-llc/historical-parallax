@@ -6,6 +6,8 @@ death: "1975-08-27"
 nationality: "Ethiopia"
 occupation: ["Emperor", "Political Leader", "Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Haile_Selassie_in_full_dress.jpg/800px-Haile_Selassie_in_full_dress.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHaile_Selassie_in_full_dress.jpg"
+imageCredit: "unknown; according to [1] and [2] an official portrait of which b/w copies were distributed by the Ethiopian government, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Haile_Selassie"
 lastUpdated: "2025-12-30"

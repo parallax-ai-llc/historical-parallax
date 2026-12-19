@@ -6,6 +6,8 @@ death: "1776-03-24"
 nationality: "British"
 occupation: ["Clockmaker", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b9/John_Harrison_%28Gem%C3%A4lde%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Harrison_(Gem%C3%A4lde).jpg"
+imageCredit: "Thomas King († circa 1796date QS:P,+1796-00-00T00:00:00Z/9,P1480,Q5727902), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Harrison"
 lastUpdated: "2026-02-21"

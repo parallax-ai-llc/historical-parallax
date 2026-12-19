@@ -6,6 +6,8 @@ death: "1969-07-25"
 nationality: "German"
 occupation: ["Painter", "Printmaker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/90/Otto_Dix%2C_May_1955%2C_by_Hans-Joachim_Koch_%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOtto_Dix%2C_May_1955%2C_by_Hans-Joachim_Koch_(2).jpg"
+imageCredit: "Hans-Joachim Koch, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Otto_Dix"
 lastUpdated: "2026-02-21"

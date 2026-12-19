@@ -6,6 +6,8 @@ death: "1975-11-20"
 nationality: "Spain"
 occupation: ["Military General", "Dictator", "Head of State"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Francisco_Franco_in_the_field.jpg/800px-Francisco_Franco_in_the_field.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFrancisco_Franco_in_the_field.jpg"
+imageCredit: "Associated Press/ Archival by La Presse, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Francisco_Franco"
 lastUpdated: "2025-12-20"

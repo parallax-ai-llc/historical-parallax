@@ -5,7 +5,9 @@ birth: "1908-12-19"
 death: "1999-11-19"
 nationality: "French"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Solvay_conference_1951_g.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Solvay_conference_1951_g.jpg"
+imageCredit: "G. Coopmans, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yvette_Cauchois"
 lastUpdated: "2026-02-21"

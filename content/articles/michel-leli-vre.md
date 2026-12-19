@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Belgium"
 occupation: ["Kidnapper"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Pencil_sketch_of_Marc_Dutroux.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APencil_sketch_of_Marc_Dutroux.jpg"
+imageCredit: "W.carter, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michel_Leli%C3%A8vre"
 lastUpdated: "2026-02-26"

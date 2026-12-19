@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "German"
 occupation: ["Athlete", "Olympic Champion", "Figure Skater"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Katarina_Witt_%40_Vancouver_2010_Winter_Olympics.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKatarina_Witt_%40_Vancouver_2010_Winter_Olympics.jpg"
+imageCredit: "Brendan Lally from Delta, Canada, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Katarina_Witt"
 lastUpdated: "2026-02-26"

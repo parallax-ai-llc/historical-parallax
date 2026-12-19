@@ -5,7 +5,9 @@ birth: "1953-12-29"
 death: "2005-12-13"
 nationality: "United States"
 occupation: ["Gang Founder", "Murderer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Tookie_%284x5_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tookie_(4x5_cropped).jpg"
+imageCredit: "California Dept. of Corrections, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tookie_Williams"
 lastUpdated: "2026-02-26"

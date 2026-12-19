@@ -6,6 +6,8 @@ death: "1918-06-27"
 nationality: "Argentine"
 occupation: ["Physician", "Cardiologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c2/Abel_Ayerza.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Abel_Ayerza.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abel_Ayerza"
 lastUpdated: "2026-02-21"

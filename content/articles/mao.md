@@ -5,7 +5,9 @@ birth: "1893-12-26"
 death: "1976-09-09"
 nationality: "China"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Mao_Zedong_1950_Portrait_%283x4_cropped%29%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mao_Zedong_1950_Portrait_(3x4_cropped)(2).jpg"
+imageCredit: "Chen Zhengqing (1917–1966), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mao"
 lastUpdated: "2026-02-26"

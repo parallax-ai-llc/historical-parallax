@@ -6,6 +6,8 @@ death: "1685-02-06"
 nationality: "England"
 occupation: ["King of England", "King of Scotland", "King of Ireland", "Monarch"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Charles_II_by_John_Michael_Wright.jpg/1200px-Charles_II_by_John_Michael_Wright.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_II_by_John_Michael_Wright.jpg"
+imageCredit: "John Michael Wright, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_II_of_England"
 lastUpdated: "2025-12-20"

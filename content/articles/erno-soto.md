@@ -5,7 +5,9 @@ birth: "1960-08-15"
 death: "Unknown"
 nationality: "Philippines"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Charlie_Chop-off.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Charlie_Chop-off.png"
+imageCredit: "New York City Police Department, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Erno_Soto"
 lastUpdated: "2026-02-26"

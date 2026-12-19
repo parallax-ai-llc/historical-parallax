@@ -6,6 +6,8 @@ death: "1994-12-08"
 nationality: "Brazilian"
 occupation: ["Composer", "Pianist", "Singer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/Ant%C3%B4nio_Carlos_Jobim_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnt%C3%B4nio_Carlos_Jobim_(cropped).jpg"
+imageCredit: "UnknownUnknown ; Restoration by User:PerfectSoundWhatever, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Antonio_Carlos_Jobim"
 lastUpdated: "2026-02-21"

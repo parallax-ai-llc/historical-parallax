@@ -5,7 +5,9 @@ birth: "1905-12-07"
 death: "1973-12-23"
 nationality: "Dutch-American"
 occupation: ["Astronomer", "Planetary Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d8/Gerard_Kuiper_1964b.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gerard_Kuiper_1964b.jpg"
+imageCredit: "Gelderen, Hugo van / Anefo, CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gerard_Kuiper"
 lastUpdated: "2026-02-21"

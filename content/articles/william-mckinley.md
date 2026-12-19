@@ -6,6 +6,8 @@ death: "1901-09-14"
 nationality: "United States"
 occupation: ["Politician", "Lawyer", "Military Officer", "25th President of the United States"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Mckinley.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMckinley.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_McKinley"
 lastUpdated: "2025-12-20"

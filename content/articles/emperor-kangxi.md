@@ -6,6 +6,8 @@ death: "1722-12-20"
 nationality: "China"
 occupation: ["Emperor", "Military Leader", "Scholar", "Patron of Arts and Sciences"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Kangxi_Emperor.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKangxi_Emperor.jpg"
+imageCredit: "UnknownUnknown court artist, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kangxi_Emperor"
 lastUpdated: "2026-01-01"

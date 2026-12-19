@@ -5,6 +5,8 @@ death: "1935-08-15"
 nationality: "American"
 occupation: ["Aviator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/81/Wiley_Post_cph.3b33667.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWiley_Post_cph.3b33667.jpg"
+imageCredit: "Underwood &amp; Underwood, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wiley_Post"
 lastUpdated: "2026-03-12"

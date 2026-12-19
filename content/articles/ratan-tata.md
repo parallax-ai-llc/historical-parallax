@@ -6,7 +6,9 @@ birth: "1937-12-28"
 death: "2024-10-09"
 nationality: "Indian"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Shri_Ratan_Naval_Tata.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Shri_Ratan_Naval_Tata.jpg"
+imageCredit: "Unknown author, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ratan_Tata"
 lastUpdated: "2026-12-19"

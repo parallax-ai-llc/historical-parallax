@@ -5,7 +5,9 @@ birth: "1562-04-24"
 death: "1633-11-08"
 nationality: "Chinese"
 occupation: ["Scientist", "Mathematician", "Agronomist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/11/Kircher_-_Toonneel_van_China_-_Ricci_and_Guangqi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kircher_-_Toonneel_van_China_-_Ricci_and_Guangqi.jpg"
+imageCredit: "Athanasius Kircher, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Xu_Guangqi"
 lastUpdated: "2026-02-21"

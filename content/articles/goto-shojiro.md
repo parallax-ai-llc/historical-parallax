@@ -6,6 +6,8 @@ death: "1897-08-04"
 nationality: "Japan"
 occupation: ["Samurai", "Politician", "Government Minister", "Political Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/Goto_Shojiro_Photo_Tosa_Domain.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGoto_Shojiro_Photo_Tosa_Domain.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gotō_Shōjirō"
 lastUpdated: "2026-01-08"

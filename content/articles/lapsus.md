@@ -6,6 +6,8 @@ death: "2022-09-01"
 nationality: "United Kingdom"
 occupation: ["Cybercriminal Group"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/LAPSUS%24.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALAPSUS%24.jpg"
+imageCredit: "JohnHartTech, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lapsus%24"
 lastUpdated: "2026-02-26"

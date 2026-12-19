@@ -5,7 +5,9 @@ birth: "1906-06-19"
 death: "1979-08-12"
 nationality: "German-British"
 occupation: ["Biochemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Ernst_Boris_Chain_1945.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ernst_Boris_Chain_1945.jpg"
+imageCredit: "Nobel Foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ernst_Boris_Chain"
 lastUpdated: "2026-02-21"

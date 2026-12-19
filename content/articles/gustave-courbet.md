@@ -5,7 +5,9 @@ birth: "1819-06-10"
 death: "1877-12-31"
 nationality: "France"
 occupation: ["Painter", "Political Activist", "Leader of Realist Movement"]
-image: "https://commons.wikimedia.org/wiki/Category:Photographs_of_Gustave_Courbet_by_Nadar"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Gustave_Courbet%2C_photograph_Atelier_Nadar%2C_c._1860s.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gustave_Courbet%2C_photograph_Atelier_Nadar%2C_c._1860s.jpg"
+imageCredit: "Nadar, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gustave_Courbet"
 lastUpdated: "2025-12-29"

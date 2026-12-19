@@ -5,7 +5,9 @@ birth: "1950-12-13"
 death: "Unknown"
 nationality: "Filipino"
 occupation: ["Entrepreneur", "Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a3/Manny_Villar_in_2025%28version2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Manny_Villar_in_2025(version2).jpg"
+imageCredit: "Avito Dalan for the Philippine News Agency, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Manny_Villar"
 lastUpdated: "2026-02-21"

@@ -7,6 +7,9 @@ occupation: ["Archaeologist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kathleen_Kenyon"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Kathleen_Kenyon.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kathleen_Kenyon.jpg"
+imageCredit: "UCL Institute of Archaeology, CC BY 4.0"
 ---
 
 ## Summary

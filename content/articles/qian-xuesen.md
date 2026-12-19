@@ -6,6 +6,8 @@ death: "2009-10-31"
 nationality: "China"
 occupation: ["Aerospace Engineer", "Mathematician", "Cyberneticist", "Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Qian_Xuesen_in_the_US.jpg/800px-Qian_Xuesen_in_the_US.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AQian_Xuesen_in_the_US.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Qian_Xuesen"
 lastUpdated: "2026-01-07"

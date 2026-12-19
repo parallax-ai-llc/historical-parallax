@@ -7,6 +7,8 @@ coordinates: [23.723, 37.975]
 category: ["Historical Trials", "Philosophy", "Ancient Greece", "Free Speech"]
 outcome: "Socrates sentenced to death by drinking hemlock; Establishing the martyr figure for philosophy"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/David_-_The_Death_of_Socrates.jpg/800px-David_-_The_Death_of_Socrates.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavid_-_The_Death_of_Socrates.jpg"
+imageCredit: "Jacques-Louis David, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trial_of_Socrates"
 lastUpdated: "2025-12-23"

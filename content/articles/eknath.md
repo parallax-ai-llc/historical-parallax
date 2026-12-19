@@ -6,6 +6,8 @@ death: "1599-01-01"
 nationality: "Indian"
 occupation: ["Poet", "Saint", "Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Eknath_2003_stamp_of_India.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEknath_2003_stamp_of_India.jpg"
+imageCredit: "India Post, Government of India, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eknath"
 lastUpdated: "2026-02-21"

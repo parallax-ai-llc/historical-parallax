@@ -6,6 +6,9 @@ occupation: ["Musician", "Activist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Femi_Kuti"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/47/Femi_Kuti_-_53776092150_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Femi_Kuti_-_53776092150_(cropped).jpg"
+imageCredit: "Bruce Baker, CC BY 2.0"
 ---
 
 ## Summary

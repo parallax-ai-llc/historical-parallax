@@ -6,6 +6,8 @@ death: "2020-02-25"
 nationality: "Egypt"
 occupation: ["Military Officer", "Air Force Commander", "President", "Vice President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/65/Hosni_Mubarak_-_Official_Photo.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHosni_Mubarak_-_Official_Photo.JPG"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hosni_Mubarak"
 lastUpdated: "2025-12-23"

@@ -6,6 +6,9 @@ occupation: ["Singer", "Songwriter", "Musician"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ziggy_Marley"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Ziggy_Marley_Guilfest_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ziggy_Marley_Guilfest_2011.jpg"
+imageCredit: "Alex Marshall, CC BY-SA 3.0"
 ---
 
 ## Summary

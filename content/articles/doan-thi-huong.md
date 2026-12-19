@@ -5,7 +5,9 @@ birth: "1988-05-31"
 death: "Unknown"
 nationality: "Vietnam"
 occupation: ["Assassination Tool"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/KLIA2_international_departure_hall_2016_September_1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:KLIA2_international_departure_hall_2016_September_1.jpg"
+imageCredit: "Morio, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Doan_Thi_Huong"
 lastUpdated: "2026-02-26"

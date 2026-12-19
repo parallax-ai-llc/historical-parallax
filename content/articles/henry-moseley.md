@@ -5,7 +5,9 @@ birth: "1887-11-23"
 death: "1915-08-10"
 nationality: "British"
 occupation: ["Physicist", "Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/Henry_Moseley_%281887-1915%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Henry_Moseley_(1887-1915).jpg"
+imageCredit: "AIP Emilio Segre Visual Archives, W. F. Meggers Gallery of Nobel Laureates, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_Moseley"
 lastUpdated: "2026-02-21"

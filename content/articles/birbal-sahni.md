@@ -5,7 +5,9 @@ birth: "1891-11-14"
 death: "1949-04-10"
 nationality: "Indian"
 occupation: ["Paleobotanist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bust_of_Birbal_Sahni_%28Birla_Industrial_%26_Technological_Museum%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bust_of_Birbal_Sahni_(Birla_Industrial_%26_Technological_Museum).jpg"
+imageCredit: "AshLin, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Birbal_Sahni"
 lastUpdated: "2026-02-21"

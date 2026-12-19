@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Dutch"
 occupation: ["Athlete", "Olympic Champion", "Cyclist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/65/Marianne_Vos_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marianne_Vos_2015.jpg"
+imageCredit: "Victor van Werkhooven, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marianne_Vos"
 lastUpdated: "2026-02-26"

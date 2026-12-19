@@ -6,6 +6,8 @@ death: "1227-08-18"
 nationality: "Mongolia"
 occupation: ["Khan", "Military Commander", "Empire Founder", "Political Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/YuanEmperorAlbumGenghisPortrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYuanEmperorAlbumGenghisPortrait.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Genghis_Khan"
 lastUpdated: "2025-12-20"

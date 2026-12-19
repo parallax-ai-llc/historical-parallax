@@ -6,6 +6,8 @@ death: "1951-10-16"
 nationality: "Pakistan"
 occupation: ["Lawyer", "Politician", "Statesman", "Prime Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Liaquat_Ali_Khan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALiaquat_Ali_Khan.jpg"
+imageCredit: "Liaquat Ali Khan, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Liaquat_Ali_Khan"
 lastUpdated: "2025-12-21"

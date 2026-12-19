@@ -6,6 +6,8 @@ death: "1949-11-15"
 nationality: "India"
 occupation: ["Assassin", "Hindu Nationalist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Nathuram_godse.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANathuram_godse.jpg"
+imageCredit: "Indian Government work, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nathuram_Godse"
 lastUpdated: "2026-02-21"

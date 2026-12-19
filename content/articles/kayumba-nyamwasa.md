@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Rwanda"
 occupation: ["Military Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/23/Kayumba_Nyamwasa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKayumba_Nyamwasa.jpg"
+imageCredit: "Ministry of Micro,Small &amp; Medium Enterprises, Government of India, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kayumba_Nyamwasa"
 lastUpdated: "2026-02-26"

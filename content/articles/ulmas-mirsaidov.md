@@ -5,7 +5,9 @@ birth: "1938-01-01"
 death: "2020-01-01"
 nationality: "Tajik"
 occupation: ["Physicist", "Materials scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/33/Mirsaidov.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mirsaidov.jpg"
+imageCredit: "Mirzotj, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ulmas_Mirsaidov"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Nigeria"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/20/Senator_Chimaroke_Nnamani_1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Senator_Chimaroke_Nnamani_1.jpg"
+imageCredit: "Omenuko, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chimaroke_Nnamani"
 lastUpdated: "2026-02-26"

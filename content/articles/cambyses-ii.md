@@ -5,7 +5,9 @@ birth: "-600-01-01"
 death: "-522-01-01"
 nationality: "Persia"
 occupation: ["Tyrant", "Murderer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Stela_Cambyses_Apis_closeup.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stela_Cambyses_Apis_closeup.jpg"
+imageCredit: "Jona Lendering, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cambyses_II"
 lastUpdated: "2026-02-26"

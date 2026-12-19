@@ -6,6 +6,8 @@ death: "1328-01-01"
 nationality: "German"
 occupation: ["Theologian", "Philosopher", "Mystic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Meister_Eckhart_base_copie.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMeister_Eckhart_base_copie.jpg"
+imageCredit: "Andrea di Bonaiuto, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Meister_Eckhart"
 lastUpdated: "2026-02-21"

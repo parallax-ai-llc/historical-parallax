@@ -5,7 +5,9 @@ birth: "1964-03-15"
 death: "Unknown"
 nationality: "Bulgaria"
 occupation: ["Drug Lord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Banev_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Banev_2011.jpg"
+imageCredit: "TheRightPost, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Evelin_Banev"
 lastUpdated: "2026-02-26"

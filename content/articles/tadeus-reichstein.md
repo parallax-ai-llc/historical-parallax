@@ -6,6 +6,8 @@ death: "1996-08-01"
 nationality: "Polish-Swiss"
 occupation: ["Chemist", "Nobel laureate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Thadeus_Reichstein_ETH-Bib_Portr_10137.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThadeus_Reichstein_ETH-Bib_Portr_10137.jpg"
+imageCredit: "ETH Zürich, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tadeus_Reichstein"
 lastUpdated: "2026-02-21"

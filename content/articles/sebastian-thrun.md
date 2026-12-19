@@ -6,6 +6,8 @@ death: "living"
 nationality: "German-American"
 occupation: ["Computer Scientist", "Roboticist", "Educator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Sebastian_Thrun_by_Christopher_Michel_-_6.jpg/3840px-Sebastian_Thrun_by_Christopher_Michel_-_6.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASebastian_Thrun_by_Christopher_Michel_-_6.jpg"
+imageCredit: "Christopher Michel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sebastian_Thrun"
 lastUpdated: "2026-02-21"

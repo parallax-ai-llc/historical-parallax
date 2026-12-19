@@ -5,7 +5,9 @@ birth: "1933-05-11"
 death: "N/A"
 nationality: "American"
 occupation: ["Religious Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Louis_Farrakhan_2018.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Louis_Farrakhan_2018.jpg"
+imageCredit: "Mohammad Ali Marizad, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Louis_Farrakhan"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1912-10-28"
 death: "2005-07-24"
 nationality: "British"
 occupation: ["Epidemiologist", "Physician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Richard_Doll.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Richard_Doll.jpg"
+imageCredit: "CJ DUB, CC BY-SA 2.0 ca"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Doll"
 lastUpdated: "2026-02-21"

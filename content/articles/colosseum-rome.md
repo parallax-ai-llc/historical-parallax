@@ -6,6 +6,8 @@ civilization: "Roman Empire"
 type: "Amphitheater"
 coordinates: [12.4922, 41.8902]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/3840px-Colosseo_2020.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AColosseo_2020.jpg"
+imageCredit: "FeaturedPics, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Colosseum"
 lastUpdated: "2025-12-22"

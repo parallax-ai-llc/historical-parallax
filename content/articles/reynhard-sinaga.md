@@ -5,7 +5,9 @@ birth: "1983-02-17"
 death: "Unknown"
 nationality: "Indonesia"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Reynhard_Sinaga.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Reynhard_Sinaga.jpg"
+imageCredit: "The Crown Prosecution Service, OGL 2"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Reynhard_Sinaga"
 lastUpdated: "2026-02-26"

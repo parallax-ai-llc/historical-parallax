@@ -5,7 +5,9 @@ birth: "1990-01-01"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Insurrectionist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/10/Ethan_Nordean_headshot_cropped.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ethan_Nordean_headshot_cropped.png"
+imageCredit: "Elvert Barnes, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ethan_Nordean"
 lastUpdated: "2026-02-26"

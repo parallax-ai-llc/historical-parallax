@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Nigeria"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Lekki-toll-gate-lagos.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALekki-toll-gate-lagos.jpg"
+imageCredit: "S.aderogba, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lekki_Toll_Gate_Shooting"
 lastUpdated: "2026-02-26"

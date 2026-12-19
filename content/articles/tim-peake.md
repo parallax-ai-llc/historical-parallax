@@ -5,7 +5,9 @@ birth: "1972-04-07"
 death: "living"
 nationality: "British"
 occupation: ["Astronaut", "Test Pilot"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/87/Timothy_Peake%2C_official_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Timothy_Peake%2C_official_portrait.jpg"
+imageCredit: "Robert Markowitz, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tim_Peake"
 lastUpdated: "2026-02-21"

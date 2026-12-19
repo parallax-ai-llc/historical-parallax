@@ -6,6 +6,9 @@ occupation: ["Fashion Designer", "Creative Director", "Entrepreneur"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alexander_Wang_(designer)"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Alexander_Wang_at_the_Museum_of_Chinese_in_America_Legacy_Awards_Gala_2026_-_photographed_by_Jay_Dixit_-_01530.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alexander_Wang_at_the_Museum_of_Chinese_in_America_Legacy_Awards_Gala_2026_-_photographed_by_Jay_Dixit_-_01530.jpg"
+imageCredit: "Jay Dixit, CC BY-SA 4.0"
 ---
 
 ## Summary

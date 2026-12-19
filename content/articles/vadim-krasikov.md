@@ -5,7 +5,9 @@ birth: "1965-06-23"
 death: "Unknown"
 nationality: "Russia"
 occupation: ["Assassin"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Vadim_Krasikov_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vadim_Krasikov_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vadim_Krasikov"
 lastUpdated: "2026-02-26"

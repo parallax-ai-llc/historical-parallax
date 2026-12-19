@@ -6,6 +6,9 @@ occupation: ["Singer", "Songwriter", "Musician"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peso_Pluma"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Peso_Pluma%2C_performing_in_Monterrey_%282024-09-24%29_%281%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Peso_Pluma%2C_performing_in_Monterrey_(2024-09-24)_(1).png"
+imageCredit: "Villa Records México, CC BY 3.0"
 ---
 
 ## Summary

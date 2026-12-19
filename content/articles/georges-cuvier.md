@@ -5,7 +5,9 @@ birth: "1769-08-23"
 death: "1832-05-13"
 nationality: "French"
 occupation: ["Naturalist", "Zoologist", "Paleontologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Georges_Cuvier.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Georges_Cuvier.png"
+imageCredit: "Georges_Cuvier.jpg: Unknown derivative work: Beao, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Georges_Cuvier"
 lastUpdated: "2026-02-21"

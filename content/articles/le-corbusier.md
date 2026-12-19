@@ -6,6 +6,8 @@ death: "1965-08-27"
 nationality: "Swiss-French"
 occupation: ["Architect", "Urban Planner", "Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/Le_Corbusier_%281964%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALe_Corbusier_(1964).jpg"
+imageCredit: "Joop van Bilsen for Anefo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Le_Corbusier"
 lastUpdated: "2026-02-21"

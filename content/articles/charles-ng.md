@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Hong Kong"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Charles_Ng_2018_mugshot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_Ng_2018_mugshot.jpg"
+imageCredit: "California Department of Corrections and Rehabilitation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Ng"
 lastUpdated: "2026-02-26"

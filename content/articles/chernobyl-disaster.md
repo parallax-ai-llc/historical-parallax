@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ukraine"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/87/IAEA_02790015_%285613115146%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:IAEA_02790015_(5613115146).jpg"
+imageCredit: "IAEA Imagebank, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chernobyl_Disaster"
 lastUpdated: "2026-02-26"

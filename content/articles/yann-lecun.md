@@ -4,7 +4,9 @@ name: "Yann LeCun"
 birth: "1960-07-08"
 nationality: "French-American"
 occupation: ["Computer Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Laura_Chaubard_%26_Yann_Le_Cun_-_2024_%2853814052697%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Laura_Chaubard_%26_Yann_Le_Cun_-_2024_(53814052697)_(cropped).jpg"
+imageCredit: "Jérémy Barande, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yann_LeCun"
 lastUpdated: "2026-12-19"

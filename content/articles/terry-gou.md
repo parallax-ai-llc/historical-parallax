@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Taiwanese"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/TerryGou_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATerryGou_(cropped).jpg"
+imageCredit: "江博云, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Terry_Gou"
 lastUpdated: "2026-02-21"

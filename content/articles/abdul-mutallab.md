@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Nigeria"
 occupation: ["Father of Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/UmarFarouk.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:UmarFarouk.jpg"
+imageCredit: "United States Marshals Service, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdul_Mutallab"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "2001-09-11"
 nationality: "Saudi Arabia"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/9-11_LEAD_HIJACKER_COLLAGE_remastered.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A9-11_LEAD_HIJACKER_COLLAGE_remastered.png"
+imageCredit: "State of Florida Department of Highway Safety and Motor Vehicles, and a CCTV camera at an ATM in Laurel, Maryland, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/9%2F11_attackers"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1997-01-17"
 nationality: "American"
 occupation: ["Astronomer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/01/Clyde_W._Tombaugh.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AClyde_W._Tombaugh.jpeg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Clyde_Tombaugh"
 lastUpdated: "2026-02-21"

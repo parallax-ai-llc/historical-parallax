@@ -6,6 +6,8 @@ death: "1731-01-27"
 nationality: "Italian"
 occupation: ["Musical Instrument Maker", "Inventor", "Harpsichord Maker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/BartolomeoCristofori.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABartolomeoCristofori.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bartolomeo_Cristofori"
 lastUpdated: "2026-12-19"

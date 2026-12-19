@@ -6,6 +6,9 @@ occupation: ["American Football Player", "Quarterback", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Justin_Herbert"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c6/Justin_Herbert_presnap_against_the_Washington_Commanders.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Justin_Herbert_presnap_against_the_Washington_Commanders.jpg"
+imageCredit: "All-Pro Reels, CC BY-SA 4.0"
 ---
 
 ## Summary

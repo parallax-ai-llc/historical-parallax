@@ -7,6 +7,9 @@ occupation: ["Historical Event", "War", "Geopolitics", "Modern Conflict"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2022_Russian_invasion_of_Ukraine"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/63/Bucha_after_Russian_invasion_of_Ukraine%2C_President_Zelensky_2_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bucha_after_Russian_invasion_of_Ukraine%2C_President_Zelensky_2_crop.jpg"
+imageCredit: "Oleksandr Ratushniak, CC BY 4.0"
 ---
 
 ## Summary

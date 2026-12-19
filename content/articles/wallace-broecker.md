@@ -6,6 +6,8 @@ death: "2019-02-18"
 nationality: "American"
 occupation: ["Geochemist", "Climatologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Wally_Broecker%2C_c._2010.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wally_Broecker%2C_c._2010.jpg"
+imageCredit: "Bruce Gilbert, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wallace_Broecker"
 lastUpdated: "2026-02-21"

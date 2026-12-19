@@ -6,6 +6,8 @@ death: "2008-09-26"
 nationality: "United States"
 occupation: ["Actor", "Film Director", "Entrepreneur", "Philanthropist", "Race Car Driver"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Paul_Newman_-_1958.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaul_Newman_-_1958.jpg"
+imageCredit: "Unknown authorUnknown author, dedicated to Bettmann Archive, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Newman"
 lastUpdated: "2025-12-31"

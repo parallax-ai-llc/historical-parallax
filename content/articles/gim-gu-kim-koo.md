@@ -6,6 +6,8 @@ death: "1949-06-26"
 nationality: "Korea"
 occupation: ["Independence Activist", "Politician", "President of Korean Provisional Government"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Kim_Gu_in_1949.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKim_Gu_in_1949.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Ku"
 lastUpdated: "2025-12-31"

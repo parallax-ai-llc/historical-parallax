@@ -6,6 +6,8 @@ death: "living"
 nationality: "American"
 occupation: ["Inventor", "Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/43/Fry-lightbulb-on-forehead1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fry-lightbulb-on-forehead1.jpg"
+imageCredit: "Signe Dons, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Art_Fry"
 lastUpdated: "2026-02-21"

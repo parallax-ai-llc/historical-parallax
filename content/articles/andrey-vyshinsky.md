@@ -6,6 +6,8 @@ death: "1954-11-22"
 nationality: "Soviet Union"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/RIAN_archive_7781_Vyshinsky.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARIAN_archive_7781_Vyshinsky.jpg"
+imageCredit: "G. Vail / Г. Вайль(Grigory Mikhailovich Vayl/Григорий Михайлович Вайль; 1905 – 1975), CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andrey_Vyshinsky"
 lastUpdated: "2026-02-26"

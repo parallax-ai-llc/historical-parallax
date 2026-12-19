@@ -6,6 +6,8 @@ death: "1968-12-10"
 nationality: "Swiss"
 occupation: ["Theologian", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Karl_Barth_Bundesarchiv_Bild.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKarl_Barth_Bundesarchiv_Bild.png"
+imageCredit: "Hans Lachmann, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Karl_Barth"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Computer Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/79/Ronald_L_Rivest_photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARonald_L_Rivest_photo.jpg"
+imageCredit: "Ronald L. Rivest, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ronald_Rivest"
 lastUpdated: "2026-02-26"

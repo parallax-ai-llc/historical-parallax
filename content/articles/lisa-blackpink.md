@@ -4,6 +4,8 @@ birth: "1997-03-27"
 nationality: "Thai"
 occupation: ["Singer", "Rapper", "Dancer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/20240314_Lisa_Manoban_07.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A20240314_Lisa_Manoban_07.jpg"
+imageCredit: "티비텐, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lisa_(rapper)"
 lastUpdated: "2026-03-11"

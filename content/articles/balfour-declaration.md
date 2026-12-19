@@ -6,6 +6,8 @@ death: "1917-11-02"
 nationality: "United Kingdom"
 occupation: ["Historical Event", "Treaty", "Political"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Balfour_declaration_unmarked.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABalfour_declaration_unmarked.jpg"
+imageCredit: "United Kingdom Government signed by Arthur Balfour, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Balfour_Declaration"
 lastUpdated: "2026-02-21"

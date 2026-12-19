@@ -6,6 +6,8 @@ death: "1475-12-10"
 nationality: "Italian"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Cinq_ma%C3%AEtres_de_la_Renaissance_florentine_-_Uccello_%28Louvre%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACinq_ma%C3%AEtres_de_la_Renaissance_florentine_-_Uccello_(Louvre).jpg"
+imageCredit: "Florentine School, Unknown Master, Italian (active late 15th century) ; généralement attribuée à Paolo Uccello, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paolo_Uccello"
 lastUpdated: "2026-02-21"

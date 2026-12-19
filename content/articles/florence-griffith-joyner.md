@@ -5,7 +5,9 @@ birth: "1959-12-21"
 death: "1998-09-21"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Sprinter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/89/Florence_Griffith_Joyner2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Florence_Griffith_Joyner2.jpg"
+imageCredit: "All the photographs are in the public domain and may be credited \"Courtesy Ronald Reagan Library., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Florence_Griffith-Joyner"
 lastUpdated: "2026-02-26"

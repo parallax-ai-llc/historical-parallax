@@ -5,7 +5,9 @@ birth: "1620-11-08"
 death: "1620-11-08"
 nationality: "Bohemia"
 occupation: ["Historical Event", "Battle", "Thirty Years War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/02/The_Battle_of_White_Mountain_%28by_Peter_Snayers%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:The_Battle_of_White_Mountain_(by_Peter_Snayers).jpg"
+imageCredit: "Peter Snayers, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_White_Mountain"
 lastUpdated: "2026-02-21"

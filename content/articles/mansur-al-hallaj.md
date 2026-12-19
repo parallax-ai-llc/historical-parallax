@@ -5,7 +5,9 @@ birth: "0858-01-01"
 death: "0922-03-26"
 nationality: "Persian"
 occupation: ["Sufi Mystic", "Martyr"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Hallaj.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hallaj.jpg"
+imageCredit: "Unknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mansur_al-Hallaj"
 lastUpdated: "2026-02-21"

@@ -4,7 +4,9 @@ name: "Soweto Uprising (June 16, 1976)"
 date: "1976-06-16"
 location: "Soweto, South Africa"
 category: ["Historical Event", "Anti-Apartheid", "Student Protest", "State Violence"]
-image: "https://upload.wikimedia.org/wikipedia/en/3/39/Hector_Pieterson.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Mbuyisa_Makhubu_carries_Hector_Pieterson_at_Soweto_Uprising.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mbuyisa_Makhubu_carries_Hector_Pieterson_at_Soweto_Uprising.jpg"
+imageCredit: "Sam Nzima, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Soweto_uprising"
 lastUpdated: "2025-12-21"

@@ -7,6 +7,8 @@ death: "1749-09-10"
 nationality: "French"
 occupation: ["Mathematician", "Physicist", "Philosopher", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Emilie_Chatelet_portrait_by_Latour.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmilie_Chatelet_portrait_by_Latour.jpg"
+imageCredit: "Maurice Quentin de La Tour, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/%C3%89milie_du_Ch%C3%A2telet"
 lastUpdated: "2026-12-19"

@@ -6,6 +6,8 @@ death: "1850-02-25"
 nationality: "Japanese"
 occupation: ["Shinto Priest", "Religious Founder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/%E9%BB%92%E4%BD%8F%E6%95%99%E6%9C%AC%E9%83%A8.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%E9%BB%92%E4%BD%8F%E6%95%99%E6%9C%AC%E9%83%A8.jpeg"
+imageCredit: "Edomother, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kurozumi_Munetada"
 lastUpdated: "2026-02-21"

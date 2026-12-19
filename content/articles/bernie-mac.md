@@ -7,6 +7,9 @@ occupation: ["Comedian", "Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bernie_Mac"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dc/BernieMacSoulMenMarch08.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:BernieMacSoulMenMarch08.jpg"
+imageCredit: "J. Corey Griffin at http://coreygriffin.smugmug.com/, CC BY-SA 3.0"
 ---
 
 ## Summary

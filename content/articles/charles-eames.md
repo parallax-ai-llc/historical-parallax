@@ -6,6 +6,8 @@ death: "1978-08-21"
 nationality: "American"
 occupation: ["Designer", "Architect", "Filmmaker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Charles_Eames_in_Arts_%26_Architecture%2C_January_1945_%28page_41_crop%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_Eames_in_Arts_%26_Architecture%2C_January_1945_(page_41_crop).jpg"
+imageCredit: "Herbert Matter [1], Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Eames"
 lastUpdated: "2026-02-21"

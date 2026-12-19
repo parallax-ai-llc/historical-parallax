@@ -7,6 +7,8 @@ death: "1949-06-26"
 nationality: "Korea"
 occupation: ["Independence Activist", "Politician", "Statesman", "Educator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Kim_Gu_in_1949.jpg/1280px-Kim_Gu_in_1949.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKim_Gu_in_1949.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Gu"
 lastUpdated: "2026-12-19"

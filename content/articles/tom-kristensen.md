@@ -6,6 +6,9 @@ occupation: ["Racing Driver", "Le Mans Record Holder", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tom_Kristensen"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/41/Tom_Kristensen_2014-06-10_001.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tom_Kristensen_2014-06-10_001.jpg"
+imageCredit: "Audi Communications Motorsport / Ferdi Kräling Motorsport-Bild GmbH, CC BY 3.0"
 ---
 
 ## Summary

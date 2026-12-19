@@ -4,6 +4,8 @@ birth: "1992-10-11"
 nationality: "American"
 occupation: ["Rapper", "Singer", "Songwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Cardi_B_March_2024.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACardi_B_March_2024.png"
+imageCredit: "MILLION DOLLAZ WORTH OF GAME, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cardi_B"
 lastUpdated: "2026-03-12"

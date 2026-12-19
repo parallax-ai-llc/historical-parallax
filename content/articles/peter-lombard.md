@@ -5,7 +5,9 @@ birth: "1096-01-01"
 death: "1160-07-20"
 nationality: "Italian"
 occupation: ["Bishop", "Theologian"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/PeterLombar01Medieval.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:PeterLombar01Medieval.png"
+imageCredit: "Peter Lombard, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_Lombard"
 lastUpdated: "2026-02-21"

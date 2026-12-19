@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mozambique"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Awrangzib_Faruqi_Allama_Azim_in_2024.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAwrangzib_Faruqi_Allama_Azim_in_2024.png"
+imageCredit: "Pakistan Markazi Muslim League, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/ASWJ_Leader"
 lastUpdated: "2026-02-26"

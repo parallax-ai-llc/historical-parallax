@@ -4,6 +4,8 @@ birth: "1954-09-18"
 nationality: "Japanese"
 occupation: ["Astronaut", "Aerospace Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a6/Doi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADoi.jpg"
+imageCredit: "NASA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Takao_Doi"
 lastUpdated: "2026-03-12"

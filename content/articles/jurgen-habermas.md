@@ -5,6 +5,8 @@ birth: "1929-06-18"
 nationality: "Germany"
 occupation: ["Philosopher", "Sociologist", "Public Intellectual"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/69/JuergenHabermas.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJuergenHabermas.jpg"
+imageCredit: "Wolfram Huke, http://wolframhuke.de, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jürgen_Habermas"
 lastUpdated: "2025-12-29"

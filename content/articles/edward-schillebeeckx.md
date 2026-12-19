@@ -6,6 +6,8 @@ death: "2009-12-23"
 nationality: "Belgian"
 occupation: ["Theologian", "Priest"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Internationaal_Theologisch_Congres_toekomst_van_de_religie%2C_religie_van_de_toeko%2C_Bestanddeelnr_925-4730.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Internationaal_Theologisch_Congres_toekomst_van_de_religie%2C_religie_van_de_toeko%2C_Bestanddeelnr_925-4730.jpg"
+imageCredit: "Rob Croes for Anefo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edward_Schillebeeckx"
 lastUpdated: "2026-02-21"

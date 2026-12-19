@@ -6,6 +6,8 @@ death: "1980-07-31"
 nationality: "German"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a6/Pascual_Jordan_1920s.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APascual_Jordan_1920s.jpg"
+imageCredit: "Unknown (Mondadori Publishers), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pascual_Jordan"
 lastUpdated: "2026-02-26"

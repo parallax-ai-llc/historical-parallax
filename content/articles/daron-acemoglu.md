@@ -4,6 +4,8 @@ birth: "1967-09-03"
 nationality: "Turkish-American"
 occupation: ["Economist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Acemoglu_2016_%283x4_cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAcemoglu_2016_(3x4_cropped).png"
+imageCredit: "MeJudice, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daron_Acemoglu"
 lastUpdated: "2026-03-12"

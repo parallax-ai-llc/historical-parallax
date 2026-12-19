@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "French-Tibetan"
 occupation: ["Monk", "Author", "Photographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Portrait_de_Matthieu_Ricard.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portrait_de_Matthieu_Ricard.jpg"
+imageCredit: "Jon Schmidt, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Matthieu_Ricard"
 lastUpdated: "2026-02-21"

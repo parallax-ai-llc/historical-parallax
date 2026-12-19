@@ -5,7 +5,9 @@ birth: "1957-04-14"
 death: "Unknown"
 nationality: "Indian"
 occupation: ["Aerospace engineer", "Rocket scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/K._Sivan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:K._Sivan.jpg"
+imageCredit: "Indian Space Research Organisation, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/K._Sivan"
 lastUpdated: "2026-02-21"

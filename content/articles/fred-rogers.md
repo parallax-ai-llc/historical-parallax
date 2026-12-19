@@ -6,6 +6,9 @@ occupation: ["Television Host", "Minister", "Author"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fred_Rogers"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/54/Fred-Rogers_1988_%28full%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fred-Rogers_1988_(full)_(cropped).jpg"
+imageCredit: "Family Communications, Inc., Public domain"
 ---
 
 ## Summary

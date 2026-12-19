@@ -6,6 +6,8 @@ death: "0662-01-01"
 nationality: "Byzantine"
 occupation: ["Monk", "Theologian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d0/Athonite_Fresco_Icon_of_Saint_Maximos_the_Confessor_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAthonite_Fresco_Icon_of_Saint_Maximos_the_Confessor_2.jpg"
+imageCredit: "Tzortzis Phouka, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maximus_the_Confessor"
 lastUpdated: "2026-02-21"

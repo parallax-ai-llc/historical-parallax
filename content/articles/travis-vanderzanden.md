@@ -6,7 +6,9 @@ birth: "1979-01-01"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Disrupt_SF_TechCrunch_Disrupt_San_Francisco_2019_-_Day_2_Travis_VanderZanden_cropped.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Disrupt_SF_TechCrunch_Disrupt_San_Francisco_2019_-_Day_2_Travis_VanderZanden_cropped.jpeg"
+imageCredit: "TechCrunch, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Travis_VanderZanden"
 lastUpdated: "2026-12-19"

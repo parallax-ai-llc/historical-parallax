@@ -6,6 +6,8 @@ death: "2025-11-12"
 nationality: "United States"
 occupation: ["Political Crisis", "Government Shutdown"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/American_History_Museum_closed_government_shutdown_Washington_DC_2025-10-15_11-17-56.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAmerican_History_Museum_closed_government_shutdown_Washington_DC_2025-10-15_11-17-56.jpg"
+imageCredit: "G. Edward Johnson, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2025_United_States_federal_government_shutdown"
 lastUpdated: "2026-10-02"

@@ -6,6 +6,8 @@ death: "2008-02-12"
 nationality: "Georgia"
 occupation: ["Suspicious Death"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c6/Badri_Patarkatsishvili_IMEDI.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABadri_Patarkatsishvili_IMEDI.jpg"
+imageCredit: "Trendco, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Badri_Patarkatsishvili"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "0068-06-09"
 nationality: "Roman Empire"
 occupation: ["Roman Emperor", "Artist", "Musician", "Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Nero_1.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANero_1.JPG"
+imageCredit: "cjh1452000, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nero"
 lastUpdated: "2025-12-20"

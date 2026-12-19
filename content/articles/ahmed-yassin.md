@@ -6,6 +6,8 @@ death: "2004-03-22"
 nationality: "Palestine"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/Military_trial_of_Ahmed_Yassin%2C_March_1990_I_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMilitary_trial_of_Ahmed_Yassin%2C_March_1990_I_(3x4_cropped).jpg"
+imageCredit: "יונתן טורגובניק (Yonathan Torgovnik) - IDF Spokesperson's Unit photographer, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ahmed_Yassin"
 lastUpdated: "2026-02-26"

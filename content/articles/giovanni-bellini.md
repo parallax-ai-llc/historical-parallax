@@ -5,7 +5,9 @@ birth: "1430-01-01"
 death: "1516-11-29"
 nationality: "Italian"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/11/Giovanni_Bellini_Felt%C3%A9telezett%C3%96narck%C3%A9peKJ.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Giovanni_Bellini_Felt%C3%A9telezett%C3%96narck%C3%A9peKJ.jpg"
+imageCredit: "Giovanni Bellini, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giovanni_Bellini"
 lastUpdated: "2026-02-21"

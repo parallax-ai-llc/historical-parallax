@@ -5,7 +5,9 @@ birth: "1952-08-11"
 death: "2024-05-09"
 nationality: "Panama"
 occupation: ["Financial Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Ramon_Fonseca.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ramon_Fonseca.jpg"
+imageCredit: "Jandrade97, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ram%C3%B3n_Fonseca_Mora"
 lastUpdated: "2026-02-26"

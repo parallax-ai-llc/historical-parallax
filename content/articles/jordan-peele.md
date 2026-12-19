@@ -6,6 +6,9 @@ occupation: ["Film Director", "Screenwriter", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jordan_Peele"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/SXSW_2019_2_-_Jordan_Peele_%2847282560202%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:SXSW_2019_2_-_Jordan_Peele_(47282560202)_(cropped).jpg"
+imageCredit: "Daniel Benavides from Austin, TX, CC BY 2.0"
 ---
 
 ## Summary

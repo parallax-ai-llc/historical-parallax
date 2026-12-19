@@ -6,6 +6,8 @@ death: "1040-03-06"
 nationality: "Arab"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a2/Ibn_al-Haytham_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIbn_al-Haytham_crop.jpg"
+imageCredit: "Adolph Boÿ, engraved by Jeremias Falck. Used as the frontispiece to Johannes Hevelius, Selenographia, 1647, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hasan_Ibn_al-Haytham"
 lastUpdated: "2026-02-26"

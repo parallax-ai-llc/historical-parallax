@@ -5,6 +5,8 @@ birth: "1954-08-12"
 nationality: "France"
 occupation: ["Politician", "President of France", "Lawyer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Francois_Hollande_2015.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFrancois_Hollande_2015.jpeg"
+imageCredit: "COP Paris, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Hollande"
 lastUpdated: "2025-12-20"

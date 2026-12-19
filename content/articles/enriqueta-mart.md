@@ -6,6 +6,8 @@ death: "1913-05-12"
 nationality: "Spain"
 occupation: ["Serial Killer", "Human Trafficker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Enriqueta_Mart%C3%AD.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEnriqueta_Mart%C3%AD.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Enriqueta_Mart%C3%AD"
 lastUpdated: "2026-02-26"

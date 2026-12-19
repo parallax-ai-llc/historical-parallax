@@ -6,6 +6,8 @@ death: "1990-12-02"
 nationality: "United States"
 occupation: ["Composer", "Conductor", "Teacher", "Pianist", "Writer", "Music Critic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Aaron_Copland_1970.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAaron_Copland_1970.JPG"
+imageCredit: "CBS Television, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aaron_Copland"
 lastUpdated: "2025-12-29"

@@ -5,7 +5,9 @@ birth: "1863-04-30"
 death: "1863-05-06"
 nationality: "United States"
 occupation: ["Historical Event", "Battle", "American Civil War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/Schlacht_bei_Chancellorsville_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Schlacht_bei_Chancellorsville_2.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Chancellorsville"
 lastUpdated: "2026-02-21"

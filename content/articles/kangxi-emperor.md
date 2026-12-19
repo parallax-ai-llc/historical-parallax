@@ -6,6 +6,8 @@ death: "1722-12-20"
 nationality: "China"
 occupation: ["Emperor", "Scholar", "Military Leader", "Reformer", "Patron of Arts and Sciences"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Portrait_of_the_Kangxi_Emperor_in_Court_Dress.jpg/800px-Portrait_of_the_Kangxi_Emperor_in_Court_Dress.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_the_Kangxi_Emperor_in_Court_Dress.jpg"
+imageCredit: "AnonymousUnknown author Qing Dynasty Court Painter, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kangxi_Emperor"
 lastUpdated: "2026-12-19"

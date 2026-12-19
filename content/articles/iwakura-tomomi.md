@@ -6,6 +6,8 @@ death: "1883-07-20"
 nationality: "Japan"
 occupation: ["Statesman", "Court Noble", "Diplomat", "Government Official"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Tomomi_Iwakura.jpg/800px-Tomomi_Iwakura.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATomomi_Iwakura.jpg"
+imageCredit: "published by 東洋文化協會 (The Eastern Culture Association), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Iwakura_Tomomi"
 lastUpdated: "2026-01-08"

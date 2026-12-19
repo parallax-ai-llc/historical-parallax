@@ -5,7 +5,9 @@ birth: "1965-04-18"
 death: "1989-09-16"
 nationality: "United States"
 occupation: ["Kidnapping Victim"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2a/Stayner_family_reunion%2C_1980.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stayner_family_reunion%2C_1980.jpg"
+imageCredit: "Associated Press, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Steven_Stayner"
 lastUpdated: "2026-02-26"

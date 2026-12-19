@@ -6,6 +6,8 @@ death: "1805-10-20"
 nationality: "Korea"
 occupation: ["Scholar", "Philosopher", "Novelist", "Government Official", "Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Park_Jiwon.JPG/643px-Park_Jiwon.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Park_Jiwon.JPG"
+imageCredit: "Park Ju-su, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bak_Jiwon_(born_1737)"
 lastUpdated: "2025-12-31"

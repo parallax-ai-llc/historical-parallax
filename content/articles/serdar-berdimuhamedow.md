@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Turkmenistan"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Serdar_Berdimuhamedov_on_December_20%2C_2025_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASerdar_Berdimuhamedov_on_December_20%2C_2025_(cropped).jpg"
+imageCredit: "Cabinet Public Relations Office of the Cabinet Secretariat, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Serdar_Berdimuhamedow"
 lastUpdated: "2026-02-26"

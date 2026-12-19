@@ -5,7 +5,9 @@ birth: "1951-07-11"
 death: "Unknown"
 nationality: "Russia"
 occupation: ["Security Chief"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Patrushev_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Patrushev_2023.jpg"
+imageCredit: "Пресс-служба Президента Российской Федерации, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nikolai_Patrushev"
 lastUpdated: "2026-02-26"

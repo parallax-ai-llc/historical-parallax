@@ -6,6 +6,8 @@ death: "1969-11-12"
 nationality: "China"
 occupation: ["Politician", "Communist Revolutionary", "State Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Liu_Shaoqi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALiu_Shaoqi.jpg"
+imageCredit: "unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Liu_Shaoqi"
 lastUpdated: "2026-01-01"

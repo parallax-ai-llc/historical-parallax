@@ -6,6 +6,8 @@ death: "living"
 nationality: "Chinese"
 occupation: ["Biophysicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/He_Jiankui_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHe_Jiankui_(cropped).jpg"
+imageCredit: "The He Lab, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/He_Jiankui"
 lastUpdated: "2026-02-21"

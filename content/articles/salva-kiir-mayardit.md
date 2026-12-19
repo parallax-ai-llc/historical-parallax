@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Sudan"
 occupation: ["Corrupt Politician", "War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/39/Salva_Kiir_Mayardit_South_Sudan_2015_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASalva_Kiir_Mayardit_South_Sudan_2015_(cropped).jpg"
+imageCredit: "Ssunaronald, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Salva_Kiir_Mayardit"
 lastUpdated: "2026-02-26"

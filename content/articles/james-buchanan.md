@@ -6,6 +6,8 @@ death: "1868-06-01"
 nationality: "United States"
 occupation: ["Politician", "Lawyer", "Diplomat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/James_Buchanan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJames_Buchanan.jpg"
+imageCredit: "From Brady daguerreotype (Mathew Brady) (1822-1896), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Buchanan"
 lastUpdated: "2025-12-21"

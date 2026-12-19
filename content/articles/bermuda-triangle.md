@@ -5,7 +5,9 @@ birth: "1945-12-05"
 death: "Unknown"
 nationality: "International"
 occupation: ["Unsolved Cases"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/33/Bermuda_Triangle.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bermuda_Triangle.png"
+imageCredit: "Bermudan_kolmio.jpg: Alphaios derivative work: -Majestic-, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bermuda_Triangle"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1450-01-01"
 death: "1523-10-16"
 nationality: "Italian"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/20/Signorelli%2C_Luca_-_selfportrait_alone.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Signorelli%2C_Luca_-_selfportrait_alone.jpg"
+imageCredit: "Luca Signorelli, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luca_Signorelli"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1936-01-01"
 death: "Unknown"
 nationality: "Korean-American"
 occupation: ["Mechanical engineer", "Manufacturing scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/78/Suh_Nam_Pyo_-_Annual_Meeting_of_the_New_Champions_2011_%286146326843%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Suh_Nam_Pyo_-_Annual_Meeting_of_the_New_Champions_2011_(6146326843).jpg"
+imageCredit: "World Economic Forum from Cologny, Switzerland, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Suh_Nam_Pyo"
 lastUpdated: "2026-02-21"

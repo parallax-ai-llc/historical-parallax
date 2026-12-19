@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Thai"
 occupation: ["Entrepreneur", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/61/Thanathorn_Juangroongruangkit_-_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThanathorn_Juangroongruangkit_-_2.jpg"
+imageCredit: "Sirakorn Lamyai, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thanathorn_Juangroongruangkit"
 lastUpdated: "2026-02-21"

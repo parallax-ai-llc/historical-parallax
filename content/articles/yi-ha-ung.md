@@ -6,6 +6,8 @@ death: "1898-02-22"
 nationality: "Korea"
 occupation: ["Regent", "Politician", "Calligrapher", "Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Heungseon_Daewongun_Portrait.jpg/1000px-Heungseon_Daewongun_Portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHeungseon_Daewongun_Portrait.jpg"
+imageCredit: "Hulbert, Homer B., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Heungseon_Daewongun"
 lastUpdated: "2025-12-31"

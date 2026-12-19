@@ -5,7 +5,9 @@ birth: "1963-01-01"
 death: "Unknown"
 nationality: "Pakistan"
 occupation: ["Corrupt Police"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/69/Rao_Anwar.PNG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rao_Anwar.PNG"
+imageCredit: "92 News HD, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rao_Anwar"
 lastUpdated: "2026-02-26"

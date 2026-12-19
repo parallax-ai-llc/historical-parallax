@@ -5,7 +5,9 @@ birth: "1808-08-19"
 death: "1890-05-07"
 nationality: "Scottish"
 occupation: ["Engineer", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fb/James_Nasmyth%2C_c._1877.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:James_Nasmyth%2C_c._1877.png"
+imageCredit: "Lock &amp; Whitfield, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Nasmyth"
 lastUpdated: "2026-02-21"

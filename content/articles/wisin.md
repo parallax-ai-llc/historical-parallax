@@ -6,6 +6,9 @@ occupation: ["Singer", "Songwriter", "Record Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wisin"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Wisin_-_Tony_Dandrades_interview_-_2021.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wisin_-_Tony_Dandrades_interview_-_2021.png"
+imageCredit: "Tony Dandrades, CC BY 3.0"
 ---
 
 ## Summary

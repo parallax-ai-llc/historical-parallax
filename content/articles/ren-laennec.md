@@ -5,7 +5,9 @@ birth: "1781-02-17"
 death: "1826-08-13"
 nationality: "French"
 occupation: ["Physician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Rene-Theophile-Hyacinthe_Laennec.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rene-Theophile-Hyacinthe_Laennec.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ren%C3%A9_Laennec"
 lastUpdated: "2026-02-21"

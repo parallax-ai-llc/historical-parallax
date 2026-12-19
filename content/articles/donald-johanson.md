@@ -5,6 +5,8 @@ birth: "1943-06-28"
 nationality: "American"
 occupation: ["Paleoanthropologist", "Author", "Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/30/Donald_Johanson_%281%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADonald_Johanson_(1).jpg"
+imageCredit: "by courtesy of Don Johanson personally, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Donald_Johanson"
 lastUpdated: "2026-12-19"

@@ -5,7 +5,9 @@ birth: "1978-01-07"
 death: "2012-12-02"
 nationality: "United States"
 occupation: ["Serial Killer", "Rapist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/55/Israel_Keyes_FBI_mugshot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Israel_Keyes_FBI_mugshot.jpg"
+imageCredit: "Federal Bureau of Investigation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Israel_Keyes"
 lastUpdated: "2026-02-21"

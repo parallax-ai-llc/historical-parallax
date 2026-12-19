@@ -6,6 +6,8 @@ death: "1849-12-07"
 nationality: "United States"
 occupation: ["Torturer", "Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Delphine_LaLaurie.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADelphine_LaLaurie.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Delphine_LaLaurie"
 lastUpdated: "2026-02-26"

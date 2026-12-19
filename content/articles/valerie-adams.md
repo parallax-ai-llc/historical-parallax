@@ -5,7 +5,9 @@ birth: "1984-10-06"
 death: "Unknown"
 nationality: "New Zealander"
 occupation: ["Athlete", "Olympic Champion", "Shot Putter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/60/Valerie_Vili_Berlin_2009-2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Valerie_Vili_Berlin_2009-2.jpg"
+imageCredit: "Valerie_Vili_Berlin_2009.JPG: Erik van Leeuwen derivative work: MachoCarioca, GFDL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Valerie_Adams"
 lastUpdated: "2026-02-26"

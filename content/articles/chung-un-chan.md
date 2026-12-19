@@ -6,6 +6,8 @@ death: "living"
 nationality: "Korean"
 occupation: ["Physicist", "Academic", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/ChungUnChan%28060515%29Cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChungUnChan(060515)Cropped.jpg"
+imageCredit: "The original auther is SNU Journal, the weekly journal of Seoul National University. Cropped by uploader., CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chung_Un-chan"
 lastUpdated: "2026-02-21"

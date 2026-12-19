@@ -6,6 +6,8 @@ death: "1998-07-28"
 nationality: "Polish"
 occupation: ["Poet", "Essayist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/81/Zbigniew_Herbert.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AZbigniew_Herbert.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zbigniew_Herbert"
 lastUpdated: "2026-02-21"

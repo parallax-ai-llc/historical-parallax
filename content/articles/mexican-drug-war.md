@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mexico"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fuerza_del_Estado_Michoac%C3%A1n.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFuerza_del_Estado_Michoac%C3%A1n.jpg"
+imageCredit: "Diego Fernández (autor original) / vendida con \"copyright compartido\" a la Agencia de Fotografía AP México (autor secund, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mexican_Drug_War"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1901-07-21"
 death: "1994-10-19"
 nationality: "German-Sri Lankan"
 occupation: ["Monk", "Scholar", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Nyanaponika_Maha_Thera.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nyanaponika_Maha_Thera.jpg"
+imageCredit: "Unknown author, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nyanaponika_Thera"
 lastUpdated: "2026-02-21"

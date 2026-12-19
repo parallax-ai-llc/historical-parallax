@@ -5,7 +5,9 @@ birth: "1946-03-28"
 death: "Unknown"
 nationality: "Peru"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Alejandro_Toledo_2015_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alejandro_Toledo_2015_(cropped).jpg"
+imageCredit: "San Francisco Foghorn, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alejandro_Toledo"
 lastUpdated: "2026-02-26"

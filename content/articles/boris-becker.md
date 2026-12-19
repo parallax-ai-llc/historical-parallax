@@ -5,7 +5,9 @@ birth: "1967-11-22"
 death: "Unknown"
 nationality: "German"
 occupation: ["Athlete", "Tennis Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Boris_Becker_-_240422_174721_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Boris_Becker_-_240422_174721_(cropped).jpg"
+imageCredit: "Barcex, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Boris_Becker"
 lastUpdated: "2026-02-26"

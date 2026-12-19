@@ -5,7 +5,9 @@ birth: "1415-10-25"
 death: "1415-10-25"
 nationality: "France"
 occupation: ["Historical Event", "Battle", "Medieval War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Schlacht_von_Azincourt.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Schlacht_von_Azincourt.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Agincourt"
 lastUpdated: "2026-02-21"

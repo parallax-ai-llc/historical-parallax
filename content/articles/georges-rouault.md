@@ -6,6 +6,8 @@ death: "1958-02-13"
 nationality: "French"
 occupation: ["Painter", "Printmaker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Georges_Rouault.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGeorges_Rouault.png"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Georges_Rouault"
 lastUpdated: "2026-02-21"

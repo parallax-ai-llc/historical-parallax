@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "Canada"
 occupation: ["Mass Murderer", "Incel Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/2018_Toronto_van_attack.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2018_Toronto_van_attack.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Toronto_van_attack"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Turkey"
 occupation: ["Drug Lord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/12/Huseyin_baybasin_2022.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHuseyin_baybasin_2022.png"
+imageCredit: "Ahmed Nikbakht, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/H%C3%BCseyin_Bayba%C5%9Fin"
 lastUpdated: "2026-02-26"

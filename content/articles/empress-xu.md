@@ -6,6 +6,8 @@ death: "1407-07-08"
 nationality: "China"
 occupation: ["Empress Consort", "Political Advisor", "Regent"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Ming_Chengzu.jpg/220px-Ming_Chengzu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMing_Chengzu.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Empress_Xu_(Yongle)"
 lastUpdated: "2026-01-07"

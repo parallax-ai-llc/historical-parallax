@@ -6,6 +6,8 @@ death: "1510-05-17"
 nationality: "Italy"
 occupation: ["Painter", "Artist", "Illustrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Sandro_Botticelli_083.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASandro_Botticelli_083.jpg"
+imageCredit: "Sandro Botticelli, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sandro_Botticelli"
 lastUpdated: "2025-12-29"

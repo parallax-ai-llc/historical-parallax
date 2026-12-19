@@ -7,6 +7,9 @@ occupation: ["Opera Singer", "Soprano"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Birgit_Nilsson"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Birgit-Nilsson-standing-and-singing-on-the-stage-391837722733.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Birgit-Nilsson-standing-and-singing-on-the-stage-391837722733.jpg"
+imageCredit: "Unknown photographer, Public domain"
 ---
 
 ## Summary

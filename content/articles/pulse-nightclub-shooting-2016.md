@@ -6,7 +6,9 @@ location: "Orlando, Florida, United States"
 coordinates: [-81.38, 28.52]
 category: ["Terrorism", "Mass Shooting", "United States"]
 outcome: "49 killed, 53 injured"
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/03/Orange_Avenue_closed_during_Pulse_shooting_%28cropped2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Orange_Avenue_closed_during_Pulse_shooting_(cropped2).jpg"
+imageCredit: "City of Orlando Police Department: https://twitter.com/OrlandoPolice + http://www.cityoforlando.net/police/, Copyrighted free use"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Orlando_nightclub_shooting"
 lastUpdated: "2026-02-26"

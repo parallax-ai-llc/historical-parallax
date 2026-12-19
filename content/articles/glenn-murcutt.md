@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Australian"
 occupation: ["Architect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/27-11-04_Murcutt_y_yo_022.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A27-11-04_Murcutt_y_yo_022.jpg"
+imageCredit: "No machine-readable author provided. ArquiWHAT assumed (based on copyright claims)., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Glenn_Murcutt"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1238-01-01"
 death: "1325-04-03"
 nationality: "Indian"
 occupation: ["Sufi Master", "Saint"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d0/NIZAM_AL-DIN_AWLIYA_GRASPING_A_SWORD.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:NIZAM_AL-DIN_AWLIYA_GRASPING_A_SWORD.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nizamuddin_Auliya"
 lastUpdated: "2026-02-21"

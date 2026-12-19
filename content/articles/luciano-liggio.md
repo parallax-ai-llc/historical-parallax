@@ -5,7 +5,9 @@ birth: "1925-01-16"
 death: "1993-11-15"
 nationality: "Italy"
 occupation: ["Mafia Boss"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Luciano_Leggio.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Luciano_Leggio.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luciano_Liggio"
 lastUpdated: "2026-02-26"

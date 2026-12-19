@@ -6,6 +6,8 @@ death: "1573-05-13"
 nationality: "Japan"
 occupation: ["Daimyo", "Military Commander", "Buddhist Monk"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Takeda_Shingen.jpg/800px-Takeda_Shingen.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATakeda_Shingen.jpg"
+imageCredit: "Utagawa Kuniyoshi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Takeda_Shingen"
 lastUpdated: "2026-01-07"

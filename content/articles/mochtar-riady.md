@@ -5,7 +5,9 @@ birth: "1929-05-12"
 death: "Unknown"
 nationality: "Indonesian"
 occupation: ["Banker", "Entrepreneur"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Mochtar_Riady%2C_2019_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mochtar_Riady%2C_2019_(cropped).jpg"
+imageCredit: "Pablo Bila, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mochtar_Riady"
 lastUpdated: "2026-02-21"

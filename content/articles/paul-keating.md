@@ -6,6 +6,8 @@ death: null
 nationality: "Australia"
 occupation: ["Politician", "Prime Minister", "Treasurer", "Economic Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Paul_Keating_1985.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaul_Keating_1985.jpg"
+imageCredit: "Department of Foreign Affairs and Trade, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Keating"
 lastUpdated: "2025-12-24"

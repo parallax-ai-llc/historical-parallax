@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Finland"
 occupation: ["Biker Gang Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Michael_Penttil%C3%A4.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMichael_Penttil%C3%A4.jpg"
+imageCredit: "Poliisi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michael_Penttil%C3%A4"
 lastUpdated: "2026-02-26"

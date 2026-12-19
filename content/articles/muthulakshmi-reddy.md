@@ -5,7 +5,9 @@ birth: "1886-07-30"
 death: "1968-07-22"
 nationality: "Indian"
 occupation: ["Physician", "Surgeon", "Social reformer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d1/Muthulakshmi_Reddy_%28ca_1912%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Muthulakshmi_Reddy_(ca_1912).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Muthulakshmi_Reddy"
 lastUpdated: "2026-02-21"

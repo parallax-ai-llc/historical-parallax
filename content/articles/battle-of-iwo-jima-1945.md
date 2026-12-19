@@ -7,6 +7,8 @@ coordinates: [141.3283, 24.7828]
 category: ["WWII", "Pacific", "Marine Corps", "Amphibious"]
 outcome: "US Victory; Island captured for B-29 emergency landings; Iconic flag raising"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/WW2_Iwo_Jima_flag_raising.jpg/800px-WW2_Iwo_Jima_flag_raising.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWW2_Iwo_Jima_flag_raising.jpg"
+imageCredit: "Joe Rosenthal, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Iwo_Jima"
 lastUpdated: "2025-12-22"

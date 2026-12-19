@@ -7,6 +7,9 @@ occupation: ["Queen", "Military Leader"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zenobia"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Antoninianus_of_Zenobia_%28obverse%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Antoninianus_of_Zenobia_(obverse).png"
+imageCredit: "CNG, CC BY-SA 2.5"
 ---
 
 ## Summary

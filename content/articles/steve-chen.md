@@ -6,6 +6,9 @@ occupation: ["Entrepreneur", "Co-founder of YouTube", "Venture Capitalist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Steve_Chen_(YouTube)"
 lastUpdated: "2025-12-22"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/63/Steve_Chen_%282022%29_02.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Steve_Chen_(2022)_02.png"
+imageCredit: "TaiwanPlus, CC BY 3.0"
 ---
 
 ## Summary

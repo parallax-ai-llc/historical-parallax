@@ -5,7 +5,9 @@ birth: "1991-06-24"
 death: "Unknown"
 nationality: "Qatari"
 occupation: ["Athlete", "Olympic Champion", "High Jumper"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Mutaz_essa_barshim.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mutaz_essa_barshim.jpg"
+imageCredit: "Doha Stadium Plus, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mutaz_Essa_Barshim"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1942-03-06"
 death: "2008-07-10"
 nationality: "Japanese"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Yoji_Totsuka_20030815_5.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yoji_Totsuka_20030815_5.jpg"
+imageCredit: "Photographer: Reidar Hahn, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yoji_Totsuka"
 lastUpdated: "2026-02-21"

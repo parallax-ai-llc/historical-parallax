@@ -6,6 +6,8 @@ death: "2014-04-17"
 nationality: "Colombia"
 occupation: ["Novelist", "Journalist", "Short Story Writer", "Screenwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Gabriel_Garcia_Marquez.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGabriel_Garcia_Marquez.jpg"
+imageCredit: "Jose Lara, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gabriel_Garc%C3%ADa_M%C3%A1rquez"
 lastUpdated: "2025-12-30"

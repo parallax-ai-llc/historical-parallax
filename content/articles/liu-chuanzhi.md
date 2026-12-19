@@ -5,7 +5,9 @@ birth: "1944-04-29"
 death: "Unknown"
 nationality: "Chinese"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Liu_Chuanzhi.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Liu_Chuanzhi.png"
+imageCredit: "Zhisland-Thinktank, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Liu_Chuanzhi"
 lastUpdated: "2026-12-19"

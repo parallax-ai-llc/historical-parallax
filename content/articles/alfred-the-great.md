@@ -6,6 +6,8 @@ death: "899-10-26"
 nationality: "England"
 occupation: ["King", "Military Commander", "Scholar", "Translator", "Law-Maker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Portrait_of_King_Alfred%2C_The_Great_%284672776%29.jpg/800px-Portrait_of_King_Alfred%2C_The_Great_%284672776%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_King_Alfred%2C_The_Great_(4672776).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alfred_the_Great"
 lastUpdated: "2025-12-21"

@@ -4,6 +4,8 @@ birth: "1983-08-11"
 nationality: "Australian"
 occupation: ["Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/86/Chris_Hemsworth_-_Crime_101.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChris_Hemsworth_-_Crime_101.jpg"
+imageCredit: "Kevin Paul, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chris_Hemsworth"
 lastUpdated: "2026-03-12"

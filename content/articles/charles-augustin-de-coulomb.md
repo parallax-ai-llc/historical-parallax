@@ -6,6 +6,8 @@ death: "1806-08-23"
 nationality: "French"
 occupation: ["Physicist", "Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Charles_de_Coulomb.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_de_Coulomb.png"
+imageCredit: "Louis Hierle, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles-Augustin_de_Coulomb"
 lastUpdated: "2026-02-26"

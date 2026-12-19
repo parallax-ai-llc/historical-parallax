@@ -6,6 +6,8 @@ death: "1250-01-01"
 nationality: "Italian"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Leonardo_Fibonacci.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALeonardo_Fibonacci.JPG"
+imageCredit: "Taty2007, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leonardo_Fibonacci"
 lastUpdated: "2026-02-21"

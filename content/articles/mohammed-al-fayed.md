@@ -5,7 +5,9 @@ birth: "1929-01-27"
 death: "2023-08-30"
 nationality: "Egyptian-British"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Mohamed_Al-Fayed.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mohamed_Al-Fayed.jpg"
+imageCredit: "Abi Skipp, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mohammed_Al_Fayed"
 lastUpdated: "2026-02-21"

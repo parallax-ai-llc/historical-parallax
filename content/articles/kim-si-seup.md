@@ -6,6 +6,8 @@ death: "1493-01-01"
 nationality: "Korean"
 occupation: ["Scholar", "Inventor", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/45/Kim_Si-seup.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKim_Si-seup.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Si-seup"
 lastUpdated: "2026-02-21"

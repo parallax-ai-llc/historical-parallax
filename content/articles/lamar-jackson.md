@@ -4,6 +4,8 @@ birth: "1997-01-07"
 nationality: "American"
 occupation: ["American Football Player", "Quarterback", "Athlete"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/08/149th_Preakness_%2853731145142%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A149th_Preakness_(53731145142)_(cropped).jpg"
+imageCredit: "Maryland GovPics, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lamar_Jackson"
 lastUpdated: "2026-03-11"

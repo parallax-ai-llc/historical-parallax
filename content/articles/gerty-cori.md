@@ -5,7 +5,9 @@ birth: "1896-08-15"
 death: "1957-10-26"
 nationality: "Czech-American"
 occupation: ["Biochemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Gerty_Theresa_Cori.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gerty_Theresa_Cori.jpg"
+imageCredit: "National Library of Medicine, Images from the History of Medicine, B05353, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gerty_Cori"
 lastUpdated: "2026-02-21"

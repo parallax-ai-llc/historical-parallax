@@ -5,7 +5,9 @@ birth: "1960-01-01"
 death: "Unknown"
 nationality: "Bosnia and Herzegovina"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Fo%C4%8Da_exhumations.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fo%C4%8Da_exhumations.jpg"
+imageCredit: "ICTY staff, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dragoljub_Kunarac"
 lastUpdated: "2026-02-26"

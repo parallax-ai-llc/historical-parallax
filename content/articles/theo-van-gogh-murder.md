@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Netherlands"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/69/TheoVanGogh.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATheoVanGogh.jpg"
+imageCredit: "Thomas Kist, GFDL 1.2"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theo_van_Gogh_Murder"
 lastUpdated: "2026-02-26"

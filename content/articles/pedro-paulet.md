@@ -5,7 +5,9 @@ birth: "1874-07-02"
 death: "1945-01-30"
 nationality: "Peruvian"
 occupation: ["Rocket scientist", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Pedro_Paulet%2C_padre_de_la_Aeronautica.PNG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pedro_Paulet%2C_padre_de_la_Aeronautica.PNG"
+imageCredit: "Cmonzonc, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pedro_Paulet"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1966-09-21"
 death: "Unknown"
 nationality: "Ukraine"
 occupation: ["Oligarch"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/62/Akhmetov_Rinat_Leonidovich.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Akhmetov_Rinat_Leonidovich.jpg"
+imageCredit: "Komul, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rinat_Akhmetov"
 lastUpdated: "2026-02-26"

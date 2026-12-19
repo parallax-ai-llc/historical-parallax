@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ethiopian"
 occupation: ["Musician", "Keyboardist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/Hailu_Mergia_Perth_Festival_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHailu_Mergia_Perth_Festival_2025.jpg"
+imageCredit: "MuggedMelon, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hailu_Mergia"
 lastUpdated: "2026-02-21"

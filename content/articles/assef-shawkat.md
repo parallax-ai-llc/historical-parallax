@@ -6,6 +6,8 @@ death: "2012-07-18"
 nationality: "Syria"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Assef_Shawkat.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAssef_Shawkat.jpg"
+imageCredit: "Privat, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Assef_Shawkat"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1659-09-10"
 death: "1695-11-21"
 nationality: "English"
 occupation: ["Composer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Portrait_of_Henry_Purcell_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portrait_of_Henry_Purcell_(cropped).png"
+imageCredit: "John Closterman, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_Purcell"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1963-07-03"
 death: "Unknown"
 nationality: "British"
 occupation: ["Painter", "Sculptor", "Installation Artist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/21/Tracey_Emin_1-cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tracey_Emin_1-cropped.jpg"
+imageCredit: "Piers Allardyce, crop by Tyrenius, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tracey_Emin"
 lastUpdated: "2026-02-21"

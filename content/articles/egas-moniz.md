@@ -6,6 +6,8 @@ death: "1955-12-13"
 nationality: "Portuguese"
 occupation: ["Neurologist", "Physician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c2/Moniz.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMoniz.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Egas_Moniz"
 lastUpdated: "2026-02-21"

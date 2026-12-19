@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/69/Web_Summit_2018_-_Contentmakers_-_Day_2%2C_November_7_SM7_9280_%2845715722382%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWeb_Summit_2018_-_Contentmakers_-_Day_2%2C_November_7_SM7_9280_(45715722382).jpg"
+imageCredit: "Web Summit, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emmett_Shear"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Irish"
 occupation: ["Athlete", "Olympic Champion", "Boxer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Katie_Taylor_2012_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKatie_Taylor_2012_(cropped).jpg"
+imageCredit: "cormac70 from London, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Katie_Taylor"
 lastUpdated: "2026-02-26"

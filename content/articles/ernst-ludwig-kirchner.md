@@ -5,7 +5,9 @@ birth: "1880-05-06"
 death: "1938-06-15"
 nationality: "German"
 occupation: ["Painter", "Printmaker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/Ernst_Ludwig_Kirchner_-_Selbstportr%C3%A4t_in_der_Atelierwohnung_in_Berlin-Friedenau_%281913-15%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ernst_Ludwig_Kirchner_-_Selbstportr%C3%A4t_in_der_Atelierwohnung_in_Berlin-Friedenau_(1913-15).jpg"
+imageCredit: "Ernst Ludwig Kirchner, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ernst_Ludwig_Kirchner"
 lastUpdated: "2026-02-21"

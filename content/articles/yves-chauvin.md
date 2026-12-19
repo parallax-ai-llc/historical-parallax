@@ -6,6 +6,8 @@ death: "2015-01-27"
 nationality: "French"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Nobel_Laureates_in_Chemistry_2005_on_stage_%28restored%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANobel_Laureates_in_Chemistry_2005_on_stage_(restored).jpg"
+imageCredit: "Barney Grubbs derivative work: MagentaGreen, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yves_Chauvin"
 lastUpdated: "2026-02-21"

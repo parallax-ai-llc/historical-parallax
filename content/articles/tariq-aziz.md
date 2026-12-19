@@ -6,6 +6,8 @@ death: "2015-06-05"
 nationality: "Iraq"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/03/Vladimir_Putin_with_Tariq_Aziz-1_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVladimir_Putin_with_Tariq_Aziz-1_(cropped).jpg"
+imageCredit: "Presidential Press and Information Office, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tariq_Aziz"
 lastUpdated: "2026-02-26"

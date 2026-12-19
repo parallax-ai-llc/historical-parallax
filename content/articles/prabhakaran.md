@@ -5,7 +5,9 @@ birth: "1954-11-26"
 death: "2009-05-18"
 nationality: "Sri Lanka"
 occupation: ["Terrorist Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/PRABHAKARAN_7%2C_OIL_PAINTING_BY_RAJASEKHARAN.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:PRABHAKARAN_7%2C_OIL_PAINTING_BY_RAJASEKHARAN.jpg"
+imageCredit: "Rajasekharan Parameswaran, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prabhakaran"
 lastUpdated: "2026-02-26"

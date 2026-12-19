@@ -6,6 +6,8 @@ death: "1847-11-04"
 nationality: "Germany"
 occupation: ["Composer", "Pianist", "Organist", "Conductor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Felix_Mendelssohn_Bartholdy.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFelix_Mendelssohn_Bartholdy.jpg"
+imageCredit: "Eduard Magnus, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Felix_Mendelssohn"
 lastUpdated: "2025-12-29"

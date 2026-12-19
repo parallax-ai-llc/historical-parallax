@@ -6,6 +6,8 @@ death: "1992-08-12"
 nationality: "United States"
 occupation: ["Composer", "Music Theorist", "Writer", "Visual Artist", "Philosopher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/97/John_Cage_%281988%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Cage_(1988).jpg"
+imageCredit: "Rob Bogaerts for Anefo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Cage"
 lastUpdated: "2025-12-29"

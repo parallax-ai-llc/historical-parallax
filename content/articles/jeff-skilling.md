@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Financial Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Jeffrey_Skilling_mug_shot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jeffrey_Skilling_mug_shot.jpg"
+imageCredit: "United States Marshals Service, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jeff_Skilling"
 lastUpdated: "2026-02-26"

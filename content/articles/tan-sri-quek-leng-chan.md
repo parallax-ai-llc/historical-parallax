@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Malaysian"
 occupation: ["Entrepreneur", "Banker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Tan_Sri_Quek_%28Kwek%3F%29_Leng_Chan_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATan_Sri_Quek_(Kwek%3F)_Leng_Chan_(cropped).jpg"
+imageCredit: "Encik Tekateki, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tan_Sri_Quek_Leng_Chan"
 lastUpdated: "2026-02-21"

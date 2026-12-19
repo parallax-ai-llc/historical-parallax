@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Biomedical engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Kim-Young-dae_for_Marie_Claire_Korea_on_171222.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKim-Young-dae_for_Marie_Claire_Korea_on_171222.jpg"
+imageCredit: "Marie Claire Korea, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kwon_Young-dae"
 lastUpdated: "2026-02-21"

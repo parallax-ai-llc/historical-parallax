@@ -6,6 +6,8 @@ death: "1920-08-22"
 nationality: "Swedish"
 occupation: ["Painter", "Etcher", "Sculptor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Anders_Zorn_1908.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnders_Zorn_1908.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anders_Zorn"
 lastUpdated: "2026-02-21"

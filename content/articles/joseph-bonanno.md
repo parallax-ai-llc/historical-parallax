@@ -5,7 +5,9 @@ birth: "1905-01-18"
 death: "2002-05-11"
 nationality: "Italy / United States"
 occupation: ["Crime Boss", "Mafioso"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Joseph_Bonanno_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joseph_Bonanno_(cropped).jpg"
+imageCredit: "U.S. Federal Government, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Bonanno"
 lastUpdated: "2026-02-21"

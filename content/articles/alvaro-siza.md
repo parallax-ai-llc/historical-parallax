@@ -5,7 +5,9 @@ birth: "1933-06-25"
 death: "Unknown"
 nationality: "Portuguese"
 occupation: ["Architect"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/54/Siza_Vieira_na_Exponor.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Siza_Vieira_na_Exponor.JPG"
+imageCredit: "Manuel de Sousa, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alvaro_Siza"
 lastUpdated: "2026-02-21"

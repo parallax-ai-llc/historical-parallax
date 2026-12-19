@@ -6,6 +6,8 @@ death: "0067-06-29"
 nationality: "Roman Empire"
 occupation: ["Apostle", "Missionary", "Theologian", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/00/Saint_Paul%2C_Rembrandt_van_Rijn_%28and_Workshop%3F%29%2C_c._1657.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASaint_Paul%2C_Rembrandt_van_Rijn_(and_Workshop%3F)%2C_c._1657.jpg"
+imageCredit: "Rembrandt, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_the_Apostle"
 lastUpdated: "2025-12-30"

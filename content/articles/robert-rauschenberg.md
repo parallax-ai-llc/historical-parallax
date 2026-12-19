@@ -6,6 +6,8 @@ death: "2008-05-12"
 nationality: "American"
 occupation: ["Painter", "Sculptor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Robert_Rauschenberg_%281968%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_Rauschenberg_(1968).jpg"
+imageCredit: "Jack de Nijs for Anefo, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Rauschenberg"
 lastUpdated: "2026-02-21"

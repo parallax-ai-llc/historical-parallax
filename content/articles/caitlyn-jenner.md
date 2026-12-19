@@ -6,6 +6,9 @@ occupation: ["Reality TV Star", "Former Athlete", "Activist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Caitlyn_Jenner"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Web_Summit_2017_-_Future_Societies_SM0_1242_%2838228173296%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Web_Summit_2017_-_Future_Societies_SM0_1242_(38228173296)_(cropped).jpg"
+imageCredit: "Web Summit, CC BY 2.0"
 ---
 
 ## Summary

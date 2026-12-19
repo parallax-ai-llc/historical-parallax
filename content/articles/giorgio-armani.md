@@ -5,7 +5,9 @@ birth: "1934-07-11"
 death: "Unknown"
 nationality: "Italian"
 occupation: ["Entrepreneur", "Fashion Designer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/06/Giorgio_Armani_1997.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Giorgio_Armani_1997.jpg"
+imageCredit: "GianAngelo Pistoia, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giorgio_Armani"
 lastUpdated: "2026-12-19"

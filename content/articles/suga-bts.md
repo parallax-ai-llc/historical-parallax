@@ -4,6 +4,8 @@ birth: "1993-03-09"
 nationality: "South Korean"
 occupation: ["Rapper", "Producer", "Songwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Suga_for_Valentino_and_Marie_Claire_Korea_06.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASuga_for_Valentino_and_Marie_Claire_Korea_06.jpg"
+imageCredit: "Marie Claire Korea, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Suga_(rapper)"
 lastUpdated: "2026-03-11"

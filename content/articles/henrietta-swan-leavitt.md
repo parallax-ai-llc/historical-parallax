@@ -6,6 +6,8 @@ death: "1921-12-12"
 nationality: "American"
 occupation: ["Astronomer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Henrietta_Swan_Leavitt.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHenrietta_Swan_Leavitt.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henrietta_Swan_Leavitt"
 lastUpdated: "2026-02-21"

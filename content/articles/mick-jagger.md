@@ -4,6 +4,8 @@ birth: "1943-07-26"
 nationality: "British"
 occupation: ["Musician", "Singer", "Songwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/RStonesHydePark030722_%2849_of_125%29_%2852193656268%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARStonesHydePark030722_(49_of_125)_(52193656268)_(cropped).jpg"
+imageCredit: "Raph_PH, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mick_Jagger"
 lastUpdated: "2026-03-12"

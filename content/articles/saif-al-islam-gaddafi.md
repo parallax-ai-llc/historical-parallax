@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Libya"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/db/Saif_al-Islam_Gaddafi_2021.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASaif_al-Islam_Gaddafi_2021.png"
+imageCredit: "AL24news, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Saif_al-Islam_Gaddafi"
 lastUpdated: "2026-02-26"

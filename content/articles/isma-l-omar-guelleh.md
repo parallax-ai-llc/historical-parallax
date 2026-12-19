@@ -5,7 +5,9 @@ birth: "1947-11-27"
 death: "Unknown"
 nationality: "Djibouti"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/01/Djiboutian_President_Ismail_Omar_Guelleh_at_the_presidential_palace_in_Djibouti%2C_Republic_of_Djibouti%2C_September_24%2C_2023_-_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Djiboutian_President_Ismail_Omar_Guelleh_at_the_presidential_palace_in_Djibouti%2C_Republic_of_Djibouti%2C_September_24%2C_2023_-_(cropped).jpg"
+imageCredit: "U.S. Secretary of Defense, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Isma%C3%AFl_Omar_Guelleh"
 lastUpdated: "2026-02-26"

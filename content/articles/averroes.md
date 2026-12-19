@@ -6,6 +6,8 @@ death: "1198-12-10"
 nationality: "Andalusian"
 occupation: ["Philosopher", "Jurist", "Physician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6f/Andrea_di_bonaiuto%2C_apotesosi_di_san_tommaso_d%27aquino%2C_11_averro%C3%A8.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndrea_di_bonaiuto%2C_apotesosi_di_san_tommaso_d'aquino%2C_11_averro%C3%A8.jpg"
+imageCredit: "Sailko, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Averroes"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1859-11-01"
 nationality: "Japanese"
 occupation: ["Physician", "Scholar", "Political reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Hashimoto_sanai_bokusen.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHashimoto_sanai_bokusen.jpg"
+imageCredit: "Bokusen Shimada, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hashimoto_Sanai"
 lastUpdated: "2026-02-21"

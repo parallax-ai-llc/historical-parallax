@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "Zimbabwe / South Africa"
 occupation: ["Cybercriminal", "Drug Lord", "Arms Dealer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/66/Paul_Le_Roux_being_escorted_by_DEA_agents_2_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaul_Le_Roux_being_escorted_by_DEA_agents_2_(cropped).png"
+imageCredit: "Drug Enforcement Agency, via DEA SA Eric Stouch, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Le_Roux"
 lastUpdated: "2026-02-21"

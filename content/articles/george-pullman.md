@@ -5,7 +5,9 @@ birth: "1831-03-03"
 death: "1897-10-19"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/George_Pullman2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:George_Pullman2.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Pullman"
 lastUpdated: "2026-02-21"

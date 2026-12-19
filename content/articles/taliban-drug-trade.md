@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Afghanistan"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/USMC-120418-M-7721G-041.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AUSMC-120418-M-7721G-041.jpg"
+imageCredit: "Cpl. Ed Galo, Regimental Combat Team 6, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Taliban_Drug_Trade"
 lastUpdated: "2026-02-26"

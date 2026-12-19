@@ -5,7 +5,9 @@ birth: "1947-04-04"
 death: "Unknown"
 nationality: "Indonesia"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Wiranto2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wiranto2.jpg"
+imageCredit: "Kementerian Menteri Koordinator Bidang Politik, Hukum, dan Keamanan Indonesia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wiranto"
 lastUpdated: "2026-02-26"

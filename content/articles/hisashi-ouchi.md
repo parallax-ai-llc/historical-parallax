@@ -5,7 +5,9 @@ birth: "1965-01-01"
 death: "1999-12-21"
 nationality: "Japan"
 occupation: ["Radiation Victim"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/66/HD.15.058_%2811840039684%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:HD.15.058_(11840039684).jpg"
+imageCredit: "ENERGY.GOV, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hisashi_Ouchi"
 lastUpdated: "2026-02-26"

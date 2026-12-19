@@ -6,6 +6,8 @@ death: "1954-12-02"
 nationality: "United States"
 occupation: ["Political Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Anticommunist_Literature_1950s.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnticommunist_Literature_1950s.png"
+imageCredit: "Anticommunist_Literature_1950s.tiff: Myron Coureval Fagan derivative work: Comte0, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/McCarthyism"
 lastUpdated: "2026-02-26"

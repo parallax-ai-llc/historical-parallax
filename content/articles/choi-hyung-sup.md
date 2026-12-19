@@ -6,6 +6,8 @@ death: "2004-02-28"
 nationality: "Korean"
 occupation: ["Nuclear Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Jae-Hyeong_Choi.jpg_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJae-Hyeong_Choi.jpg_(cropped).jpg"
+imageCredit: "백운전, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Choi_Hyung-sup"
 lastUpdated: "2026-02-21"

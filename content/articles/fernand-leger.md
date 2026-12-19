@@ -5,7 +5,9 @@ birth: "1881-02-04"
 death: "1955-08-17"
 nationality: "French"
 occupation: ["Painter", "Filmmaker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Signature_of_Fernand_L%C3%A9ger%2C_1926.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Signature_of_Fernand_L%C3%A9ger%2C_1926.JPG"
+imageCredit: "Wmpearl, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fernand_Leger"
 lastUpdated: "2026-02-21"

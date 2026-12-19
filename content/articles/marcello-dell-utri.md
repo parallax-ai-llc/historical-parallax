@@ -5,7 +5,9 @@ birth: "1941-09-11"
 death: "Unknown"
 nationality: "Italy"
 occupation: ["Politician", "Mafia Associate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/64/Marcello_Dell%27Utri_datisenato_2008.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marcello_Dell'Utri_datisenato_2008.jpg"
+imageCredit: "Senate of the Republic, CC BY 3.0 it"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marcello_Dell'Utri"
 lastUpdated: "2026-02-26"

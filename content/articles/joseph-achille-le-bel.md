@@ -5,7 +5,9 @@ birth: "1847-01-21"
 death: "1930-08-06"
 nationality: "French"
 occupation: ["Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Joseph_Achille_Le_Bel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joseph_Achille_Le_Bel.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Achille_Le_Bel"
 lastUpdated: "2026-02-21"

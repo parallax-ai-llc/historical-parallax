@@ -5,7 +5,9 @@ birth: "1969-07-10"
 death: "Unknown"
 nationality: "Pakistani"
 occupation: ["Athlete", "Squash Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Jansher_Khan_in_happy_mood.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jansher_Khan_in_happy_mood.jpeg"
+imageCredit: "Ayaz SherKhan, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jansher_Khan"
 lastUpdated: "2026-02-26"

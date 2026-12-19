@@ -5,7 +5,9 @@ birth: "1912-08-13"
 death: "1997-07-25"
 nationality: "American"
 occupation: ["Athlete", "Golfer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/12/Ben_Hogan_NYWTS.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ben_Hogan_NYWTS.jpg"
+imageCredit: "Dick DeMarsico, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ben_Hogan"
 lastUpdated: "2026-02-26"

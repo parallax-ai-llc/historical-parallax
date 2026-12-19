@@ -6,6 +6,8 @@ death: "1991-11-24"
 nationality: "Tanzania"
 occupation: ["Singer", "Songwriter", "Record Producer", "Musician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Freddie_Mercury_performing_in_New_Haven%2C_CT%2C_November_1977.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFreddie_Mercury_performing_in_New_Haven%2C_CT%2C_November_1977.jpg"
+imageCredit: "Carl Lender, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freddie_Mercury"
 lastUpdated: "2025-12-31"

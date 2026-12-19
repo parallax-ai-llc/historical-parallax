@@ -5,7 +5,9 @@ birth: "1980-01-01"
 death: "Unknown"
 nationality: "Central African Republic"
 occupation: ["Warlord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/SidikiAbbas.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:SidikiAbbas.jpg"
+imageCredit: "Gervais Lenga / CorbeauNews, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bi_Sidi_Souleymane"
 lastUpdated: "2026-02-26"

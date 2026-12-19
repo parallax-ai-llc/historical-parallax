@@ -6,6 +6,8 @@ death: "1507-03-12"
 nationality: "Italy"
 occupation: ["Cardinal", "Military Commander", "Duke", "Political Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/85/Cesareborgia.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACesareborgia.jpg"
+imageCredit: "Altobello Melone, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cesare_Borgia"
 lastUpdated: "2025-12-21"

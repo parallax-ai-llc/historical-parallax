@@ -6,6 +6,8 @@ death: "1899-12-02"
 nationality: "Philippines"
 occupation: ["Military General", "Revolutionary Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Gregorio_del_Pilar.jpg/800px-Gregorio_del_Pilar.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGregorio_del_Pilar.jpg"
+imageCredit: "Unknown photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gregorio_del_Pilar"
 lastUpdated: "2026-01-15"

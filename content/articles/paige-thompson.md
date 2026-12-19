@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Cybercriminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/39/CapitalOneHQ_body.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:CapitalOneHQ_body.jpg"
+imageCredit: "Jmswllms0, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paige_Thompson"
 lastUpdated: "2026-02-26"

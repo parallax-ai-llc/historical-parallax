@@ -7,6 +7,8 @@ death: "2025-11-02"
 nationality: "Indonesia (Mataram)"
 occupation: ["Sunan of Surakarta", "Cultural Guardian", "Museum Director"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Susuhunan_Pakubuwono_XIII.jpg/800px-Susuhunan_Pakubuwono_XIII.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Susuhunan_Pakubuwono_XIII.jpg"
+imageCredit: "Karaton Kasunanan Surakarta Hadiningrat, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pakubuwono_XIII"
 lastUpdated: "2026-01-08"

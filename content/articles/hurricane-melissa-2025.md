@@ -6,6 +6,8 @@ death: "2025-11-01"
 nationality: "Jamaica"
 occupation: ["Natural Disaster", "Hurricane"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Melissa_2025-10-28_1200z.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMelissa_2025-10-28_1200z.png"
+imageCredit: "This image is in the public domain because it contains materials that originally came from the U.S. National Oceanic and, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hurricane_Melissa"
 lastUpdated: "2026-10-02"

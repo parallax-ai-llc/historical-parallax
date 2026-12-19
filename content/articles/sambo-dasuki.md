@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Nigeria"
 occupation: ["Corrupt Official"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Sambo_Dasuki%2C_National_Security_Adviser_to_President_Goodluck_Jonathan%2C_Nigeria_%2816160741168%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASambo_Dasuki%2C_National_Security_Adviser_to_President_Goodluck_Jonathan%2C_Nigeria_(16160741168).jpg"
+imageCredit: "Chatham House, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sambo_Dasuki"
 lastUpdated: "2026-02-26"

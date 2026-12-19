@@ -5,7 +5,9 @@ birth: "1936-07-28"
 death: "Unknown"
 nationality: "Barbadian"
 occupation: ["Athlete", "Cricket Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/66/Sir_Garry_Sobers_2012_%283x4_close_up_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sir_Garry_Sobers_2012_(3x4_close_up_cropped).jpg"
+imageCredit: "The Madras, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sir_Garfield_Sobers"
 lastUpdated: "2026-02-26"

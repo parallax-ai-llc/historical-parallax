@@ -5,7 +5,9 @@ birth: "1980-01-01"
 death: "Unknown"
 nationality: "Indian-American"
 occupation: ["Bioengineer", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f1/Manu_Prakash_at_TED.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Manu_Prakash_at_TED.jpg"
+imageCredit: "TED, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Manu_Prakash"
 lastUpdated: "2026-02-26"

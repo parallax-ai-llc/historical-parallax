@@ -5,7 +5,9 @@ birth: "1985-08-20"
 death: "2016-10-12"
 nationality: "United Kingdom"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/Princesshay_explosion.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Princesshay_explosion.jpg"
+imageCredit: "Kristan Tarr from Exeter, England, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nicky_Reilly"
 lastUpdated: "2026-02-26"

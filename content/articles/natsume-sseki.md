@@ -7,6 +7,8 @@ death: "1916-12-09"
 nationality: "Japan"
 occupation: ["Novelist", "Scholar", "Poet", "English Literature Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Natsume_Soseki_photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANatsume_Soseki_photo.jpg"
+imageCredit: "Ogawa Kazumasa, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Natsume_S%C5%8Dseki"
 lastUpdated: "2026-01-08"

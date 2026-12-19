@@ -5,7 +5,9 @@ birth: "-0599-01-01"
 death: "-0527-01-01"
 nationality: "Indian"
 occupation: ["Religious Founder", "Ascetic", "Philosopher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bb/Mahavir.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mahavir.jpg"
+imageCredit: "Dayodaya, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vardhamana_Mahavira"
 lastUpdated: "2026-02-21"

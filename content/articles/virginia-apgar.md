@@ -5,7 +5,9 @@ birth: "1909-06-07"
 death: "1974-08-07"
 nationality: "American"
 occupation: ["Physician", "Anesthesiologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Virginia-Apgar-July-6-1959.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Virginia-Apgar-July-6-1959.jpg"
+imageCredit: "March of Dimes, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Virginia_Apgar"
 lastUpdated: "2026-02-21"

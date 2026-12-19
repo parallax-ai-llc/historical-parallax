@@ -5,6 +5,8 @@ death: "2020-02-09"
 nationality: "Italian"
 occupation: ["Opera Singer", "Soprano"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Mirella_Freni_1970.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMirella_Freni_1970.jpg"
+imageCredit: "Giorgio Lotti, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mirella_Freni"
 lastUpdated: "2026-03-12"

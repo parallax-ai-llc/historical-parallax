@@ -5,7 +5,9 @@ birth: "1941-07-31"
 death: "Unknown"
 nationality: "Trinidad and Tobago"
 occupation: ["Coup Leader", "Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Yasin_Abu_Bakr_speaking.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yasin_Abu_Bakr_speaking.png"
+imageCredit: "Sunil Ramdeen, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yasin_Abu_Bakr"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "0675-01-01"
 death: "0754-06-05"
 nationality: "Anglo-Saxon"
 occupation: ["Bishop", "Missionary", "Martyr"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Saint_Boniface_by_Cornelis_Bloemaert.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Saint_Boniface_by_Cornelis_Bloemaert.jpg"
+imageCredit: "Cornelis Bloemaert, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Boniface"
 lastUpdated: "2026-02-21"

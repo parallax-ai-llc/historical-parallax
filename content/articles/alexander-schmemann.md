@@ -6,6 +6,8 @@ death: "1983-12-13"
 nationality: "Russian-American"
 occupation: ["Priest", "Theologian", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Alexander_Schmemann.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlexander_Schmemann.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alexander_Schmemann"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Turkish-American"
 occupation: ["Biochemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/20/Aziz_Sancar_0060.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAziz_Sancar_0060.jpg"
+imageCredit: "Holger Motzkau, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aziz_Sancar"
 lastUpdated: "2026-02-26"

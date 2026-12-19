@@ -6,6 +6,9 @@ occupation: ["Film Director", "Screenwriter", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Justine_Triet"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/AnatomyOfFallPicCent011123_%281_of_8%29_%2853327939769%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:AnatomyOfFallPicCent011123_(1_of_8)_(53327939769)_(cropped).jpg"
+imageCredit: "Raph_PH, CC BY 2.0"
 ---
 
 ## Summary

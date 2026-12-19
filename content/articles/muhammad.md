@@ -7,6 +7,9 @@ occupation: ["Prophet of Islam", "Political Leader", "Military Commander", "Mess
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Muhammad"
 lastUpdated: "2025-12-22"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Al-Masjid_AL-Nabawi_Door800x600x300.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Al-Masjid_AL-Nabawi_Door800x600x300.jpg"
+imageCredit: "بلال الدويك, CC BY-SA 3.0"
 ---
 
 ## Summary

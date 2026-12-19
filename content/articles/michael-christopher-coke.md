@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Jamaica"
 occupation: ["Organized Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/15/Christopher_Coke.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChristopher_Coke.jpg"
+imageCredit: "U.S. Marshal's Service, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michael_Christopher_Coke"
 lastUpdated: "2026-02-26"

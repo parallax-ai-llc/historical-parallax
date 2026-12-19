@@ -5,7 +5,9 @@ birth: "1954-07-08"
 death: "Unknown"
 nationality: "German"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/2026-06-19_ALBA_Berlin_gegen_FC_Bayern_M%C3%BCnchen_%28Basketball-Bundesliga_2025-26%29_by_Sandro_Halank%E2%80%93013.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2026-06-19_ALBA_Berlin_gegen_FC_Bayern_M%C3%BCnchen_(Basketball-Bundesliga_2025-26)_by_Sandro_Halank%E2%80%93013.jpg"
+imageCredit: "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Herbert_Hainer"
 lastUpdated: "2026-02-21"

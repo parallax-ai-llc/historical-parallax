@@ -6,6 +6,8 @@ death: "1958-12-12"
 nationality: "Serbian"
 occupation: ["Mathematician", "Geophysicist", "Climatologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/89/Milutin_Milankovi%C4%87_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMilutin_Milankovi%C4%87_2.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Milutin_Milankovitch"
 lastUpdated: "2026-02-21"

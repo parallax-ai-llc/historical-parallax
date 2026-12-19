@@ -5,7 +5,9 @@ birth: "1978-11-18"
 death: "Unknown"
 nationality: "Guyana"
 occupation: ["Criminal Incident"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Jonestown_entrance.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jonestown_entrance.jpg"
+imageCredit: "The original uploader was Mosedschurte at English Wikipedia., Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jonestown_Massacre"
 lastUpdated: "2026-02-26"

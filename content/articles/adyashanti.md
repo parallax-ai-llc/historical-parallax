@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "American"
 occupation: ["Spiritual Teacher", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Adyashanti_2013-04.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAdyashanti_2013-04.jpg"
+imageCredit: "Greg Beda, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adyashanti"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Spanish"
 occupation: ["Athlete", "Olympic Champion", "Cyclist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/60/Miguel_Indurain_en_la_Vuelta_a_Castilla_y_Le%C3%B3n_2009_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMiguel_Indurain_en_la_Vuelta_a_Castilla_y_Le%C3%B3n_2009_(cropped).jpg"
+imageCredit: "Rafael G. Riancho, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Miguel_Indur%C3%A1in"
 lastUpdated: "2026-02-26"

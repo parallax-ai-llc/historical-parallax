@@ -6,6 +6,8 @@ death: "1541-06-26"
 nationality: "Spain"
 occupation: ["Conquistador", "Explorer", "Colonial Governor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/79/Francisco_Pizarro.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFrancisco_Pizarro.jpg"
+imageCredit: "Al pie de la imagen figuran los datos de su autor., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Francisco_Pizarro"
 lastUpdated: "2025-12-25"

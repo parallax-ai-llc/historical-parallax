@@ -4,7 +4,9 @@ name: "Varginha UFO Incident"
 date: "1996-01-20"
 location: "Varginha, State of Minas Gerais, Brazil"
 category: ["UFO Incident", "Close Encounter", "Conspiracy Theory", "Latin American History"]
-image: "https://upload.wikimedia.org/wikipedia/en/9/91/Varginha_ET.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/06/Cxdagua_varginha.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Cxdagua_varginha.jpg"
+imageCredit: "Olimor, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Varginha_UFO_incident"
 lastUpdated: "2025-12-21"

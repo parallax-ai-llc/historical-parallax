@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Australia"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c6/Drew_Gooden_2018.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADrew_Gooden_2018.jpg"
+imageCredit: "All-Pro Reels, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ryan_Andrew_Melvins"
 lastUpdated: "2026-02-26"

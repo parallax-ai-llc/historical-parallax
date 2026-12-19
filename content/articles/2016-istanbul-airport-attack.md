@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Turkey"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/90/Istanbul_Airport_Turkish-Airlines_2013-11-18.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIstanbul_Airport_Turkish-Airlines_2013-11-18.JPG"
+imageCredit: "Milan Suvajac, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2016_Istanbul_Airport_Attack"
 lastUpdated: "2026-02-26"

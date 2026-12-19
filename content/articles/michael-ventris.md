@@ -7,6 +7,9 @@ occupation: ["Linguist", "Architect"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michael_Ventris"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Michael_Ventris_obituary_photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Michael_Ventris_obituary_photo.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 ---
 
 ## Summary

@@ -5,7 +5,9 @@ birth: "1903-01-10"
 death: "1975-05-20"
 nationality: "British"
 occupation: ["Sculptor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/63/Barbara_Hepworth_%281966%29_by_Erling_Mandelmann.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Barbara_Hepworth_(1966)_by_Erling_Mandelmann.jpg"
+imageCredit: "Erling Mandelmann, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Barbara_Hepworth"
 lastUpdated: "2026-02-21"

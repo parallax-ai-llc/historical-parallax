@@ -5,7 +5,9 @@ birth: "1930-01-01"
 death: "1985-01-01"
 nationality: "India"
 occupation: ["Crime Boss"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Kundan_Lal.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kundan_Lal.jpg"
+imageCredit: "Vbvbvbn, CC BY-SA 4.0"
 socialLinks:
   wikipedia: ""
 lastUpdated: "2026-02-26"

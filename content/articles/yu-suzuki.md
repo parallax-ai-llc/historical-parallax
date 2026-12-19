@@ -6,6 +6,9 @@ occupation: ["Game Designer", "Programmer", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yu_Suzuki"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Yu_Suzuki_-_Game_Developers_Conference_2011_-_Day_3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yu_Suzuki_-_Game_Developers_Conference_2011_-_Day_3.jpg"
+imageCredit: "Yu Suzuki - Game Developers Conference 2011 - Day 3 (2).jpg: Official GDC derivative work: Masem, CC BY 2.0"
 ---
 
 ## Summary

@@ -5,7 +5,9 @@ birth: "1976-11-17"
 death: "Unknown"
 nationality: "Central African Republic"
 occupation: ["Militia Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Yekatom.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yekatom.png"
+imageCredit: "UN Security Council, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alfred_Yekatom"
 lastUpdated: "2026-02-26"

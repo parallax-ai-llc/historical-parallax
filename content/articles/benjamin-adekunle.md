@@ -5,7 +5,9 @@ birth: "1936-05-26"
 death: "2014-09-13"
 nationality: "Nigeria"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Black-scorpion-benjamin-adekunle.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Black-scorpion-benjamin-adekunle.jpg"
+imageCredit: "Okorojude, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Benjamin_Adekunle"
 lastUpdated: "2026-02-26"

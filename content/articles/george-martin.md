@@ -7,6 +7,9 @@ occupation: ["Music Producer", "Arranger", "Composer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Martin"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/George_Martin_-_backstage_at_LOVE.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:George_Martin_-_backstage_at_LOVE.jpg"
+imageCredit: "Adamsharp, CC BY-SA 3.0"
 ---
 
 ## Summary

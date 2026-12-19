@@ -6,6 +6,8 @@ death: "1520-01-01"
 nationality: "Portuguese"
 occupation: ["Explorer", "Navigator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Pedro_%C3%81lvares_Cabral.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APedro_%C3%81lvares_Cabral.jpg"
+imageCredit: "Aurélio de Figueiredo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pedro_%C3%81lvares_Cabral"
 lastUpdated: "2026-02-26"

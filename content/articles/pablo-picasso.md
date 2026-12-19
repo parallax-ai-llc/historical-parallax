@@ -5,6 +5,8 @@ death: "1973-04-08"
 nationality: "Spanish"
 occupation: ["Painter", "Sculptor", "Printmaker", "Ceramicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Pablo_picasso_1.jpg/800px-Pablo_picasso_1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pablo_picasso_1.jpg"
+imageCredit: "Argentina. Revista Vea y Lea, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pablo_Picasso"
 lastUpdated: "2025-12-22"

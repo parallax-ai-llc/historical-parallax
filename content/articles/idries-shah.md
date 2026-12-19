@@ -5,7 +5,9 @@ birth: "1924-06-16"
 death: "1996-11-23"
 nationality: "Afghan-British"
 occupation: ["Author", "Sufi Teacher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Idries_Shah.gif"
+imageSource: "https://commons.wikimedia.org/wiki/File:Idries_Shah.gif"
+imageCredit: "Mike Gooderson, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Idries_Shah"
 lastUpdated: "2026-02-21"

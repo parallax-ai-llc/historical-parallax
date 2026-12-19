@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Baseball Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/OB-Chan-Ho-Park20110924.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOB-Chan-Ho-Park20110924.jpg"
+imageCredit: "Cake6, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Park_Chan-ho"
 lastUpdated: "2026-02-26"

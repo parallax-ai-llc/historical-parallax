@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/U.S._Department_of_Energy_-_Science_-_389_005_009_%289786312446%29_%28cropped_2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AU.S._Department_of_Energy_-_Science_-_389_005_009_(9786312446)_(cropped_2).jpg"
+imageCredit: "U.S. Department of Energy from United States, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rod_Blagojevich"
 lastUpdated: "2026-02-26"

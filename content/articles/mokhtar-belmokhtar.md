@@ -5,7 +5,9 @@ birth: "1972-06-01"
 death: "Unknown"
 nationality: "Algeria"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/MokhtarBelmokhtar.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:MokhtarBelmokhtar.png"
+imageCredit: "VOA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mokhtar_Belmokhtar"
 lastUpdated: "2026-02-26"

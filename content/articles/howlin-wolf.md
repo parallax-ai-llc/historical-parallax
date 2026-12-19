@@ -5,7 +5,9 @@ birth: "1910-06-10"
 death: "1976-01-10"
 nationality: "American"
 occupation: ["Blues Singer", "Guitarist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d1/Howlin_Wolf_AABF_1970_JT.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Howlin_Wolf_AABF_1970_JT.jpg"
+imageCredit: "Eatonland, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Howlin'_Wolf"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1947-02-15"
 death: "2023-09-24"
 nationality: "Russia"
 occupation: ["Spy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f1/Viktor_Belenko%E2%80%99s_military_identification_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Viktor_Belenko%E2%80%99s_military_identification_(cropped).jpg"
+imageCredit: "CIA photo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Viktor_Belenko"
 lastUpdated: "2026-02-26"

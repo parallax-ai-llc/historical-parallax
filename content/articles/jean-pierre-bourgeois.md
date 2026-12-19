@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Belgium"
 occupation: ["Human Trafficker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/BourgeoisGentilhomme1688.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:BourgeoisGentilhomme1688.jpg"
+imageCredit: "Moliere and Henri Wetstein, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean-Pierre_Bourgeois"
 lastUpdated: "2026-02-26"

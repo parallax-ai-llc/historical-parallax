@@ -5,7 +5,9 @@ birth: "1954-01-16"
 death: "Unknown"
 nationality: "Danish"
 occupation: ["Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/MortenMeldal23_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:MortenMeldal23_(cropped).jpg"
+imageCredit: "Archivo Fotográfico Universidad de Navarra, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Morten_Meldal"
 lastUpdated: "2026-02-21"

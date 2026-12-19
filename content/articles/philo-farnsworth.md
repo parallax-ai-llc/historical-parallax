@@ -5,7 +5,9 @@ birth: "1906-08-19"
 death: "1971-03-11"
 nationality: "American"
 occupation: ["Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Philo_T_Farnsworth.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Philo_T_Farnsworth.jpg"
+imageCredit: "Harris &amp; Ewing, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Philo_Farnsworth"
 lastUpdated: "2026-02-21"

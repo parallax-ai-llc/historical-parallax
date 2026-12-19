@@ -5,7 +5,9 @@ birth: "1928-03-10"
 death: "1998-04-23"
 nationality: "United States"
 occupation: ["Assassin"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Mugshot_of_James_Earl_Ray_-_July_8%2C_1955.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mugshot_of_James_Earl_Ray_-_July_8%2C_1955.jpg"
+imageCredit: "Federal Bureau of Prisons, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Earl_Ray"
 lastUpdated: "2026-02-21"

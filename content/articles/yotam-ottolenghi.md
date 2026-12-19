@@ -6,6 +6,9 @@ occupation: ["Chef", "Restaurateur", "Author"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yotam_Ottolenghi"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Yotam_Ottolenghi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yotam_Ottolenghi.jpg"
+imageCredit: "Keiko Oikawa, Public domain"
 ---
 
 ## Summary

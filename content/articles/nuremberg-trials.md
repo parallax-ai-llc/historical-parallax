@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Germany"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Emblem_of_the_International_Military_Tribunal%2C_Nuremberg.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Emblem_of_the_International_Military_Tribunal%2C_Nuremberg.png"
+imageCredit: "Published in accordance with the direction of the International Military Tribunal by the Secretariat of the Tribunal, un, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nuremberg_Trials"
 lastUpdated: "2026-02-26"

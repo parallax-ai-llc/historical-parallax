@@ -6,6 +6,8 @@ death: "641-02-11"
 nationality: "Byzantine Empire"
 occupation: ["Emperor", "Military Commander", "Religious Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Heraclius_tremissis_681357.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHeraclius_tremissis_681357.jpg"
+imageCredit: "CNG, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Heraclius"
 lastUpdated: "2025-12-21"

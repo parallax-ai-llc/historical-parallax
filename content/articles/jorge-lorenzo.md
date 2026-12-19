@@ -6,6 +6,9 @@ occupation: ["Racing Driver", "MotoGP Champion", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jorge_Lorenzo"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Despedida_Jorge_Lorenzo_2019_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Despedida_Jorge_Lorenzo_2019_(cropped).jpg"
+imageCredit: "Box Repsol, CC BY 2.0"
 ---
 
 ## Summary

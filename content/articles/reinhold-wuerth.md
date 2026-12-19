@@ -5,7 +5,9 @@ birth: "1935-04-20"
 death: "Unknown"
 nationality: "German"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Reinhold_W%C3%BCrth.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Reinhold_W%C3%BCrth.jpg"
+imageCredit: "Corporate Communications Würth-Group, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Reinhold_Wuerth"
 lastUpdated: "2026-02-21"

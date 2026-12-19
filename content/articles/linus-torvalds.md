@@ -5,6 +5,8 @@ birth: "1969-12-28"
 nationality: "Finland"
 occupation: ["Software Engineer", "Computer Scientist", "Open Source Developer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Linus_Torvalds.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALinus_Torvalds.jpeg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Linus_Torvalds"
 lastUpdated: "2025-12-29"

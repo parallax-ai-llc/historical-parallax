@@ -5,7 +5,9 @@ birth: "1938-03-26"
 death: "Unknown"
 nationality: "British-American"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/26/Nobel_Laureate_Sir_Anthony_James_Leggett_in_2007_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nobel_Laureate_Sir_Anthony_James_Leggett_in_2007_(cropped).jpg"
+imageCredit: "Kenneth C. Zirkel, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anthony_Leggett"
 lastUpdated: "2026-02-26"

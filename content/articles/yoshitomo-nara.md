@@ -5,7 +5,9 @@ birth: "1959-12-05"
 death: "Unknown"
 nationality: "Japanese"
 occupation: ["Painter", "Sculptor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/Yoshitomo_Nara_Yokohama_2012.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yoshitomo_Nara_Yokohama_2012.jpg"
+imageCredit: "Hsinhuei Chiou, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yoshitomo_Nara"
 lastUpdated: "2026-02-21"

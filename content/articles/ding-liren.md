@@ -4,6 +4,8 @@ birth: "1992-10-24"
 nationality: "Chinese"
 occupation: ["Chess Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/DingLiren24a.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADingLiren24a.jpg"
+imageCredit: "Stefan64, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ding_Liren"
 lastUpdated: "2026-03-12"

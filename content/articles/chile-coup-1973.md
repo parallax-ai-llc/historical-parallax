@@ -7,6 +7,8 @@ coordinates: [-70.6693, -33.4489]
 category: ["Coup", "Latin America", "Cold War", "20th Century"]
 outcome: "Overthrow of Allende; Pinochet dictatorship (1973-1990)"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Golpe_de_Estado_1973.jpg/800px-Golpe_de_Estado_1973.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Golpe_de_Estado_1973.jpg"
+imageCredit: "Biblioteca del Congreso Nacional de Chile, CC BY 3.0 cl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/1973_Chilean_coup_d%27%C3%A9tat"
 lastUpdated: "2025-12-22"

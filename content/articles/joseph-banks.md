@@ -5,7 +5,9 @@ birth: "1743-02-13"
 death: "1820-06-19"
 nationality: "British"
 occupation: ["Naturalist", "Botanist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Joseph_Banks_1773_Reynolds.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joseph_Banks_1773_Reynolds.jpg"
+imageCredit: "Joshua Reynolds, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Banks"
 lastUpdated: "2026-02-21"

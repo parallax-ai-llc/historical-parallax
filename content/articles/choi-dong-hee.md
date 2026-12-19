@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Photonics researcher", "Optical engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/211227_%EC%B5%9C%EC%9A%B0%EC%8B%9D.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A211227_%EC%B5%9C%EC%9A%B0%EC%8B%9D.png"
+imageCredit: "프레쉬 코리아, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Choi_Dong-hee"
 lastUpdated: "2026-02-21"

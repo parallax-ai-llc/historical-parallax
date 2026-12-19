@@ -5,7 +5,9 @@ birth: "1950-01-01"
 death: "Unknown"
 nationality: "Chad"
 occupation: ["Warlord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Mahamat_Nouri.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mahamat_Nouri.png"
+imageCredit: "Ya235, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mahamat_Nouri"
 lastUpdated: "2026-02-26"

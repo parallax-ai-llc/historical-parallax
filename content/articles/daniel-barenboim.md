@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Argentine-Israeli"
 occupation: ["Pianist", "Conductor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/07/Verleihung_Konrad-Adenauer-Preis_der_Stadt_K%C3%B6ln_2019_an_Daniel_Barenboim-9447.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVerleihung_Konrad-Adenauer-Preis_der_Stadt_K%C3%B6ln_2019_an_Daniel_Barenboim-9447.jpg"
+imageCredit: "Raimond Spekking, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daniel_Barenboim"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,9 @@ occupation: ["Chef", "Restaurateur", "MBE"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Clare_Smyth"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Clare_Smyth_in_2018.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Clare_Smyth_in_2018.png"
+imageCredit: "Mind a Gap, CC BY 3.0"
 ---
 
 ## Summary

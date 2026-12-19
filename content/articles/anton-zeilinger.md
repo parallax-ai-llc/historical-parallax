@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Austrian"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dc/Anton_Zeilinger%2C_2019_%2849085194786%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnton_Zeilinger%2C_2019_(49085194786)_(cropped).jpg"
+imageCredit: "CEU / Daniel Vegel; Central European University from Budapest, Hungary, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anton_Zeilinger"
 lastUpdated: "2026-02-21"

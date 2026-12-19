@@ -5,7 +5,9 @@ birth: "1964-11-16"
 death: "2014-12-16"
 nationality: "Iran / Australia"
 occupation: ["Terrorist", "Hostage Taker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d1/Martin-place-lindt-1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Martin-place-lindt-1.jpg"
+imageCredit: "RubyGoes, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2014_Sydney_hostage_crisis"
 lastUpdated: "2026-02-26"

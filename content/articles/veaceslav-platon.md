@@ -5,7 +5,9 @@ birth: "1981-09-25"
 death: "Unknown"
 nationality: "Moldova"
 occupation: ["Money Launderer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/91/Veaceslav_Platon.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Veaceslav_Platon.jpg"
+imageCredit: "Privesc.Eu Moldova, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Veaceslav_Platon"
 lastUpdated: "2026-02-26"

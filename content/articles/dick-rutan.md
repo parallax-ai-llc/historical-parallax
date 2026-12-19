@@ -7,6 +7,9 @@ occupation: ["Aviator", "Test Pilot"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dick_Rutan"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/95/DickRutan.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:DickRutan.jpeg"
+imageCredit: "Government of the United States, Public domain"
 ---
 
 ## Summary

@@ -5,7 +5,9 @@ birth: "1903-10-06"
 death: "1995-06-25"
 nationality: "Irish"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/65/Ernest_Walton.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ernest_Walton.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ernest_Walton"
 lastUpdated: "2026-02-21"

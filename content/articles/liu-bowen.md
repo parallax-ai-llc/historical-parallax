@@ -6,6 +6,8 @@ death: "1375-05-16"
 nationality: "China"
 occupation: ["Military Strategist", "Philosopher", "Court Official", "Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Liu_Ji.jpg/800px-Liu_Ji.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALiu_Ji.jpg"
+imageCredit: "Kuan-Shou（官周）, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Liu_Bowen"
 lastUpdated: "2026-01-07"

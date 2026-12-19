@@ -5,7 +5,9 @@ birth: "1951-05-21"
 death: "Unknown"
 nationality: "Russia"
 occupation: ["Corrupt Official"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/54/Chaika_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chaika_2023.jpg"
+imageCredit: "Пресс-служба Президента Российской Федерации, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yuri_Chaika"
 lastUpdated: "2026-02-26"

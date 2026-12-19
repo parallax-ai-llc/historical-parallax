@@ -6,6 +6,8 @@ death: null
 nationality: "Myanmar"
 occupation: ["Military Officer", "Prime Minister", "Intelligence Chief"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Khin_Nyunt.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKhin_Nyunt.jpg"
+imageCredit: "Edward Win, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Khin_Nyunt"
 lastUpdated: "2026-01-08"

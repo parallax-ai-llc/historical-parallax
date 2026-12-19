@@ -6,6 +6,8 @@ death: "1541-09-24"
 nationality: "Swiss-German"
 occupation: ["Physician", "Alchemist", "Toxicologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Aureolus_Theophrastus_Bombastus_von_Hohenheim_%28Paracelsus%29._Wellcome_V0004455.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAureolus_Theophrastus_Bombastus_von_Hohenheim_(Paracelsus)._Wellcome_V0004455.jpg"
+imageCredit: "Unknown author, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paracelsus"
 lastUpdated: "2026-02-21"

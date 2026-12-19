@@ -6,6 +6,8 @@ death: "1951-04-29"
 nationality: "Austria"
 occupation: ["Philosopher", "Logician", "Academic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Ludwig_Wittgenstein.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALudwig_Wittgenstein.jpg"
+imageCredit: "Moritz Nähr, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ludwig_Wittgenstein"
 lastUpdated: "2025-12-29"

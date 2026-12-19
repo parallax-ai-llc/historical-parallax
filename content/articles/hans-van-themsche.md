@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Belgium"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Straat_zonder_racisme2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AStraat_zonder_racisme2.jpg"
+imageCredit: "Wasily at Dutch Wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hans_Van_Themsche"
 lastUpdated: "2026-02-26"

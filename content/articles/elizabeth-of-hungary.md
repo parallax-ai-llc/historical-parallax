@@ -6,6 +6,8 @@ death: "1231-11-17"
 nationality: "Hungarian-German"
 occupation: ["Princess", "Saint", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/33/Simone_Martini_046.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASimone_Martini_046.jpg"
+imageCredit: "Simone Martini, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elizabeth_of_Hungary"
 lastUpdated: "2026-02-21"

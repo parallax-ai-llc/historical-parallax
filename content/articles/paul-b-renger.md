@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mauritius"
 occupation: ["Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/41/Paul_Berenger%2C_2024.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaul_Berenger%2C_2024.jpg"
+imageCredit: "Ministry of External Affairs, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_B%C3%A9renger"
 lastUpdated: "2026-02-26"

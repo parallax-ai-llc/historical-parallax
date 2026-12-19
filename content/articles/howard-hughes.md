@@ -7,6 +7,8 @@ death: "1976-04-05"
 nationality: "United States"
 occupation: ["Aviation Pioneer", "Film Producer", "Business Magnate", "Engineer", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Howard_Hughes_1938.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHoward_Hughes_1938.jpg"
+imageCredit: "Acme Newspictures, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Howard_Hughes"
 lastUpdated: "2026-12-19"

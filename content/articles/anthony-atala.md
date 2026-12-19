@@ -5,7 +5,9 @@ birth: "1958-01-01"
 death: "living"
 nationality: "Peruvian-American"
 occupation: ["Surgeon", "Biomedical Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Anthony_Atala%2C_Printing_a_Human_Kidney_on_Stage_%285507356887%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Anthony_Atala%2C_Printing_a_Human_Kidney_on_Stage_(5507356887).jpg"
+imageCredit: "Steve Jurvetson from Menlo Park, USA, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anthony_Atala"
 lastUpdated: "2026-02-21"

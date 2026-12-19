@@ -6,6 +6,8 @@ death: "1967-10-09"
 nationality: "Argentina"
 occupation: ["Physician", "Revolutionary", "Guerrilla Leader", "Diplomat", "Politician", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/58/CheHigh.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACheHigh.jpg"
+imageCredit: "Alberto Korda, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Che_Guevara"
 lastUpdated: "2025-12-20"

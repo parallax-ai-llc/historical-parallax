@@ -7,6 +7,8 @@ coordinates: [-49.9469, 41.7258]
 category: ["Disaster", "Maritime", "20th Century"]
 casualties: "1,517+ deaths"
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/RMS_Titanic_3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARMS_Titanic_3.jpg"
+imageCredit: "Francis Godolphin Osbourne Stuart, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic"
 lastUpdated: "2025-12-22"

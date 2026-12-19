@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "German-American"
 occupation: ["Violinist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Augustin_Hadelich.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAugustin_Hadelich.jpg"
+imageCredit: "Rosalie O'Connor, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Augustin_Hadelich"
 lastUpdated: "2026-02-26"

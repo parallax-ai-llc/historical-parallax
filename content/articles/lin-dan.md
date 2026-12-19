@@ -5,7 +5,9 @@ birth: "1983-10-14"
 death: "Unknown"
 nationality: "Chinese"
 occupation: ["Athlete", "Badminton Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/12/Lin_Dan_photp_%28Cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lin_Dan_photp_(Cropped).jpg"
+imageCredit: "Idontknowwhatisit, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lin_Dan"
 lastUpdated: "2026-02-26"

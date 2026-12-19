@@ -7,6 +7,9 @@ occupation: ["Aviator", "Explorer", "Airship Designer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Umberto_Nobile"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Umberto_Nobile_1920s.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Umberto_Nobile_1920s.jpg"
+imageCredit: "Unknown (Mondadori Publishers), Public domain"
 ---
 
 ## Summary

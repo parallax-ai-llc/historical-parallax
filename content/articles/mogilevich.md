@@ -5,7 +5,9 @@ birth: "1946-06-30"
 death: "Unknown"
 nationality: "Ukraine"
 occupation: ["Mafia"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Semion_Mogilevich_FBI_2022-04-06.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Semion_Mogilevich_FBI_2022-04-06.jpg"
+imageCredit: "Federal Bureau of Investigation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mogilevich"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1480-02-04"
 death: "1521-04-27"
 nationality: "Portuguese"
 occupation: ["Explorer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Ferdinand_Magellan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ferdinand_Magellan.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hernando_de_Magallanes"
 lastUpdated: "2026-02-26"

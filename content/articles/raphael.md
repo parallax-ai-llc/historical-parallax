@@ -6,6 +6,8 @@ death: "1520-04-06"
 nationality: "Italy"
 occupation: ["Painter", "Architect", "Draftsman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e5/Sanzio_00.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASanzio_00.jpg"
+imageCredit: "Raphael, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Raphael"
 lastUpdated: "2025-12-29"

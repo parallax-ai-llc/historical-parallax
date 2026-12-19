@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Egypt"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Metrojet_9268_tail_section_wreckage.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMetrojet_9268_tail_section_wreckage.jpg"
+imageCredit: "MAK, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Metrojet_Flight_9268"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1682-02-25"
 death: "1771-12-06"
 nationality: "Italian"
 occupation: ["Anatomist", "Pathologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Contemporary_Portrait_of_Giovanni_Battista_Morgagni.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Contemporary_Portrait_of_Giovanni_Battista_Morgagni.jpg"
+imageCredit: "Anonymous 18th century painter, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giovanni_Battista_Morgagni"
 lastUpdated: "2026-02-21"

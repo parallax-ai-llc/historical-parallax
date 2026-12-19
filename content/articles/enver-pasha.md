@@ -6,6 +6,8 @@ death: "1922-08-04"
 nationality: "Ottoman Empire"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Enver_Pasha_1911.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEnver_Pasha_1911.jpg"
+imageCredit: "Nicola Perscheid, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Enver_Pasha"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1460-11-13"
 nationality: "Portugal"
 occupation: ["Prince", "Explorer Patron", "Administrator", "Military Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Henry_the_Navigator1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHenry_the_Navigator1.jpg"
+imageCredit: "Nuno Gonçalves, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prince_Henry_the_Navigator"
 lastUpdated: "2025-12-21"

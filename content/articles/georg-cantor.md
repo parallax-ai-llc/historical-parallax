@@ -5,7 +5,9 @@ birth: "1845-03-03"
 death: "1918-01-06"
 nationality: "German"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Georg_Cantor_%28Portr%C3%A4t%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Georg_Cantor_(Portr%C3%A4t).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Georg_Cantor"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1994-12-06"
 death: "Unknown"
 nationality: "Greek/Nigerian"
 occupation: ["Athlete", "Basketball Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Giannis_Antetokounmpo_%2851915153421%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Giannis_Antetokounmpo_(51915153421)_(cropped).jpg"
+imageCredit: "Erik Drost, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giannis_Antetokounmpo"
 lastUpdated: "2026-02-26"

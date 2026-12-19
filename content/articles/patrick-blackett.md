@@ -6,6 +6,8 @@ death: "1974-07-13"
 nationality: "British"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/70/Blackett.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABlackett.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Patrick_Blackett"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1987-12-10"
 nationality: "Lithuanian-American"
 occupation: ["Violinist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/19/Heifetz_LOC_38890u.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHeifetz_LOC_38890u.jpg"
+imageCredit: "Bain News Service, publisher, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jascha_Heifetz"
 lastUpdated: "2026-02-21"

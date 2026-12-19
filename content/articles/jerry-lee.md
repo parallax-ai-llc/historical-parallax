@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Spy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Jerry_Lee_Lewis_1950s_publicity_photo_cropped_retouched.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJerry_Lee_Lewis_1950s_publicity_photo_cropped_retouched.jpg"
+imageCredit: "photographer:Maurice Seymour, Chicago, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jerry_Lee"
 lastUpdated: "2026-02-26"

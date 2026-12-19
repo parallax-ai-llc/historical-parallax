@@ -6,6 +6,8 @@ death: "1967-09-18"
 nationality: "English"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/Cockcroft.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACockcroft.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Cockcroft"
 lastUpdated: "2026-02-21"

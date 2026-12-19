@@ -5,6 +5,8 @@ birth: "1949-09-23"
 nationality: "United States"
 occupation: ["Musician", "Singer-Songwriter", "Guitarist", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Bruce_Springsteen_Oslo_2019_193031.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABruce_Springsteen_Oslo_2019_193031.jpg"
+imageCredit: "Stian Schløsser Møller, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bruce_Springsteen"
 lastUpdated: "2025-12-31"

@@ -5,7 +5,9 @@ birth: "1835-01-09"
 death: "1885-02-07"
 nationality: "Japanese"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/62/Yataro_Iwasaki_Portrait_Closeup_1874.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yataro_Iwasaki_Portrait_Closeup_1874.png"
+imageCredit: "Unknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yataro_Iwasaki"
 lastUpdated: "2026-02-21"

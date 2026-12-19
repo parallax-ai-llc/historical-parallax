@@ -5,7 +5,9 @@ birth: "1918-08-30"
 death: "2002-07-05"
 nationality: "United States"
 occupation: ["Professional Baseball Player", "Military Pilot", "Baseball Manager"]
-image: "https://commons.wikimedia.org/wiki/File:TedWilliamsMarine.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/89/Ted_Williams_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ted_Williams_(cropped).jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ted_Williams"
 lastUpdated: "2025-12-31"

@@ -6,6 +6,8 @@ death: "1874-06-21"
 nationality: "Swedish"
 occupation: ["Physicist", "Astronomer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/63/Anders_Jonas_%C3%85ngstr%C3%B6m_full_body.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnders_Jonas_%C3%85ngstr%C3%B6m_full_body.jpg"
+imageCredit: "Uppsala University, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anders_Jonas_Angstrom"
 lastUpdated: "2026-02-26"

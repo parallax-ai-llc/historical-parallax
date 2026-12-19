@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Chinese"
 occupation: ["Athlete", "Olympic Champion", "Swimmer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/95/Incheon_AsianGames_Swimming_34.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIncheon_AsianGames_Swimming_34.jpg"
+imageCredit: "https://www.flickr.com/people/koreanet/, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sun_Yang"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1896-12-10"
 nationality: "Swedish"
 occupation: ["Chemist", "Engineer", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/07/Alfred_Nobel3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlfred_Nobel3.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alfred_Nobel"
 lastUpdated: "2026-02-21"

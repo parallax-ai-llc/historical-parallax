@@ -6,6 +6,8 @@ death: "2020-10-25"
 nationality: "South Korean"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Park_Chung_Hee_%28%EB%B0%95%EC%A0%95%ED%9D%AC%29_Presidential_Portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APark_Chung_Hee_(%EB%B0%95%EC%A0%95%ED%9D%AC)_Presidential_Portrait.jpg"
+imageCredit: "Korea.net / Korean Culture and Information Service, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Kun-hee_II"
 lastUpdated: "2026-02-26"

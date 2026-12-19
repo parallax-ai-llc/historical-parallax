@@ -6,6 +6,9 @@ occupation: ["Film Director", "Screenwriter", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Barry_Jenkins"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Filmmaker_Barry_Jenkins_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Filmmaker_Barry_Jenkins_(cropped).jpg"
+imageCredit: "Jian Maldonado, CC BY-SA 4.0"
 ---
 
 ## Summary

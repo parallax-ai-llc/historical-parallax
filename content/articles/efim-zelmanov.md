@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russian-American"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c2/EfimIZelmanov.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEfimIZelmanov.jpg"
+imageCredit: "Gert Martin Greuel, CC BY-SA 2.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Efim_Zelmanov"
 lastUpdated: "2026-02-21"

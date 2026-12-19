@@ -5,6 +5,8 @@ birth: "1952-02-10"
 nationality: "Singapore"
 occupation: ["Politician", "Former Military Officer", "Mathematician", "Prime Minister", "Senior Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Lee_Hsien_Loong_2016_%28cropped%29.jpg/800px-Lee_Hsien_Loong_2016_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALee_Hsien_Loong_2016_(cropped).jpg"
+imageCredit: "Ash Carter, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Hsien_Loong"
 lastUpdated: "2025-12-23"

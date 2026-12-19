@@ -6,6 +6,8 @@ death: "2006-03-11"
 nationality: "Serbia"
 occupation: ["War Criminal", "Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Stevan_Kragujevi%C4%87%2C_Slobodan_Milo%C5%A1evi%C4%87%2C_portret_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AStevan_Kragujevi%C4%87%2C_Slobodan_Milo%C5%A1evi%C4%87%2C_portret_(cropped).jpg"
+imageCredit: "Stevan Kragujević, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Milosevic"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1960-02-09"
 death: "living"
 nationality: "American"
 occupation: ["Astronaut", "Biochemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/62/Peggy_Whitson_Friday_at_the_Smithsonian%27s_National_Air_and_Space_Museum_on_March_2%2C_2018_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Peggy_Whitson_Friday_at_the_Smithsonian's_National_Air_and_Space_Museum_on_March_2%2C_2018_(cropped).jpg"
+imageCredit: "NASA, Joel Kowsky, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peggy_Whitson"
 lastUpdated: "2026-02-21"

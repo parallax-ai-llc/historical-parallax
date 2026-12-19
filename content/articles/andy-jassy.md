@@ -5,6 +5,8 @@ birth: "1968-01-13"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/07/Andy_Jassy.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAndy_Jassy.jpg"
+imageCredit: "Lisi Mezistrano Wolf, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andy_Jassy"
 lastUpdated: "2026-12-19"

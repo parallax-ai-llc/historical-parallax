@@ -6,6 +6,8 @@ death: "1938-07-16"
 nationality: "United States"
 occupation: ["Financial Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Samuel-Insull-Portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASamuel-Insull-Portrait.jpg"
+imageCredit: "William L. Koehne Studio, Chicago, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Samuel_Insull"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1858-06-20"
 nationality: "India"
 occupation: ["Historical Event", "Revolution", "Rebellion"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5c/Indian_Rebellion_of_1857.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIndian_Rebellion_of_1857.jpg"
+imageCredit: "Unknown authorUnknown author Cambridge University Press; Stanford's Geogl. Estabt.., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sepoy_Mutiny"
 lastUpdated: "2026-02-21"

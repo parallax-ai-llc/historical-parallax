@@ -5,7 +5,9 @@ birth: "1838-05-10"
 death: "1865-04-26"
 nationality: "United States"
 occupation: ["Assassin", "Actor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/John_Wilkes_Booth-portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:John_Wilkes_Booth-portrait.jpg"
+imageCredit: "Alexander Gardner, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Wilkes_Booth"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1970-01-01"
 death: "Unknown"
 nationality: "Colombia"
 occupation: ["Drug Lord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c7/Carteldecaliposter-2.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carteldecaliposter-2.png"
+imageCredit: "Carteldecaliposter.png: F3rn4nd0 derivative work: Dr Brains, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cali_Cartel"
 lastUpdated: "2026-02-26"

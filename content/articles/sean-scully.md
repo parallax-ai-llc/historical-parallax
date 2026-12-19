@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Irish-American"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Seanscully_2.JPG/3840px-Seanscully_2.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASeanscully_2.JPG"
+imageCredit: "Raulmaigi, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sean_Scully"
 lastUpdated: "2026-02-21"

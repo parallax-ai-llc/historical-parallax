@@ -7,6 +7,8 @@ death: "1625-06-02"
 nationality: "Japan"
 occupation: ["Daimyo", "Military Commander", "Feudal Lord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Mori_Terumoto.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMori_Terumoto.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/M%C5%8Dri_Terumoto"
 lastUpdated: "2026-01-08"

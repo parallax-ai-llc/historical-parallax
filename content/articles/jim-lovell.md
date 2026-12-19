@@ -4,6 +4,8 @@ birth: "1928-03-25"
 nationality: "American"
 occupation: ["Astronaut", "Naval Aviator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/39/James_Lovell.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJames_Lovell.jpg"
+imageCredit: "NASA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jim_Lovell"
 lastUpdated: "2026-03-12"

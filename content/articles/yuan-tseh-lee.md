@@ -5,7 +5,9 @@ birth: "1936-11-19"
 death: "Unknown"
 nationality: "Taiwanese"
 occupation: ["Chemist", "Nobel laureate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Yuan_T._Lee_official_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yuan_T._Lee_official_portrait.jpg"
+imageCredit: "總統府, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yuan_Tseh_Lee"
 lastUpdated: "2026-02-21"

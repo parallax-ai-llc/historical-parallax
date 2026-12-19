@@ -6,6 +6,8 @@ death: "1852-03-04"
 nationality: "Russia"
 occupation: ["Writer", "Novelist", "Playwright", "Short Story Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/N.Gogol_by_F.Moller_%281840%2C_Tretyakov_gallery%29.jpg/800px-N.Gogol_by_F.Moller_%281840%2C_Tretyakov_gallery%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AN.Gogol_by_F.Moller_(1840%2C_Tretyakov_gallery).jpg"
+imageCredit: "Otto Friedrich Theodor von Möller, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nikolai_Gogol"
 lastUpdated: "2025-12-30"

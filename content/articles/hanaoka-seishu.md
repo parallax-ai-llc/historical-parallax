@@ -6,6 +6,8 @@ death: "1835-11-21"
 nationality: "Japanese"
 occupation: ["Surgeon", "Physician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/67/HanaokaSeishu.gif"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHanaokaSeishu.gif"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hanaoka_Seishu"
 lastUpdated: "2026-02-21"

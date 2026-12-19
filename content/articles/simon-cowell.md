@@ -4,6 +4,8 @@ birth: "1959-10-07"
 nationality: "British"
 occupation: ["TV Producer", "TV Host", "Music Executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Simon_Cowell_in_December_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASimon_Cowell_in_December_2011.jpg"
+imageCredit: "Alison Martin of SimonCowellOnline.com, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Simon_Cowell"
 lastUpdated: "2026-03-12"

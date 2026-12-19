@@ -5,7 +5,9 @@ birth: "1786-11-18"
 death: "1826-06-05"
 nationality: "German"
 occupation: ["Composer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/42/Caroline_Bardua_-_Bildnis_des_Komponisten_Carl_Maria_von_Weber.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Caroline_Bardua_-_Bildnis_des_Komponisten_Carl_Maria_von_Weber.jpg"
+imageCredit: "Caroline Bardua, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carl_Maria_von_Weber"
 lastUpdated: "2026-02-21"

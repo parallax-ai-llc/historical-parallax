@@ -5,7 +5,9 @@ birth: "1116-01-01"
 death: "1201-01-01"
 nationality: "Iraqi"
 occupation: ["Scholar", "Preacher", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/16/PARSONS%281808%29_p008_View_of_Bagdad_on_the_Persian_side_of_the_Tigris.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:PARSONS(1808)_p008_View_of_Bagdad_on_the_Persian_side_of_the_Tigris.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ibn_al-Jawzi"
 lastUpdated: "2026-02-21"

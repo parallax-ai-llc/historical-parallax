@@ -4,6 +4,8 @@ birth: "1991-02-20"
 nationality: "Irish"
 occupation: ["Author", "Novelist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Sally_Rooney_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASally_Rooney_(cropped).png"
+imageCredit: "Frank Barat, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sally_Rooney"
 lastUpdated: "2026-03-12"

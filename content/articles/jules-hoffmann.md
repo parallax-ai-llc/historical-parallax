@@ -5,7 +5,9 @@ birth: "1941-08-02"
 death: "Unknown"
 nationality: "French-Luxembourgish"
 occupation: ["Biologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c0/Nobel_Prize_2011-Press_Conference_Jules_A._Hoffmann_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nobel_Prize_2011-Press_Conference_Jules_A._Hoffmann_(3x4_cropped).jpg"
+imageCredit: "Holger Motzkau, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jules_Hoffmann"
 lastUpdated: "2026-02-26"

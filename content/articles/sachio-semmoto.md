@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Entrepreneur", "Telecom"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/36._St.Gallen_Symposium-Sachio_Semmoto-HSGN_028-01835.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A36._St.Gallen_Symposium-Sachio_Semmoto-HSGN_028-01835.JPG"
+imageCredit: "St. Gallen Symposium, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sachio_Semmoto"
 lastUpdated: "2026-02-21"

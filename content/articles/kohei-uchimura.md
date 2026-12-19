@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Athlete", "Olympic Champion", "Gymnast"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Kohei_Uchimura_%282011%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKohei_Uchimura_(2011).jpg"
+imageCredit: "Rick McCharles from Calgary, Canada, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kohei_Uchimura"
 lastUpdated: "2026-02-26"

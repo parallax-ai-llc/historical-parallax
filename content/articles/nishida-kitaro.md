@@ -5,7 +5,9 @@ birth: "1870-05-19"
 death: "1945-06-07"
 nationality: "Japanese"
 occupation: ["Philosopher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/13/Portrait-of-Kitaro-Nishida.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portrait-of-Kitaro-Nishida.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nishida_Kitaro"
 lastUpdated: "2026-02-21"

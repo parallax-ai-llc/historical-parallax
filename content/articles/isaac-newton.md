@@ -5,6 +5,8 @@ death: "1727-03-31"
 nationality: "English"
 occupation: ["Physicist", "Mathematician", "Astronomer", "Natural Philosopher", "Alchemist", "Theologian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/39/GodfreyKneller-IsaacNewton-1689.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGodfreyKneller-IsaacNewton-1689.jpg"
+imageCredit: "Godfrey Kneller, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Isaac_Newton"
 lastUpdated: "2025-12-22"

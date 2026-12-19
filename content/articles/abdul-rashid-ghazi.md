@@ -6,6 +6,8 @@ death: "2007-07-10"
 nationality: "Pakistan"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/58/Moulana_ghazi_signature.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Moulana_ghazi_signature.png"
+imageCredit: "Haroonbinghazi, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdul_Rashid_Ghazi"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1997-02-16"
 nationality: "Chinese-American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Chien-shiung_Wu_%281912-1997%29_C.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chien-shiung_Wu_(1912-1997)_C.jpg"
+imageCredit: "Smithsonian Institution, No restrictions"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chien-Shiung_Wu"
 lastUpdated: "2026-02-21"

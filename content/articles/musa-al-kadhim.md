@@ -5,7 +5,9 @@ birth: "0745-11-07"
 death: "0799-09-01"
 nationality: "Medinan"
 occupation: ["Imam", "Scholar"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Chester_Beatty_T_414_fol_129r_Musa_al-Kazim.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chester_Beatty_T_414_fol_129r_Musa_al-Kazim.png"
+imageCredit: "Sun'i, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Musa_al-Kadhim"
 lastUpdated: "2026-02-21"

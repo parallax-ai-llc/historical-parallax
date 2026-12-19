@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Entrepreneur", "Music Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Park_Jin-young_%28Founder_of_JYP_Entertainment%29_in_February_2011_from_acrofan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APark_Jin-young_(Founder_of_JYP_Entertainment)_in_February_2011_from_acrofan.jpg"
+imageCredit: "acrofan.com, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Park_Jin-young"
 lastUpdated: "2026-02-21"

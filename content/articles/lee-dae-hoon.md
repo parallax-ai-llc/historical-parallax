@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Olympic Medalist", "Taekwondo"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Lee_Dae-Hoon_London2012.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALee_Dae-Hoon_London2012.jpg"
+imageCredit: "Republic of Korea, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Dae-hoon"
 lastUpdated: "2026-02-26"

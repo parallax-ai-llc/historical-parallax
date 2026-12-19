@@ -5,6 +5,8 @@ birth: "1973-03-26"
 nationality: "United States"
 occupation: ["Computer Scientist", "Internet Entrepreneur", "Investor", "Co-founder of Google"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/Larry_Page_in_the_European_Parliament%2C_17.06.2009.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALarry_Page_in_the_European_Parliament%2C_17.06.2009.jpg"
+imageCredit: "Marcin Mycielski, European Parliament (Stansfield), CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Larry_Page"
 lastUpdated: "2025-12-31"

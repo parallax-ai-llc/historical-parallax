@@ -5,7 +5,9 @@ birth: "1952-01-01"
 death: "2006-01-25"
 nationality: "Czech Republic"
 occupation: ["Crime Boss"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Franti%C5%A1ek_Mr%C3%A1zek_%2802%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Franti%C5%A1ek_Mr%C3%A1zek_(02).jpg"
+imageCredit: "the gravestone was photographed by User:JanSuchy, cropped by ŠJů, the author of the photographed photograph is unknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Franti%C5%A1ek_Mr%C3%A1zek"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1744-05-30"
 nationality: "England"
 occupation: ["Poet", "Translator", "Satirist", "Editor", "Literary Critic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Alexander_Pope_by_Michael_Dahl.jpg/800px-Alexander_Pope_by_Michael_Dahl.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlexander_Pope_by_Michael_Dahl.jpg"
+imageCredit: "Michael Dahl, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alexander_Pope"
 lastUpdated: "2025-12-29"

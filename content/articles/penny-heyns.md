@@ -5,7 +5,9 @@ birth: "1974-11-08"
 death: "Unknown"
 nationality: "South African"
 occupation: ["Athlete", "Olympic Champion", "Swimmer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Penelope_Heyns_at_Save_the_Dream_event_in_Times_Square%2C_New_York.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Penelope_Heyns_at_Save_the_Dream_event_in_Times_Square%2C_New_York.jpg"
+imageCredit: "Save the Dream from Doha, Qatar, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Penny_Heyns"
 lastUpdated: "2026-02-26"

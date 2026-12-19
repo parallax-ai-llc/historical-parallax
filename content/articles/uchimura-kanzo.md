@@ -5,7 +5,9 @@ birth: "1861-03-26"
 death: "1930-03-28"
 nationality: "Japanese"
 occupation: ["Christian Leader", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/Kanzo_Uchimura_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kanzo_Uchimura_01.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Uchimura_Kanzo"
 lastUpdated: "2026-02-21"

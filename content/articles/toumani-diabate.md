@@ -5,7 +5,9 @@ birth: "1965-08-10"
 death: "Unknown"
 nationality: "Malian"
 occupation: ["Musician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Toumani_Diabat%C3%A9.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Toumani_Diabat%C3%A9.jpg"
+imageCredit: "jbach, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Toumani_Diabate"
 lastUpdated: "2026-02-21"

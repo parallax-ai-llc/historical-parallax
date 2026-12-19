@@ -5,7 +5,9 @@ birth: "1830-01-01"
 death: "1891-12-20"
 nationality: "Congo"
 occupation: ["Warlord", "Slave Trader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Msiri_1830_1891.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Msiri_1830_1891.jpg"
+imageCredit: "CAPELLO &amp; IVENS (H. - R.), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Msiri"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1680-02-22"
 nationality: "France"
 occupation: ["Serial Killer", "Historical Figure"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/59/Catherine_Deshayes_%28Monvoisin%2C_dite_%C2%ABLa_Voisin%C2%BB%29_1680.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACatherine_Deshayes_(Monvoisin%2C_dite_%C2%ABLa_Voisin%C2%BB)_1680.jpg"
+imageCredit: "Antoine Coypel, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/La_Voisin"
 lastUpdated: "2026-02-26"

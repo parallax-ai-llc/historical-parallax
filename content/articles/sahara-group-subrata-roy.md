@@ -6,6 +6,8 @@ death: "2023-11-14"
 nationality: "India"
 occupation: ["Financial Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Subroto_Roy_at_Esha_Deol%27s_wedding_reception_02_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASubroto_Roy_at_Esha_Deol's_wedding_reception_02_(cropped).jpg"
+imageCredit: "Bollywood Hungama, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sahara_Group_Subrata_Roy"
 lastUpdated: "2026-02-26"

@@ -4,6 +4,8 @@ birth: "1996-07-23"
 nationality: "American (Slovak-born)"
 occupation: ["YouTuber", "Content Creator", "Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/DavidDobrikAMMF2019_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavidDobrikAMMF2019_(cropped).jpg"
+imageCredit: "America's Most Musical Family, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Dobrik"
 lastUpdated: "2026-03-11"

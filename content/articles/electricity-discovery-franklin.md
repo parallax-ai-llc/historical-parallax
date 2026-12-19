@@ -6,6 +6,8 @@ death: "1752-06-15"
 nationality: "United States"
 occupation: ["Historical Event", "Discovery", "Physics"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/20/London_MMB_%C2%BB1E6_Lightning.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALondon_MMB_%C2%BB1E6_Lightning.jpg"
+imageCredit: "mattbuck (category), CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Electricity_Discovery_Franklin"
 lastUpdated: "2026-02-21"

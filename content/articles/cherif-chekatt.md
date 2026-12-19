@@ -6,6 +6,8 @@ death: "2018-12-13"
 nationality: "France"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Le_lutin_de_No%C3%ABl_%2833497130176%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Le_lutin_de_No%C3%ABl_(33497130176).jpg"
+imageCredit: "Zéphyrios on Flickr, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cherif_Chekatt"
 lastUpdated: "2026-02-26"

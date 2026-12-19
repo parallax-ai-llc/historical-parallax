@@ -6,6 +6,8 @@ death: "1998-12-10"
 nationality: "Chinese"
 occupation: ["Nuclear Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Wang_Ganchang_early_1950s.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wang_Ganchang_early_1950s.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wang_Ganchang"
 lastUpdated: "2026-02-21"

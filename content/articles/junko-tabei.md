@@ -5,7 +5,9 @@ birth: "1939-09-22"
 death: "2016-10-20"
 nationality: "Japanese"
 occupation: ["Explorer", "Mountaineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Junko_Tabei_85_%283to4%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Junko_Tabei_85_(3to4).jpg"
+imageCredit: "Jaan Künnap, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Junko_Tabei"
 lastUpdated: "2026-02-26"

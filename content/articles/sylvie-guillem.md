@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "French"
 occupation: ["Ballet Dancer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Sylvie_Guillem_%26_Russell_Maliphan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASylvie_Guillem_%26_Russell_Maliphan.jpg"
+imageCredit: "Catalina Iordache (catasiantim), CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sylvie_Guillem"
 lastUpdated: "2026-02-21"

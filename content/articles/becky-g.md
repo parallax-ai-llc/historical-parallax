@@ -6,6 +6,9 @@ occupation: ["Musician", "Singer", "Actress"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Becky_G"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5c/Becky_G_2023_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Becky_G_2023_01.jpg"
+imageCredit: "Shan BOODY, CC BY 3.0"
 ---
 
 ## Summary

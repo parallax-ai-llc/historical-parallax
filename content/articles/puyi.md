@@ -6,6 +6,8 @@ death: "1967-10-17"
 nationality: "China"
 occupation: ["Emperor", "Political Figure", "Author", "Gardener"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/37/Puyi_when_young.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APuyi_when_young.jpg"
+imageCredit: "Unknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Puyi"
 lastUpdated: "2025-12-20"

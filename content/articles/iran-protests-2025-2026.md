@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Iran"
 occupation: ["Political Protest", "Massacre"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/2026_protests_in_Neyshabur.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2026_protests_in_Neyshabur.jpg"
+imageCredit: "ماشین باز, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2025%E2%80%932026_Iranian_protests"
 lastUpdated: "2026-10-02"

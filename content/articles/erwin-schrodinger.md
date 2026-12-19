@@ -6,6 +6,8 @@ death: "1961-01-04"
 nationality: "Austria"
 occupation: ["Theoretical Physicist", "Professor", "Philosopher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Erwin_Schr%C3%B6dinger_%281933%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AErwin_Schr%C3%B6dinger_(1933).jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger"
 lastUpdated: "2026-12-19"

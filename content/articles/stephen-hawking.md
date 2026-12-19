@@ -5,6 +5,8 @@ death: "2018-03-14"
 nationality: British
 occupation: ["Theoretical Physicist", "Cosmologist", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Stephen_Hawking.StarChild.jpg/800px-Stephen_Hawking.StarChild.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AStephen_Hawking.StarChild.jpg"
+imageCredit: "NASA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stephen_Hawking"
 lastUpdated: "2025-12-22"

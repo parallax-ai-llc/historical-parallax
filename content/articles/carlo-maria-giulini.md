@@ -7,6 +7,9 @@ occupation: ["Conductor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carlo_Maria_Giulini"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Carlo_Maria_Giulini%2C_1950_-_collezione_Tino_Barindelli_%28cropped%29.tif"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carlo_Maria_Giulini%2C_1950_-_collezione_Tino_Barindelli_(cropped).tif"
+imageCredit: "UnknownUnknown, Public domain"
 ---
 
 ## Summary

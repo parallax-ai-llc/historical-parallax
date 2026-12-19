@@ -5,7 +5,9 @@ birth: "1937-09-14"
 death: "Unknown"
 nationality: "Italian"
 occupation: ["Architect"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Renzo_Piano%2C_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Renzo_Piano%2C_portrait.jpg"
+imageCredit: "Cirone-Musi (Festival della Scienza, Genova)Color and edits by the uploader., CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Renzo_Piano"
 lastUpdated: "2026-02-21"

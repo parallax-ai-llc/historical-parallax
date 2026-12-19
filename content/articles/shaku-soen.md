@@ -6,6 +6,8 @@ death: "1919-11-01"
 nationality: "Japanese"
 occupation: ["Zen Master", "Abbot"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Soyen_Shaku.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASoyen_Shaku.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shaku_Soen"
 lastUpdated: "2026-02-21"

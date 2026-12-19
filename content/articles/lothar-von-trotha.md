@@ -5,7 +5,9 @@ birth: "1848-07-03"
 death: "1920-03-31"
 nationality: "Germany"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c7/Generalleutnant_Lothar_von_Trotha%2C_1904_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Generalleutnant_Lothar_von_Trotha%2C_1904_(cropped).jpg"
+imageCredit: "Q134980442, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lothar_von_Trotha"
 lastUpdated: "2026-02-26"

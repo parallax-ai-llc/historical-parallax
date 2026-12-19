@@ -5,7 +5,9 @@ birth: "1968-07-10"
 death: "Unknown"
 nationality: "Mexico"
 occupation: ["Corrupt Politician", "Drug Lord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Genaro_Garc%C3%ADa_Luna_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Genaro_Garc%C3%ADa_Luna_2.jpg"
+imageCredit: "Embajada de Estados Unidos en México, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Genaro_Garc%C3%ADa_Luna"
 lastUpdated: "2026-02-21"

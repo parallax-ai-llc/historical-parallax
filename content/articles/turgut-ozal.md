@@ -6,6 +6,8 @@ death: "1993-04-17"
 nationality: "Turkey"
 occupation: ["Politician", "Economist", "Engineer", "Prime Minister", "President"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Turgut_%C3%96zal_as_Turkish_Prime_Minister.jpg/511px-Turgut_%C3%96zal_as_Turkish_Prime_Minister.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATurgut_%C3%96zal_as_Turkish_Prime_Minister.jpg"
+imageCredit: "European Communities / Christian Lambiotte, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Turgut_%C3%96zal"
 lastUpdated: "2025-12-20"

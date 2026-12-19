@@ -6,6 +6,9 @@ occupation: ["Anime Director", "Animator"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mamoru_Hosoda"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/13/Mamoru_Hosoda_at_82nd_Venice_International_Film_Festival-4_%28capture_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mamoru_Hosoda_at_82nd_Venice_International_Film_Festival-4_(capture_cropped).jpg"
+imageCredit: "LucaFazPhoto, CC BY-SA 4.0"
 ---
 
 ## Summary

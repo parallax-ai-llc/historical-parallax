@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "International"
 occupation: ["Ongoing Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Mockup_Sextortion_Text.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMockup_Sextortion_Text.png"
+imageCredit: "Unknown author, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sextortion"
 lastUpdated: "2026-02-26"

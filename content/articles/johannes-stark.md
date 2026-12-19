@@ -6,6 +6,8 @@ death: "1957-06-21"
 nationality: "German"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/Johannes_Stark.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohannes_Stark.jpg"
+imageCredit: "A. B. Lagrelius &amp; Westphal, Stockholm, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Johannes_Stark"
 lastUpdated: "2026-02-21"

@@ -5,6 +5,8 @@ birth: "1937-02-21"
 nationality: "Norway"
 occupation: ["King of Norway", "Olympic Sailor", "Military Officer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/83/King_Harald_V_of_Norway_%2829741494632%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKing_Harald_V_of_Norway_(29741494632)_(cropped).jpg"
+imageCredit: "Estonian Foreign Ministry, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Harald_V"
 lastUpdated: "2025-12-25"

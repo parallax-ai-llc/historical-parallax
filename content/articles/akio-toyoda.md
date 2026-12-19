@@ -5,7 +5,9 @@ birth: "1956-05-03"
 death: "Unknown"
 nationality: "Japanese"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Akio_Toyoda_cropped_2_Mark_Templin_and_Akio_Toyoda_20110818_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Akio_Toyoda_cropped_2_Mark_Templin_and_Akio_Toyoda_20110818_2.jpg"
+imageCredit: "Moto@Club4AG, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Akio_Toyoda"
 lastUpdated: "2026-02-21"

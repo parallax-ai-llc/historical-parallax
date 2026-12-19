@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Football Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/NC_Courage_vs_Seattle_Reign_%28Apr_2024%29_072_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANC_Courage_vs_Seattle_Reign_(Apr_2024)_072_(cropped).jpg"
+imageCredit: "Hameltion, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ji_So-yun"
 lastUpdated: "2026-02-26"

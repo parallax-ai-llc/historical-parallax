@@ -5,7 +5,9 @@ birth: "1931-09-03"
 death: "1973-11-25"
 nationality: "United States"
 occupation: ["Serial Killer", "Rapist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/52/Albert_deSalvo2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Albert_deSalvo2.jpg"
+imageCredit: "Federal Bureau of Investigation (FBI) -Strangler Bureau, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Albert_DeSalvo"
 lastUpdated: "2026-02-21"

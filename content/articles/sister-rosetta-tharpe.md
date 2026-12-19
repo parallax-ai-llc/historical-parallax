@@ -5,7 +5,9 @@ birth: "1915-03-20"
 death: "1973-10-09"
 nationality: "American"
 occupation: ["Singer", "Guitarist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b2/Sister_Rosetta_Tharpe_%281938_publicity_photo_-_headshot%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sister_Rosetta_Tharpe_(1938_publicity_photo_-_headshot).jpg"
+imageCredit: "James J. Kriegsmann, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sister_Rosetta_Tharpe"
 lastUpdated: "2026-02-21"

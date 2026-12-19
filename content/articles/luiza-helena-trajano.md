@@ -5,7 +5,9 @@ birth: "1951-10-09"
 death: "Unknown"
 nationality: "Brazilian"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Magazine_Luiza_Luiza_Helena_Trajano_%2851387211323%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Magazine_Luiza_Luiza_Helena_Trajano_(51387211323).jpg"
+imageCredit: "Magazine Luiza - Magalu, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luiza_Helena_Trajano"
 lastUpdated: "2026-02-21"

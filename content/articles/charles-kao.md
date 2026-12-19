@@ -6,6 +6,8 @@ death: "2018-09-23"
 nationality: "Chinese-British"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f7/Charles_K._Kao_cropped_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_K._Kao_cropped_2.jpg"
+imageCredit: "David Dobkin [1], CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Kao"
 lastUpdated: "2026-02-26"

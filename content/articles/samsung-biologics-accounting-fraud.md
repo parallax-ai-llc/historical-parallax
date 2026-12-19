@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korea"
 occupation: ["Corporate Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Samsung_headquarters.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASamsung_headquarters.jpg"
+imageCredit: "Oskar Alexanderson, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Samsung_BioLogics_Accounting_Fraud"
 lastUpdated: "2026-02-26"

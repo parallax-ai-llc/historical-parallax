@@ -6,6 +6,9 @@ occupation: ["Basketball Player", "Athlete", "Point Guard"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Damian_Lillard"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Damian_Lillard_%282021%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Damian_Lillard_(2021)_(cropped).jpg"
+imageCredit: "Erik Drost, CC BY 2.0"
 ---
 
 ## Summary

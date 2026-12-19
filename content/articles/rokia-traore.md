@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Malian"
 occupation: ["Singer", "Guitarist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Rokia_Traor%C3%A9_singing.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARokia_Traor%C3%A9_singing.jpg"
+imageCredit: "rom@nski photo, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rokia_Traore"
 lastUpdated: "2026-02-21"

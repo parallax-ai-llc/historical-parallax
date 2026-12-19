@@ -7,6 +7,8 @@ death: "1984-03-26"
 nationality: "Guinea"
 occupation: ["Dictator", "Trade Union Leader", "President of Guinea"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/Ahmed_Seko%C3%BA_in_1962_at_White_House_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAhmed_Seko%C3%BA_in_1962_at_White_House_cropped.jpg"
+imageCredit: "Robert Knudsen. White House Photographs. John F. Kennedy Presidential Library and Museum, Boston, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/S%C3%A9kou_Tour%C3%A9"
 lastUpdated: "2026-12-19"

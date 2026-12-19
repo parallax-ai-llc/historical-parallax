@@ -4,6 +4,8 @@ birth: "1953-05-06"
 nationality: British
 occupation: ["Prime Minister of the United Kingdom", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Tony_Blair_2010_%28cropped%29.jpg/800px-Tony_Blair_2010_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATony_Blair_2010_(cropped).jpg"
+imageCredit: "Pavel Golovkin, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tony_Blair"
 lastUpdated: "2025-12-22"

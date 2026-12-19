@@ -6,6 +6,8 @@ death: "1959-04-26"
 nationality: "Indonesia"
 occupation: ["Educator", "Independence Activist", "Journalist", "Politician", "Minister of Education"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Ki_Hajar_Dewantara_colored.jpg/800px-Ki_Hajar_Dewantara_colored.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKi_Hajar_Dewantara_colored.jpg"
+imageCredit: "\"Sjarat Mutlak Bagi Pendidikan: Kemerdekaan Nasional\" Mimbar Umum. 18 October 1949. Page 2., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ki_Hajar_Dewantara"
 lastUpdated: "2026-01-15"

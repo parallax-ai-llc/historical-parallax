@@ -6,6 +6,8 @@ death: "2011-05-07"
 nationality: "Spanish"
 occupation: ["Athlete", "Golfer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f1/Seve_Ballesteros_2006-07-19_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASeve_Ballesteros_2006-07-19_(cropped).jpg"
+imageCredit: "Peter from Liverpool, UK, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Seve_Ballesteros"
 lastUpdated: "2026-02-26"

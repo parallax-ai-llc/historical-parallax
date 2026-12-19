@@ -6,6 +6,8 @@ death: "2014-06-01"
 nationality: "United States"
 occupation: ["Civil Rights Activist", "Human Rights Activist", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d9/Yuri_Kochiyama_in_San_Pedro_High_School_1939_yearbook.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYuri_Kochiyama_in_San_Pedro_High_School_1939_yearbook.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yuri_Kochiyama"
 lastUpdated: "2026-12-19"

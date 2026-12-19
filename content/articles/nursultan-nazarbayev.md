@@ -5,7 +5,9 @@ birth: "1940-07-06"
 death: "N/A"
 nationality: "Kazakhstan"
 occupation: ["Authoritarian Leader", "Kleptocrat"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/%D0%92%D1%81%D1%82%D1%80%D0%B5%D1%87%D0%B0_%D1%81_%D0%9D%D1%83%D1%80%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD%D0%BE%D0%BC_%D0%9D%D0%B0%D0%B7%D0%B0%D1%80%D0%B1%D0%B0%D0%B5%D0%B2%D1%8B%D0%BC_%282025-05-29%29_3_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%D0%92%D1%81%D1%82%D1%80%D0%B5%D1%87%D0%B0_%D1%81_%D0%9D%D1%83%D1%80%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD%D0%BE%D0%BC_%D0%9D%D0%B0%D0%B7%D0%B0%D1%80%D0%B1%D0%B0%D0%B5%D0%B2%D1%8B%D0%BC_(2025-05-29)_3_(cropped).jpg"
+imageCredit: "Official website of the President of Russia, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nursultan_Nazarbayev"
 lastUpdated: "2026-02-21"

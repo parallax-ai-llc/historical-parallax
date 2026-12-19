@@ -5,6 +5,8 @@ death: "1992-04-10"
 nationality: "American"
 occupation: ["Comedian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Sam_Kinison.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASam_Kinison.jpg"
+imageCredit: "The World Famous Comedy Store, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sam_Kinison"
 lastUpdated: "2026-03-12"

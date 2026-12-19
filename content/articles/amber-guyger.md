@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Police Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/46/South_Side_Flats_-_Dallas_Texas_-_June_2021.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASouth_Side_Flats_-_Dallas_Texas_-_June_2021.jpg"
+imageCredit: "Danazar, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Amber_Guyger"
 lastUpdated: "2026-02-26"

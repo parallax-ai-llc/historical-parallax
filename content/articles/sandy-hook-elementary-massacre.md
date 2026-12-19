@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Police_at_Sandy_Hook.PNG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APolice_at_Sandy_Hook.PNG"
+imageCredit: "VOA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sandy_Hook_Elementary_Massacre"
 lastUpdated: "2026-02-26"

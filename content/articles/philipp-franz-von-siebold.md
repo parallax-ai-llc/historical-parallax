@@ -5,7 +5,9 @@ birth: "1796-02-17"
 death: "1866-10-18"
 nationality: "German"
 occupation: ["Physician", "Naturalist", "Japan scholar"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/30/Bundespost_Philipp_Franz_von_Siebold.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bundespost_Philipp_Franz_von_Siebold.jpg"
+imageCredit: "Deutsche Post AG (undoubtedly based on an earlier work by another artist), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Philipp_Franz_von_Siebold"
 lastUpdated: "2026-02-21"

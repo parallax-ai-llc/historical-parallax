@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Insurrectionist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Piperidin-4-one-3D-balls.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Piperidin-4-one-3D-balls.png"
+imageCredit: "Ben Mills, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jeffrey_Sabol"
 lastUpdated: "2026-02-26"

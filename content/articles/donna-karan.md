@@ -5,7 +5,9 @@ birth: "1948-10-02"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Fashion Designer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/41/Donna_Karan_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Donna_Karan_2025.jpg"
+imageCredit: "Colleen Sturtevant, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Donna_Karan"
 lastUpdated: "2026-02-21"

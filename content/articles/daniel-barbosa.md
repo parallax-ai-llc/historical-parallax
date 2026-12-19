@@ -5,7 +5,9 @@ birth: "1930-01-22"
 death: "1994-11-13"
 nationality: "Colombia"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Daniel_Camargo_Barbosa_1958_Mugshot.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Daniel_Camargo_Barbosa_1958_Mugshot.png"
+imageCredit: "Colombian National Police, Public domain"
 socialLinks:
   wikipedia: ""
 lastUpdated: "2026-02-21"

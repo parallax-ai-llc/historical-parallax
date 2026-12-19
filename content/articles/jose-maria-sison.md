@@ -5,7 +5,9 @@ birth: "1939-02-08"
 death: "2022-12-16"
 nationality: "Philippines"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Jose_Maria_Sison_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jose_Maria_Sison_portrait.jpg"
+imageCredit: "Jose Maria Sison, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jose_Maria_Sison"
 lastUpdated: "2026-02-21"

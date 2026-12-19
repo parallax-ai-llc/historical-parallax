@@ -6,6 +6,9 @@ occupation: ["YouTuber", "Tech Reviewer", "Content Creator"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/IJustine"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2a/IJustine_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:IJustine_2015.jpg"
+imageCredit: "Toglenn, CC BY-SA 3.0"
 ---
 
 ## Summary

@@ -6,7 +6,9 @@ location: "Tokyo, Japan"
 coordinates: [139.69, 35.69]
 category: ["Cybercrime", "Japan"]
 outcome: "850,000 bitcoins stolen; exchange collapsed"
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Logo_of_Mt._Gox.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Logo_of_Mt._Gox.svg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mt._Gox"
 lastUpdated: "2026-02-26"

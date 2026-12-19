@@ -5,7 +5,9 @@ birth: "1608-10-15"
 death: "1647-10-25"
 nationality: "Italian"
 occupation: ["Physicist", "Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Evangelista_Torricelli_by_Lorenzo_Lippi_%28circa_1647%2C_Galleria_Silvano_Lodi_%26_Due%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Evangelista_Torricelli_by_Lorenzo_Lippi_(circa_1647%2C_Galleria_Silvano_Lodi_%26_Due).jpg"
+imageCredit: "Lorenzo Lippi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Evangelista_Torricelli"
 lastUpdated: "2026-02-21"

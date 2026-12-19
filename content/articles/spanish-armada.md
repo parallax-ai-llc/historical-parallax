@@ -6,6 +6,8 @@ death: "1588-08-12"
 nationality: "Europe"
 occupation: ["Historical Event", "Battle", "Naval Battle"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Armadaroute.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Armadaroute.jpg"
+imageCredit: "Robert Adams, Augustine Ryther, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Spanish_Armada"
 lastUpdated: "2026-02-21"

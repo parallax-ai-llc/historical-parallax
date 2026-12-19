@@ -5,7 +5,9 @@ birth: "1963-11-21"
 death: "Unknown"
 nationality: "Egyptian-American"
 occupation: ["Painter", "Sculptor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/Ghada_Amer_lors_d%27une_conf%C3%A9rence_%C3%A0_Tours.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ghada_Amer_lors_d'une_conf%C3%A9rence_%C3%A0_Tours.jpg"
+imageCredit: "Sarah-Anaïs Achache, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ghada_Amer"
 lastUpdated: "2026-02-21"

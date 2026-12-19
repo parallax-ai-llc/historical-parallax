@@ -5,7 +5,9 @@ birth: "1983-08-26"
 death: "Unknown"
 nationality: "Malaysian"
 occupation: ["Athlete", "Squash Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Nicol_David_-_240422_183136_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Nicol_David_-_240422_183136_(cropped).jpg"
+imageCredit: "Barcex, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nicol_David"
 lastUpdated: "2026-02-26"

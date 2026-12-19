@@ -5,7 +5,9 @@ birth: "1988-03-23"
 death: "Unknown"
 nationality: "Uzbekistan"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b2/Attentatet_i_Stockholm_2017-8.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Attentatet_i_Stockholm_2017-8.jpg"
+imageCredit: "Frankie Fouganthin, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rakhmat_Akilov"
 lastUpdated: "2026-02-26"

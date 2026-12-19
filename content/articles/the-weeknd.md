@@ -6,6 +6,9 @@ occupation: ["Singer", "Songwriter", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/The_Weeknd"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a0/The_Weeknd_Portrait_by_Brian_Ziff.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:The_Weeknd_Portrait_by_Brian_Ziff.jpg"
+imageCredit: "Brian Ziff, CC BY-SA 4.0"
 ---
 
 ## Summary

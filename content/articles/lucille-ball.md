@@ -7,6 +7,9 @@ occupation: ["Comedian", "Actress", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lucille_Ball"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/38/LDBALL1950s.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:LDBALL1950s.jpg"
+imageCredit: "CBS Television, Public domain"
 ---
 
 ## Summary

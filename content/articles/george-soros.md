@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Hungarian-American"
 occupation: ["Entrepreneur", "Financier", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/97/George_Soros%2C_Founder_and_Chairman_of_the_Open_Society_Foundations%2C_visits_the_EC_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGeorge_Soros%2C_Founder_and_Chairman_of_the_Open_Society_Foundations%2C_visits_the_EC_(3x4_cropped).jpg"
+imageCredit: "Aris Oikonomou / European Commission, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Soros"
 lastUpdated: "2026-12-19"

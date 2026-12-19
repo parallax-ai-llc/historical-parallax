@@ -5,7 +5,9 @@ birth: "1920-10-31"
 death: "2002-06-17"
 nationality: "German"
 occupation: ["Athlete", "Football Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Fritz_Walter_cropped_2.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fritz_Walter_cropped_2.JPG"
+imageCredit: "Bundesarchiv_Bild_183-41853-0008,_SC_Wismut_gegen_1._FC_Kaiserslautern.jpg: Franck/Opitz derivative work: IgorMagic (tal, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fritz_Walter"
 lastUpdated: "2026-02-26"

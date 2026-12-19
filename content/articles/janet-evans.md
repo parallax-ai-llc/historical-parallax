@@ -5,7 +5,9 @@ birth: "1971-08-28"
 death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Swimmer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/43/Janet_Evans_takes_the_Pool_Safely_Pledge.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Janet_Evans_takes_the_Pool_Safely_Pledge.jpg"
+imageCredit: "PoolSafely, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Janet_Evans"
 lastUpdated: "2026-02-26"

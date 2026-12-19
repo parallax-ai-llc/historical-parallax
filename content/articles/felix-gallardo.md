@@ -5,7 +5,9 @@ birth: "1946-01-08"
 death: "N/A (Imprisoned)"
 nationality: "Mexico"
 occupation: ["Drug Lord"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Mugshot_miguel_%C3%A1ngel_f%C3%A9lix_gallardo.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mugshot_miguel_%C3%A1ngel_f%C3%A9lix_gallardo.png"
+imageCredit: "US Federal Government, Public domain"
 socialLinks:
   wikipedia: ""
 lastUpdated: "2026-02-26"

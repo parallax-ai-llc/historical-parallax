@@ -5,7 +5,9 @@ birth: "0673-01-01"
 death: "0735-05-26"
 nationality: "Anglo-Saxon"
 occupation: ["Monk", "Scholar", "Historian"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/E-codices_bke-0047_001v_medium_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:E-codices_bke-0047_001v_medium_(cropped).jpg"
+imageCredit: "http://www.e-codices.unifr.ch/de/bke/0047/1v, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bede_the_Venerable"
 lastUpdated: "2026-02-21"

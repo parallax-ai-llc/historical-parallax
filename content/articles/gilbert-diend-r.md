@@ -5,7 +5,9 @@ birth: "1960-02-04"
 death: "Unknown"
 nationality: "Burkina Faso"
 occupation: ["Military Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Gilbert_Diend%C3%A9r%C3%A9_2010-05-01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gilbert_Diend%C3%A9r%C3%A9_2010-05-01.jpg"
+imageCredit: "Master Sgt. Jeremiah Erickson, U.S. Air Force, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gilbert_Diend%C3%A9r%C3%A9"
 lastUpdated: "2026-02-26"

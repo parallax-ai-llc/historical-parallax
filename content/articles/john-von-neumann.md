@@ -6,6 +6,8 @@ death: "1957-02-08"
 nationality: "Hungary"
 occupation: ["Mathematician", "Physicist", "Computer Scientist", "Polymath"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d6/JohnvonNeumann-LosAlamos.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohnvonNeumann-LosAlamos.jpg"
+imageCredit: "Unknown author, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_von_Neumann"
 lastUpdated: "2025-12-29"

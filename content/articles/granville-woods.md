@@ -5,7 +5,9 @@ birth: "1856-04-23"
 death: "1910-01-30"
 nationality: "American"
 occupation: ["Inventor", "Electrical Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/Woodsgr.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Woodsgr.jpg"
+imageCredit: "William J. Simmons, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Granville_Woods"
 lastUpdated: "2026-02-21"

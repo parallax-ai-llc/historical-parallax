@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Belgian"
 occupation: ["Athlete", "Football Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg"
+imageCredit: "Bryan Berlin, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kevin_De_Bruyne"
 lastUpdated: "2026-02-26"

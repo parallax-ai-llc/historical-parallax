@@ -5,7 +5,9 @@ birth: "1939-01-18"
 death: "2018-11-04"
 nationality: "American"
 occupation: ["Zen Teacher", "Social Activist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Bernard_Glassman_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bernard_Glassman_2.jpg"
+imageCredit: "Kanzeon Zen Center, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bernie_Glassman"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Olympic Champion", "Archer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/KimWoojin-230903-SBSRadio.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKimWoojin-230903-SBSRadio.jpg"
+imageCredit: "Seoul Broadcasting System, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Woo-jin"
 lastUpdated: "2026-02-26"

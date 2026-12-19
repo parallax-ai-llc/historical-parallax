@@ -6,6 +6,8 @@ death: "1960-02-28"
 nationality: "Japanese"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/45/Teiji_Takagi_photographed_by_Shigeru_Tamura.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATeiji_Takagi_photographed_by_Shigeru_Tamura.jpg"
+imageCredit: "Shigeru Tamura, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Takagi_Teiji"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1836-04-07"
 nationality: "Joseon (Korea)"
 occupation: ["Philosopher", "Scholar", "Politician", "Engineer", "Agronomist", "Poet", "Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Jeong_Yak-yong.jpg/800px-Jeong_Yak-yong.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJeong_Yak-yong.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jeong_Yak-yong"
 lastUpdated: "2025-12-31"

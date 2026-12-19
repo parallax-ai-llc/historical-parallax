@@ -6,6 +6,8 @@ death: "1882-06-30"
 nationality: "United States"
 occupation: ["Assassin"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/58/Portrait_of_Charles_Julius_Guiteau_%281841-1882%29_Crop_Edit.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_Charles_Julius_Guiteau_(1841-1882)_Crop_Edit.png"
+imageCredit: "C. M. Bell, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Guiteau"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Brazil"
 occupation: ["Corrupt Businessman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/EIKE_BATISTA_%28crop%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEIKE_BATISTA_(crop).jpg"
+imageCredit: "EIKE_BATISTA.jpg: JulianaCoutinho derivative work: – JBarta, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eike_Batista"
 lastUpdated: "2026-02-26"

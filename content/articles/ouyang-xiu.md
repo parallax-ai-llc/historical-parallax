@@ -6,6 +6,8 @@ death: "1072-09-22"
 nationality: "China"
 occupation: ["Historian", "Poet", "Statesman", "Calligrapher", "Epigrapher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Ouyang_Xiu_Compilation.jpg/800px-Ouyang_Xiu_Compilation.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOuyang_Xiu_Compilation.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ouyang_Xiu"
 lastUpdated: "2026-01-01"

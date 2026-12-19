@@ -6,6 +6,8 @@ death: "2009-01-19"
 nationality: "Russia"
 occupation: ["Assassination Victim"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/Stanislav_Markelov.1974-2009.20071113.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stanislav_Markelov.1974-2009.20071113.jpg"
+imageCredit: "Alexei Kouprianov, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stanislav_Markelov"
 lastUpdated: "2026-02-26"

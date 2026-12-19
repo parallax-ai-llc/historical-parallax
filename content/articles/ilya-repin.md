@@ -5,7 +5,9 @@ birth: "1844-08-05"
 death: "1930-09-29"
 nationality: "Russian"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/RepinSelfPortrait_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:RepinSelfPortrait_(cropped).jpg"
+imageCredit: "Ilya Repin, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ilya_Repin"
 lastUpdated: "2026-02-21"

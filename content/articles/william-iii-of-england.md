@@ -6,6 +6,8 @@ death: "1702-03-08"
 nationality: "England"
 occupation: ["Monarch", "Stadtholder", "Military Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/William_III_of_England.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWilliam_III_of_England.jpg"
+imageCredit: "Manner of Willem Wissing, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_III_of_England"
 lastUpdated: "2025-12-21"

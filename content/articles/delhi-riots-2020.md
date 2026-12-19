@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "India"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/North_East_Delhi_Riots_2020_%281%29.jpg/3840px-North_East_Delhi_Riots_2020_%281%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANorth_East_Delhi_Riots_2020_(1).jpg"
+imageCredit: "Banswalhemant, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Delhi_Riots_2020"
 lastUpdated: "2026-02-26"

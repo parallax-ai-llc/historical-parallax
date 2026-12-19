@@ -5,7 +5,9 @@ birth: "1985-08-10"
 death: "Unknown"
 nationality: "Afghanistan"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/Najibullah_Zazi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Najibullah_Zazi.jpg"
+imageCredit: "US Government, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Najibullah_Zazi"
 lastUpdated: "2026-02-26"

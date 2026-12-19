@@ -6,6 +6,8 @@ death: "1953-11-09"
 nationality: "Saudi Arabia"
 occupation: ["King", "Warrior", "Statesman", "Founder of Saudi Arabia"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Ibn_Saud.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIbn_Saud.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ibn_Saud"
 lastUpdated: "2025-12-23"

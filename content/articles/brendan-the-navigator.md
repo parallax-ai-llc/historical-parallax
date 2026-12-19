@@ -5,7 +5,9 @@ birth: "0484-01-01"
 death: "0577-05-16"
 nationality: "Irish"
 occupation: ["Abbot", "Explorer", "Saint"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Saint_brendan_german_manuscript.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Saint_brendan_german_manuscript.jpg"
+imageCredit: "Unknown mediaeval scribe., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brendan_the_Navigator"
 lastUpdated: "2026-02-21"

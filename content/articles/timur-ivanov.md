@@ -5,7 +5,9 @@ birth: "1975-11-02"
 death: "Unknown"
 nationality: "Russia"
 occupation: ["Corrupt Official"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c9/Timur_Ivanov%2C_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Timur_Ivanov%2C_2016.jpg"
+imageCredit: "Министерство обороны Российской Федерации, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Timur_Ivanov"
 lastUpdated: "2026-02-26"

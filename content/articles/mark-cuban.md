@@ -5,7 +5,9 @@ birth: "1958-07-31"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Investor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e5/P20260518JB-0644_%283x4_cropped_on_Cuban%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:P20260518JB-0644_(3x4_cropped_on_Cuban).jpg"
+imageCredit: "The White House, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mark_Cuban"
 lastUpdated: "2026-02-21"

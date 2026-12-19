@@ -5,7 +5,9 @@ birth: "1957-10-23"
 death: "Unknown"
 nationality: "Indian"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/49/Sunil_Mittal.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sunil_Mittal.jpg"
+imageCredit: "Prime Minister's Office, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sunil_Bharti_Mittal"
 lastUpdated: "2026-02-21"

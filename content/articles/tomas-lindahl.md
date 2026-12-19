@@ -5,7 +5,9 @@ birth: "1938-01-28"
 death: "Unknown"
 nationality: "Swedish"
 occupation: ["Biochemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ac/Tomas_Lindahl_0113.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tomas_Lindahl_0113.jpg"
+imageCredit: "Holger Motzkau, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tomas_Lindahl"
 lastUpdated: "2026-02-26"

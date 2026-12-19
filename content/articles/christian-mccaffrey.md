@@ -4,6 +4,8 @@ birth: "1996-06-07"
 nationality: "American"
 occupation: ["Athlete", "NFL Running Back"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Christian_McCaffrey_2019.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChristian_McCaffrey_2019.jpg"
+imageCredit: "All-Pro Reels, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Christian_McCaffrey"
 lastUpdated: "2026-03-17"

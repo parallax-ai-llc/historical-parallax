@@ -5,7 +5,9 @@ birth: "1948-08-04"
 death: "Unknown"
 nationality: "Italian"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/Parisi_giorgio.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Parisi_giorgio.jpg"
+imageCredit: "Lorenza Parisi, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giorgio_Parisi"
 lastUpdated: "2026-02-21"

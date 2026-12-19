@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "British/Kenyan"
 occupation: ["Athlete", "Cyclist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d9/Chris_Froome_2022.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChris_Froome_2022.jpg"
+imageCredit: "Chris Froome, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chris_Froome"
 lastUpdated: "2026-02-26"

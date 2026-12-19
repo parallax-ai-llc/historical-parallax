@@ -6,6 +6,8 @@ death: "1950-01-29"
 nationality: "Indonesia"
 occupation: ["Military Commander", "National Hero", "Revolutionary Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/69/Jenderal_Sudirman.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJenderal_Sudirman.jpg"
+imageCredit: "Hardjanto, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sudirman"
 lastUpdated: "2026-01-08"

@@ -5,7 +5,9 @@ birth: "1940-01-04"
 death: "Unknown"
 nationality: "Welsh"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/Brian_Josephson%2C_March_2004.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Brian_Josephson%2C_March_2004.jpg"
+imageCredit: "Brian Josephson, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brian_Josephson"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1951-02-20"
 death: "Unknown"
 nationality: "Myanmar"
 occupation: ["Political Victim"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/Myanmar_President_Win_Myint.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Myanmar_President_Win_Myint.png"
+imageCredit: "Roman Kubanskiy (creator of composite from two sources above), CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Win_Myint"
 lastUpdated: "2026-02-26"

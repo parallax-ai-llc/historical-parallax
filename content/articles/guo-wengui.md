@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "China"
 occupation: ["Financial Criminal", "Fraudster"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Guo_Wen-gui_in_April_2017.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Guo_Wen-gui_in_April_2017.jpg"
+imageCredit: "美国之音东方拍摄, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guo_Wengui"
 lastUpdated: "2026-02-26"

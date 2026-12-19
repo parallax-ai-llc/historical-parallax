@@ -6,6 +6,8 @@ death: "1962-03-19"
 nationality: "Algeria"
 occupation: ["Colonial Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/30/Algerian_war_collage_wikipedia.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlgerian_war_collage_wikipedia.jpg"
+imageCredit: "Madame Grinderche, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Algerian_War"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1855-03-02"
 nationality: "Russia"
 occupation: ["Emperor", "Military Officer", "Autocrat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Franz_Kr%C3%BCger_-_Portrait_of_Emperor_Nicholas_I_-_WGA12289.jpg/800px-Franz_Kr%C3%BCger_-_Portrait_of_Emperor_Nicholas_I_-_WGA12289.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFranz_Kr%C3%BCger_-_Portrait_of_Emperor_Nicholas_I_-_WGA12289.jpg"
+imageCredit: "Franz Krüger, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nicholas_I_of_Russia"
 lastUpdated: "2025-12-20"

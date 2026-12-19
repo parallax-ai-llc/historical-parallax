@@ -4,6 +4,8 @@ birth: "1970-06-26"
 nationality: "American"
 occupation: ["Film Director", "Screenwriter", "Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/66/Paul_Thomas_Anderson_in_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaul_Thomas_Anderson_in_2025.jpg"
+imageCredit: "Raph_PH, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Thomas_Anderson"
 lastUpdated: "2026-03-12"

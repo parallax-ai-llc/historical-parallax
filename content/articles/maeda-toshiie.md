@@ -6,6 +6,8 @@ death: "1599-04-27"
 nationality: "Japan"
 occupation: ["Daimyo", "Military Commander", "Feudal Lord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Maeda_Toshiie.jpg/800px-Maeda_Toshiie.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMaeda_Toshiie.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maeda_Toshiie"
 lastUpdated: "2026-01-08"

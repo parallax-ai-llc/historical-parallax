@@ -5,7 +5,9 @@ birth: "1854-04-28"
 death: "1923-08-26"
 nationality: "British"
 occupation: ["Engineer", "Mathematician", "Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Hertha_Ayrton_died_1923.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hertha_Ayrton_died_1923.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hertha_Ayrton"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "2016-01-01"
 nationality: "Chinese"
 occupation: ["Historian of physics", "Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/%E5%BC%A0%E4%B8%B0%E6%AF%85.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%E5%BC%A0%E4%B8%B0%E6%AF%85.jpg"
+imageCredit: "风雪白狐, CC BY 2.5 cn"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jiao_Nianzu"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Artist", "Urban Planner", "Potter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/Unleashing_Entrepreneurial_Innovation_with_Stanford_University_Theaster_Gates.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AUnleashing_Entrepreneurial_Innovation_with_Stanford_University_Theaster_Gates.jpg"
+imageCredit: "World Economic Forum, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theaster_Gates"
 lastUpdated: "2026-02-21"

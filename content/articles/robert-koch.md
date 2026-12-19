@@ -6,6 +6,8 @@ death: "1910-05-27"
 nationality: "Germany"
 occupation: ["Physician", "Microbiologist", "Medical Researcher", "Bacteriologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/99/Robert_Koch_BeW.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_Koch_BeW.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Koch"
 lastUpdated: "2025-12-28"

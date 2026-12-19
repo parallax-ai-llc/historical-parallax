@@ -5,7 +5,9 @@ birth: "1446-01-01"
 death: "1523-02-01"
 nationality: "Italian"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Pietro_Perugino_031.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pietro_Perugino_031.jpg"
+imageCredit: "Pietro Perugino, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Perugino"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1965-09-19"
 death: "living"
 nationality: "Turkish-German"
 occupation: ["Physician", "Immunologist", "Entrepreneur"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Ugur_Sahin_v1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ugur_Sahin_v1.jpg"
+imageCredit: "BioNTech, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ugur_Sahin"
 lastUpdated: "2026-02-21"

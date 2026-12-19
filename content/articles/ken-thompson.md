@@ -6,6 +6,8 @@ death: null
 nationality: "United States"
 occupation: ["Computer Scientist", "Software Engineer", "Programmer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Ken_Thompson_and_Dennis_Ritchie--1973.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKen_Thompson_and_Dennis_Ritchie--1973.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ken_Thompson_(computer_programmer)"
 lastUpdated: "2025-12-29"

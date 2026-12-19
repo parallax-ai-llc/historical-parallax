@@ -6,6 +6,8 @@ death: "living"
 nationality: "Indian"
 occupation: ["Aerospace Engineer", "Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/90/Tessy_thomas.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATessy_thomas.png"
+imageCredit: "https://www.youtube.com/watch?v=HcuqtVXydRg, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tessy_Thomas"
 lastUpdated: "2026-02-21"

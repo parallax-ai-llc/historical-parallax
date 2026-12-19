@@ -6,6 +6,8 @@ death: "0220-01-01"
 nationality: "Roman-Carthaginian"
 occupation: ["Theologian", "Church Father", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/73/Tertullian2.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATertullian2.png"
+imageCredit: "André Thevet, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tertullian"
 lastUpdated: "2026-02-21"

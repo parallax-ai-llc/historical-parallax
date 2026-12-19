@@ -6,6 +6,8 @@ death: "1945-08-15"
 nationality: "Malaysia"
 occupation: ["War Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Awm_120461_sandakan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAwm_120461_sandakan.jpg"
+imageCredit: "Frank Albert Charles Burke, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sandakan_Death_March"
 lastUpdated: "2026-02-26"

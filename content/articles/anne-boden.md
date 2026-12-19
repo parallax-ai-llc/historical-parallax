@@ -6,7 +6,9 @@ birth: "1960-02-27"
 death: "Unknown"
 nationality: "British"
 occupation: ["Entrepreneur", "Banker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Anne-Boden-2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Anne-Boden-2.jpg"
+imageCredit: "Charlottelorimer, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anne_Boden"
 lastUpdated: "2026-12-19"

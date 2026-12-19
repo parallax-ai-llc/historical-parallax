@@ -4,7 +4,9 @@ name: "Mark Spitz"
 birth: "1950-02-10"
 nationality: "United States"
 occupation: ["Olympic Swimmer", "Motivational Speaker", "Businessman"]
-image: "https://commons.wikimedia.org/wiki/Category:Mark_Spitz"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/03/Mark_Spitz.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mark_Spitz.jpg"
+imageCredit: "Doha Stadium Plus Qatar Photograph: Vinod Divakaran (www.dohastadiumplusqatar.com), CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mark_Spitz"
 lastUpdated: "2025-12-31"

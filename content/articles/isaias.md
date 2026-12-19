@@ -5,7 +5,9 @@ birth: "1946-02-02"
 death: "Unknown"
 nationality: "Eritrea"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/Jesaja_%28Michelangelo%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jesaja_(Michelangelo).jpg"
+imageCredit: "Michelangelo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Isaias"
 lastUpdated: "2026-02-26"

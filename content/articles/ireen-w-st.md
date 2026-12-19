@@ -5,7 +5,9 @@ birth: "1986-04-01"
 death: "Unknown"
 nationality: "Dutch"
 occupation: ["Athlete", "Olympic Champion", "Speed Skater"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cf/Ireen_W%C3%BCst_%28NED%29_2013.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ireen_W%C3%BCst_(NED)_2013.jpg"
+imageCredit: "Jladage, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ireen_W%C3%BCst"
 lastUpdated: "2026-02-26"

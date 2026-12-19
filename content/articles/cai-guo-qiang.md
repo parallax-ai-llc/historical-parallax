@@ -5,7 +5,9 @@ birth: "1957-12-08"
 death: "Unknown"
 nationality: "Chinese"
 occupation: ["Painter", "Installation Artist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/96/CaiGuoQiangSpeakingOct10.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:CaiGuoQiangSpeakingOct10.jpg"
+imageCredit: "Ed Schipul, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cai_Guo-Qiang"
 lastUpdated: "2026-02-21"

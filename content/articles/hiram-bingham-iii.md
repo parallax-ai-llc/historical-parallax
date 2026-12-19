@@ -6,6 +6,8 @@ death: "1956-06-06"
 nationality: "United States"
 occupation: ["Explorer", "Academic", "Politician", "U.S. Senator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Senator_Hiram_Bingham_of_Conn.%2C_%281-9-25%29_LCCN2016839105_%283x4a%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASenator_Hiram_Bingham_of_Conn.%2C_(1-9-25)_LCCN2016839105_(3x4a).jpg"
+imageCredit: "National Photo Company Collection, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hiram_Bingham_III"
 lastUpdated: "2026-12-19"

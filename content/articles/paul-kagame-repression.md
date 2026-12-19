@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Rwanda"
 occupation: ["Authoritarian Case"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/Paul_Kagame_2024_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaul_Kagame_2024_(cropped).jpg"
+imageCredit: "Saeima, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Kagame_Repression"
 lastUpdated: "2026-02-26"

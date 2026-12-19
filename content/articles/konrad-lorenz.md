@@ -6,6 +6,8 @@ death: "1989-02-27"
 nationality: "Austrian"
 occupation: ["Zoologist", "Ethologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Konrad_Lorenz.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKonrad_Lorenz.JPG"
+imageCredit: "Max Planck Gesellschaft (Eurobas), CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Konrad_Lorenz"
 lastUpdated: "2026-02-21"

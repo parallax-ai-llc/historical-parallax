@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Climatologist", "Geophysicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Michael_Mann_in_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMichael_Mann_in_2023.jpg"
+imageCredit: "Raph_PH, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michael_Mann"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1843-07-07"
 death: "1926-01-21"
 nationality: "Italian"
 occupation: ["Physician", "Neuroscientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Camillo_Golgi_nobel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Camillo_Golgi_nobel.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Camillo_Golgi"
 lastUpdated: "2026-02-21"

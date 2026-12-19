@@ -5,7 +5,9 @@ birth: "1863-12-07"
 death: "1914-09-28"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/12/Richard_Warren_Sears.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Richard_Warren_Sears.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Warren_Sears"
 lastUpdated: "2026-02-21"

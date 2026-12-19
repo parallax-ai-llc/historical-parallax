@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japan"
 occupation: ["Corruption Scandal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/de/HK_Truck_Tail_board_of_Transport_Communication_SAGAWA_1_a.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHK_Truck_Tail_board_of_Transport_Communication_SAGAWA_1_a.jpg"
+imageCredit: "Midloa, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sagawa_Express_Scandal"
 lastUpdated: "2026-02-26"

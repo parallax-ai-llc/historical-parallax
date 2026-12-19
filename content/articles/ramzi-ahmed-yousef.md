@@ -5,7 +5,9 @@ birth: "1968-04-27"
 death: "Unknown"
 nationality: "Pakistan"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/91/Ramzi_Yousef_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ramzi_Yousef_(cropped).jpg"
+imageCredit: "U.S. government, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ramzi_Ahmed_Yousef"
 lastUpdated: "2026-02-26"

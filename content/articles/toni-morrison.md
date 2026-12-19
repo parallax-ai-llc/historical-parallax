@@ -6,6 +6,8 @@ death: "2019-08-05"
 nationality: "United States"
 occupation: ["Novelist", "Editor", "Professor", "Literary Critic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Toni_Morrison.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AToni_Morrison.jpg"
+imageCredit: "John Mathew Smith (celebrity-photos.com), CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Toni_Morrison"
 lastUpdated: "2025-12-30"

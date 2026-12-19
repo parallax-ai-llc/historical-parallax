@@ -7,6 +7,8 @@ death: "N/A"
 nationality: "France"
 occupation: ["Rogue Trader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5d/2015_popfinance_crowdfunding_221.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2015_popfinance_crowdfunding_221.jpg"
+imageCredit: "Max malafosse, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Kerviel"
 lastUpdated: "2026-12-19"

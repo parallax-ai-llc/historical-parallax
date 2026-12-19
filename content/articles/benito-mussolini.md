@@ -6,6 +6,8 @@ death: "1945-04-28"
 nationality: "Italy"
 occupation: ["Politician", "Journalist", "Dictator", "Revolutionary Socialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Benito_Mussolini_and_Adolf_Hitler.jpg/440px-Benito_Mussolini_and_Adolf_Hitler.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABenito_Mussolini_and_Adolf_Hitler.jpg"
+imageCredit: "Muzej Revolucije Narodnosti Jugoslavije, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Benito_Mussolini"
 lastUpdated: "2025-12-21"

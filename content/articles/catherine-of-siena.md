@@ -5,7 +5,9 @@ birth: "1347-03-25"
 death: "1380-04-29"
 nationality: "Italian"
 occupation: ["Mystic", "Theologian", "Doctor of the Church"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a0/Giovanni_Battista_Tiepolo_096.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Tiepolo_096.jpg"
+imageCredit: "Giovanni Battista Tiepolo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Catherine_of_Siena"
 lastUpdated: "2026-02-21"

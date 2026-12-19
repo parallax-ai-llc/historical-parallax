@@ -5,7 +5,9 @@ birth: "1937-03-04"
 death: "2003-09-25"
 nationality: "Russian"
 occupation: ["Explorer", "Television Presenter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/66/%D0%A1%D0%B5%D0%BD%D0%BA%D0%B5%D0%B2%D0%B8%D1%87_%D0%9A%D0%BE%D0%BB%D0%BE%D1%82%D0%B8%D0%BB%D0%BE_%D0%A5%D0%B5%D0%B9%D0%B5%D1%80%D0%B4%D0%B0%D0%BB.JPEG"
+imageSource: "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B5%D0%BD%D0%BA%D0%B5%D0%B2%D0%B8%D1%87_%D0%9A%D0%BE%D0%BB%D0%BE%D1%82%D0%B8%D0%BB%D0%BE_%D0%A5%D0%B5%D0%B9%D0%B5%D1%80%D0%B4%D0%B0%D0%BB.JPEG"
+imageCredit: "Леонид Григорьевич, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yuri_Senkevich"
 lastUpdated: "2026-02-21"

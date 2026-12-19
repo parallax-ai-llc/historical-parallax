@@ -5,7 +5,9 @@ birth: "1993-01-01"
 death: "Unknown"
 nationality: "Brazil"
 occupation: ["Criminal Organization"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/70/Flag_of_Yin_and_Yang.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Flag_of_Yin_and_Yang.png"
+imageCredit: "ChaowanGov, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Primeiro_Comando_da_Capital"
 lastUpdated: "2026-02-26"

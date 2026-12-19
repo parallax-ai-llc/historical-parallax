@@ -5,7 +5,9 @@ birth: "1946-03-25"
 death: "1995-12-03"
 nationality: "United States"
 occupation: ["Serial Killer", "Deputy Sheriff"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/df/Gerard_John_Schaefer.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gerard_John_Schaefer.jpg"
+imageCredit: "possibly Fort Lauderdale Police Department, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gerard_John_Schaefer"
 lastUpdated: "2026-02-21"

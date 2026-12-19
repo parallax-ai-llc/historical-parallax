@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Architect", "Humanitarian engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Shigeru_Ban.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShigeru_Ban.jpg"
+imageCredit: "準建築人手札網站, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shigeru_Ban"
 lastUpdated: "2026-02-21"

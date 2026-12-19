@@ -7,6 +7,8 @@ coordinates: [13.4050, 52.5200]
 category: ["Economic Crisis", "Inflation", "Germany", "Interwar"]
 outcome: "Currency became worthless (4.2 trillion Marks = $1); Destroyed middle class; Paved way for Hitler"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Bundesarchiv_Bild_102-00104%2C_Inflation%2C_Tapezieren_mit_Geldscheinen.jpg/800px-Bundesarchiv_Bild_102-00104%2C_Inflation%2C_Tapezieren_mit_Geldscheinen.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_102-00104%2C_Inflation%2C_Tapezieren_mit_Geldscheinen.jpg"
+imageCredit: "Pahl, Georg, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hyperinflation_in_the_Weimar_Republic"
 lastUpdated: "2025-12-23"

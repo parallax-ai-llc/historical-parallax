@@ -6,6 +6,8 @@ death: "1600-11-06"
 nationality: "Japan"
 occupation: ["Daimyo", "Military Commander", "Christian Convert", "Diplomat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Konishi_Yukinaga.jpg/440px-Konishi_Yukinaga.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKonishi_Yukinaga.jpg"
+imageCredit: "Utagawa Yoshiiku, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Konishi_Yukinaga"
 lastUpdated: "2026-01-08"

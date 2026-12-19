@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Russia / Germany / United States"
 occupation: ["Con Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/AnnaDelvey-byPhilipRomano.jpg/3840px-AnnaDelvey-byPhilipRomano.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnnaDelvey-byPhilipRomano.jpg"
+imageCredit: "PhilipRomanoPhoto, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anna_Sorokin"
 lastUpdated: "2026-02-26"

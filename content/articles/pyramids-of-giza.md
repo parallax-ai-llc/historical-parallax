@@ -7,6 +7,9 @@ type: "Monumental tombs"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giza_pyramid_complex"
 lastUpdated: "2025-12-22"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Pyramids_of_the_Giza_Necropolis.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg"
+imageCredit: "KennyOMG, CC BY-SA 4.0"
 ---
 
 ## Summary

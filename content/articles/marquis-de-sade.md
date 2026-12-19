@@ -5,7 +5,9 @@ birth: "1740-06-02"
 death: "1814-12-02"
 nationality: "France"
 occupation: ["Criminal", "Sexual Predator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/20/Marquis_de_sade.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marquis_de_sade.jpg"
+imageCredit: "Charles-Amédée-Philippe van Loo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marquis_de_Sade"
 lastUpdated: "2026-02-26"

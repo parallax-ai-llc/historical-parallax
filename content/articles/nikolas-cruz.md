@@ -5,7 +5,9 @@ birth: "1998-09-24"
 death: "N/A (Imprisoned)"
 nationality: "United States"
 occupation: ["Mass Murderer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Parkland_Shooting.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Parkland_Shooting.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stoneman_Douglas_High_School_shooting"
 lastUpdated: "2026-02-26"

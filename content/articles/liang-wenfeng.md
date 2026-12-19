@@ -5,6 +5,8 @@ birth: "1985"
 nationality: "China"
 occupation: ["Entrepreneur", "Hedge Fund Manager", "AI Executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/48/%E6%A2%81%E6%96%87%E9%8B%92_Liang_WenFeng.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%E6%A2%81%E6%96%87%E9%8B%92_Liang_WenFeng.png"
+imageCredit: "中国新闻社, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Liang_Wenfeng"
 lastUpdated: "2026-12-19"

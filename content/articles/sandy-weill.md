@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Banker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/00/Sanford_Weill_2_Shankbone_Metropolitan_Opera_2009.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASanford_Weill_2_Shankbone_Metropolitan_Opera_2009.jpg"
+imageCredit: "David Shankbone, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sandy_Weill"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: null
 nationality: "Australia"
 occupation: ["Politician", "Prime Minister", "Marketing Executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/43/Scott_Morrison_2014_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AScott_Morrison_2014_(cropped).jpg"
+imageCredit: "Kristy Robinson / Commonwealth of Australia, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Scott_Morrison"
 lastUpdated: "2025-12-25"

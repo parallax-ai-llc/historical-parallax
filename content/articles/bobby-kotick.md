@@ -5,7 +5,9 @@ birth: "1963-09-09"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Gaming Executive"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/81/Bobby_Kotick_executive_photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bobby_Kotick_executive_photo.jpg"
+imageCredit: "Steven Simko, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bobby_Kotick"
 lastUpdated: "2026-02-21"

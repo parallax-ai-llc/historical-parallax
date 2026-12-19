@@ -6,6 +6,8 @@ death: "1997-07-02"
 nationality: "Thailand"
 occupation: ["Historical Event", "Economic Crisis", "Financial"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Asienkrise.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAsienkrise.svg"
+imageCredit: "Max Roser, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Asian_Financial_Crisis_Thailand"
 lastUpdated: "2026-02-21"

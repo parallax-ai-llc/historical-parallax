@@ -6,6 +6,8 @@ death: "1874-02-17"
 nationality: "Belgian"
 occupation: ["Mathematician", "Astronomer", "Statistician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/68/Adolphe_Qu%C3%A9telet_by_Joseph-Arnold_Demannez.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAdolphe_Qu%C3%A9telet_by_Joseph-Arnold_Demannez.jpg"
+imageCredit: "Joseph-Arnold Demannez, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adolphe_Quetelet"
 lastUpdated: "2026-02-21"

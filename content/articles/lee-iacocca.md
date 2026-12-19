@@ -6,6 +6,8 @@ death: "2019-07-02"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/44/Lee_Iacocca_1972.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALee_Iacocca_1972.jpg"
+imageCredit: "João Tavares de Medeiros (government press official), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Iacocca"
 lastUpdated: "2026-02-21"

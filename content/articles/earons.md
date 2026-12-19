@@ -6,6 +6,8 @@ death: "1986-01-01"
 nationality: "United States"
 occupation: ["Criminal Case"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Joseph_DeAngelo_mugshot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJoseph_DeAngelo_mugshot.jpg"
+imageCredit: "Sacramento Sheriff, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/EARONS"
 lastUpdated: "2026-02-26"

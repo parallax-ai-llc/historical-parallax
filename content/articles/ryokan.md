@@ -6,6 +6,8 @@ death: "1831-02-18"
 nationality: "Japanese"
 occupation: ["Poet", "Monk", "Hermit"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/27/Tamatsukuri_onsen_yado02s3648.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATamatsukuri_onsen_yado02s3648.jpg"
+imageCredit: "663highland, CC BY 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ryokan"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1948-12-23"
 nationality: "Japan"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Seishiro_Itagaki_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASeishiro_Itagaki_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Seishir%C5%8D_Itagaki"
 lastUpdated: "2026-02-26"

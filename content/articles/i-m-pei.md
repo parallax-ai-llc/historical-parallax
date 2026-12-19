@@ -8,6 +8,9 @@ occupation: ["Architect"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/I._M._Pei"
 lastUpdated: "2026-12-19"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/39/Itzhak_Perlman_with_I.M._Pei%2C_architect%2C_looking_at_model_of_NYC_Convention_Center_%2803124v%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Itzhak_Perlman_with_I.M._Pei%2C_architect%2C_looking_at_model_of_NYC_Convention_Center_(03124v)_(cropped).jpg"
+imageCredit: "Bernard Gotfryd, Public domain"
 ---
 
 ## Summary

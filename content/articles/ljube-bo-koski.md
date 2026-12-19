@@ -5,7 +5,9 @@ birth: "1960-10-08"
 death: "Unknown"
 nationality: "North Macedonia"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/17/Ljube-slika.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ljube-slika.jpg"
+imageCredit: "Bjankuloski06 at Macedonian Wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ljube_Bo%C5%A1koski"
 lastUpdated: "2026-02-26"

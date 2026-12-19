@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Pakistan"
 occupation: ["Terrorist Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Flag_of_Lashkar-e-Jhangvi.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFlag_of_Lashkar-e-Jhangvi.svg"
+imageCredit: "MrPenguin20, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lashkar-e-Jhangvi_Leaders"
 lastUpdated: "2026-02-26"

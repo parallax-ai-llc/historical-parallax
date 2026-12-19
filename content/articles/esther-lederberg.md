@@ -5,7 +5,9 @@ birth: "1922-12-18"
 death: "2006-11-11"
 nationality: "American"
 occupation: ["Microbiologist", "Geneticist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/15/Esther_Lab.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Esther_Lab.jpg"
+imageCredit: "Esther M. Zimmer Lederberg, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Esther_Lederberg"
 lastUpdated: "2026-02-21"

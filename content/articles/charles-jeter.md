@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Kidnapper"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d8/CJeter.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACJeter.jpg"
+imageCredit: "State of North Carolina, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Jeter"
 lastUpdated: "2026-02-26"

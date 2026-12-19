@@ -5,7 +5,9 @@ birth: "1978-09-17"
 death: "1978-09-17"
 nationality: "United States"
 occupation: ["Historical Event", "Treaty", "Peace Agreement"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Close_up_of_Menahem_Begin%2C_Jimmy_Carter_and_Anwar_Sadat_at_Camp_David.%2C_09-07-1978_-_NARA_-_181133.tif"
+imageSource: "https://commons.wikimedia.org/wiki/File:Close_up_of_Menahem_Begin%2C_Jimmy_Carter_and_Anwar_Sadat_at_Camp_David.%2C_09-07-1978_-_NARA_-_181133.tif"
+imageCredit: "Unknown authorUnknown author or not provided, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Camp_David_Accords"
 lastUpdated: "2026-02-21"

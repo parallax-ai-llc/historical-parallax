@@ -6,6 +6,8 @@ death: "1971-07-06"
 nationality: "United States"
 occupation: ["Jazz Musician", "Trumpeter", "Singer", "Composer", "Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Louis_Armstrong_restored.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALouis_Armstrong_restored.jpg"
+imageCredit: "World-Telegram staff photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Louis_Armstrong"
 lastUpdated: "2025-12-31"

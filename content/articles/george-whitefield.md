@@ -5,7 +5,9 @@ birth: "1714-12-16"
 death: "1770-09-30"
 nationality: "English-American"
 occupation: ["Evangelist", "Preacher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Robert_Hunter_%28c.1715-1720-c.1803%29_%28possibly%29_-_Reverend_George_Whitefield_%281714%E2%80%931770%29%2C_MA_-_72_-_Mansfield_College.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Robert_Hunter_(c.1715-1720-c.1803)_(possibly)_-_Reverend_George_Whitefield_(1714%E2%80%931770)%2C_MA_-_72_-_Mansfield_College.jpg"
+imageCredit: "Robert Hunter, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Whitefield"
 lastUpdated: "2026-02-21"

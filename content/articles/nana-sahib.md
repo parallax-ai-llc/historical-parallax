@@ -5,7 +5,9 @@ birth: "1824-06-19"
 death: "1859-01-01"
 nationality: "India"
 occupation: ["Historical Criminal", "Rebel"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Nana_sahib.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nana_sahib.png"
+imageCredit: "Charles Forjett, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nana_Sahib"
 lastUpdated: "2026-02-26"

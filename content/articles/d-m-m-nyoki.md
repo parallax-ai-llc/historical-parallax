@@ -6,6 +6,8 @@ death: "1620-01-01"
 nationality: "Hungary"
 occupation: ["Bandit"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/M%C3%A1nyoki_%C3%81d%C3%A1m_selfportrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AM%C3%A1nyoki_%C3%81d%C3%A1m_selfportrait.jpg"
+imageCredit: "Ádám Mányoki, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/%C3%81d%C3%A1m_M%C3%A1nyoki"
 lastUpdated: "2026-02-26"

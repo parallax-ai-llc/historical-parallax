@@ -6,6 +6,8 @@ death: "1494-08-11"
 nationality: "German-Flemish"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/Hans_Memling_-_Self-portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHans_Memling_-_Self-portrait.jpg"
+imageCredit: "Hans Memling, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hans_Memling"
 lastUpdated: "2026-02-21"

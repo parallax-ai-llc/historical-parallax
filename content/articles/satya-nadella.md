@@ -5,6 +5,8 @@ birth: "1967-08-19"
 nationality: "India"
 occupation: ["Business Executive", "Technology Leader", "Chief Executive Officer", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/78/MS-Exec-Nadella-Satya-2017-08-31-22_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMS-Exec-Nadella-Satya-2017-08-31-22_(cropped).jpg"
+imageCredit: "Brian Smale and Microsoft, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Satya_Nadella"
 lastUpdated: "2026-12-19"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Institution"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/04/WHINSEC-Seal.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWHINSEC-Seal.png"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/School_of_the_Americas"
 lastUpdated: "2026-02-26"

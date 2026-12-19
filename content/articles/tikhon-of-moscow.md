@@ -5,7 +5,9 @@ birth: "1865-01-31"
 death: "1925-04-07"
 nationality: "Russian"
 occupation: ["Patriarch", "Confessor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Tikhon_of_Moscow.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tikhon_of_Moscow.jpg"
+imageCredit: "Michael Goltz, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tikhon_of_Moscow"
 lastUpdated: "2026-02-21"

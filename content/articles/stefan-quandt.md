@@ -5,7 +5,9 @@ birth: "1966-05-09"
 death: "Unknown"
 nationality: "German"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fb/Blickachsen-10-Eroeffnung-Stefan-Quandt-2015-HG-789_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Blickachsen-10-Eroeffnung-Stefan-Quandt-2015-HG-789_(cropped).jpg"
+imageCredit: "Simsalabimbam, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stefan_Quandt"
 lastUpdated: "2026-02-21"

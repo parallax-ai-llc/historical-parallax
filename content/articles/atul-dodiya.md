@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indian"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2d/Atul_Dodiya.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAtul_Dodiya.jpg"
+imageCredit: "सुहास बहुळकर, दीपक घारे, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Atul_Dodiya"
 lastUpdated: "2026-02-21"

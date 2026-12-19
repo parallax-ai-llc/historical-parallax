@@ -6,6 +6,8 @@ death: "1309-01-04"
 nationality: "Italian"
 occupation: ["Mystic", "Franciscan Tertiary"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Angela_of_Foligno_1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAngela_of_Foligno_1.jpg"
+imageCredit: "XVIIth century print, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Angela_of_Foligno"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1848-03-29"
 nationality: "United States"
 occupation: ["Businessman", "Fur Trader", "Real Estate Mogul", "Merchant", "Investor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/John_Wesley_Jarvis_-_John_Jacob_Astor_-_Google_Art_Project.jpg/800px-John_Wesley_Jarvis_-_John_Jacob_Astor_-_Google_Art_Project.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Wesley_Jarvis_-_John_Jacob_Astor_-_Google_Art_Project.jpg"
+imageCredit: "John Wesley Jarvis, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Jacob_Astor"
 lastUpdated: "2025-12-31"

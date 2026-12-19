@@ -6,6 +6,8 @@ death: "1014-01-01"
 nationality: "Japan"
 occupation: ["Novelist", "Poet", "Lady-in-Waiting"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Murasaki_Shikibu_Nikki_Gotoh1_detail.JPG/800px-Murasaki_Shikibu_Nikki_Gotoh1_detail.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMurasaki_Shikibu_Nikki_Gotoh1_detail.JPG"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Murasaki_Shikibu"
 lastUpdated: "2026-01-07"

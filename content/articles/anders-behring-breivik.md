@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Norway"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Sketch_of_Breivik.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASketch_of_Breivik.png"
+imageCredit: "Lukepryke, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anders_Behring_Breivik"
 lastUpdated: "2026-02-26"

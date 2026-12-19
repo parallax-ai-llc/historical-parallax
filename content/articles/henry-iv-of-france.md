@@ -6,6 +6,8 @@ death: "1610-05-14"
 nationality: "France"
 occupation: ["King of France", "King of Navarre", "Military Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Frans_Pourbus_d._J._002.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFrans_Pourbus_d._J._002.jpg"
+imageCredit: "Workshop of Frans Pourbus the Younger, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_IV_of_France"
 lastUpdated: "2025-12-21"

@@ -6,6 +6,8 @@ death: "living"
 nationality: "Chinese-Canadian"
 occupation: ["Geneticist", "Molecular Biologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/db/Professor_Lap-Chee_Tsui.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AProfessor_Lap-Chee_Tsui.jpg"
+imageCredit: "Joi Ito, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lap-Chee_Tsui"
 lastUpdated: "2026-02-21"

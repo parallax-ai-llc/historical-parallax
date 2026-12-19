@@ -6,6 +6,8 @@ death: "1696-04-22"
 nationality: "Chinese"
 occupation: ["Admiral", "Military Commander", "Governor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Generaal_Shi_Lang_met_een_gezelschap_hoogwaardigheidsbekleders_bij_een_waterput_aan_zee.jpg/282px-Generaal_Shi_Lang_met_een_gezelschap_hoogwaardigheidsbekleders_bij_een_waterput_aan_zee.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGeneraal_Shi_Lang_met_een_gezelschap_hoogwaardigheidsbekleders_bij_een_waterput_aan_zee.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shi_Lang"
 lastUpdated: "2026-01-08"

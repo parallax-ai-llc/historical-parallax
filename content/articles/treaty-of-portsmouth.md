@@ -5,7 +5,9 @@ birth: "1905-09-05"
 death: "1905-09-05"
 nationality: "United States"
 occupation: ["Historical Event", "Treaty", "Diplomacy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/92/Japan_Russia_Treaty_of_Peace_5_September_1905.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Japan_Russia_Treaty_of_Peace_5_September_1905.jpg"
+imageCredit: "World Imaging, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treaty_of_Portsmouth"
 lastUpdated: "2026-02-21"

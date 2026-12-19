@@ -5,7 +5,9 @@ birth: "-375-01-01"
 death: "-356-01-01"
 nationality: "Greece"
 occupation: ["Arsonist", "Historical Figure"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/00/Portrait_of_Herostratos_%28Rijkmuseum%2C_Amsterdam%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portrait_of_Herostratos_(Rijkmuseum%2C_Amsterdam).jpg"
+imageCredit: "Rijksmuseum, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Herostratus"
 lastUpdated: "2026-02-26"

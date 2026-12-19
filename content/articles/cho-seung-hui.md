@@ -6,6 +6,8 @@ death: "2007-04-16"
 nationality: "South Korea / US"
 occupation: ["Mass Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/VT_April_16_memorial_closeup.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVT_April_16_memorial_closeup.jpg"
+imageCredit: "User:B, CC BY-SA 4.0"
 socialLinks:
   wikipedia: ""
 lastUpdated: "2026-02-26"

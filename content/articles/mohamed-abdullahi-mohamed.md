@@ -5,7 +5,9 @@ birth: "1962-03-11"
 death: "Unknown"
 nationality: "Somalia"
 occupation: ["Controversial Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/His_Excellency_President_Mohamed_Abdullahi_Mohamed_Farmaajo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:His_Excellency_President_Mohamed_Abdullahi_Mohamed_Farmaajo.jpg"
+imageCredit: "Villa Somalia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mohamed_Abdullahi_Mohamed"
 lastUpdated: "2026-02-26"

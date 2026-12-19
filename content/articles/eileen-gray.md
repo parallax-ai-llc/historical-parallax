@@ -6,6 +6,8 @@ death: "1976-10-31"
 nationality: "Irish-French"
 occupation: ["Designer", "Architect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/60/Eileen_Gray.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEileen_Gray.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eileen_Gray"
 lastUpdated: "2026-02-21"

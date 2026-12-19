@@ -6,6 +6,9 @@ occupation: ["Stand-up Comedian", "Actor", "Television Host"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bert_Kreischer"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Bert_kreischer_%2852703154941%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bert_kreischer_(52703154941)_(cropped).jpg"
+imageCredit: "Zach Catanzareti Photo, CC BY 2.0"
 ---
 
 ## Summary

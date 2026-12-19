@@ -6,6 +6,8 @@ death: "1957-10-24"
 nationality: "French"
 occupation: ["Entrepreneur", "Fashion Designer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Christian_Dior_1954.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChristian_Dior_1954.jpg"
+imageCredit: "投稿者によるスキャン, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Christian_Dior"
 lastUpdated: "2026-02-21"

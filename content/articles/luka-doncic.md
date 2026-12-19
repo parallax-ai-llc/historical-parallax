@@ -6,6 +6,9 @@ occupation: ["Basketball Player", "Athlete", "Point Guard"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luka_Don%C4%8Di%C4%87"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Luka_Don%C4%8Di%C4%87_and_Marines%2C_2026_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Luka_Don%C4%8Di%C4%87_and_Marines%2C_2026_(cropped).jpg"
+imageCredit: "U.S. Embassy Ljubljana, Public domain"
 ---
 
 ## Summary

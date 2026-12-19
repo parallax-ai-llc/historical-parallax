@@ -5,7 +5,9 @@ birth: "1979-11-09"
 death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Fraudster"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bb/Flashcrash-2010.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Flashcrash-2010.png"
+imageCredit: "CNN, PM3, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Navinder_Sarao"
 lastUpdated: "2026-02-26"

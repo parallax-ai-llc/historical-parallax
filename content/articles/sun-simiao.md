@@ -5,7 +5,9 @@ birth: "0581-01-01"
 death: "0682-01-01"
 nationality: "Chinese"
 occupation: ["Physician", "Pharmacologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Chinese_woodcut%2C_Famous_medical_figures%3B_Sun_Simiao_Wellcome_L0039324.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chinese_woodcut%2C_Famous_medical_figures%3B_Sun_Simiao_Wellcome_L0039324.jpg"
+imageCredit: "Gan Bozong (Tang period, 618-907), CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sun_Simiao"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Graphic Designer", "Art Director"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Kenya_hara.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKenya_hara.jpg"
+imageCredit: "OpenCU, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kenya_Hara"
 lastUpdated: "2026-02-21"

@@ -5,6 +5,8 @@ birth: "1992-07-17"
 nationality: "France"
 occupation: ["Entrepreneur", "Computer Scientist", "Business Executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/27/Arthur_Mensch.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Arthur_Mensch.png"
+imageCredit: "Jan2342342423, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arthur_Mensch"
 lastUpdated: "2026-12-19"

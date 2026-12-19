@@ -5,7 +5,9 @@ birth: "1630-01-01"
 death: "1669-01-01"
 nationality: "France"
 occupation: ["Pirate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/55/Francoislollonais.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Francoislollonais.JPG"
+imageCredit: "Unknown, book by Alexandre Olivier Exquemelin, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fran%C3%A7ois_l'Olonnais"
 aliases: ["fran-ois-l-olonnais"]

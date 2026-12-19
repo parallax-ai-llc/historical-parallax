@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Rwanda"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Images_of_war_23-25_from_Gaza%2C_by_Jaber_Badwen%2C_IMG_6185.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AImages_of_war_23-25_from_Gaza%2C_by_Jaber_Badwen%2C_IMG_6185.jpg"
+imageCredit: "Jaber Jehad Badwan, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rwandan_Genocide_Verdicts"
 lastUpdated: "2026-02-26"

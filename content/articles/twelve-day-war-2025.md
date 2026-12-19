@@ -6,6 +6,8 @@ death: "2025-06-24"
 nationality: "Iran / Israel"
 occupation: ["Armed Conflict", "Air War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/44/Israeli_Air_Force_fighter_jets_on_their_way_to_attack_Iran%2C_June_2025._II.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIsraeli_Air_Force_fighter_jets_on_their_way_to_attack_Iran%2C_June_2025._II.jpg"
+imageCredit: "IDF Spokesperson's Unit photographer, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Twelve-Day_War"
 lastUpdated: "2026-10-02"

@@ -6,6 +6,8 @@ death: "1985-10-10"
 nationality: "United States"
 occupation: ["Actor", "Director", "Producer", "Writer", "Radio Broadcaster"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Orson_Welles_1937.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOrson_Welles_1937.jpg"
+imageCredit: "Carl Van Vechten, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Orson_Welles"
 lastUpdated: "2025-12-31"

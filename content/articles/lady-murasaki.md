@@ -6,6 +6,8 @@ death: "1014-01-01"
 nationality: "Japan"
 occupation: ["Novelist", "Poet", "Lady-in-Waiting", "Court Attendant"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Portrait_of_Murasaki_Shikibu.jpg/400px-Portrait_of_Murasaki_Shikibu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_Murasaki_Shikibu.jpg"
+imageCredit: "Kanō Takanobu, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Murasaki_Shikibu"
 lastUpdated: "2026-01-07"

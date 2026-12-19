@@ -5,7 +5,9 @@ birth: "1969-08-07"
 death: "Unknown"
 nationality: "Bosnia and Herzegovina"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1a/Goran_Jelisi%C4%87_committing_murder.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Goran_Jelisi%C4%87_committing_murder.jpg"
+imageCredit: "Barbara Matejčić, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Goran_Jelisi%C4%87"
 lastUpdated: "2026-02-26"

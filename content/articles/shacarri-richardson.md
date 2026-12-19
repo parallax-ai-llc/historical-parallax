@@ -4,6 +4,8 @@ birth: "2000-03-25"
 nationality: "American"
 occupation: ["Sprinter", "Athlete"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2d/Sha%27Carri_Richardson_Budapest_2023_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASha'Carri_Richardson_Budapest_2023_(cropped).jpg"
+imageCredit: "Erik van Leeuwen, attribution: Erik van Leeuwen (bron: Wikipedia)., GFDL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sha%27Carri_Richardson"
 lastUpdated: "2026-03-12"

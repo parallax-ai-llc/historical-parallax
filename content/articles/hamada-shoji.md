@@ -6,6 +6,8 @@ death: "1978-01-05"
 nationality: "Japanese"
 occupation: ["Potter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Sh%C5%8Dji_Hamada.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASh%C5%8Dji_Hamada.png"
+imageCredit: "Unidentified (Ensian published by University of Michigan), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hamada_Shoji"
 lastUpdated: "2026-02-21"

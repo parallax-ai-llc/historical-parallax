@@ -5,6 +5,8 @@ death: "1978-05-26"
 nationality: "Russian-British"
 occupation: ["Ballet Dancer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Tamara_Karsavina_as_Armide_in_Pavillon_d_Armide_1911.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATamara_Karsavina_as_Armide_in_Pavillon_d_Armide_1911.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tamara_Karsavina"
 lastUpdated: "2026-03-12"

@@ -7,6 +7,9 @@ occupation: ["Economist", "Philosopher"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ludwig_von_Mises"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Ludwig_von_Mises_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ludwig_von_Mises_(3x4_cropped).jpg"
+imageCredit: "Ludwig von Mises Institute, CC BY-SA 3.0"
 ---
 
 ## Summary

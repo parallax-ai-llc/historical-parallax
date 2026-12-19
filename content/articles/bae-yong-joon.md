@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Actor", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Bae_Yong_Joon.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABae_Yong_Joon.jpg"
+imageCredit: "skinnylawyer, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bae_Yong-joon"
 lastUpdated: "2026-02-21"

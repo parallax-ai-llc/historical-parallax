@@ -6,6 +6,8 @@ death: "1903-02-26"
 nationality: "United States"
 occupation: ["Inventor", "Businessman", "Physician (non-practising)"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a0/Richard_Jordan_Gatling_-_Brady-Handy.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARichard_Jordan_Gatling_-_Brady-Handy.jpg"
+imageCredit: "Mathew Benjamin Brady / Levin Corbin Handy, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Jordan_Gatling"
 lastUpdated: "2026-12-19"

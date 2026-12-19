@@ -6,6 +6,8 @@ death: "2022-06-25"
 nationality: "American"
 occupation: ["Painter", "Sculptor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Sam_Gilliam_Art_in_Embassies_Medals_2015.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASam_Gilliam_Art_in_Embassies_Medals_2015.png"
+imageCredit: "Art In Embassies, U.S. State Department (ARTinEmbassies on YouTube), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sam_Gilliam"
 lastUpdated: "2026-02-21"

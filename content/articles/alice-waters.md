@@ -6,6 +6,9 @@ occupation: ["Chef", "Restaurateur", "Food Activist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alice_Waters"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/54/Alice_Waters_2014_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alice_Waters_2014_(cropped).jpg"
+imageCredit: "usbotschaftberlin, Public domain"
 ---
 
 ## Summary

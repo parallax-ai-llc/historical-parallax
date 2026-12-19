@@ -5,6 +5,8 @@ birth: "1937-09-10"
 nationality: "American"
 occupation: ["Geographer", "Physiologist", "Ornithologist", "Historian", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/79/Jared_Diamond_author_academic.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJared_Diamond_author_academic.jpg"
+imageCredit: "Kenneth Zirkel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jared_Diamond"
 lastUpdated: "2026-12-19"

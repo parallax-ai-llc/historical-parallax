@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Sumer (Uruk)"
 occupation: ["King of Uruk", "Legendary Hero"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/Hero_lion_Dur-Sharrukin_Louvre_AO19862.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHero_lion_Dur-Sharrukin_Louvre_AO19862.jpg"
+imageCredit: "Unknown artistUnknown artist, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gilgamesh"
 lastUpdated: "2026-12-19"

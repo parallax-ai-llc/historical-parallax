@@ -5,7 +5,9 @@ birth: "1930-01-23"
 death: "2017-03-17"
 nationality: "Saint Lucian"
 occupation: ["Poet", "Playwright"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/af/Derek_Walcott.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Derek_Walcott.jpg"
+imageCredit: "Bert Nienhuis, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Derek_Walcott"
 lastUpdated: "2026-02-21"

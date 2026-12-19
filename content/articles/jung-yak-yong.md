@@ -6,6 +6,8 @@ death: "1836-02-22"
 nationality: "Korea"
 occupation: ["Scholar", "Philosopher", "Reformer", "Scientist", "Administrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Dasan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADasan.jpg"
+imageCredit: "Omer Shah, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jeong_Yak-yong"
 lastUpdated: "2025-12-31"

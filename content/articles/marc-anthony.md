@@ -6,6 +6,9 @@ occupation: ["Singer", "Actor", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marc_Anthony"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/66/Interview_with_Marc_Anthony_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Interview_with_Marc_Anthony_(cropped).png"
+imageCredit: "Tony Dandrades, CC BY 3.0"
 ---
 
 ## Summary

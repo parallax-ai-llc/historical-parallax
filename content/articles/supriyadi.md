@@ -5,7 +5,9 @@ birth: "1971-01-01"
 death: "Unknown"
 nationality: "Indonesia"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Supriyadi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Supriyadi.jpg"
+imageCredit: "National Library of Indonesia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Supriyadi"
 lastUpdated: "2026-02-26"

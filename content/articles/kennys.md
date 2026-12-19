@@ -6,6 +6,9 @@ occupation: ["Esports Player", "CS Pro", "AWPer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/KennyS"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/KennyS_at_IEM_Katowice_2019_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:KennyS_at_IEM_Katowice_2019_(cropped).jpg"
+imageCredit: "G2 Esports, CC BY 3.0"
 ---
 
 ## Summary

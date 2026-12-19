@@ -5,7 +5,9 @@ birth: "1900-07-04"
 death: "1962-04-11"
 nationality: "Japanese"
 occupation: ["Physicist", "Glaciologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/23/Nakaya_Ukichiro_in_1946.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nakaya_Ukichiro_in_1946.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ukichiro_Nakaya"
 lastUpdated: "2026-02-21"

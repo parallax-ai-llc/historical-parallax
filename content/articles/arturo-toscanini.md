@@ -5,6 +5,8 @@ death: "1957-01-16"
 nationality: "Italian"
 occupation: ["Conductor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a6/Arturo_Toscanini_c1930.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Arturo_Toscanini_c1930.jpg"
+imageCredit: "Unknown (Mondadori Publishers), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arturo_Toscanini"
 lastUpdated: "2026-03-12"

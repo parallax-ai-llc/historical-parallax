@@ -6,6 +6,9 @@ occupation: ["Model", "Fashion Icon", "Entrepreneur"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gigi_Hadid"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Marina_Ruy_Barbosa_com_Gigi_Hadid_em_Paris_%28Gigi_Hadid%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marina_Ruy_Barbosa_com_Gigi_Hadid_em_Paris_(Gigi_Hadid).jpg"
+imageCredit: "Manuela Muniz Feijó Scarpa, CC BY-SA 4.0"
 ---
 
 ## Summary

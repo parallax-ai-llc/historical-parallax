@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "Tibetan"
 occupation: ["Buddhist Leader", "Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Sakya_Trizin_Ngawang_Kunga_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASakya_Trizin_Ngawang_Kunga_2.jpg"
+imageCredit: "Cristina Vanza, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sakya_Trizin"
 lastUpdated: "2026-02-21"

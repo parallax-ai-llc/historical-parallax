@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Peru"
 occupation: ["Environmental Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/46/M%C3%A1xima_Acu%C3%B1a%2C_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AM%C3%A1xima_Acu%C3%B1a%2C_2016.jpg"
+imageCredit: "EARTHWORKS, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maxima_Acu%C3%B1a"
 lastUpdated: "2026-02-26"

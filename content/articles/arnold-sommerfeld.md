@@ -6,6 +6,8 @@ death: "1951-04-26"
 nationality: "German"
 occupation: ["Physicist", "Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/A._Sommerfeld_LCCN2014715010.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:A._Sommerfeld_LCCN2014715010.jpg"
+imageCredit: "Bain News Service, publisher, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arnold_Sommerfeld"
 lastUpdated: "2026-02-21"

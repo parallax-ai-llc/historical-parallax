@@ -5,7 +5,9 @@ birth: "1942-01-25"
 death: "2014-01-05"
 nationality: "Portuguese"
 occupation: ["Athlete", "Football Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/55/Eusebio_en_1973.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Eusebio_en_1973.jpg"
+imageCredit: "Panini, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eus%C3%A9bio"
 lastUpdated: "2026-02-26"

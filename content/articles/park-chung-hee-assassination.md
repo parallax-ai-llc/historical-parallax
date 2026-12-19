@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korea"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/29/Park_Chung-hee.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APark_Chung-hee.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Park_Chung-hee_Assassination"
 lastUpdated: "2026-02-26"

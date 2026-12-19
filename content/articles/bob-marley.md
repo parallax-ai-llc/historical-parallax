@@ -6,6 +6,8 @@ death: "1981-05-11"
 nationality: "Jamaican"
 occupation: ["Singer", "Songwriter", "Musician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Bob-Marley.jpg/800px-Bob-Marley.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABob-Marley.jpg"
+imageCredit: "Eddie Mallin, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bob_Marley"
 lastUpdated: "2026-02-21"

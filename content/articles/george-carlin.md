@@ -7,6 +7,9 @@ occupation: ["Comedian", "Actor", "Author"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Carlin"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/George_Carlin_1975_%28Little_David_Records%29_Publicity_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:George_Carlin_1975_(Little_David_Records)_Publicity_(cropped).jpg"
+imageCredit: "Little David Records, Public domain"
 ---
 
 ## Summary

@@ -5,7 +5,9 @@ birth: "1532-02-02"
 death: "1625-11-16"
 nationality: "Italian"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Sofonisba_Anguissola%2C_Selvportr%C3%A6t_ved_staffeliet%2C_1556%2C_Museum_Castle_in_%C5%81a%C5%84cut.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sofonisba_Anguissola%2C_Selvportr%C3%A6t_ved_staffeliet%2C_1556%2C_Museum_Castle_in_%C5%81a%C5%84cut.jpg"
+imageCredit: "Sofonisba Anguissola, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sofonisba_Anguissola"
 lastUpdated: "2026-02-26"

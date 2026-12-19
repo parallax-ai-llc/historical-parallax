@@ -6,6 +6,8 @@ death: "1889-03-08"
 nationality: "Swedish-American"
 occupation: ["Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/38/John_Ericsson_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Ericsson_2.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Ericsson"
 lastUpdated: "2026-02-26"

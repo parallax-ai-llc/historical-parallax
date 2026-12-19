@@ -6,6 +6,8 @@ death: "1755-02-10"
 nationality: "France"
 occupation: ["Philosopher", "Political Theorist", "Jurist", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Montesquieu_1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMontesquieu_1.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Montesquieu"
 lastUpdated: "2025-12-29"

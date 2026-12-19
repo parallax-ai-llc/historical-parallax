@@ -6,6 +6,8 @@ death: "1977-09-05"
 nationality: "United States"
 occupation: ["Historical Event", "Discovery", "Space Exploration"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/60/Voyager_spacecraft_model.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVoyager_spacecraft_model.png"
+imageCredit: "National Aeronautics and Space Administration (NASA), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Voyager_1_Launch"
 lastUpdated: "2026-02-21"

@@ -4,6 +4,8 @@ birth: "1990-08-16"
 nationality: "British (Japanese-born)"
 occupation: ["Singer", "Songwriter", "Model"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/34/PrimaveraBarcW1Jun22_%2851_of_318%29_%2852163776528%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APrimaveraBarcW1Jun22_(51_of_318)_(52163776528)_(cropped).jpg"
+imageCredit: "Raph_PH (Archived link), CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rina_Sawayama"
 lastUpdated: "2026-03-12"

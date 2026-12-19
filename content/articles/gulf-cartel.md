@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mexico"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/C%C3%A1rtel_del_Golfo_logo.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AC%C3%A1rtel_del_Golfo_logo.png"
+imageCredit: "BaptisteGrandGrand, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gulf_Cartel"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1955-01-01"
 death: "Unknown"
 nationality: "Finland"
 occupation: ["Crime Boss"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Michael_Penttil%C3%A4.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Michael_Penttil%C3%A4.jpg"
+imageCredit: "Poliisi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jukka_Lindholm"
 lastUpdated: "2026-02-26"

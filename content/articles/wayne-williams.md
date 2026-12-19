@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "United States"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Wayne_Williams.webp"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWayne_Williams.webp"
+imageCredit: "FBI, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wayne_Williams"
 lastUpdated: "2026-02-21"

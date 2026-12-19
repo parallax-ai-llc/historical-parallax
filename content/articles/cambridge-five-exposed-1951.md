@@ -6,7 +6,9 @@ location: "UK / USSR"
 coordinates: [0.1132, 52.2054]
 category: ["Espionage", "Cold War", "UK", "Betrayal"]
 outcome: "Major British intelligence breach; defections to Moscow"
-image: "https://upload.wikimedia.org/wikipedia/en/thumb/f/f8/Kim_Philby.jpg/800px-Kim_Philby.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cf/The_Soviet_Union_1990_CPA_6266_stamp_%28Soviet_Intelligence_Agents._Kim_Philby%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1990_CPA_6266_stamp_(Soviet_Intelligence_Agents._Kim_Philby).jpg"
+imageCredit: "USSR Post, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cambridge_Five"
 lastUpdated: "2025-12-22"

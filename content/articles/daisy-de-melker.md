@@ -6,6 +6,8 @@ death: "1932-12-30"
 nationality: "South Africa"
 occupation: ["Serial Killer", "Poisoner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Daisy_de_Melker.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADaisy_de_Melker.jpg"
+imageCredit: "Gouvernement d'Afrique du Sud., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daisy_de_Melker"
 lastUpdated: "2026-02-26"

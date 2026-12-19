@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Nigerian-British"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Jason_Njoku_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJason_Njoku_01.jpg"
+imageCredit: "Maje203, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jason_Njoku"
 lastUpdated: "2026-02-21"

@@ -7,6 +7,9 @@ occupation: ["Photographer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Berenice_Abbott"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/12/Berenice_Abbott.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Berenice_Abbott.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 ---
 
 ## Summary

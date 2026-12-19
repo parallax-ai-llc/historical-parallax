@@ -6,6 +6,8 @@ death: "1965-02-21"
 nationality: "United States"
 occupation: ["Civil Rights Activist", "Minister", "Human Rights Advocate", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Malcolm_X_NYWTS.jpg/800px-Malcolm_X_NYWTS.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMalcolm_X_NYWTS.jpg"
+imageCredit: "Herman Hiller, World Telegram staff photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Malcolm_X"
 lastUpdated: "2025-12-31"

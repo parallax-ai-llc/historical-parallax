@@ -5,7 +5,9 @@ birth: "1952-08-30"
 death: "2020-03-28"
 nationality: "United States"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Lonnie_David_Franklin_Jr._1998_mugshot_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lonnie_David_Franklin_Jr._1998_mugshot_(cropped).jpg"
+imageCredit: "Los Angeles Police Department, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lonnie_Franklin"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1964-04-30"
 death: "Unknown"
 nationality: "Malaysian"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/Tony_Fernandes_at_the_ASEAN_Business_Advisory_Council_Ceremonial_Handover_of_the_Chairship_from_2025_to_2026.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tony_Fernandes_at_the_ASEAN_Business_Advisory_Council_Ceremonial_Handover_of_the_Chairship_from_2025_to_2026.png"
+imageCredit: "Philippine Government - Radio Television Malacañang, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tony_Fernandes"
 lastUpdated: "2026-02-21"

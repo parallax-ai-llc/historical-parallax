@@ -6,6 +6,8 @@ death: "1892-08-11"
 nationality: "Belgium"
 occupation: ["Colonial Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Willem_Frans_Van_Kerckhoven_in_the_Congo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWillem_Frans_Van_Kerckhoven_in_the_Congo.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guillaume_Van_Kerckhoven"
 lastUpdated: "2026-02-26"

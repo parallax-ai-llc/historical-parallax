@@ -6,6 +6,8 @@ death: "1824-04-19"
 nationality: "England"
 occupation: ["Poet", "Politician", "Revolutionary"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/George_Gordon_Byron%2C_6th_Baron_Byron_by_Richard_Westall.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGeorge_Gordon_Byron%2C_6th_Baron_Byron_by_Richard_Westall.jpg"
+imageCredit: "Richard Westall, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lord_Byron"
 lastUpdated: "2025-12-30"

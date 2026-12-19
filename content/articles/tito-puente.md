@@ -6,6 +6,9 @@ occupation: ["Musician", "Bandleader", "Record Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tito_Puente"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Tito_Puentes.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tito_Puentes.jpg"
+imageCredit: "Kingkongphoto &amp; www.celebrity-photos.com from Laurel Maryland, USA, CC BY-SA 2.0"
 ---
 
 ## Summary

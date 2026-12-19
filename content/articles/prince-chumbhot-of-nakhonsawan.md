@@ -6,6 +6,8 @@ death: "1959-09-15"
 nationality: "Thailand (Siam)"
 occupation: ["Cultural Preservationist", "Museum Founder", "Art Collector", "Royal Prince"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Chumbhotbongs_Paribatra%2C_Prince_of_Nakhon_Sawan_II_%28crop%29.jpg/220px-Chumbhotbongs_Paribatra%2C_Prince_of_Nakhon_Sawan_II_%28crop%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChumbhotbongs_Paribatra%2C_Prince_of_Nakhon_Sawan_II_(crop).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chumbhotbongs_Paribatra"
 lastUpdated: "2026-01-08"

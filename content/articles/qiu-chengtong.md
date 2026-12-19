@@ -5,7 +5,9 @@ birth: "1949-04-04"
 death: "Unknown"
 nationality: "Chinese-American"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/30/%E4%B8%98%E6%88%90%E6%A1%90_Shing-Tung_Yau.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E4%B8%98%E6%88%90%E6%A1%90_Shing-Tung_Yau.jpg"
+imageCredit: "Academia Sinica, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Qiu_Chengtong"
 lastUpdated: "2026-02-21"

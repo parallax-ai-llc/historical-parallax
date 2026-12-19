@@ -5,6 +5,8 @@ death: null
 nationality: "Liberian"
 occupation: ["President", "Economist", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f1/Ellen_Johnson_Sirleaf_February_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEllen_Johnson_Sirleaf_February_2015.jpg"
+imageCredit: "Sean Hurt, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ellen_Johnson_Sirleaf"
 lastUpdated: "2025-12-22"

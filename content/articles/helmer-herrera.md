@@ -6,6 +6,8 @@ death: "1998-11-04"
 nationality: "Colombia"
 occupation: ["Drug Lord", "Cali Cartel"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/99/Pachoherrera.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APachoherrera.png"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Helmer_Herrera"
 lastUpdated: "2026-02-26"

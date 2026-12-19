@@ -6,6 +6,8 @@ death: "1964-04-05"
 nationality: "United States"
 occupation: ["Military General", "Supreme Commander", "Chief of Staff"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/58/Douglas_MacArthur_smoking_his_corncob_pipe.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADouglas_MacArthur_smoking_his_corncob_pipe.jpg"
+imageCredit: "Photographer not credited., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Douglas_MacArthur"
 lastUpdated: "2025-12-27"

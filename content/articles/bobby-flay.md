@@ -6,6 +6,9 @@ occupation: ["Chef", "Restaurateur", "TV Personality"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bobby_Flay"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/10/Bobby_Flay_Green_Bay_2007.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bobby_Flay_Green_Bay_2007.jpg"
+imageCredit: "Larkworb / Larkworb at English Wikipedia, CC BY-SA 3.0"
 ---
 
 ## Summary

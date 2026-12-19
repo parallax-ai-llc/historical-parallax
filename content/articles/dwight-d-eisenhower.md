@@ -7,6 +7,8 @@ nationality: "United States"
 occupation:
   ["Military General", "34th President of the United States", "Supreme Commander of Allied Forces"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/63/Dwight_D._Eisenhower%2C_official_photo_portrait%2C_May_29%2C_1959.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADwight_D._Eisenhower%2C_official_photo_portrait%2C_May_29%2C_1959.jpg"
+imageCredit: "White House, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dwight_D._Eisenhower"
 lastUpdated: "2025-12-21"

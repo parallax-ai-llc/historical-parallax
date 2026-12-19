@@ -5,6 +5,8 @@ birth: "1940-09-13"
 nationality: "Costa Rica"
 occupation: ["Politician", "President of Costa Rica", "Nobel Peace Prize Laureate", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fb/%C3%93scar_Arias_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%C3%93scar_Arias_(cropped).jpg"
+imageCredit: "MadriCR, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/%C3%93scar_Arias"
 lastUpdated: "2026-12-19"

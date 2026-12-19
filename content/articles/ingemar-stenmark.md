@@ -5,7 +5,9 @@ birth: "1956-03-18"
 death: "Unknown"
 nationality: "Sweden"
 occupation: ["Alpine Skier"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/db/Ingemar_Stenmark%2C_June_2014-P6170012-1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ingemar_Stenmark%2C_June_2014-P6170012-1.jpg"
+imageCredit: "Bengt Nyman, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ingemar_Stenmark"
 lastUpdated: "2026-02-26"

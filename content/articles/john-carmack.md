@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2d/John_Carmack_2025.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Carmack_2025.jpg"
+imageCredit: "RoboSabs, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Carmack"
 lastUpdated: "2026-02-21"

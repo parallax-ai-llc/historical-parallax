@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Barbados"
 occupation: ["Drug Trafficker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/17/2026_GA-14_special_election_0310_results.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2026_GA-14_special_election_0310_results.svg"
+imageCredit: "QuailWatts, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eric_Shawn_Comfort"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "International"
 occupation: ["Terrorist Inspiration"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/98/Christchurch_Mosque%2C_New_Zealand.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChristchurch_Mosque%2C_New_Zealand.jpg"
+imageCredit: "Michal Klajban, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tarrant_Manifesto_Inspired_Attacks"
 lastUpdated: "2026-02-26"

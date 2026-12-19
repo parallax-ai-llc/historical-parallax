@@ -5,7 +5,9 @@ birth: "1924-03-23"
 death: "1980-05-12"
 nationality: "American"
 occupation: ["Inventor", "Secretary"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bette_nesmith_graham.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bette_nesmith_graham.jpg"
+imageCredit: "Unknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bette_Nesmith_Graham"
 lastUpdated: "2026-02-21"

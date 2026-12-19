@@ -6,6 +6,8 @@ death: "1973-08-16"
 nationality: "Ukrainian-American"
 occupation: ["Biochemist", "Microbiologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/33/Selman_Waksman_NYWTS.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASelman_Waksman_NYWTS.jpg"
+imageCredit: "New York World-Telegram and the Sun staff photographer: Higgins, Roger, photographer., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Selman_Waksman"
 lastUpdated: "2026-02-21"

@@ -5,6 +5,8 @@ death: "479 BC"
 nationality: "Chinese (State of Lu)"
 occupation: ["Philosopher", "Teacher", "Political Theorist", "Sage"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Confucius_Tang_Dynasty.jpg/800px-Confucius_Tang_Dynasty.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AConfucius_Tang_Dynasty.jpg"
+imageCredit: "Wu Daozi, 685-758, Tang Dynasty., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Confucius"
 lastUpdated: "2025-12-22"

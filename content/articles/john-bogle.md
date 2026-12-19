@@ -6,6 +6,8 @@ death: "2019-01-16"
 nationality: "American"
 occupation: ["Entrepreneur", "Financier"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Photo_of_a_John_C._Bogle_By_Bill_Cramer.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APhoto_of_a_John_C._Bogle_By_Bill_Cramer.jpg"
+imageCredit: "BillCramer, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Bogle"
 lastUpdated: "2026-02-21"

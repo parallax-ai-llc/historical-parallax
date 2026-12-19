@@ -5,7 +5,9 @@ birth: "1928-10-02"
 death: "2014-09-04"
 nationality: "German"
 occupation: ["Theologian", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Wolfhart_Pannenberg_in_1983_%284x5_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wolfhart_Pannenberg_in_1983_(4x5_cropped).jpg"
+imageCredit: "Engelbert Reineke, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wolfhart_Pannenberg"
 lastUpdated: "2026-02-21"

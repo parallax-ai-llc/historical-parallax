@@ -5,7 +5,9 @@ birth: "1942-07-16"
 death: "Unknown"
 nationality: "Australian"
 occupation: ["Athlete", "Tennis Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/43/Margaret_Court_1970.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Margaret_Court_1970.jpg"
+imageCredit: "Eric Koch for Anefo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Margaret_Court"
 lastUpdated: "2026-02-26"

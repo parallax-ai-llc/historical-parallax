@@ -5,7 +5,9 @@ birth: "1878-02-14"
 death: "1948-12-23"
 nationality: "Japan"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/63/Kohki_Hirota_suit_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kohki_Hirota_suit_cropped.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/K%C5%8Dki_Hirota"
 lastUpdated: "2026-02-26"

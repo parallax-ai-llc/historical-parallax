@@ -5,7 +5,9 @@ birth: "1943-02-22"
 death: "1960-11-02"
 nationality: "Japan"
 occupation: ["Assassin"]
-image: "https://upload.wikimedia.org/wikipedia/en/9/9f/Tokyo_Stabbing.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Otoya_Yamaguchi_%28cropped_to_face%29.webp"
+imageSource: "https://commons.wikimedia.org/wiki/File:Otoya_Yamaguchi_(cropped_to_face).webp"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Otoya_Yamaguchi"
 lastUpdated: "2026-02-26"

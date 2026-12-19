@@ -7,6 +7,9 @@ occupation: ["Linguist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Benjamin_Lee_Whorf"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/88/Benjamin_Lee_Whorf_by_Bachrach_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Benjamin_Lee_Whorf_by_Bachrach_(cropped).jpg"
+imageCredit: "Bachrach Studios, Public domain"
 ---
 
 ## Summary

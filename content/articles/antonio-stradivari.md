@@ -6,6 +6,8 @@ death: "1737-12-18"
 nationality: "Italian"
 occupation: ["Luthier", "Instrument Maker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Copy_of_portrait_possibly_depicting_Antonio_Stradivari_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACopy_of_portrait_possibly_depicting_Antonio_Stradivari_(cropped).jpg"
+imageCredit: "Possibly Francesco Gialdisi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Antonio_Stradivari"
 lastUpdated: "2026-02-21"

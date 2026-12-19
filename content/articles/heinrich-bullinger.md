@@ -6,6 +6,8 @@ death: "1575-09-17"
 nationality: "Swiss"
 occupation: ["Reformer", "Theologian", "Pastor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Heinrich_Bullinger.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHeinrich_Bullinger.jpg"
+imageCredit: "Hans Asper, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Heinrich_Bullinger"
 lastUpdated: "2026-02-21"

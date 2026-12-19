@@ -5,7 +5,9 @@ birth: "1938-04-22"
 death: "2022-08-05"
 nationality: "Japanese"
 occupation: ["Fashion Designer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Issey_Miyake_Tokyo_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Issey_Miyake_Tokyo_2016.jpg"
+imageCredit: "Hsinhuei Chiou, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Issey_Miyake"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Belgian-Moroccan"
 occupation: ["Choreographer", "Dancer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e5/Sidi_Larbi_Cherkaoui.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASidi_Larbi_Cherkaoui.JPG"
+imageCredit: "LPLT, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sidi_Larbi_Cherkaoui"
 lastUpdated: "2026-02-21"

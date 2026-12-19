@@ -5,6 +5,8 @@ birth: "1963-03-27"
 nationality: "United States"
 occupation: ["Film Director", "Screenwriter", "Producer", "Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Quentin_Tarantino_by_Gage_Skidmore.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AQuentin_Tarantino_by_Gage_Skidmore.jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Quentin_Tarantino"
 lastUpdated: "2025-12-31"

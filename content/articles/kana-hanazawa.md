@@ -6,6 +6,9 @@ occupation: ["Voice Actress", "Singer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kana_Hanazawa"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/82/240211_Kana_Hanazawa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:240211_Kana_Hanazawa.jpg"
+imageCredit: "K-POPIT 케이팝잇, CC BY 3.0"
 ---
 
 ## Summary

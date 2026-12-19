@@ -6,6 +6,8 @@ death: "1970-06-21"
 nationality: "Indonesia"
 occupation: ["President", "Revolutionary Leader", "Political Activist", "Engineer", "Orator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Presiden_Sukarno.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APresiden_Sukarno.jpg"
+imageCredit: "Onbekend/Anonymous, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sukarno"
 lastUpdated: "2025-12-20"

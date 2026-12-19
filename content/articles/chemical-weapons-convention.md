@@ -6,6 +6,8 @@ death: "1993-01-13"
 nationality: "Global"
 occupation: ["Historical Event", "Treaty", "Arms Control"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9b/CWC_Participation.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACWC_Participation.svg"
+imageCredit: "Unknown author, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chemical_Weapons_Convention"
 lastUpdated: "2026-02-21"

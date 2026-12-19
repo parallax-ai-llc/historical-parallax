@@ -6,6 +6,8 @@ death: "2014-04-21"
 nationality: "Myanmar"
 occupation: ["Journalist", "Political Activist", "Writer", "Political Prisoner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Win_Tin.jpg/220px-Win_Tin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWin_Tin.jpg"
+imageCredit: "Htoo Tay Zar, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Win_Tin"
 lastUpdated: "2026-01-08"

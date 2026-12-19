@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Africa"
 occupation: ["Corporate Scandal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/db/KPMG_blue_logo.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKPMG_blue_logo.svg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/KPMG_South_Africa"
 lastUpdated: "2026-02-26"

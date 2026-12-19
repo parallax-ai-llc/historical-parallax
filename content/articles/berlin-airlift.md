@@ -5,7 +5,9 @@ birth: "1948-06-24"
 death: "1949-05-12"
 nationality: "Germany"
 occupation: ["Historical Event", "Political", "Cold War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/92/C-54_landing_at_Tempelhof.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:C-54_landing_at_Tempelhof.jpg"
+imageCredit: "Henry Ries / USAF, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Berlin_Airlift"
 lastUpdated: "2026-02-21"

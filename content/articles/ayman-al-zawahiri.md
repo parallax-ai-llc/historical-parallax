@@ -6,6 +6,8 @@ death: "2022-07-31"
 nationality: "Egypt"
 occupation: ["Terrorist", "Al-Qaeda Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Hamid_Mir_interviewing_Osama_bin_Laden_and_Ayman_al-Zawahiri_2001_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHamid_Mir_interviewing_Osama_bin_Laden_and_Ayman_al-Zawahiri_2001_(3x4_cropped).jpg"
+imageCredit: "Hamid Mir, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ayman_al-Zawahiri"
 lastUpdated: "2026-02-21"

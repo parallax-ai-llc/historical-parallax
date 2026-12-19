@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "French"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Jean-Pierre_Sauvage.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jean-Pierre_Sauvage.jpg"
+imageCredit: "Bengt Nyman from Vaxholm, Sweden, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean-Pierre_Sauvage"
 lastUpdated: "2026-02-26"

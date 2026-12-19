@@ -5,7 +5,9 @@ birth: "1980-09-22"
 death: "1988-08-20"
 nationality: "Middle East"
 occupation: ["Historical Event", "War", "Modern War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Chemical_weapon1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chemical_weapon1.jpg"
+imageCredit: "Mahmoud Badrfar, GFDL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Iran-Iraq_War"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,9 @@ occupation: ["Professional Wrestler"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rey_Mysterio"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/19/Rey_Mysterio_at_San_Diego_Comic_Con_2026_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rey_Mysterio_at_San_Diego_Comic_Con_2026_(3x4_cropped).jpg"
+imageCredit: "Kevin Paul, CC BY 4.0"
 ---
 
 ## Summary

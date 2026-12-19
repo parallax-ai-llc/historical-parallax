@@ -5,6 +5,8 @@ death: "1967-01-27"
 nationality: "American"
 occupation: ["Astronaut", "Test Pilot"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/84/Virgil_I._%28Gus%29_Grissom_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Virgil_I._(Gus)_Grissom_portrait.jpg"
+imageCredit: "NASA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gus_Grissom"
 lastUpdated: "2026-03-12"

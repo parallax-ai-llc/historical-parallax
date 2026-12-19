@@ -5,7 +5,9 @@ birth: "1946-01-01"
 death: "Unknown"
 nationality: "Kazakhstan"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Kanat_Saudabayev_2010_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kanat_Saudabayev_2010_(cropped).jpg"
+imageCredit: "EC AV Portal, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kanat_Saudabayev"
 lastUpdated: "2026-02-26"

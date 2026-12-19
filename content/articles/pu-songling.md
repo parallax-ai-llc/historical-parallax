@@ -6,6 +6,8 @@ death: "1715-02-25"
 nationality: "China"
 occupation: ["Writer", "Scholar", "Private Tutor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Pu_Songling.jpg/220px-Pu_Songling.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APu_Songling.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pu_Songling"
 lastUpdated: "2026-01-07"

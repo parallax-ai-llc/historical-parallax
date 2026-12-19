@@ -6,6 +6,8 @@ death: "1974-11-29"
 nationality: "China"
 occupation: ["Military Leader", "Defense Minister", "Marshal", "Revolutionary"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Peng_Dehuai.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APeng_Dehuai.jpg"
+imageCredit: "Kang Byeong Kee, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peng_Dehuai"
 lastUpdated: "2026-01-07"

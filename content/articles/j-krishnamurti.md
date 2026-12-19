@@ -5,7 +5,9 @@ birth: "1895-05-12"
 death: "1986-02-17"
 nationality: "Indian"
 occupation: ["Philosopher", "Spiritual Teacher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d0/Jiddu_Krishnamurti_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jiddu_Krishnamurti_01.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/J._Krishnamurti"
 lastUpdated: "2026-02-21"

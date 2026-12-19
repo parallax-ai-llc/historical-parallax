@@ -6,6 +6,8 @@ death: "2006-06-27"
 nationality: "Mexico"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/%C3%81ngel_Res%C3%A9ndiz.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%C3%81ngel_Res%C3%A9ndiz.jpg"
+imageCredit: "FBI, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Angel_Maturino_Res%C3%A9ndiz"
 lastUpdated: "2026-12-19"

@@ -6,6 +6,8 @@ death: "1974-04-18"
 nationality: "Japan"
 occupation: ["Political Scholar", "Philosopher", "Legal Scholar", "Nationalist Leader", "University Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/88/KishuoSatomi002.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKishuoSatomi002.jpg"
+imageCredit: "ACINOLI, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://ja.wikipedia.org/wiki/%E9%87%8C%E8%A6%8B%E5%B2%B8%E9%9B%84"
 lastUpdated: "2026-01-08"

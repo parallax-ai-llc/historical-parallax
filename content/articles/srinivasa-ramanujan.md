@@ -6,6 +6,8 @@ death: "1920-04-26"
 nationality: "India"
 occupation: ["Mathematician", "Mathematical Analyst", "Number Theorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e7/Srinivasa_Ramanujan_-_OPC_-_1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Srinivasa_Ramanujan_-_OPC_-_1.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan"
 lastUpdated: "2025-12-29"

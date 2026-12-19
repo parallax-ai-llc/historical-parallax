@@ -5,7 +5,9 @@ birth: "1928-06-04"
 death: "2014-08-24"
 nationality: "Brazilian"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Ant%C3%B4nio_Erm%C3%ADrio_de_Morais.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ant%C3%B4nio_Erm%C3%ADrio_de_Morais.jpg"
+imageCredit: "Antônio Cruz/ABr, CC BY 3.0 br"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Antonio_Ermirio_de_Moraes"
 lastUpdated: "2026-02-21"

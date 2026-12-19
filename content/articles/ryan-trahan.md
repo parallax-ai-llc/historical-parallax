@@ -4,6 +4,8 @@ birth: "1998-10-07"
 nationality: "American"
 occupation: ["YouTuber", "Content Creator", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/73/RyanTrahan_Interview.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARyanTrahan_Interview.png"
+imageCredit: "jade darmawangsa, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ryan_Trahan"
 lastUpdated: "2026-03-12"

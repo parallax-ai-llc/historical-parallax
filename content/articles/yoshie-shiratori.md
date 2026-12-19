@@ -5,7 +5,9 @@ birth: "1907-01-01"
 death: "1979-01-01"
 nationality: "Japan"
 occupation: ["Murderer", "Escape Artist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9e/%E7%99%BD%E9%B3%A5_%E7%94%B1%E6%A0%84.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E7%99%BD%E9%B3%A5_%E7%94%B1%E6%A0%84.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yoshie_Shiratori"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1203-01-01"
 nationality: "Mongolia"
 occupation: ["Khan", "Military Leader", "Tribal Ruler"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/WangKhan.JPG/440px-WangKhan.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWangKhan.JPG"
+imageCredit: "Maître d'Egerton, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Toghrul"
 lastUpdated: "2026-01-08"

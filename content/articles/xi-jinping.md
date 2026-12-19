@@ -6,6 +6,8 @@ death: null
 nationality: "China"
 occupation: ["Political Leader", "General Secretary of the Chinese Communist Party", "President of the People's Republic of China", "Chairman of the Central Military Commission"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Xi_Jinping_2019.jpg/800px-Xi_Jinping_2019.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AXi_Jinping_2019.jpg"
+imageCredit: "Officia do Palácio do Planalto, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Xi_Jinping"
 lastUpdated: "2026-12-19"

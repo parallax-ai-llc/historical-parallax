@@ -5,7 +5,9 @@ birth: "1969-09-02"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
-image: "https://upload.wikimedia.org/wikipedia/en/4/4d/Eric_Lefkofsky.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fb/Eric_Lefkofsky2007.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Eric_Lefkofsky2007.jpg"
+imageCredit: "User:Bsaldeen, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eric_Lefkofsky"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1884-01-06"
 nationality: "Austria"
 occupation: ["Augustinian Friar", "Scientist", "Abbot", "Meteorologist", "Teacher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/42/Gregor_Mendel_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGregor_Mendel_2.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gregor_Mendel"
 lastUpdated: "2025-12-28"

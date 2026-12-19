@@ -4,6 +4,8 @@ birth: "1996-06-21"
 nationality: "American"
 occupation: ["Golfer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Scottie_Scheffler_Ryder_Cup_2025_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AScottie_Scheffler_Ryder_Cup_2025_(cropped).jpg"
+imageCredit: "Bryan Berlin, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Scottie_Scheffler"
 lastUpdated: "2026-03-12"

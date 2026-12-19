@@ -5,7 +5,9 @@ birth: "1837-01-25"
 death: "1924-12-31"
 nationality: "Japanese"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Tomioka_Tessai.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tomioka_Tessai.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tomioka_Tessai"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1459-03-06"
 death: "1525-12-30"
 nationality: "German"
 occupation: ["Banker", "Merchant"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c0/Albrecht_D%C3%BCrer_080.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_080.jpg"
+imageCredit: "Albrecht Dürer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jakob_Fugger"
 lastUpdated: "2026-02-21"

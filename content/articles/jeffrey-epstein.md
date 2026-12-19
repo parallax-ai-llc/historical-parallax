@@ -5,6 +5,8 @@ death: "2019-08-10"
 nationality: "American"
 occupation: ["Financier", "Convicted Sex Offender"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d8/J.e.epstein.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:J.e.epstein.png"
+imageCredit: "Florida Department of Corrections, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jeffrey_Epstein"
 lastUpdated: "2025-12-22"

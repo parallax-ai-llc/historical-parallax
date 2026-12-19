@@ -5,7 +5,9 @@ birth: "1960-03-07"
 death: "Unknown"
 nationality: "Czech/American"
 occupation: ["Athlete", "Tennis Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Ivan_Lendl_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ivan_Lendl_(cropped).jpg"
+imageCredit: "Charlie Cowins, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ivan_Lendl"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1772-12-24"
 death: "1844-11-09"
 nationality: "American"
 occupation: ["Minister", "Reformer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Stonebw01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stonebw01.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Barton_W._Stone"
 lastUpdated: "2026-02-21"

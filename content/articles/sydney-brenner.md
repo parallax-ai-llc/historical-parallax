@@ -6,6 +6,8 @@ death: "2019-04-05"
 nationality: "South African-British"
 occupation: ["Biologist", "Molecular Biologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/61/Sydney_Brenner_OIST_2008_%2833208371153%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASydney_Brenner_OIST_2008_(33208371153)_(cropped).jpg"
+imageCredit: "OIST from Onna Village, Japan, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sydney_Brenner"
 lastUpdated: "2026-02-21"

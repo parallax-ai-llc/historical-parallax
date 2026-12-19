@@ -6,6 +6,8 @@ death: "2005-06-22"
 nationality: "Korean"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c6/Lee_Hak-joo_2021.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALee_Hak-joo_2021.jpg"
+imageCredit: "SBS Radio 에라오, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Im-hak"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1950-08-12"
 nationality: "Myanmar"
 occupation: ["Lawyer", "Politician", "Revolutionary Leader", "Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Saw_Ba_U_Gyi.jpg/376px-Saw_Ba_U_Gyi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASaw_Ba_U_Gyi.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Saw_Ba_U_Gyi"
 lastUpdated: "2026-01-08"

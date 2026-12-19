@@ -5,7 +5,9 @@ birth: "-115-01-01"
 death: "-53-06-09"
 nationality: "Roman"
 occupation: ["Politician", "Financier"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Bust_of_a_Roman%2C_Ny_Carlsberg_Glyptotek.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bust_of_a_Roman%2C_Ny_Carlsberg_Glyptotek.jpg"
+imageCredit: "Sergey Sosnovskiy, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marcus_Licinius_Crassus"
 lastUpdated: "2026-02-21"

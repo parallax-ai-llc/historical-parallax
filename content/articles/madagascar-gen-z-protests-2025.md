@@ -6,6 +6,8 @@ death: "2025-10-14"
 nationality: "Madagascar"
 occupation: ["Political Protest", "Coup d'etat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/91/Roadblock_in_Antananarivo_during_Gen_Z_protests.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARoadblock_in_Antananarivo_during_Gen_Z_protests.jpg"
+imageCredit: "Raveloaritiana Mamisoa, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2025_Malagasy_protests"
 lastUpdated: "2026-10-02"

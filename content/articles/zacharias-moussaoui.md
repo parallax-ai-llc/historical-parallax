@@ -5,7 +5,9 @@ birth: "1968-05-30"
 death: "Unknown"
 nationality: "France"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Zacarias_Moussaoui.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zacarias_Moussaoui.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zacharias_Moussaoui"
 lastUpdated: "2026-02-26"

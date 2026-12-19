@@ -6,6 +6,9 @@ occupation: ["Businessman", "Investor", "NBA Owner"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Steve_Ballmer"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/54/Steve_ballmer_2007_outdoors2-2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Steve_ballmer_2007_outdoors2-2.jpg"
+imageCredit: "Steve_ballmer_2007_outdoors2.jpg: Martin Olsson (username 'mnemo' on en/sv wikipedia and commons, martin@minimum.se). de, CC BY-SA 3.0"
 ---
 
 ## Summary

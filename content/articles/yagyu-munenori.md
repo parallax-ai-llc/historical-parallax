@@ -5,7 +5,9 @@ birth: "1571-01-01"
 death: "1646-05-11"
 nationality: "Japanese"
 occupation: ["Swordsman", "Political Advisor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Yagyu_Munenori.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yagyu_Munenori.jpg"
+imageCredit: "Hisane, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yagyu_Munenori"
 lastUpdated: "2026-02-21"

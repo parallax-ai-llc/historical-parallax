@@ -6,6 +6,8 @@ death: "1661-03-29"
 nationality: "Scottish"
 occupation: ["Theologian", "Pastor", "Political Theorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a3/Samuel_Rutherford_St._Andrews.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASamuel_Rutherford_St._Andrews.jpg"
+imageCredit: "Unidentified painter / Robert Walker, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Samuel_Rutherford"
 lastUpdated: "2026-02-21"

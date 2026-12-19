@@ -7,6 +7,8 @@ coordinates: [114.1694, 22.3193]
 category: ["Cybercrime", "Surveillance", "Espionage", "NSA"]
 outcome: "Exposed PRISM and global mass surveillance by Five Eyes; US courts ruled programs illegal; Snowden exiled in Russia"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Edward_Snowden-2.jpg/800px-Edward_Snowden-2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Edward_Snowden-2.jpg"
+imageCredit: "Laura Poitras / Praxis Films, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edward_Snowden"
 lastUpdated: "2025-12-23"

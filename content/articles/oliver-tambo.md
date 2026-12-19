@@ -7,6 +7,9 @@ occupation: ["Anti-Apartheid Activist", "Political Leader"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oliver_Tambo"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Oliver_Tambo_%281981%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Oliver_Tambo_(1981).jpg"
+imageCredit: "Rob Croes for Anefo, CC BY-SA 3.0 nl"
 ---
 
 ## Summary

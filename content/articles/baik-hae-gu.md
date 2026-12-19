@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Civil engineer", "Bridge designer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/12/20210604_Moon_So-ri_%EB%AC%B8%EC%86%8C%EB%A6%AC_Marie_Claire_Korea_%281%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A20210604_Moon_So-ri_%EB%AC%B8%EC%86%8C%EB%A6%AC_Marie_Claire_Korea_(1).jpg"
+imageCredit: "Marie Claire Korea, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Baik_Hae-gu"
 lastUpdated: "2026-02-21"

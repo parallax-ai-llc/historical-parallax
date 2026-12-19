@@ -7,6 +7,8 @@ death: "2013-10-20"
 nationality: "France"
 occupation: ["Serial Killer", "Rapist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/%C3%89mile_Louis_proc%C3%A8s_mars_2004.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%C3%89mile_Louis_proc%C3%A8s_mars_2004.jpg"
+imageCredit: "Émile Louis et les disparues de l'Yonne : autopsie d'un scandale, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/%C3%89mile_Louis"
 lastUpdated: "2026-12-19"

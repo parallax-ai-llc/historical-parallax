@@ -5,7 +5,9 @@ birth: "1977-08-25"
 death: "Unknown"
 nationality: "Azerbaijan"
 occupation: ["Murderer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/Ramil_Safarov_%28crop%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ramil_Safarov_(crop).jpg"
+imageCredit: "Voice of America, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ramil_Safarov"
 lastUpdated: "2026-02-26"

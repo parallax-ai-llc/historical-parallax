@@ -5,7 +5,9 @@ birth: "1966-12-14"
 death: "Unknown"
 nationality: "Argentine"
 occupation: ["Film Director"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Lucrecia_Martel_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lucrecia_Martel_(cropped).jpg"
+imageCredit: "Gabriel Marchi from São Paulo, Brasil, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lucrecia_Martel"
 lastUpdated: "2026-02-21"

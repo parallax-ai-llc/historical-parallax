@@ -5,7 +5,9 @@ birth: "1902-03-16"
 death: "1995-04-01"
 nationality: "Austrian-British"
 occupation: ["Potter", "Ceramicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Thrown_vase_by_Lucie_Rie_%28YORYM-2004.1.100%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Thrown_vase_by_Lucie_Rie_(YORYM-2004.1.100).JPG"
+imageCredit: "Creator:Lucie Rie, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lucie_Rie"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1958-10-21"
 death: "Unknown"
 nationality: "Russian-Dutch-British"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/54/Andre_Geim_10.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Andre_Geim_10.jpg"
+imageCredit: "Bengt Oberger, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andre_Geim"
 lastUpdated: "2026-02-21"

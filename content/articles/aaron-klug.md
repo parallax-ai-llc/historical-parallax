@@ -6,6 +6,8 @@ death: "2018-11-20"
 nationality: "Lithuanian-British"
 occupation: ["Chemist", "Biophysicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/Aaron_Klug_1979.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAaron_Klug_1979.jpg"
+imageCredit: "Rob Bogaerts for Anefo, CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aaron_Klug"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Robert_Mangold.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_Mangold.jpg"
+imageCredit: "Sylvia Mangold, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Mangold"
 lastUpdated: "2026-02-21"

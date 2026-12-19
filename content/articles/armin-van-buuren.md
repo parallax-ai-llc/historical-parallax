@@ -6,6 +6,9 @@ occupation: ["DJ", "Music Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Armin_van_Buuren"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/90/Armin_van_Buuren%2C_November_2025_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Armin_van_Buuren%2C_November_2025_(cropped).jpg"
+imageCredit: "Web Summit/Sam Barnes/Sportsfile, CC BY 4.0"
 ---
 
 ## Summary

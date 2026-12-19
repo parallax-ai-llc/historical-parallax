@@ -5,7 +5,9 @@ birth: "1965-01-01"
 death: "N/A"
 nationality: "United States"
 occupation: ["Fraudster", "Cryptocurrency"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/22/2021_-_Centre_Stage_PO1_0057_%2851654289843%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2021_-_Centre_Stage_PO1_0057_(51654289843).jpg"
+imageCredit: "Web Summit, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alex_Mashinsky"
 lastUpdated: "2026-02-26"

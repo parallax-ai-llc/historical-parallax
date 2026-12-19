@@ -6,6 +6,9 @@ occupation: ["Politician", "President", "Former Journalist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aleksandar_Vu%C4%8Di%C4%87"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/65/Aleksandar_Vu%C4%8Di%C4%87_2025_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Aleksandar_Vu%C4%8Di%C4%87_2025_(cropped).jpg"
+imageCredit: "Oliver Bunic, CC BY 4.0"
 ---
 
 ## Summary

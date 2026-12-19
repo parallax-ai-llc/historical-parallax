@@ -6,6 +6,8 @@ death: "2004-01-25"
 nationality: "Dutch"
 occupation: ["Athlete", "Olympic Champion", "Sprinter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Olympische_dag_in_Amsterdam._Fanny_Blankers-Koen%2C_Bestanddeelnr_903-4520.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOlympische_dag_in_Amsterdam._Fanny_Blankers-Koen%2C_Bestanddeelnr_903-4520.jpg"
+imageCredit: "Daan Noske / Anefo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fanny_Blankers-Koen"
 lastUpdated: "2026-02-26"

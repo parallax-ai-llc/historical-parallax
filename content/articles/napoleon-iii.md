@@ -6,6 +6,8 @@ death: "1873-01-09"
 nationality: "France"
 occupation: ["Emperor", "President", "Political Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6f/Franz_Xaver_Winterhalter_Napoleon_III.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFranz_Xaver_Winterhalter_Napoleon_III.jpg"
+imageCredit: "Franz Xaver Winterhalter, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Napoleon_III"
 lastUpdated: "2025-12-20"

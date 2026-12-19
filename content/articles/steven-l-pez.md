@@ -5,7 +5,9 @@ birth: "1978-11-09"
 death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Taekwondo"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/Steven_L%C3%B3pez.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Steven_L%C3%B3pez.jpg"
+imageCredit: "US Embassy London, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Steven_L%C3%B3pez"
 lastUpdated: "2026-02-26"

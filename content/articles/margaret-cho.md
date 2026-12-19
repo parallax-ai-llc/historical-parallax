@@ -6,6 +6,9 @@ occupation: ["Comedian", "Actress", "Author"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Margaret_Cho"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Margaret_Cho_at_Sundance_Film_Festival_2026-2_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Margaret_Cho_at_Sundance_Film_Festival_2026-2_(cropped).jpg"
+imageCredit: "CaseyJNewell, CC BY-SA 4.0"
 ---
 
 ## Summary

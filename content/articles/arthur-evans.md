@@ -7,6 +7,9 @@ occupation: ["Archaeologist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arthur_Evans"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Arthur_Evans_in_1939.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Arthur_Evans_in_1939.jpg"
+imageCredit: "Bassano Ltd, Public domain"
 ---
 
 ## Summary

@@ -5,7 +5,9 @@ birth: "1857-10-10"
 death: "1907-10-10"
 nationality: "Canada"
 occupation: ["Fraudster"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/Chadwick-elizabeth-bigley-1904.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chadwick-elizabeth-bigley-1904.jpg"
+imageCredit: "Unknown photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cassie_Chadwick"
 lastUpdated: "2026-02-26"

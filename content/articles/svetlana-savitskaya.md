@@ -4,6 +4,8 @@ birth: "1948-08-08"
 nationality: "Soviet"
 occupation: ["Cosmonaut", "Test Pilot"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2a/Svetlana_Savitskaya%2C_7_December_2018.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASvetlana_Savitskaya%2C_7_December_2018.jpg"
+imageCredit: "Mikhail Klimentyev / Russian Presidential Press and Information Office, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Svetlana_Savitskaya"
 lastUpdated: "2026-03-12"

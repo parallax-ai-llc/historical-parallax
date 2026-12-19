@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korea"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Jo_Guk_%282017-05%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJo_Guk_(2017-05).jpg"
+imageCredit: "대한민국 청와대, KOGL Type 1"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cho_Kuk"
 lastUpdated: "2026-02-26"

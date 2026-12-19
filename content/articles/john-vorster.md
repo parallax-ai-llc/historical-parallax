@@ -5,7 +5,9 @@ birth: "1915-12-13"
 death: "1983-09-10"
 nationality: "South Africa"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/67/John-Vorster_%28cropped%29_%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:John-Vorster_(cropped)_(2).jpg"
+imageCredit: "Unknown authorUnknown author, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Vorster"
 lastUpdated: "2026-02-26"

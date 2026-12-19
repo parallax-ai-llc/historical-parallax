@@ -5,7 +5,9 @@ birth: "1830-01-01"
 death: "1893-01-01"
 nationality: "Belgium"
 occupation: ["Colonial Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/15/Simon_Bolivar_Buckner_Sr.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Simon_Bolivar_Buckner_Sr.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Simon_Bolivar_Buckner"
 lastUpdated: "2026-02-26"

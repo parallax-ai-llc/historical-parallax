@@ -5,7 +5,9 @@ birth: "1923-07-31"
 death: "2014-06-18"
 nationality: "American"
 occupation: ["Chemist", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Stephanie_Kwolek_1986.TIF"
+imageSource: "https://commons.wikimedia.org/wiki/File:Stephanie_Kwolek_1986.TIF"
+imageCredit: "Staff photographer, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stephanie_Kwolek"
 lastUpdated: "2026-02-21"

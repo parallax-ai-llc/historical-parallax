@@ -6,6 +6,8 @@ death: "2015-12-15"
 nationality: "Italy"
 occupation: ["Organized Crime", "Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Licio_Gelli_in_paramenti.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALicio_Gelli_in_paramenti.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Licio_Gelli"
 lastUpdated: "2026-02-26"

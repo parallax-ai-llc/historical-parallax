@@ -6,6 +6,9 @@ occupation: ["Opera Singer", "Tenor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jonas_Kaufmann"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Jonas_Kaufmann_9_May_2008_London.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jonas_Kaufmann_9_May_2008_London.jpg"
+imageCredit: "Voceditenore, CC BY-SA 3.0"
 ---
 
 ## Summary

@@ -4,6 +4,8 @@ birth: "1974-12-17"
 nationality: "American"
 occupation: ["Chef", "Baker", "TV Personality"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Duff_goldman.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADuff_goldman.jpg"
+imageCredit: "The original uploader was Junglecat at English Wikipedia., Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Duff_Goldman"
 lastUpdated: "2026-03-12"

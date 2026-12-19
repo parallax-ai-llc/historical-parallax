@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Bank Robber"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/60/Anthony_Curcio_speaking_to_college_football_players.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnthony_Curcio_speaking_to_college_football_players.png"
+imageCredit: "Nish242, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anthony_Curcio"
 lastUpdated: "2026-02-26"

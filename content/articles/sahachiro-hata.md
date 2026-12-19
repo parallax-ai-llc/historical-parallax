@@ -6,6 +6,8 @@ death: "1938-11-22"
 nationality: "Japanese"
 occupation: ["Bacteriologist", "Physician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Sahachiro_Hata.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASahachiro_Hata.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sahachiro_Hata"
 lastUpdated: "2026-02-21"

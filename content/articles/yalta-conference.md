@@ -6,6 +6,8 @@ death: "1945-02-11"
 nationality: "Soviet Union"
 occupation: ["Historical Event", "Treaty", "Diplomacy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Yalta_Conference_%28Churchill%2C_Roosevelt%2C_Stalin%29_%28B%26W%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYalta_Conference_(Churchill%2C_Roosevelt%2C_Stalin)_(B%26W).jpg"
+imageCredit: "US government photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yalta_Conference"
 lastUpdated: "2026-02-21"

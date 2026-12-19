@@ -5,7 +5,9 @@ birth: "1928-06-26"
 death: "living"
 nationality: "Japanese"
 occupation: ["Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Yoshiro_Nakamatsu_2024-7-6%283%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yoshiro_Nakamatsu_2024-7-6(3)_(cropped).jpg"
+imageCredit: "Noukei314, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yoshiro_Nakamatsu"
 lastUpdated: "2026-02-21"

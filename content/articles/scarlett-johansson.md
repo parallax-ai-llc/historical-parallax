@@ -4,6 +4,8 @@ birth: "1984-11-22"
 nationality: "American"
 occupation: ["Actress", "Singer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Scarlett_Johansson_in_Kuwait_01b-tweaked.jpg/800px-Scarlett_Johansson_in_Kuwait_01b-tweaked.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AScarlett_Johansson_in_Kuwait_01b-tweaked.jpg"
+imageCredit: "Scarlett_Johansson_in_Kuwait_01b.jpg: Sgt. Bryson K. Jones derivative work: Nymf, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Scarlett_Johansson"
 lastUpdated: "2026-03-12"

@@ -6,6 +6,9 @@ occupation: ["Singer", "Songwriter", "Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Troye_Sivan"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/00/Troye_Sivan_-_1999_-_Primavera_Sound_Barcelona_-_2024.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Troye_Sivan_-_1999_-_Primavera_Sound_Barcelona_-_2024.jpg"
+imageCredit: "PURE HONEY, CC BY 3.0"
 ---
 
 ## Summary

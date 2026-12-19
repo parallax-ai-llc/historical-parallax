@@ -6,6 +6,8 @@ death: "2004-12-03"
 nationality: "Chinese"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/79/Shiing-shen_Chern_1988_%28re-scanned%29_%28cropped-1%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShiing-shen_Chern_1988_(re-scanned)_(cropped-1).jpg"
+imageCredit: "George Bergman, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shiing-Shen_Chern"
 lastUpdated: "2026-02-21"

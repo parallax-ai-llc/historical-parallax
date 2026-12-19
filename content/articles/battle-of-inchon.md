@@ -5,7 +5,9 @@ birth: "1950-09-15"
 death: "1950-09-19"
 nationality: "South Korea"
 occupation: ["Historical Event", "Battle", "Korean War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/92/Battle_of_Inchon.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Battle_of_Inchon.png"
+imageCredit: "US Navy, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Inchon"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "2006-12-25"
 nationality: "American"
 occupation: ["Singer", "Songwriter", "Dancer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/James_Brown_1996_%28HQ%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJames_Brown_1996_(HQ).jpg"
+imageCredit: "John Mathew Smith &amp; www.celebrity-photos.com from Laurel Maryland, USA, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Brown"
 lastUpdated: "2026-02-21"

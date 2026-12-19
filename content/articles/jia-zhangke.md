@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Chinese"
 occupation: ["Film Director"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b0/Jia_Zhangke_20081105.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJia_Zhangke_20081105.jpg"
+imageCredit: "Christopher Adams, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jia_Zhangke"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1844-11-25"
 death: "1929-04-04"
 nationality: "German"
 occupation: ["Engineer", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/95/Carl_Benz_circa_1920.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carl_Benz_circa_1920.jpg"
+imageCredit: "Unknown (same photo credited to various stock photo agencies. The copyright is also claimed by the Mercedes-Benz Public, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carl_Benz"
 lastUpdated: "2026-02-21"

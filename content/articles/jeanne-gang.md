@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Architect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fb/Jeanne_Gang.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jeanne_Gang.jpg"
+imageCredit: "Kramesarah, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jeanne_Gang"
 lastUpdated: "2026-02-21"

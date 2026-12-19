@@ -6,6 +6,8 @@ death: "2009-09-08"
 nationality: "Danish"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Aage_Bohr.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAage_Bohr.jpg"
+imageCredit: "Royal Danish Academy of Sciences, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aage_Bohr"
 lastUpdated: "2026-02-21"

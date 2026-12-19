@@ -6,6 +6,8 @@ death: "1922-04-05"
 nationality: "Indian"
 occupation: ["Scholar", "Social Reformer", "Missionary"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Pandita_Ramabai_Sarasvati_1858-1922_front-page-portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APandita_Ramabai_Sarasvati_1858-1922_front-page-portrait.jpg"
+imageCredit: "Ramabai Sarasvati, Pandita, 1858-1922, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pandita_Ramabai"
 lastUpdated: "2026-02-21"

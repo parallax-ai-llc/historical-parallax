@@ -6,6 +6,8 @@ death: "1949-08-15"
 nationality: "Japan"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Kanji_Ishiwara2_%28cropped%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKanji_Ishiwara2_(cropped).JPG"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kanji_Ishiwara"
 lastUpdated: "2026-02-26"

@@ -4,6 +4,8 @@ birth: "2000-10-11"
 nationality: "American"
 occupation: ["Streamer", "Content Creator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Adin_Ross_in_2025.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAdin_Ross_in_2025.png"
+imageCredit: "LOU WOP, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adin_Ross"
 lastUpdated: "2026-03-11"

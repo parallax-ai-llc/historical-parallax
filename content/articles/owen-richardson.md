@@ -6,6 +6,8 @@ death: "1959-02-15"
 nationality: "British"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Owen_Richardson.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Owen_Richardson.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Owen_Richardson"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "c. 551 BCE"
 nationality: "Persia"
 occupation: ["Religious Prophet", "Priest", "Reformer", "Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Zoroaster.jpg/800px-Zoroaster.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AZoroaster.jpg"
+imageCredit: "Nicholas Roerich, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zoroaster"
 lastUpdated: "2025-12-30"

@@ -5,7 +5,9 @@ birth: "1930-01-01"
 death: "2021-12-10"
 nationality: "Emirati"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/MajidFuttaimSheikhRashid.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:MajidFuttaimSheikhRashid.png"
+imageCredit: "UAEHistory1972, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Majid_Al_Futtaim"
 lastUpdated: "2026-02-21"

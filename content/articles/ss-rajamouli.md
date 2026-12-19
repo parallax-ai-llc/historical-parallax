@@ -6,6 +6,9 @@ occupation: ["Film Director", "Screenwriter", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/S._S._Rajamouli"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/SS_Rajamouli%2C_2021.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:SS_Rajamouli%2C_2021.jpg"
+imageCredit: "Dani Charles Silverscreen Media Inc. (https://silverscreen.in), CC BY-SA 3.0"
 ---
 
 ## Summary

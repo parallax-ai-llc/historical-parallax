@@ -7,6 +7,8 @@ coordinates: [141.0325, 37.4211]
 category: ["Disaster", "Nuclear", "Natural Disaster", "21st Century"]
 casualties: "1 confirmed radiation death; 2,202 evacuation-related deaths"
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Fukushima_I_by_Digital_Globe.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFukushima_I_by_Digital_Globe.jpg"
+imageCredit: "Digital Globe, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fukushima_Daiichi_nuclear_disaster"
 lastUpdated: "2025-12-22"

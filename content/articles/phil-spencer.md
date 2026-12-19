@@ -6,6 +6,9 @@ occupation: ["Businessman", "Gaming Executive"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Phil_Spencer_(Xbox)"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Phil_Spencer_2015_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Phil_Spencer_2015_(3x4_cropped).jpg"
+imageCredit: "eVRydayVR, CC0"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Colombia"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Timochenko-GoraHerria.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATimochenko-GoraHerria.jpg"
+imageCredit: "Sortu, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rodrigo_Londo%C3%B1o"
 lastUpdated: "2026-02-26"

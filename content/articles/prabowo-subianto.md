@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indonesia"
 occupation: ["Military Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Prabowo_Subianto_2024_official_portrait.jpg/800px-Prabowo_Subianto_2024_official_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APrabowo_Subianto_2024_official_portrait.jpg"
+imageCredit: "Darwis Triadi &amp; Ministry of State Secretariat, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prabowo_Subianto"
 lastUpdated: "2026-02-26"

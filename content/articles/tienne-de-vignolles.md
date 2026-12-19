@@ -5,7 +5,9 @@ birth: "1390-01-01"
 death: "1443-01-11"
 nationality: "France"
 occupation: ["Historical Criminal", "Mercenary"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Xaintrailles_and_La_Hire.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Xaintrailles_and_La_Hire.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/%C3%89tienne_de_Vignolles"
 lastUpdated: "2026-02-26"

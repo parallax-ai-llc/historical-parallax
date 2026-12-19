@@ -6,6 +6,8 @@ death: "1623-08-29"
 nationality: "Japan"
 occupation: ["Daimyō", "Military Commander", "Castle Builder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Kuroda_Nagamasa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKuroda_Nagamasa.jpg"
+imageCredit: "不明。, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kuroda_Nagamasa"
 lastUpdated: "2026-01-08"

@@ -5,7 +5,9 @@ birth: "1182-01-01"
 death: "1226-10-03"
 nationality: "Italian"
 occupation: ["Friar", "Mystic", "Religious Founder"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/da/StFrancis_part.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:StFrancis_part.jpg"
+imageCredit: "Parzi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Francis_of_Assisi"
 lastUpdated: "2026-02-21"

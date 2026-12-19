@@ -7,6 +7,8 @@ nationality: "Holy Roman Empire"
 occupation:
   ["Holy Roman Emperor", "King of Germany", "King of Italy", "Duke of Swabia", "King of Burgundy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Barbarossa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABarbarossa.jpg"
+imageCredit: "unknown illustrator, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frederick_Barbarossa"
 lastUpdated: "2025-12-20"

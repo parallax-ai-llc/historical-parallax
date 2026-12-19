@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "United States"
 occupation: ["Fraudster", "Financier"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Allen_Stanford_mug_shot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAllen_Stanford_mug_shot.jpg"
+imageCredit: "United States Marshals Service, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Allen_Stanford"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1950-04-12"
 death: "Unknown"
 nationality: "Philippines"
 occupation: ["Communist Rebel Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Sonny_Parsons_%28left%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sonny_Parsons_(left)_(cropped).jpg"
+imageCredit: "Enbionycacruz, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sonny_Parsons"
 lastUpdated: "2026-02-26"

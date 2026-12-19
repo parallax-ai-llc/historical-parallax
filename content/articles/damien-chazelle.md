@@ -6,6 +6,8 @@ death: ""
 nationality: "American"
 occupation: ["Film Director", "Screenwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/54/Damien_Chazelle_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADamien_Chazelle_(cropped).jpg"
+imageCredit: "isabelle VERONESE from ELBEUF, France, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Damien_Chazelle"
 lastUpdated: "2026-03-17"

@@ -6,6 +6,8 @@ death: "2024-08-04"
 nationality: "Chinese-American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/53/TD_Lee.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATD_Lee.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Tsung-Dao"
 lastUpdated: "2026-02-26"

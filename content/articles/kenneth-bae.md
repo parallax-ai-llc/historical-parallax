@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Detainee"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Kenneth_Bae_en_2014_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKenneth_Bae_en_2014_(cropped).jpg"
+imageCredit: "U.S. Air Force photo/Staff Sgt. Russ Jackson, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kenneth_Bae"
 lastUpdated: "2026-02-26"

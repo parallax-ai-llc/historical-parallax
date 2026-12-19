@@ -5,7 +5,9 @@ birth: "1951-07-15"
 death: "Unknown"
 nationality: "Nigerian"
 occupation: ["Entrepreneur", "Oil Magnate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Folorunso_Alakija.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Folorunso_Alakija.jpg"
+imageCredit: "Kaizenify, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Folorunso_Alakija"
 lastUpdated: "2026-02-21"

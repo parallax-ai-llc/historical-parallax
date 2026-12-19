@@ -5,7 +5,9 @@ birth: "1834-11-21"
 death: "1916-07-03"
 nationality: "American"
 occupation: ["Financier", "Investor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Hetty_Green_cph.3a42973.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hetty_Green_cph.3a42973.jpg"
+imageCredit: "Hollinger &amp; Rockey, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hetty_Green"
 lastUpdated: "2026-02-21"

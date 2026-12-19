@@ -4,6 +4,8 @@ birth: "1945-08-22"
 nationality: "American"
 occupation: ["Television Producer", "Screenwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/David_Chase_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavid_Chase_2015.jpg"
+imageCredit: "US Embassy Dublin, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Chase"
 lastUpdated: "2026-03-12"

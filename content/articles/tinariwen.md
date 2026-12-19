@@ -5,7 +5,9 @@ birth: "1979-01-01"
 death: "Unknown"
 nationality: "Malian-Tuareg"
 occupation: ["Musicians"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Tinariwen-Bardentreffen_2010.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tinariwen-Bardentreffen_2010.jpg"
+imageCredit: "UlrichAAB, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tinariwen"
 lastUpdated: "2026-02-21"

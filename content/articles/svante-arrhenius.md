@@ -6,6 +6,8 @@ death: "1927-10-02"
 nationality: "Swedish"
 occupation: ["Chemist", "Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Arrhenius2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AArrhenius2.jpg"
+imageCredit: "Photogravure Meisenbach Riffarth &amp; Co. Leipzig., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Svante_Arrhenius"
 lastUpdated: "2026-02-21"

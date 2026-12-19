@@ -6,6 +6,8 @@ death: "2012-07-24"
 nationality: "Ghana"
 occupation: ["Political Figure"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/db/John_Atta_Mills.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Atta_Mills.jpg"
+imageCredit: "Simon Wedege, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Atta_Mills"
 lastUpdated: "2026-02-26"

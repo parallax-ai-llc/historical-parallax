@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "France"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Nice_Promenade_des_Anglais_FRANCE-cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANice_Promenade_des_Anglais_FRANCE-cropped.jpg"
+imageCredit: "Lspigon, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2016_Bastille_Day_Attack_Nice"
 lastUpdated: "2026-02-26"

@@ -6,7 +6,9 @@ birth: "1964-12-28"
 death: "Unknown"
 nationality: "Democratic Republic of the Congo"
 occupation: ["Corrupt Politician", "Businessman", "Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Mo%C3%AFse_Katumbi_en_2016.tiff"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mo%C3%AFse_Katumbi_en_2016.tiff"
+imageCredit: "Mmalembo, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Moise_Katumbi"
 lastUpdated: "2026-12-19"

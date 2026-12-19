@@ -6,6 +6,8 @@ death: "2006-11-09"
 nationality: "Germany"
 occupation: ["Spy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/37/Bundesarchiv_Bild_183-1989-1208-420%2C_Markus_Wolf.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1208-420%2C_Markus_Wolf.jpg"
+imageCredit: "Elke Schöps, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Markus_Wolf"
 lastUpdated: "2026-02-26"

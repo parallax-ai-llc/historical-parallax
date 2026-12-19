@@ -6,6 +6,8 @@ death: "1803-04-30"
 nationality: "United States"
 occupation: ["Historical Event", "Political", "American History"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Louisiana_Purchase.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALouisiana_Purchase.png"
+imageCredit: "William Morris, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Louisiana_Purchase"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "2021-12-26"
 nationality: "American"
 occupation: ["Biologist", "Naturalist", "Entomologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/63/E._O._Wilson_sitting%2C_October_16%2C_2007_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AE._O._Wilson_sitting%2C_October_16%2C_2007_(cropped).jpg"
+imageCredit: "Ragesoss, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/E._O._Wilson"
 lastUpdated: "2026-02-21"

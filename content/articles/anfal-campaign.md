@@ -6,6 +6,8 @@ death: "1989-01-01"
 nationality: "Iraq"
 occupation: ["Genocide"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Iraqi_Kurdistan_in_Iraq_%28disputed_hatched%29.svg/1280px-Iraqi_Kurdistan_in_Iraq_%28disputed_hatched%29.svg.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIraqi_Kurdistan_in_Iraq_(disputed_hatched).svg"
+imageCredit: "Rob984, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anfal_Campaign"
 lastUpdated: "2026-02-26"

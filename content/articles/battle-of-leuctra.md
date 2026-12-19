@@ -5,7 +5,9 @@ birth: "0371-07-06"
 death: "0371-07-06"
 nationality: "Greece"
 occupation: ["Historical Event", "Battle", "Ancient War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Pelopidas_leading_the_Thebans_at_the_battle_of_Leuctra.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pelopidas_leading_the_Thebans_at_the_battle_of_Leuctra.jpg"
+imageCredit: "Edmund Ollier Publication date 1882, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Leuctra"
 lastUpdated: "2026-02-21"

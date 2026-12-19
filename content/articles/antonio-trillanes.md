@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Philippines"
 occupation: ["Mutineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/68/Sen._Antonio_%E2%80%9CSonny%E2%80%9D_Trillanes_IV%2C_2014_Portrait_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASen._Antonio_%E2%80%9CSonny%E2%80%9D_Trillanes_IV%2C_2014_Portrait_(cropped).jpg"
+imageCredit: "Antonio Trillanes IV, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Antonio_Trillanes"
 lastUpdated: "2026-02-26"

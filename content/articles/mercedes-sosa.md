@@ -4,6 +4,8 @@ birth: "1935-07-09"
 nationality: "Argentine"
 occupation: ["Singer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/Mercedes_Sosa%2C_by_Annemarie_Heinrich.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMercedes_Sosa%2C_by_Annemarie_Heinrich.jpg"
+imageCredit: "Annemarie Heinrich, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mercedes_Sosa"
 lastUpdated: "2026-03-12"

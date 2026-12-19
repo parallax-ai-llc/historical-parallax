@@ -6,6 +6,8 @@ death: "1916-02-09"
 nationality: "Japanese"
 occupation: ["Political scientist", "University administrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Kato_Hiroyuki.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKato_Hiroyuki.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kato_Hiroyuki"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1866-01-01"
 nationality: "Korean"
 occupation: ["Cartographer", "Geographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Daedongyeojido-full.jpg/3840px-Daedongyeojido-full.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADaedongyeojido-full.jpg"
+imageCredit: "Kim Jeong-ho, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Jeong-ho"
 lastUpdated: "2026-02-21"

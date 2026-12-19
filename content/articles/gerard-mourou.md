@@ -6,7 +6,9 @@ birth: "1944-06-22"
 death: "Unknown"
 nationality: "French"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/G%C3%A9rard_Mourou%2C_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:G%C3%A9rard_Mourou%2C_2014.jpg"
+imageCredit: "École polytechnique, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gerard_Mourou"
 lastUpdated: "2026-12-19"

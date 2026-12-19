@@ -4,6 +4,8 @@ birth: "1994-06-02"
 nationality: "Canadian"
 occupation: ["Esports Player", "Streamer", "Content Creator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/df/Shroud_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShroud_cropped.jpg"
+imageCredit: "Nate Herrera n8bit_, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shroud_(gamer)"
 lastUpdated: "2026-03-11"

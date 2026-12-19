@@ -6,6 +6,8 @@ death: "1993-10-31"
 nationality: "Italy"
 occupation: ["Film Director", "Screenwriter", "Cartoonist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Federico_Fellini_NYWTS.jpg/800px-Federico_Fellini_NYWTS.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFederico_Fellini_NYWTS.jpg"
+imageCredit: "Walter Albertin, World Telegram staff photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Federico_Fellini"
 lastUpdated: "2025-12-31"

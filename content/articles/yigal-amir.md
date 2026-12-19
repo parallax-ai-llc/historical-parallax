@@ -5,7 +5,9 @@ birth: "1970-05-23"
 death: "N/A (Imprisoned)"
 nationality: "Israel"
 occupation: ["Assassin", "Extremist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/75/Yigal_Amir_Amir%2C_November_1995_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yigal_Amir_Amir%2C_November_1995_(3x4_cropped).jpg"
+imageCredit: "Gideon Markowiz, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yigal_Amir"
 lastUpdated: "2026-02-21"

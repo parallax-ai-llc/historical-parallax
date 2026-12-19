@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Colombia"
 occupation: ["Organized Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Roberto_Escobar_%28cropped%29.jpg/250px-Roberto_Escobar_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARoberto_Escobar_(cropped).jpg"
+imageCredit: "Reubenzadeh, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roberto_Escobar_Gaviria"
 lastUpdated: "2026-02-26"

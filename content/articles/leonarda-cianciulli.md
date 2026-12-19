@@ -6,6 +6,8 @@ death: "1970-10-15"
 nationality: "Italy"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/58/Leonarda_Cianciulli_mugshot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALeonarda_Cianciulli_mugshot.jpg"
+imageCredit: "The original uploader was Activism at Italian Wikipedia., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leonarda_Cianciulli"
 lastUpdated: "2026-02-21"

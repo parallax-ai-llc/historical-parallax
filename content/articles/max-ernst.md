@@ -6,6 +6,8 @@ death: "1976-04-01"
 nationality: "Germany"
 occupation: ["Painter", "Sculptor", "Graphic Artist", "Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Max_Ernst_1968.jpg/800px-Max_Ernst_1968.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMax_Ernst_1968.jpg"
+imageCredit: "Unknown authorUnknown author, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Max_Ernst"
 lastUpdated: "2025-12-29"

@@ -6,6 +6,8 @@ death: "1831-02-14"
 nationality: "British"
 occupation: ["Engineer", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Henry_Maudslay_by_Grevedon.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHenry_Maudslay_by_Grevedon.jpg"
+imageCredit: "Pierre Louis ('Henri') Grevedon, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_Maudslay"
 lastUpdated: "2026-02-21"

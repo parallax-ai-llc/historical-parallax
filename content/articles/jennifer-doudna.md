@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Biochemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Jennifer_Doudna_by_Christopher_Michel_in_2023_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jennifer_Doudna_by_Christopher_Michel_in_2023_01.jpg"
+imageCredit: "Christopher Michel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jennifer_Doudna"
 lastUpdated: "2026-02-21"

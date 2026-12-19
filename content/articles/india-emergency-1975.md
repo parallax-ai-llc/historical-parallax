@@ -6,6 +6,8 @@ location: "New Delhi and nationwide, India"
 category:
   ["Historical Event", "Democratic Crisis", "Authoritarian Rule", "Civil Liberties Suspension"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Indira_Gandhi_1977.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIndira_Gandhi_1977.jpg"
+imageCredit: "Unknown authorUnknown author, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/The_Emergency_(India)"
 lastUpdated: "2025-12-21"

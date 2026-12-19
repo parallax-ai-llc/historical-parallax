@@ -5,7 +5,9 @@ birth: "1396-09-25"
 death: "1396-09-25"
 nationality: "Bulgaria"
 occupation: ["Historical Event", "Battle", "Crusade"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/NikopolisSchlacht.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:NikopolisSchlacht.jpg"
+imageCredit: "Sébastien Mamerot, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Nicopolis"
 lastUpdated: "2026-02-21"

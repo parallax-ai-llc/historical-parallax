@@ -6,6 +6,8 @@ death: "1979-05-16"
 nationality: "American"
 occupation: ["Civil Rights Leader", "Labor Organizer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/13/A._Philip_Randolph_1963_NYWTS.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AA._Philip_Randolph_1963_NYWTS.jpg"
+imageCredit: "John Bottega, NYWTS staff photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/A._Philip_Randolph"
 lastUpdated: "2026-03-17"

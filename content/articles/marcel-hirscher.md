@@ -5,7 +5,9 @@ birth: "1989-03-02"
 death: "Unknown"
 nationality: "Austrian"
 occupation: ["Athlete", "Olympic Champion", "Alpine Skier"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Hirscher-001.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hirscher-001.jpg"
+imageCredit: "Andreas Tröster, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marcel_Hirscher"
 lastUpdated: "2026-02-26"

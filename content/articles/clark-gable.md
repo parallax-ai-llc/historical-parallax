@@ -4,6 +4,8 @@ birth: "1901-02-01"
 nationality: "American"
 occupation: ["Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dc/Clark_Gable_1949.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AClark_Gable_1949.jpg"
+imageCredit: "New York Daily News Color Studio (likely Harry Warnecke), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Clark_Gable"
 lastUpdated: "2026-03-12"

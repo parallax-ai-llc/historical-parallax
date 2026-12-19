@@ -5,7 +5,9 @@ birth: "1907-04-27"
 death: "1948-12-19"
 nationality: "Indonesia"
 occupation: ["Politician", "Journalist", "Prime Minister", "Resistance Leader"]
-image: "https://commons.wikimedia.org/wiki/Category:Amir_Sjarifuddin"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/79/Amir_Sjarifoeddin_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Amir_Sjarifoeddin_(cropped).jpg"
+imageCredit: "Fotograaf Onbekend / DLC, CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Amir_Sjarifuddin"
 lastUpdated: "2025-12-20"

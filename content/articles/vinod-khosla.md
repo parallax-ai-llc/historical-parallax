@@ -5,7 +5,9 @@ birth: "1955-01-28"
 death: "Unknown"
 nationality: "Indian-American"
 occupation: ["Entrepreneur", "Investor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f7/2024-03-14_SXSW_Vinod-Khosla_08741.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2024-03-14_SXSW_Vinod-Khosla_08741.jpg"
+imageCredit: "Jay Dixit, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vinod_Khosla"
 lastUpdated: "2026-02-21"

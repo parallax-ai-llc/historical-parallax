@@ -6,6 +6,8 @@ death: "2025-09-12"
 nationality: "Nepal"
 occupation: ["Political Protest", "Revolution"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/2025_Nepalese_Gen_Z_protesters_infront_of_Bharatpur_mahanagarpalika_office.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2025_Nepalese_Gen_Z_protesters_infront_of_Bharatpur_mahanagarpalika_office.jpg"
+imageCredit: "हिमाल सुवेदी, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2025_Nepalese_Gen_Z_protests"
 lastUpdated: "2026-10-02"

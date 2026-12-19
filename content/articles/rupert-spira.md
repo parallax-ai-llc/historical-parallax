@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "British"
 occupation: ["Spiritual Teacher", "Author", "Potter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Rupert_Spira.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARupert_Spira.jpg"
+imageCredit: "Awareness, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rupert_Spira"
 lastUpdated: "2026-02-21"

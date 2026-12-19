@@ -5,7 +5,9 @@ birth: "1974-01-27"
 death: "Unknown"
 nationality: "Norwegian"
 occupation: ["Athlete", "Olympic Champion", "Biathlete"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Bjoerndalen_cutout.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bjoerndalen_cutout.JPG"
+imageCredit: "Vow, edited by me Okino, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ole_Einar_Bj%C3%B8rndalen"
 lastUpdated: "2026-02-26"

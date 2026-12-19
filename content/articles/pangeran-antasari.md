@@ -6,6 +6,8 @@ death: "1862-10-11"
 nationality: "Indonesia (South Kalimantan)"
 occupation: ["Sultan of Banjar", "Military Leader", "Islamic Scholar", "Anti-Colonial Resistance Fighter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Pangeran_Antasari_Museum_Lambung_Mangkurat.JPG/456px-Pangeran_Antasari_Museum_Lambung_Mangkurat.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APangeran_Antasari_Museum_Lambung_Mangkurat.JPG"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prince_Antasari"
 lastUpdated: "2026-01-08"

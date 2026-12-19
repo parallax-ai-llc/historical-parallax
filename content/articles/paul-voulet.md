@@ -6,6 +6,8 @@ death: "1899-07-16"
 nationality: "France"
 occupation: ["Colonial Criminal", "Mass Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d8/Paul_Voulet.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaul_Voulet.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Voulet"
 lastUpdated: "2026-02-26"

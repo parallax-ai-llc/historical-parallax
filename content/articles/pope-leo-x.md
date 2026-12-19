@@ -6,6 +6,8 @@ death: "1521-12-01"
 nationality: "Italy"
 occupation: ["Pope", "Catholic Cardinal", "Patron of the Arts", "Church Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Pope_Leo_X.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APope_Leo_X.jpg"
+imageCredit: "Workshop of Bronzino, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pope_Leo_X"
 lastUpdated: "2025-12-20"

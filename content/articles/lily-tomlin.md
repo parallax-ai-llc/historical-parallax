@@ -6,6 +6,9 @@ occupation: ["Comedian", "Actress", "Writer", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lily_Tomlin"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Lily_Tomlin_in_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lily_Tomlin_in_2014.jpg"
+imageCredit: "U.S. Department of State, Public domain"
 ---
 
 ## Summary

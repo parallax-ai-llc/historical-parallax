@@ -6,6 +6,9 @@ occupation: ["Streamer", "Content Creator", "Co-Owner"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Valkyrae"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Valkyrae_in_2023_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Valkyrae_in_2023_(cropped).png"
+imageCredit: "Gymshark, CC BY 3.0"
 ---
 
 ## Summary

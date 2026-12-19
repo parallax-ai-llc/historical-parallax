@@ -6,6 +6,8 @@ death: "2001-09-11"
 nationality: "United States"
 occupation: ["Historical Event", "Disaster", "Terrorism"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/35/WTC_smoking_on_9-11.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWTC_smoking_on_9-11.jpeg"
+imageCredit: "Flickr user Michael Foran, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/9-11_Attacks"
 lastUpdated: "2026-02-21"

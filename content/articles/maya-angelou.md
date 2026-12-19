@@ -6,6 +6,8 @@ death: "2014-05-28"
 nationality: "United States"
 occupation: ["Poet", "Memoirist", "Civil Rights Activist", "Actress", "Filmmaker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Angelou_at_Clinton_inauguration_%28cropped_2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAngelou_at_Clinton_inauguration_(cropped_2).jpg"
+imageCredit: "Clinton Library, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maya_Angelou"
 lastUpdated: "2025-12-30"

@@ -6,6 +6,8 @@ death: "0014-08-19"
 nationality: "Roman Empire"
 occupation: ["Emperor", "Military Commander", "Statesman", "Political Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Statue-Augustus.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AStatue-Augustus.jpg"
+imageCredit: "Till Niermann, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Augustus"
 lastUpdated: "2025-12-20"

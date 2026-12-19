@@ -6,6 +6,8 @@ keyFigures: ["Spc. Charles Graner", "Pfc. Lynndie England", "Maj. Gen. Geoffrey 
 casualties: "Manadel al-Jamadi (homicide), uncounted deaths in custody, thousands psychologically destroyed"
 outcome: "Global condemnation, 11 low-level convictions, Taguba Report, permanent loss of US moral standing"
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/AbuGhraibAbuse-standing-on-box.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAbuGhraibAbuse-standing-on-box.jpg"
+imageCredit: "United States government, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abu_Ghraib_torture_and_prisoner_abuse"
 lastUpdated: "2025-12-23"

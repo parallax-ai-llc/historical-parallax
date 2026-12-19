@@ -7,6 +7,8 @@ death: "1041-01-01"
 nationality: "Japan"
 occupation: ["Poet", "Waka Scholar", "Court Noble", "Calligrapher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Fujiwara_no_Kinto.jpg/800px-Fujiwara_no_Kinto.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFujiwara_no_Kinto.jpg"
+imageCredit: "Hannah, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fujiwara_no_Kint%C5%8D"
 lastUpdated: "2026-01-07"

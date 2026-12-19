@@ -5,6 +5,8 @@ birth: "1972-10-17"
 nationality: "United States"
 occupation: ["Rapper", "Songwriter", "Record Producer", "Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Eminem_-_Concert_for_Valor_in_Washington%2C_D.C._Nov._11%2C_2014_%282%29_%28Cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEminem_-_Concert_for_Valor_in_Washington%2C_D.C._Nov._11%2C_2014_(2)_(Cropped).jpg"
+imageCredit: "DoD News Features, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eminem"
 lastUpdated: "2025-12-31"

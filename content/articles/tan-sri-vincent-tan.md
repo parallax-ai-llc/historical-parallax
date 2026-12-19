@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Malaysian"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Vincent_Tan_Chee_Yioun.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVincent_Tan_Chee_Yioun.jpg"
+imageCredit: "Jon Candy, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tan_Sri_Vincent_Tan"
 lastUpdated: "2026-02-21"

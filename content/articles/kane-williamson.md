@@ -6,6 +6,9 @@ occupation: ["Cricketer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kane_Williamson"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2a/Kane_Williamson_in_2019.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kane_Williamson_in_2019.jpg"
+imageCredit: "Mark Lockett, CC BY-SA 2.0"
 ---
 
 ## Summary

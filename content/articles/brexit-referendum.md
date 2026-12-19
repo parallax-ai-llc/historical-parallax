@@ -5,7 +5,9 @@ birth: "2016-06-23"
 death: "2016-06-23"
 nationality: "United Kingdom"
 occupation: ["Historical Event", "Political", "European History"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Coat_of_arms_of_the_United_Kingdom_%282024%2C_lesser_arms%29.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_United_Kingdom_(2024%2C_lesser_arms).svg"
+imageCredit: "Dgp4004, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brexit_Referendum"
 lastUpdated: "2026-02-21"

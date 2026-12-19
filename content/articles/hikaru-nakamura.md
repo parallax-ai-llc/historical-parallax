@@ -6,6 +6,9 @@ occupation: ["Chess Player", "Streamer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hikaru_Nakamura"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Hikaru_Nakamura_at_the_2026_Naroditsky_Memorial_Rapid_and_Blitz_%28v2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hikaru_Nakamura_at_the_2026_Naroditsky_Memorial_Rapid_and_Blitz_(v2).jpg"
+imageCredit: "ChessKelly, CC BY 4.0"
 ---
 
 ## Summary

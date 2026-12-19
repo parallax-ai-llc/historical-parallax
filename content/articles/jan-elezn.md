@@ -5,7 +5,9 @@ birth: "1966-06-16"
 death: "Unknown"
 nationality: "Czech"
 occupation: ["Athlete", "Olympic Champion", "Javelin Thrower"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a2/Jan_Zelezny.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jan_Zelezny.jpg"
+imageCredit: "Chell Hill, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jan_%C5%BDelezn%C3%BD"
 lastUpdated: "2026-02-26"

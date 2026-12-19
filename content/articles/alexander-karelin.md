@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russian"
 occupation: ["Athlete", "Olympic Champion", "Wrestler"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/42/Aleksandr_Karelin_WCG-2013.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAleksandr_Karelin_WCG-2013.jpg"
+imageCredit: "Sokolov Aleksey, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alexander_Karelin"
 lastUpdated: "2026-02-26"

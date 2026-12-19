@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Australian"
 occupation: ["Athlete", "Racing Driver"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c0/Daniel_Ricciardo_January_2024.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADaniel_Ricciardo_January_2024.jpg"
+imageCredit: "DaHuzyBru, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daniel_Ricciardo"
 lastUpdated: "2026-02-26"

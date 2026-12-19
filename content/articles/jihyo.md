@@ -6,6 +6,9 @@ occupation: ["Singer", "Dancer", "Leader"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jihyo"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5d/082726_Jihyo_at_The_Whoo_photocall_05.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:082726_Jihyo_at_The_Whoo_photocall_05.jpg"
+imageCredit: "K-POPIT 케이팝잇, CC BY 4.0"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "1464-08-01"
 nationality: "Italian"
 occupation: ["Banker", "Statesman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Cosimo_di_Medici_%28Bronzino%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACosimo_di_Medici_(Bronzino).jpg"
+imageCredit: "Workshop of Bronzino, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cosimo_de_Medici"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1525-02-24"
 death: "1525-02-24"
 nationality: "Italy"
 occupation: ["Historical Event", "Battle", "Early Modern War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/05/The_Battle_of_Pavia%2C_1525_%28by_Rupert_Heller%29_-_Nationalmuseum%2C_Stockholm.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:The_Battle_of_Pavia%2C_1525_(by_Rupert_Heller)_-_Nationalmuseum%2C_Stockholm.jpg"
+imageCredit: "Rupert Heller, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Pavia"
 lastUpdated: "2026-02-21"

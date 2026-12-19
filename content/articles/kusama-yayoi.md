@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Painter", "Sculptor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Yayoi_Kusama_wax_model_at_Louis_Vitton.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYayoi_Kusama_wax_model_at_Louis_Vitton.jpg"
+imageCredit: "Garry Knight, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kusama_Yayoi"
 lastUpdated: "2026-02-21"

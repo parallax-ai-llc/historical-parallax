@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Uzbekistan"
 occupation: ["Crime Boss"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Salim_Abduvaliev.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASalim_Abduvaliev.jpg"
+imageCredit: "Abduvakiev S, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Salim_Abduvaliyev"
 lastUpdated: "2026-02-26"

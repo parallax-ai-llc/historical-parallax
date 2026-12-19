@@ -5,7 +5,9 @@ birth: "1985-10-29"
 death: "Unknown"
 nationality: "Indian"
 occupation: ["Athlete", "Olympic Medalist", "Boxer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c2/Vijender_Singh_at_Femina_Miss_India_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vijender_Singh_at_Femina_Miss_India_2014.jpg"
+imageCredit: "Bollywood Hungama, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vijender_Singh"
 lastUpdated: "2026-02-26"

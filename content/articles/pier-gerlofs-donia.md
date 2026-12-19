@@ -5,7 +5,9 @@ birth: "1480-01-01"
 death: "1520-10-28"
 nationality: "Frisia"
 occupation: ["Pirate", "Rebel"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Grutte_Pier_%28Pier_Gerlofs_Donia%29%2C_1622%2C_book_illustration.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Grutte_Pier_(Pier_Gerlofs_Donia)%2C_1622%2C_book_illustration.JPG"
+imageCredit: "Pieter Feddes van Harlingen, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pier_Gerlofs_Donia"
 lastUpdated: "2026-02-26"

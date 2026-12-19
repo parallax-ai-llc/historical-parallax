@@ -6,6 +6,8 @@ death: "1954-04-03"
 nationality: "Portuguese"
 occupation: ["Diplomat", "Consul", "Lawyer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Aristides_de_Sousa_Mendes%2C_1940.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAristides_de_Sousa_Mendes%2C_1940.jpg"
+imageCredit: "Unknown photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aristides_de_Sousa_Mendes"
 lastUpdated: "2026-12-19"

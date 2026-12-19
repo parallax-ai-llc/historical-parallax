@@ -6,6 +6,8 @@ death: "1931-09-06"
 nationality: "Vietnam"
 occupation: ["Revolutionary Leader", "Communist Party General Secretary", "Teacher", "Political Theorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Tran_Phu.gif/800px-Tran_Phu.gif"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATran_Phu.gif"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trần_Phú"
 lastUpdated: "2026-01-15"

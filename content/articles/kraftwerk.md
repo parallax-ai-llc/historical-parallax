@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "German"
 occupation: ["Musician", "Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Kraftwerk_1975_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKraftwerk_1975_(cropped).jpg"
+imageCredit: "Maurice Seymour Studio - New York, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kraftwerk"
 lastUpdated: "2026-02-21"

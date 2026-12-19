@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Financier"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/20/Larry_Fink_with_Valdis_Dombrovskis_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALarry_Fink_with_Valdis_Dombrovskis_(cropped).jpg"
+imageCredit: "Kena Betancur/European Commission, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Larry_Fink"
 lastUpdated: "2026-12-19"

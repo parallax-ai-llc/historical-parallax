@@ -6,6 +6,8 @@ death: "1935-04-14"
 nationality: "Germany"
 occupation: ["Mathematician", "Physicist", "University Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e5/Noether.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANoether.jpg"
+imageCredit: "Unknown authorUnknown author Publisher: Mathematical Association of America [3], Brooklyn Museum [4], Agnes Scott Colleg, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emmy_Noether"
 lastUpdated: "2025-12-29"

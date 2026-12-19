@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Photographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/DaidoMoriyamaBySebastianMayer.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADaidoMoriyamaBySebastianMayer.jpg"
+imageCredit: "Sebastian Mayer, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daido_Moriyama"
 lastUpdated: "2026-02-21"

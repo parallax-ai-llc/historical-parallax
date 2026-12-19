@@ -6,6 +6,9 @@ occupation: ["TikToker", "Singer", "Content Creator"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Loren_Gray"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/21/Loren_Gray_-_Girl_Group_-_TIFF_2026.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Loren_Gray_-_Girl_Group_-_TIFF_2026.jpg"
+imageCredit: "Sarran Hamilton, CC BY-SA 4.0"
 ---
 
 ## Summary

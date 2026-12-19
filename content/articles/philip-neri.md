@@ -5,7 +5,9 @@ birth: "1515-07-21"
 death: "1595-05-26"
 nationality: "Italian"
 occupation: ["Priest", "Founder", "Mystic"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/00/FNeri.gif"
+imageSource: "https://commons.wikimedia.org/wiki/File:FNeri.gif"
+imageCredit: "Sebastiano Conca, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Philip_Neri"
 lastUpdated: "2026-02-21"

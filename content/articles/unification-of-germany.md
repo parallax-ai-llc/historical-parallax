@@ -5,7 +5,9 @@ birth: "1871-01-18"
 death: "1871-01-18"
 nationality: "Germany"
 occupation: ["Historical Event", "Political", "Modern History"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/19/Deutsches_Reich_%281871-1918%29-en.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Deutsches_Reich_(1871-1918)-en.png"
+imageCredit: "Deutsches_Reich1.png: kgberger derivative work: Wiggy!, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Unification_of_Germany"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1960-07-06"
 nationality: "German-Swiss"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Hans_Wilsdorf.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHans_Wilsdorf.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hans_Wilsdorf"
 lastUpdated: "2026-02-21"

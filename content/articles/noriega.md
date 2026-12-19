@@ -5,7 +5,9 @@ birth: "1934-02-11"
 death: "2017-05-29"
 nationality: "Panama"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/46/MNoriega_1988.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:MNoriega_1988.jpg"
+imageCredit: "Unknown author, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Noriega"
 lastUpdated: "2026-02-26"

@@ -4,6 +4,8 @@ birth: "1951-05-01"
 nationality: "American"
 occupation: ["Photographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Sally_Mann.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASally_Mann.jpg"
+imageCredit: "Michelle Hood, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sally_Mann"
 lastUpdated: "2026-03-12"

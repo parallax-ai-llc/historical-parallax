@@ -5,6 +5,8 @@ birth: "1985-02-05"
 nationality: "Portugal"
 occupation: ["Professional Footballer", "Athlete", "Entrepreneur", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Cristiano_Ronaldo_playing_for_Al_Nassr_FC_against_Persepolis%2C_September_2023_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACristiano_Ronaldo_playing_for_Al_Nassr_FC_against_Persepolis%2C_September_2023_(cropped).jpg"
+imageCredit: "Mehrdad Esfahani/SNN, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cristiano_Ronaldo"
 lastUpdated: "2025-12-31"

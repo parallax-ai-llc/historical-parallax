@@ -6,6 +6,8 @@ death: "1995-12-25"
 nationality: "Lithuanian-French Jewish"
 occupation: ["Philosopher", "Talmudist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Emmanuel_Levinas.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmmanuel_Levinas.jpg"
+imageCredit: "Bracha L. Ettinger, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emmanuel_Levinas"
 lastUpdated: "2026-02-21"

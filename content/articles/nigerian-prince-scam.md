@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Nigeria"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/81/Scam_letter_posted_within_South_Africa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Scam_letter_posted_within_South_Africa.jpg"
+imageCredit: "HelenOnline, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nigerian_Prince_Scam"
 lastUpdated: "2026-02-26"

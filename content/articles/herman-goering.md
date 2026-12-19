@@ -5,7 +5,9 @@ birth: "1893-01-12"
 death: "1946-10-15"
 nationality: "Germany"
 occupation: ["Nazi Leader", "War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/49/Hermann_Goering_-_Nuremberg_2_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hermann_Goering_-_Nuremberg_2_(cropped).jpg"
+imageCredit: "Charles Alexander, Office of the United States Chief of Counsel, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hermann_G%C3%B6ring"
 lastUpdated: "2026-02-21"

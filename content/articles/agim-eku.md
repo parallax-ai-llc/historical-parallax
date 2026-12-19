@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Kosovo"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1e/Agim_Ceku_2006.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAgim_Ceku_2006.jpg"
+imageCredit: "State Department photo by Michael Gross, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Agim_%C3%87eku"
 lastUpdated: "2026-02-26"

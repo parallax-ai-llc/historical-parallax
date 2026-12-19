@@ -8,6 +8,9 @@ outcome: "First Genocide of the 20th Century, 2021 German acknowledgement, Precu
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Herero_and_Namaqua_genocide"
 lastUpdated: "2025-12-23"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Herero_and_Nama_prisoners.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Herero_and_Nama_prisoners.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 ---
 
 ## 1. Introduction: The Roots of the Holocaust

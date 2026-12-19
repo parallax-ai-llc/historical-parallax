@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "British"
 occupation: ["Athlete", "Olympic Champion", "Middle-Distance Runner", "Sports Administrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/74/Lord_Coe_-_World_Economic_Forum_Annual_Meeting_2012_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALord_Coe_-_World_Economic_Forum_Annual_Meeting_2012_cropped.jpg"
+imageCredit: "Lord_Coe_-_World_Economic_Forum_Annual_Meeting_2012.jpg: World Economic Forum derivative work: Connormah (talk | contrib, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sebastian_Coe"
 lastUpdated: "2026-02-26"

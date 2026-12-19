@@ -5,7 +5,9 @@ birth: "1991-05-18"
 death: "2016-03-22"
 nationality: "Belgium"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Najim_Laachraoui_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Najim_Laachraoui_(cropped).jpg"
+imageCredit: "None (CCTV system), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Najim_Laachraoui"
 lastUpdated: "2026-02-26"

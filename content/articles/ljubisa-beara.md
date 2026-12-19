@@ -5,7 +5,9 @@ birth: "1939-07-14"
 death: "2017-02-08"
 nationality: "Bosnia and Herzegovina"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/Ljubi%C5%A1a_Beara.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ljubi%C5%A1a_Beara.png"
+imageCredit: "ICTY, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ljubisa_Beara"
 lastUpdated: "2026-02-26"

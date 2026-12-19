@@ -6,6 +6,8 @@ death: "2018-10-19"
 nationality: "Japanese"
 occupation: ["Chemist", "Marine biologist", "Nobel laureate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Osamu_Shimomura-press_conference_Dec_06th%2C_2008-2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOsamu_Shimomura-press_conference_Dec_06th%2C_2008-2.jpg"
+imageCredit: "Prolineserver, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shimomura_Osamu"
 lastUpdated: "2026-02-21"

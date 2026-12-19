@@ -5,7 +5,9 @@ birth: "1943-10-07"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/79/LtCol_Oliver_North_and_MajGen_Paul_Brier_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:LtCol_Oliver_North_and_MajGen_Paul_Brier_(cropped).jpg"
+imageCredit: "Sbooke1666, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oliver_North"
 lastUpdated: "2026-02-26"

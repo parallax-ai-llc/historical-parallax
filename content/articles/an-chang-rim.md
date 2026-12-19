@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Olympic Medalist", "Judoka"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/db/Anchangrim.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnchangrim.jpg"
+imageCredit: "Monmon1602, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/An_Chang-rim"
 lastUpdated: "2026-02-26"

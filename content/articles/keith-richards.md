@@ -4,6 +4,8 @@ birth: "1943-12-18"
 nationality: "British"
 occupation: ["Musician", "Guitarist", "Songwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/RStonesHydePark030722_%2863_of_125%29_%28Keith_Richards%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARStonesHydePark030722_(63_of_125)_(Keith_Richards).jpg"
+imageCredit: "Raph_PH, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Keith_Richards"
 lastUpdated: "2026-03-12"

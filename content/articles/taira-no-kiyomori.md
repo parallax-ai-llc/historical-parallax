@@ -6,6 +6,8 @@ death: "1181-03-20"
 nationality: "Japan"
 occupation: ["Military Leader", "Daijō-daijin", "Samurai", "Court Official"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Taira_no_Kiyomori.jpg/800px-Taira_no_Kiyomori.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATaira_no_Kiyomori.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Taira_no_Kiyomori"
 lastUpdated: "2026-01-07"

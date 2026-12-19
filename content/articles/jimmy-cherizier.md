@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Haiti"
 occupation: ["Gang Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Public_speech_of_Jimmy_Ch%C3%A9rizier_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APublic_speech_of_Jimmy_Ch%C3%A9rizier_(cropped).png"
+imageCredit: "VOA KREYÒL, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jimmy_Cherizier"
 lastUpdated: "2026-02-26"

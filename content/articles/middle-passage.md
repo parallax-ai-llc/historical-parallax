@@ -6,6 +6,8 @@ death: "1866-01-01"
 nationality: "International"
 occupation: ["Historical Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b9/Brookes_slave_ship%2C_British_Library_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABrookes_slave_ship%2C_British_Library_(cropped).jpg"
+imageCredit: "Printed by James Phillips, George Yard, Lombard Street, London, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Middle_Passage"
 lastUpdated: "2026-02-26"

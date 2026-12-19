@@ -5,7 +5,9 @@ birth: "1946-03-16"
 death: "Unknown"
 nationality: "Brazil"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Jos%C3%A9_Dirceu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Dirceu.jpg"
+imageCredit: "José CRuz/ABr, CC BY 3.0 br"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jos%C3%A9_Dirceu"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1086-05-21"
 nationality: "China"
 occupation: ["Statesman", "Economist", "Philosopher", "Poet", "Chancellor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Wang_Anshi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wang_Anshi.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wang_Anshi"
 lastUpdated: "2026-01-01"

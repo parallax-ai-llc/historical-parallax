@@ -6,6 +6,8 @@ death: "1943-06-26"
 nationality: "Austrian-American"
 occupation: ["Biologist", "Physician", "Immunologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Karl_Landsteiner_nobel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKarl_Landsteiner_nobel.jpg"
+imageCredit: "Bachrach Studios, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Karl_Landsteiner"
 lastUpdated: "2026-02-21"

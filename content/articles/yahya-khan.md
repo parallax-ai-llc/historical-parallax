@@ -5,7 +5,9 @@ birth: "1917-02-04"
 death: "1980-08-10"
 nationality: "Pakistan"
 occupation: ["Dictator", "War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Yahya_Khan_portrait.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yahya_Khan_portrait.png"
+imageCredit: "Office of the President of Pakistan, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yahya_Khan"
 lastUpdated: "2026-02-21"

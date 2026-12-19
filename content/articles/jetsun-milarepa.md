@@ -6,6 +6,8 @@ death: "1135-01-01"
 nationality: "Tibetan"
 occupation: ["Yogi", "Poet", "Saint"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/78/Milarepa-statue-made-by-root-student-rechungpa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMilarepa-statue-made-by-root-student-rechungpa.jpg"
+imageCredit: "Lobsang Gyegye, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jetsun_Milarepa"
 lastUpdated: "2026-02-21"

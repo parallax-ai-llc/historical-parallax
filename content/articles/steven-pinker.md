@@ -6,6 +6,9 @@ occupation: ["Cognitive Psychologist", "Author"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Steven_Pinker"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a6/Steven_Pinker_in_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Steven_Pinker_in_2023.jpg"
+imageCredit: "Christopher Michel, CC BY-SA 4.0"
 ---
 
 ## Summary

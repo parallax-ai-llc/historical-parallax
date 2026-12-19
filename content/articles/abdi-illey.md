@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ethiopia"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d9/Abdimohamoud.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Abdimohamoud.jpg"
+imageCredit: "Unknown authorUnknown author, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdi_Illey"
 lastUpdated: "2026-02-26"

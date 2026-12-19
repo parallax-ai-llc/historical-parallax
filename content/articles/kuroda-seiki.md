@@ -6,6 +6,8 @@ death: "1924-07-15"
 nationality: "Japan"
 occupation: ["Painter", "Educator", "Art Administrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Kuroda_Seiki.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKuroda_Seiki.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kuroda_Seiki"
 lastUpdated: "2026-01-08"

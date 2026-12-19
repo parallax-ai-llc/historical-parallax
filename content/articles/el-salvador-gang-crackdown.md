@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "El Salvador"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a3/Guerra_contra_las_pandillas_en_El_Salvador.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGuerra_contra_las_pandillas_en_El_Salvador.png"
+imageCredit: "La Prensa Gráfica Noticias de El Salvador, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/El_Salvador_Gang_Crackdown"
 lastUpdated: "2026-02-26"

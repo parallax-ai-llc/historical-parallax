@@ -6,6 +6,9 @@ occupation: ["Fashion Designer", "Couturier", "Entrepreneur"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yohji_Yamamoto"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Yohji_Yamamoto%2C_New_York_Fashion_Week%2C_February_2010.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yohji_Yamamoto%2C_New_York_Fashion_Week%2C_February_2010.jpg"
+imageCredit: "Flick user Masaki-H, CC BY-SA 2.0"
 ---
 
 ## Summary

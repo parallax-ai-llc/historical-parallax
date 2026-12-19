@@ -6,6 +6,8 @@ death: "1971-06-15"
 nationality: "American"
 occupation: ["Biochemist", "Virologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Wendell_Meredith_Stanley.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWendell_Meredith_Stanley.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wendell_Stanley"
 lastUpdated: "2026-02-26"

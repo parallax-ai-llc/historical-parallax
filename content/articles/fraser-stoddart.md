@@ -5,7 +5,9 @@ birth: "1942-05-24"
 death: "Unknown"
 nationality: "British-American"
 occupation: ["Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Nobel_Laureates_7327_%2830647283454%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nobel_Laureates_7327_(30647283454).jpg"
+imageCredit: "Bengt Nyman from Vaxholm, Sweden, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fraser_Stoddart"
 lastUpdated: "2026-02-26"

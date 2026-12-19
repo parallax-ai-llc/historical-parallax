@@ -6,6 +6,8 @@ death: "1978-05-09"
 nationality: "Italy"
 occupation: ["Kidnapper"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/70/Aldo_Moro_br.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAldo_Moro_br.jpg"
+imageCredit: "a member of the Red Brigades, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aldo_Moro_kidnapping"
 lastUpdated: "2026-02-26"

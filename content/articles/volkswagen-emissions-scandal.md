@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Germany"
 occupation: ["Environmental Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/VW_Golf_TDI_Clean_Diesel_WAS_2010_8983.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVW_Golf_TDI_Clean_Diesel_WAS_2010_8983.JPG"
+imageCredit: "Mariordo Mario Roberto Duran Ortiz, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Volkswagen_emissions_scandal"
 lastUpdated: "2026-02-26"

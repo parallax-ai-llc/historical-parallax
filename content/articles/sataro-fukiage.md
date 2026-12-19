@@ -6,6 +6,8 @@ death: "1926-09-16"
 nationality: "Japan"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Fukiage_killer.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFukiage_killer.png"
+imageCredit: "https://blog.goo.ne.jp/tagomago1021/e/36e4562f01b47ff19acc1a0b2a186944, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sataro_Fukiage"
 lastUpdated: "2026-02-26"

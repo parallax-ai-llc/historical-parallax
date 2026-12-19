@@ -5,7 +5,9 @@ birth: "1880-02-08"
 death: "1916-03-04"
 nationality: "German"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Marc_autograph.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marc_autograph.png"
+imageCredit: "Franz Marc, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Franz_Marc"
 lastUpdated: "2026-02-21"

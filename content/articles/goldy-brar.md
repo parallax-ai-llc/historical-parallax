@@ -5,7 +5,9 @@ birth: "1994-01-01"
 death: "Unknown"
 nationality: "India"
 occupation: ["Gang Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/FBI_most_wanted_SATINDERJEET_SINGH_picture.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:FBI_most_wanted_SATINDERJEET_SINGH_picture.png"
+imageCredit: "Federal Bauru of Investigations, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Goldy_Brar"
 lastUpdated: "2026-02-26"

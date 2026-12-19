@@ -6,6 +6,8 @@ death: "2013-02-12"
 nationality: "United States"
 occupation: ["Mass Murderer", "Former Police Officer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Christopher_Dorner.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChristopher_Dorner.jpg"
+imageCredit: "Los Angeles Police Department, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Christopher_Dorner_shootings_and_manhunt"
 lastUpdated: "2026-02-26"

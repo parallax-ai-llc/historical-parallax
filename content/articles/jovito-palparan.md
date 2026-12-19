@@ -5,7 +5,9 @@ birth: "1952-10-14"
 death: "Unknown"
 nationality: "Philippines"
 occupation: ["Military Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Jovito_S._Palparan_Jr._-_14th_Congress.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jovito_S._Palparan_Jr._-_14th_Congress.jpg"
+imageCredit: "House of Representatives of the Philippines, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jovito_Palparan"
 lastUpdated: "2026-02-26"

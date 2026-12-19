@@ -7,6 +7,9 @@ occupation: ["Comedian", "Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jackie_Gleason"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c4/Publicity_photo_young_Jackie_Gleason.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Publicity_photo_young_Jackie_Gleason.jpg"
+imageCredit: "General Amusement Corporation / James Koll, photographer, Public domain"
 ---
 
 ## Summary

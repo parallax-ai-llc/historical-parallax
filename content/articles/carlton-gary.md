@@ -5,7 +5,9 @@ birth: "1950-12-15"
 death: "2018-03-15"
 nationality: "United States"
 occupation: ["Serial Killer", "Rapist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/60/Carlton_Gary_serial_killer.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carlton_Gary_serial_killer.png"
+imageCredit: "Georgia Department of Corrections, Forsyth, Georgia, United States., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carlton_Gary"
 lastUpdated: "2026-02-26"

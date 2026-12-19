@@ -5,7 +5,9 @@ birth: "1919-09-02"
 death: "2005-07-06"
 nationality: "Chinese"
 occupation: ["Physicist", "Solid-state physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Huang_Kun_%281963%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Huang_Kun_(1963).png"
+imageCredit: "China Pictorial, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Huang_Kun"
 lastUpdated: "2026-02-21"

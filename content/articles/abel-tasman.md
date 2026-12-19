@@ -6,6 +6,8 @@ death: "1659-10-10"
 nationality: "Netherlands"
 occupation: ["Navigator", "Explorer", "Merchant", "Cartographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/74/AbelTasman.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:AbelTasman.jpg"
+imageCredit: "Jacob Gerritsz. Cuyp, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abel_Tasman"
 lastUpdated: "2025-12-31"

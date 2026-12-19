@@ -5,7 +5,9 @@ birth: "1949-06-27"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Fashion Designer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/59/Vera_Wang_2009_portrait_Tribeca.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vera_Wang_2009_portrait_Tribeca.jpg"
+imageCredit: "David Shankbone, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vera_Wang"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1965-09-22"
 nationality: "Swiss-American"
 occupation: ["Civil Engineer", "Bridge Designer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Ammann%2C_Othmar_Hermann_%281879-1965%29_in_1932.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAmmann%2C_Othmar_Hermann_(1879-1965)_in_1932.jpg"
+imageCredit: "Unknown authorUnknown author, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Othmar_Ammann"
 lastUpdated: "2026-02-21"

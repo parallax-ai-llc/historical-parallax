@@ -5,7 +5,9 @@ birth: "1949-01-09"
 death: "2014-04-24"
 nationality: "China"
 occupation: ["Human Smuggler"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Sister_Ping.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sister_Ping.jpg"
+imageCredit: "The FBI, according to news.com.au [1] and The New York Times [2] and Foreign Policy [3], Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sister_Ping"
 lastUpdated: "2026-02-26"

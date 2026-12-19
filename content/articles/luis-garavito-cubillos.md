@@ -5,7 +5,9 @@ birth: "1957-01-25"
 death: "Unknown"
 nationality: "Colombia"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Luis_Alfredo_Garavito_Cubillos.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Luis_Alfredo_Garavito_Cubillos.jpg"
+imageCredit: "The Colombian National Police (Policía Nacional de Colombia), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luis_Garavito_Cubillos"
 lastUpdated: "2026-02-26"

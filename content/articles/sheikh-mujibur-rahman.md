@@ -6,6 +6,8 @@ death: "1975-08-15"
 nationality: "Bangladesh"
 occupation: ["Politician", "Statesman", "Founding Father"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Bangabandhu_Sheikh_Mujibur_Rahman.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABangabandhu_Sheikh_Mujibur_Rahman.jpg"
+imageCredit: "kbsBD, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sheikh_Mujibur_Rahman"
 lastUpdated: "2025-12-21"

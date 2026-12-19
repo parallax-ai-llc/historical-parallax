@@ -5,7 +5,9 @@ birth: "1970-12-17"
 death: "Unknown"
 nationality: "Russia"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Igor_Ivanovich_Strelkov_Yekaterinburg3.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Igor_Ivanovich_Strelkov_Yekaterinburg3.JPG"
+imageCredit: "Dom kobb, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Igor_Girkin"
 lastUpdated: "2026-02-26"

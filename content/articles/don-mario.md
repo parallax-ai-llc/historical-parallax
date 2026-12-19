@@ -5,7 +5,9 @@ birth: "1966-01-01"
 death: "Unknown"
 nationality: "Colombia"
 occupation: ["Drug Lord", "Paramilitary"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/88/DonMario.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:DonMario.jpg"
+imageCredit: "YiFeiBot National Police of Colombia, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Don_Mario"
 lastUpdated: "2026-02-26"

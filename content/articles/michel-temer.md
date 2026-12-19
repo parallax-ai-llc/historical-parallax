@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Brazil"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/26/Michel_Temer_%28foto_oficial%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMichel_Temer_(foto_oficial).jpg"
+imageCredit: "Beto Barata/PR, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michel_Temer"
 lastUpdated: "2026-02-26"

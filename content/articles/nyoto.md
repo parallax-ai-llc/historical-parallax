@@ -7,6 +7,8 @@ death: "1965-12-13"
 nationality: "Indonesia"
 occupation: ["Politician", "Journalist", "Cultural Leader", "Communist Party Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Njoto_-_Kabinet_Dwikora.jpg/800px-Njoto_-_Kabinet_Dwikora.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANjoto_-_Kabinet_Dwikora.jpg"
+imageCredit: "Facebook : Aik Nugraha, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Njoto"
 lastUpdated: "2025-01-15"

@@ -6,6 +6,8 @@ death: "0373-06-09"
 nationality: "Syrian"
 occupation: ["Deacon", "Theologian", "Hymnographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bb/Ephrem_the_Syrian_%28mosaic_in_Nea_Moni%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEphrem_the_Syrian_(mosaic_in_Nea_Moni).jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ephrem_the_Syrian"
 lastUpdated: "2026-02-21"

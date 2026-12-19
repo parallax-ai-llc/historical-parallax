@@ -6,6 +6,8 @@ death: "1957-03-16"
 nationality: "Romanian"
 occupation: ["Sculptor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Edward_Steichen_-_Brancusi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEdward_Steichen_-_Brancusi.jpg"
+imageCredit: "Edward Steichen, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Constantin_Brancusi"
 lastUpdated: "2026-02-21"

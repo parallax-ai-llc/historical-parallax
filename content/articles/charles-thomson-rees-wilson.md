@@ -6,6 +6,8 @@ death: "1959-11-15"
 nationality: "Scottish"
 occupation: ["Physicist", "Meteorologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/20/CTR_Wilson.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACTR_Wilson.jpg"
+imageCredit: "The American Institute of Physics credits the photo [1] to AB Lagrelius &amp; Westphal, which is the Swedish company use, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Thomson_Rees_Wilson"
 lastUpdated: "2026-02-21"

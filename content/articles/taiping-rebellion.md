@@ -6,6 +6,8 @@ death: "1864-08-01"
 nationality: "China"
 occupation: ["Historical Event", "War", "Rebellion"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/87/Regaining_the_Provincial_City_Anqing2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARegaining_the_Provincial_City_Anqing2.jpg"
+imageCredit: "Wu Youru, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Taiping_Rebellion"
 lastUpdated: "2026-02-21"

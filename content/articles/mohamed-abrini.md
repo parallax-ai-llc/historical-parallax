@@ -5,7 +5,9 @@ birth: "1984-12-27"
 death: "Unknown"
 nationality: "Belgium"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Brussels_suspects_CCTV%2C_Mohamed_Abrini.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Brussels_suspects_CCTV%2C_Mohamed_Abrini.jpg"
+imageCredit: "None (CCTV system), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mohamed_Abrini"
 lastUpdated: "2026-02-26"

@@ -4,6 +4,8 @@ birth: "1989-06-02"
 nationality: "Australian"
 occupation: ["Cricketer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/STEVE_SMITH_%2811705303043%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASTEVE_SMITH_(11705303043).jpg"
+imageCredit: "NAPARAZZI, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Steve_Smith_(cricketer)"
 lastUpdated: "2026-03-12"

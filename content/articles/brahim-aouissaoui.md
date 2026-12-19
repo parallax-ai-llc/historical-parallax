@@ -5,7 +5,9 @@ birth: "1999-01-01"
 death: "Unknown"
 nationality: "Tunisia"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/19/2020_Nice_stabbing%2C_road_closed_by_the_police_04.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2020_Nice_stabbing%2C_road_closed_by_the_police_04.jpg"
+imageCredit: "Martino C., CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brahim_Aouissaoui"
 lastUpdated: "2026-02-26"

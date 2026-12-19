@@ -6,6 +6,8 @@ death: "1953-12-19"
 nationality: "American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Millikan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMillikan.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Millikan"
 lastUpdated: "2026-02-21"

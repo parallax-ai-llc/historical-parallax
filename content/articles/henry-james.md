@@ -6,6 +6,8 @@ death: "1916-02-28"
 nationality: "United States"
 occupation: ["Novelist", "Literary Critic", "Short Story Writer", "Essayist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Henry_James_by_John_Singer_Sargent_cleaned.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHenry_James_by_John_Singer_Sargent_cleaned.jpg"
+imageCredit: "John Singer Sargent (died 1925), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_James"
 lastUpdated: "2025-12-30"

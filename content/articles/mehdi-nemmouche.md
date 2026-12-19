@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "France"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/06/Bruxelles_rue_des_Minimes_21.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABruxelles_rue_des_Minimes_21.jpg"
+imageCredit: "Michel wal, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jewish_Museum_of_Belgium_shooting"
 lastUpdated: "2026-02-26"

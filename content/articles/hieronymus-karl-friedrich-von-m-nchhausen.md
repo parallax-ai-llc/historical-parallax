@@ -5,7 +5,9 @@ birth: "1860-01-01"
 death: "1920-01-01"
 nationality: "Germany"
 occupation: ["Colonial Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/03/Munchausen_by_Gustave_Dore_%2831030896%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Munchausen_by_Gustave_Dore_(31030896).jpg"
+imageCredit: "Gustave Doré, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hieronymus_Karl_Friedrich_von_M%C3%BCnchhausen"
 lastUpdated: "2026-02-26"

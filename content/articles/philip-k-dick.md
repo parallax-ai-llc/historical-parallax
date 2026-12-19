@@ -6,6 +6,9 @@ occupation: ["Author", "Novelist", "Short Story Writer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Philip_K._Dick"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Philip_K_Dick_in_early_1960s_Arthur_Knight_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Philip_K_Dick_in_early_1960s_Arthur_Knight_(3x4_cropped).jpg"
+imageCredit: "Arthur Knight (photographer), Public domain"
 ---
 
 ## Summary

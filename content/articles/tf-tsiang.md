@@ -5,7 +5,9 @@ birth: "1895-02-17"
 death: "1965-10-09"
 nationality: "China"
 occupation: ["Historian", "Diplomat", "Ambassador", "Academic"]
-image: "https://commons.wikimedia.org/wiki/Category:Tsiang_Tingfu"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Jiang_Tingfu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jiang_Tingfu.jpg"
+imageCredit: "Unknown; scanned by 天竺鼠 15:34, 21 December 2010 (UTC), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tsiang_Tingfu"
 lastUpdated: "2026-01-07"

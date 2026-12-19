@@ -6,6 +6,9 @@ occupation: ["YouTuber", "Tech Reviewer", "Content Creator"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marques_Brownlee"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c2/Marques_Brownlee_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marques_Brownlee_cropped.jpg"
+imageCredit: "Marques Brownlee, CC BY-SA 4.0"
 ---
 
 ## Summary

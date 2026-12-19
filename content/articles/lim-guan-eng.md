@@ -5,7 +5,9 @@ birth: "1960-12-08"
 death: "Unknown"
 nationality: "Malaysia"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Lim_Guan_Eng_%28portrait%2C_4to3%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lim_Guan_Eng_(portrait%2C_4to3).jpg"
+imageCredit: "C.W. Tan, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lim_Guan_Eng"
 lastUpdated: "2026-02-26"

@@ -4,7 +4,9 @@ name: "Wang Ju-hsuan"
 birth: "1961-10-02"
 nationality: "Taiwan"
 occupation: ["Lawyer", "Politician", "Women's Rights Advocate"]
-image: "https://www.gettyimages.com/photos/wang-ju-hsuan"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Wang_Ju-Hsuan_cropped.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wang_Ju-Hsuan_cropped.png"
+imageCredit: "CamilleHu, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wang_Ju-hsuan"
 lastUpdated: "2026-01-08"

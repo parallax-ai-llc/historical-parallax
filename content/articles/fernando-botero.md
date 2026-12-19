@@ -6,6 +6,8 @@ death: "2023-09-15"
 nationality: "Colombian"
 occupation: ["Painter", "Sculptor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Fernando_Botero_%282018%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFernando_Botero_(2018).jpg"
+imageCredit: "Culturespaces, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fernando_Botero"
 lastUpdated: "2026-02-21"

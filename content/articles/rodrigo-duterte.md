@@ -5,6 +5,8 @@ birth: "1945-03-28"
 nationality: "Philippines"
 occupation: ["Lawyer", "Politician", "President", "Mayor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/67/President_Rodrigo_Duterte_portrait_%28half-body_crop%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APresident_Rodrigo_Duterte_portrait_(half-body_crop).jpg"
+imageCredit: "Government of the Philippines, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rodrigo_Duterte"
 lastUpdated: "2025-12-23"

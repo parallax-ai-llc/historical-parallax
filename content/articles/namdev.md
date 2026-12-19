@@ -5,7 +5,9 @@ birth: "1270-01-01"
 death: "1350-01-01"
 nationality: "Indian"
 occupation: ["Poet", "Saint"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Oleograph_of_Namdev%2C_ca.1920.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Oleograph_of_Namdev%2C_ca.1920.jpg"
+imageCredit: "Laxman Pralhad Mule, Picture Merchant, Pandharpur, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Namdev"
 lastUpdated: "2026-02-21"

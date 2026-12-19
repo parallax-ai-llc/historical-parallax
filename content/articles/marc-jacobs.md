@@ -6,6 +6,9 @@ occupation: ["Fashion Designer", "Creative Director", "Entrepreneur"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marc_Jacobs"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Marc_Jacobs-3325_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marc_Jacobs-3325_(cropped).jpg"
+imageCredit: "Harald Krichel, CC BY-SA 4.0"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mexico"
 occupation: ["Criminal Activity"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/40/Municipios_michoacanos_productores_de_aguacate_en_2004.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMunicipios_michoacanos_productores_de_aguacate_en_2004.svg"
+imageCredit: "El Comandante, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mexican_Avocado_Cartel"
 lastUpdated: "2026-02-26"

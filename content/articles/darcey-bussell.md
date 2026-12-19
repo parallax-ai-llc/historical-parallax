@@ -4,6 +4,8 @@ birth: "1969-04-27"
 nationality: "British"
 occupation: ["Ballet Dancer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Darcey_Bussell_in_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADarcey_Bussell_in_2016.jpg"
+imageCredit: "Theatre Tickets Direct, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Darcey_Bussell"
 lastUpdated: "2026-03-12"

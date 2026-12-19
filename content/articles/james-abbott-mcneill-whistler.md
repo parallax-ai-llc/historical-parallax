@@ -6,6 +6,8 @@ death: "1903-07-17"
 nationality: "American"
 occupation: ["Painter", "Printmaker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Whistler_Selbstportr%C3%A4t.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWhistler_Selbstportr%C3%A4t.jpg"
+imageCredit: "James McNeill Whistler, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Abbott_McNeill_Whistler"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1971-09-20"
 death: "Unknown"
 nationality: "Mexico"
 occupation: ["Drug Trafficker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/56/Costilla-Sanchez-2.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Costilla-Sanchez-2.png"
+imageCredit: "United States Department of the Treasury, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jorge_Eduardo_Costilla_S%C3%A1nchez"
 lastUpdated: "2026-02-26"

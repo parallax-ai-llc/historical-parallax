@@ -6,6 +6,8 @@ death: "1938-12-27"
 nationality: "Russian"
 occupation: ["Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/40/Mandelshtam17.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMandelshtam17.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Osip_Mandelstam"
 lastUpdated: "2026-02-26"

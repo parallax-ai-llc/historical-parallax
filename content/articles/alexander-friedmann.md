@@ -6,6 +6,8 @@ death: "1925-09-16"
 nationality: "Russian"
 occupation: ["Mathematician", "Physicist", "Cosmologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/62/Aleksandr_Fridman.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAleksandr_Fridman.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alexander_Friedmann"
 lastUpdated: "2026-02-21"

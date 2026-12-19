@@ -5,7 +5,9 @@ birth: "1943-04-22"
 death: "2023-10-13"
 nationality: "American"
 occupation: ["Poet"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/Louise_Gl%C3%BCck_circa_1977.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Louise_Gl%C3%BCck_circa_1977.jpg"
+imageCredit: "Gerard Malanga, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Louise_Gluck"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Emmett_Till_1954.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmmett_Till_1954.jpg"
+imageCredit: "Mamie Till Bradley, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emmett_Till_Murder"
 lastUpdated: "2026-02-26"

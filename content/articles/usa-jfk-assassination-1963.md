@@ -6,6 +6,8 @@ date: "1963-11-22"
 location: "Dallas, Texas, United States"
 category: ["Historical Mystery", "Assassination", "Conspiracy Theories", "Cold War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/John_F._Kennedy%2C_White_House_color_photo_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_F._Kennedy%2C_White_House_color_photo_portrait.jpg"
+imageCredit: "Cecil W. Stoughton, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Assassination_of_John_F._Kennedy"
 lastUpdated: "2025-12-21"

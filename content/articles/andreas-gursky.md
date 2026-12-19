@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "German"
 occupation: ["Photographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/70/Gursky-andreas-010313-2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGursky-andreas-010313-2.jpg"
+imageCredit: "Hpschaefer www.reserv-art.de, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andreas_Gursky"
 lastUpdated: "2026-02-21"

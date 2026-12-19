@@ -5,7 +5,9 @@ birth: "1726-06-03"
 death: "1797-03-26"
 nationality: "Scottish"
 occupation: ["Geologist", "Physician", "Naturalist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Sir_Henry_Raeburn_-_James_Hutton%2C_1726_-_1797._Geologist_-_PG_2686_-_National_Galleries_of_Scotland.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sir_Henry_Raeburn_-_James_Hutton%2C_1726_-_1797._Geologist_-_PG_2686_-_National_Galleries_of_Scotland.jpg"
+imageCredit: "Henry Raeburn, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Hutton"
 lastUpdated: "2026-02-21"

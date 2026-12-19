@@ -5,7 +5,9 @@ birth: "1928-03-29"
 death: "2005-12-19"
 nationality: "United States"
 occupation: ["Crime Boss", "Mafioso"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Vincent_Gigante_NYWTS.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vincent_Gigante_NYWTS.jpg"
+imageCredit: "Phil Stanziola, World Telegram staff photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vincent_Gigante"
 lastUpdated: "2026-02-21"

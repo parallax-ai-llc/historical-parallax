@@ -6,6 +6,8 @@ death: "1424-08-12"
 nationality: "China"
 occupation: ["Emperor", "Military Commander", "Political Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Ming_Chengzu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMing_Chengzu.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yongle_Emperor"
 lastUpdated: "2025-12-20"

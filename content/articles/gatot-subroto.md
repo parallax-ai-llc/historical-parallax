@@ -6,6 +6,8 @@ death: "1962-06-11"
 nationality: "Indonesia"
 occupation: ["Military General", "Politician", "Deputy Army Chief of Staff"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Gatot_Subroto%2C_15rp_%28undated%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGatot_Subroto%2C_15rp_(undated).jpg"
+imageCredit: "Government of Indonesia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gatot_Soebroto"
 lastUpdated: "2026-01-08"

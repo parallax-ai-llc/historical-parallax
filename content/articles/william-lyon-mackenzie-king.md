@@ -6,6 +6,8 @@ death: "1950-07-22"
 nationality: "Canada"
 occupation: ["Prime Minister", "Politician", "Civil Servant", "Labor Relations Expert"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/48/William_Lyon_Mackenzie_King_1942.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWilliam_Lyon_Mackenzie_King_1942.jpg"
+imageCredit: "Yousuf Karsh, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_Lyon_Mackenzie_King"
 lastUpdated: "2025-12-21"

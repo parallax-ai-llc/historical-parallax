@@ -6,6 +6,8 @@ death: "1746-07-09"
 nationality: "Spain"
 occupation: ["King of Spain", "Monarch", "Duke of Anjou"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Philip_V_of_Spain.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APhilip_V_of_Spain.jpg"
+imageCredit: "Jean Ranc, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Philip_V_of_Spain"
 lastUpdated: "2025-12-20"

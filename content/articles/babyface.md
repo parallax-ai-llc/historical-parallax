@@ -6,6 +6,9 @@ occupation: ["Music Producer", "Singer", "Songwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Babyface_(musician)"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/95/KennethBabyfaceEdmondsHWOFMay2013.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:KennethBabyfaceEdmondsHWOFMay2013.jpg"
+imageCredit: "Angela George, CC BY-SA 3.0"
 ---
 
 ## Summary

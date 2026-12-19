@@ -6,6 +6,8 @@ death: "2013-03-23"
 nationality: "Russia"
 occupation: ["Oligarch", "Exile"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/48/Berezovsky.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABerezovsky.jpg"
+imageCredit: "Unknown photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mikhail_Berezovsky"
 lastUpdated: "2026-02-26"

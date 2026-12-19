@@ -6,6 +6,8 @@ death: "672-01-07"
 nationality: "Japan"
 occupation: ["Emperor", "Political Reformer", "Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Emperor_Tenji.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmperor_Tenji.jpg"
+imageCredit: "Published by 東京造画館 (\"Tokyo Drawing Pavillion\", if translated literally), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emperor_Tenji"
 lastUpdated: "2026-01-07"

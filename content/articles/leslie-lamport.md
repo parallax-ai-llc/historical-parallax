@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Computer Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Leslie_Lamport.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALeslie_Lamport.jpg"
+imageCredit: "Leslie Lamport, Copyrighted free use"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leslie_Lamport"
 lastUpdated: "2026-02-21"

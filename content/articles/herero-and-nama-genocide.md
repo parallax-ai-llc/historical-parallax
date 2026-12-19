@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Namibia"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Herero_and_Nama_prisoners.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Herero_and_Nama_prisoners.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Herero_and_Nama_Genocide"
 lastUpdated: "2026-02-26"

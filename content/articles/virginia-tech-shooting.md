@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1a/Virginia_Tech_massacre_candlelight_vigil_Burruss.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_massacre_candlelight_vigil_Burruss.jpg"
+imageCredit: "alka3en of flickr, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Virginia_Tech_Shooting"
 lastUpdated: "2026-02-26"

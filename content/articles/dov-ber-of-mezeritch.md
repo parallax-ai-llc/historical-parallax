@@ -5,7 +5,9 @@ birth: "1710-01-01"
 death: "1772-12-15"
 nationality: "Polish-Ukrainian Jewish"
 occupation: ["Rabbi", "Hasidic Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/86/Maggid_Devarav_L%27Yaakov.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Maggid_Devarav_L'Yaakov.jpg"
+imageCredit: "Dov Ber ben Avraham, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dov_Ber_of_Mezeritch"
 lastUpdated: "2026-02-21"

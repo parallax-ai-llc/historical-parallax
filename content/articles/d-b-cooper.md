@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Bank Robber"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/99/CompositeB-FBI-1973.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACompositeB-FBI-1973.jpg"
+imageCredit: "Roy Rose, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/DB_Cooper"
 lastUpdated: "2026-12-19"

@@ -5,7 +5,9 @@ birth: "1838-02-18"
 death: "1916-02-19"
 nationality: "Austrian"
 occupation: ["Physicist", "Philosopher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Ernst_Mach_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ernst_Mach_01.jpg"
+imageCredit: "Heliogravüre by H. F. Jütte, Leipzig; Scanned, image processed and uploaded by Kuebi = Armin Kübelbeck, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ernst_Mach"
 lastUpdated: "2026-02-21"

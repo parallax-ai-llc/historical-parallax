@@ -5,7 +5,9 @@ birth: "1960-07-05"
 death: "2022-08-14"
 nationality: "Indian"
 occupation: ["Investor", "Entrepreneur"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Shri_Rakesh_Radheyshyam_Jhunjhunwala.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Shri_Rakesh_Radheyshyam_Jhunjhunwala.jpg"
+imageCredit: "PIB Mumbai, Government of India, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rakesh_Jhunjhunwala"
 lastUpdated: "2026-02-21"

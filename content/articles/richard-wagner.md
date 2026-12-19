@@ -6,6 +6,8 @@ death: "1883-02-13"
 nationality: "Germany"
 occupation: ["Composer", "Conductor", "Theatre Director", "Polemicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9d/RichardWagner.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARichardWagner.jpg"
+imageCredit: "Franz Hanfstaengl, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Wagner"
 lastUpdated: "2025-12-29"

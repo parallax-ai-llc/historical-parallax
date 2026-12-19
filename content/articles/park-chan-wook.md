@@ -5,6 +5,8 @@ birth: "1963-08-23"
 nationality: "South Korea"
 occupation: ["Film Director", "Screenwriter", "Producer", "Film Critic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Park_Chan-wook_at_the_2025_Toronto_International_Film_Festival.jpg/800px-Park_Chan-wook_at_the_2025_Toronto_International_Film_Festival.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APark_Chan-wook_at_the_2025_Toronto_International_Film_Festival.jpg"
+imageCredit: "Desmond Herzfelder, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Park_Chan-wook"
 lastUpdated: "2025-12-31"

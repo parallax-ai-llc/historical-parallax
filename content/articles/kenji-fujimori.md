@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Peru"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Kenji_Fujimori.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKenji_Fujimori.jpg"
+imageCredit: "LLs, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kenji_Fujimori"
 lastUpdated: "2026-02-26"

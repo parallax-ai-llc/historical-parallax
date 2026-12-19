@@ -5,7 +5,9 @@ birth: "2009-12-01"
 death: "2015-07-01"
 nationality: "Europe"
 occupation: ["Historical Event", "Economic Crisis", "Financial"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Long-term_interest_rates_%28eurozone%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Long-term_interest_rates_(eurozone).png"
+imageCredit: "Spitzl, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/European_Debt_Crisis"
 lastUpdated: "2026-02-21"

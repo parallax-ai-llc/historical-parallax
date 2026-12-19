@@ -5,6 +5,8 @@ birth: "1934-01-11"
 nationality: "Canada"
 occupation: ["Prime Minister", "Lawyer", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Jean_Chretien_2010.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJean_Chretien_2010.jpg"
+imageCredit: "Michael Ignatieff, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean_Chr%C3%A9tien"
 lastUpdated: "2025-12-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indian"
 occupation: ["Sage", "Author", "Compiler"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Sculpture_of_Vyasa.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASculpture_of_Vyasa.jpeg"
+imageCredit: "Yogesa, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vyasa"
 lastUpdated: "2026-02-21"

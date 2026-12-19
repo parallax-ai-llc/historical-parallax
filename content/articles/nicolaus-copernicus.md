@@ -6,6 +6,8 @@ death: "1543-05-24"
 nationality: "Poland"
 occupation: ["Astronomer", "Mathematician", "Physician", "Canon", "Economist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Nikolaus_Kopernikus.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANikolaus_Kopernikus.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nicolaus_Copernicus"
 lastUpdated: "2025-12-27"

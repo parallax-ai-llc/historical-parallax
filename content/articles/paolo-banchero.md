@@ -6,6 +6,9 @@ occupation: ["Basketball Player", "Athlete", "Power Forward"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paolo_Banchero"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/54/Paolo_Banchero.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Paolo_Banchero.png"
+imageCredit: "Al Ward, CC BY 3.0"
 ---
 
 ## Summary

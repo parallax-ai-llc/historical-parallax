@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/TrailofTearsMemorial-3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:TrailofTearsMemorial-3.jpg"
+imageCredit: "http://en.wikipedia.org/wiki/User:Cculber007, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trail_of_Tears"
 lastUpdated: "2026-02-26"

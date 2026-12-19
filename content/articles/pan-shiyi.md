@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Chinese"
 occupation: ["Entrepreneur", "Real Estate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Pan_Shiyi_20171206.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pan_Shiyi_20171206.jpg"
+imageCredit: "PAS China（美国驻华大使馆）, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pan_Shiyi"
 lastUpdated: "2026-02-21"

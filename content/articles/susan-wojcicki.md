@@ -5,7 +5,9 @@ birth: "1968-07-05"
 death: "2024-08-09"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Susan_Wojcicki_%2829393944130%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Susan_Wojcicki_(29393944130).jpg"
+imageCredit: "TechCrunch, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Susan_Wojcicki"
 lastUpdated: "2026-02-21"

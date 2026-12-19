@@ -6,6 +6,8 @@ death: "1863-01-01"
 nationality: "United States"
 occupation: ["Historical Event", "Social Movement", "Abolition"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/Hand_colored_Emancipation_The_Past_and_the_Future_by_Thomas_Nast.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHand_colored_Emancipation_The_Past_and_the_Future_by_Thomas_Nast.jpg"
+imageCredit: "Thomas Nast, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emancipation_Proclamation_US"
 lastUpdated: "2026-02-21"

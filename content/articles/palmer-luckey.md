@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/CES_2026_-_Palmer_Luckey_01_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:CES_2026_-_Palmer_Luckey_01_(cropped).jpg"
+imageCredit: "Xuthoria, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Palmer_Luckey"
 lastUpdated: "2026-02-21"

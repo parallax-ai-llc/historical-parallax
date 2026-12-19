@@ -5,7 +5,9 @@ birth: "1982-06-01"
 death: "Unknown"
 nationality: "Belgian"
 occupation: ["Athlete", "Tennis Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Justine_Henin.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Justine_Henin.JPG"
+imageCredit: "Unknown author, Copyrighted free use"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Justine_Henin"
 lastUpdated: "2026-02-26"

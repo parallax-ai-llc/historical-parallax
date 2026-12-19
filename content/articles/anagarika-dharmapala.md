@@ -6,6 +6,8 @@ death: "1933-04-29"
 nationality: "Sri Lankan"
 occupation: ["Buddhist Revivalist", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/52/Dharmapala_color.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADharmapala_color.jpg"
+imageCredit: "Mahabodhi Society, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anagarika_Dharmapala"
 lastUpdated: "2026-02-21"

@@ -4,6 +4,8 @@ birth: "1992-11-21"
 nationality: "Nigerian"
 occupation: ["Singer", "Songwriter", "Record Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/77/Davido_2024_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavido_2024_(cropped).jpg"
+imageCredit: "OLAMIPOSI DANIEL, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Davido"
 lastUpdated: "2026-03-12"

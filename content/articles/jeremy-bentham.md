@@ -6,6 +6,8 @@ death: "1832-06-06"
 nationality: "England"
 occupation: ["Philosopher", "Jurist", "Social Reformer", "Legal Theorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg"
+imageCredit: "Henry William Pickersgill, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jeremy_Bentham"
 lastUpdated: "2025-12-29"

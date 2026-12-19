@@ -5,7 +5,9 @@ birth: "1758-01-20"
 death: "1836-02-10"
 nationality: "French"
 occupation: ["Chemist", "Illustrator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Marie-Anne_Pierrette_Paulze.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marie-Anne_Pierrette_Paulze.jpg"
+imageCredit: "Jacques-Louis David, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marie-Anne_Paulze_Lavoisier"
 lastUpdated: "2026-02-21"

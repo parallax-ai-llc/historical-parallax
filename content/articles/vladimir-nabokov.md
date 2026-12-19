@@ -6,6 +6,8 @@ death: "1977-07-02"
 nationality: "Russia"
 occupation: ["Novelist", "Poet", "Translator", "Lepidopterist", "Literary Critic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Vladimir_Nabokov_1973.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVladimir_Nabokov_1973.jpg"
+imageCredit: "Walter Mori (Mondadori Publishers), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vladimir_Nabokov"
 lastUpdated: "2025-12-30"

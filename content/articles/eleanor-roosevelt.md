@@ -6,6 +6,8 @@ death: "1962-11-07"
 nationality: "United States"
 occupation: ["First Lady", "Diplomat", "Human Rights Activist", "Author", "Columnist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Eleanor_Roosevelt_portrait_1933.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEleanor_Roosevelt_portrait_1933.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eleanor_Roosevelt"
 lastUpdated: "2025-12-21"

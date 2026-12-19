@@ -6,6 +6,8 @@ death: "1944-11-05"
 nationality: "French"
 occupation: ["Surgeon", "Biologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Alexis_Carrel_02.jpg/3840px-Alexis_Carrel_02.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlexis_Carrel_02.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alexis_Carrel"
 lastUpdated: "2026-02-21"

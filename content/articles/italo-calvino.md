@@ -6,6 +6,8 @@ death: "1985-09-19"
 nationality: "Italy"
 occupation: ["Novelist", "Short Story Writer", "Journalist", "Editor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Italo-Calvino.jpg/330px-Italo-Calvino.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AItalo-Calvino.jpg"
+imageCredit: "The original uploader was Varie11 at Italian Wikipedia., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Italo_Calvino"
 lastUpdated: "2025-12-30"

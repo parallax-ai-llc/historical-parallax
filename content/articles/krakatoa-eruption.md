@@ -6,6 +6,8 @@ death: "1883-08-27"
 nationality: "Indonesia"
 occupation: ["Historical Event", "Disaster", "Volcanic Eruption"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a3/De_uitbarsting_van_de_Krakatau%2C_KITLV_5888.tiff"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADe_uitbarsting_van_de_Krakatau%2C_KITLV_5888.tiff"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Krakatoa_Eruption"
 lastUpdated: "2026-02-21"

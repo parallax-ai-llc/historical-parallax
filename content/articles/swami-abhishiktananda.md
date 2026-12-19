@@ -6,6 +6,8 @@ death: "1973-12-07"
 nationality: "French-Indian"
 occupation: ["Monk", "Mystic", "Pioneer of Hindu-Christian Dialogue"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c7/Swami_Abhishiktananda.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASwami_Abhishiktananda.jpg"
+imageCredit: "O. Baumer, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Swami_Abhishiktananda"
 lastUpdated: "2026-02-21"

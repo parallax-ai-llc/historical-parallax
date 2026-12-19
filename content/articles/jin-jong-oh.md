@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Olympic Champion", "Shooter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/65/KOCIS_London_Korea_Jinjongoh_Shooting_06_%287683325808%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKOCIS_London_Korea_Jinjongoh_Shooting_06_(7683325808).jpg"
+imageCredit: "Korea.net / Korean Culture and Information Service (Korean Olympic Committee), CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jin_Jong-oh"
 lastUpdated: "2026-02-26"

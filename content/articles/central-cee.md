@@ -6,6 +6,9 @@ occupation: ["Rapper", "Singer", "Songwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Central_Cee"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/30/Central_cee-5.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Central_cee-5.jpg"
+imageCredit: "200izo, CC BY-SA 4.0"
 ---
 
 ## Summary

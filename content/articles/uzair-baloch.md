@@ -5,7 +5,9 @@ birth: "1978-08-12"
 death: "Unknown"
 nationality: "Pakistan"
 occupation: ["Gangster"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/93/Uzair_bloch.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Uzair_bloch.png"
+imageCredit: "Nayyabbewal, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Uzair_Baloch"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1932-07-09"
 nationality: "American"
 occupation: ["Entrepreneur", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/25/King_Camp_Gillette.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKing_Camp_Gillette.jpg"
+imageCredit: "Benjamin Joseph Falk, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/King_Camp_Gillette"
 lastUpdated: "2026-02-21"

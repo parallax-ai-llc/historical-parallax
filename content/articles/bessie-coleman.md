@@ -7,6 +7,9 @@ occupation: ["Aviator"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bessie_Coleman"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/33/Bessie_Coleman_in_1923.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bessie_Coleman_in_1923.jpg"
+imageCredit: "Unknown, Public domain"
 ---
 
 ## Summary

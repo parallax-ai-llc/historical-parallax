@@ -5,7 +5,9 @@ birth: "1962-10-28"
 death: "Unknown"
 nationality: "Romania"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Victor_Ponta_la_semnarea_declaratiei_politice_privind_infiintarea_USL_2.0_-_14.11_%283%29_%2815621867427%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Victor_Ponta_la_semnarea_declaratiei_politice_privind_infiintarea_USL_2.0_-_14.11_(3)_(15621867427)_(cropped).jpg"
+imageCredit: "Partidul Social Democrat from Romania, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Liviu_Dragnea"
 lastUpdated: "2026-02-26"

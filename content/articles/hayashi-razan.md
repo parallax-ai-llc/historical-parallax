@@ -6,6 +6,8 @@ death: "1657-03-07"
 nationality: "Japanese"
 occupation: ["Philosopher", "Advisor", "Confucian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ac/%E6%9E%97%E7%BE%85%E5%B1%B1_%E5%83%8F.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%E6%9E%97%E7%BE%85%E5%B1%B1_%E5%83%8F.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hayashi_Razan"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1560-06-12"
 nationality: "Japan"
 occupation: ["Daimyo", "Military Commander", "Feudal Lord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Imagawa_Yoshimoto.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AImagawa_Yoshimoto.jpg"
+imageCredit: "Utagawa Yoshiiku, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Imagawa_Yoshimoto"
 lastUpdated: "2026-01-07"

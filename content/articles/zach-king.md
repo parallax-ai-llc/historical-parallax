@@ -6,6 +6,9 @@ occupation: ["Content Creator", "Filmmaker", "Illusionist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zach_King"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Zach_King_Photo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zach_King_Photo.jpg"
+imageCredit: "Muhammad Ali Khalid, CC BY-SA 3.0"
 ---
 
 ## Summary

@@ -7,6 +7,9 @@ occupation: ["Photographer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Imogen_Cunningham"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Imogen_Cunnigham_in_cap_and_gown.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Imogen_Cunnigham_in_cap_and_gown.jpg"
+imageCredit: "Edward Curtis Studio, Public domain"
 ---
 
 ## Summary

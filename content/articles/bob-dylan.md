@@ -5,6 +5,8 @@ birth: "1941-05-24"
 nationality: "United States"
 occupation: ["Singer-Songwriter", "Musician", "Poet", "Visual Artist", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/02/Bob_Dylan_-_Azkena_Rock_Festival_2010_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABob_Dylan_-_Azkena_Rock_Festival_2010_2.jpg"
+imageCredit: "Alberto Cabello from Vitoria Gasteiz, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bob_Dylan"
 lastUpdated: "2026-01-03"

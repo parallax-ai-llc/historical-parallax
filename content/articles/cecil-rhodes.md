@@ -6,6 +6,8 @@ death: "1902-03-26"
 nationality: "United Kingdom"
 occupation: ["War Criminal", "Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/40/Cecil_John_Rhodes_%28Cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACecil_John_Rhodes_(Cropped).jpg"
+imageCredit: "Alexander Bassano, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cecil_Rhodes"
 lastUpdated: "2026-02-26"

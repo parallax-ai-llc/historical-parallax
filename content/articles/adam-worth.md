@@ -6,6 +6,8 @@ death: "1902-01-08"
 nationality: "Germany"
 occupation: ["Thief", "Criminal Mastermind"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Adam_Worth.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAdam_Worth.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adam_Worth"
 lastUpdated: "2026-02-26"

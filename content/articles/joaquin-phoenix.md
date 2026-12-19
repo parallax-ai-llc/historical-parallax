@@ -4,6 +4,8 @@ birth: "1974-10-28"
 nationality: "American"
 occupation: ["Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dc/Joaquin_Phoenix-64908_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJoaquin_Phoenix-64908_(cropped).jpg"
+imageCredit: "Harald Krichel, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joaquin_Phoenix"
 lastUpdated: "2026-03-12"

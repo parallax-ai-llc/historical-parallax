@@ -5,7 +5,9 @@ birth: "1970-01-01"
 death: "Unknown"
 nationality: "Tunisia"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Nizar_Trabelsi_2021.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nizar_Trabelsi_2021.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nizar_Trabelsi"
 lastUpdated: "2026-02-26"

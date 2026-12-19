@@ -6,6 +6,8 @@ death: "1938-05-04"
 nationality: "Japanese"
 occupation: ["Educator", "Martial artist", "Scientist of human movement"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/10/Portrait_of_late_Mr._Kano.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_late_Mr._Kano.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kano_Jigoro"
 lastUpdated: "2026-02-21"

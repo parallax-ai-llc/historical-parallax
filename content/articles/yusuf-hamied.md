@@ -5,7 +5,9 @@ birth: "1936-07-25"
 death: "Unknown"
 nationality: "Indian"
 occupation: ["Entrepreneur", "Pharmacist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Yusuf_Hamied_2025_stamp_of_India_cr2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yusuf_Hamied_2025_stamp_of_India_cr2.jpg"
+imageCredit: "India Post, Government of India, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yusuf_Hamied"
 lastUpdated: "2026-02-21"

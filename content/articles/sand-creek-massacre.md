@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/12/At_the_Sand_Creek_Massacre%2C_1874-1875.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAt_the_Sand_Creek_Massacre%2C_1874-1875.jpg"
+imageCredit: "Howling Wolf, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sand_Creek_Massacre"
 lastUpdated: "2026-02-26"

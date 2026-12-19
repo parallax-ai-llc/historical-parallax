@@ -5,7 +5,9 @@ birth: "1801-02-01"
 death: "1848-02-11"
 nationality: "American"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/af/Thomas_Cole_1845_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Thomas_Cole_1845_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thomas_Cole"
 lastUpdated: "2026-02-21"

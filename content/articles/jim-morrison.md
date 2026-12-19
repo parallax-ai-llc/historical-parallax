@@ -6,6 +6,8 @@ death: "1971-07-03"
 nationality: "United States"
 occupation: ["Singer", "Songwriter", "Poet", "Filmmaker"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Jim_Morrison_1969.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJim_Morrison_1969.JPG"
+imageCredit: "Elektra Records, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jim_Morrison"
 lastUpdated: "2025-12-31"

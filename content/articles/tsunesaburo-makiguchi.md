@@ -5,7 +5,9 @@ birth: "1871-06-06"
 death: "1944-11-18"
 nationality: "Japanese"
 occupation: ["Educator", "Religious Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Tsunesaburo_Makiguchi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tsunesaburo_Makiguchi.jpg"
+imageCredit: "Sōka Gakkai, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tsunesaburo_Makiguchi"
 lastUpdated: "2026-02-21"

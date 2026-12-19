@@ -5,7 +5,9 @@ birth: "1938-05-16"
 death: "Unknown"
 nationality: "American"
 occupation: ["Computer Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5c/Ivan_Sutherland_at_CHM.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ivan_Sutherland_at_CHM.jpg"
+imageCredit: "Dick Lyon, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ivan_Sutherland"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Peru"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e5/Spiaggia_rosa.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASpiaggia_rosa.JPG"
+imageCredit: "Aldo Ardetti, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mauro_Morandi"
 lastUpdated: "2026-02-26"

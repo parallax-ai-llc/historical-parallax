@@ -6,6 +6,8 @@ death: "1859-10-12"
 nationality: "British"
 occupation: ["Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Robert_Stephenson_by_Maull_%26_Polybank%2C_1856_%28crop%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_Stephenson_by_Maull_%26_Polybank%2C_1856_(crop).jpg"
+imageCredit: "Maull &amp; Polybank, 55 Gracechurch Street, London This was a partnership of Henry Maull (1829–1914) and an unknown par, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Stephenson"
 lastUpdated: "2026-02-26"

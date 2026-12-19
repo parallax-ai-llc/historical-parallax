@@ -5,7 +5,9 @@ birth: "1949-04-06"
 death: "Unknown"
 nationality: "German-American"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2a/Horst_St%C3%B6rmer_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Horst_St%C3%B6rmer_cropped.jpg"
+imageCredit: "Mark Pellegrini, User:Raul654, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Horst_St%C3%B6rmer"
 lastUpdated: "2026-02-26"

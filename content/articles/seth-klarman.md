@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Investor", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Seth_Klarman_at_147th_Preakness_Stakes.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASeth_Klarman_at_147th_Preakness_Stakes.jpg"
+imageCredit: "Maryland GovPics, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Seth_Klarman"
 lastUpdated: "2026-02-21"

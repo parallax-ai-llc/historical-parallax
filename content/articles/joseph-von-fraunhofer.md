@@ -5,7 +5,9 @@ birth: "1787-03-06"
 death: "1826-06-07"
 nationality: "German"
 occupation: ["Physicist", "Optician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/41/Joseph_v_Fraunhofer.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joseph_v_Fraunhofer.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_von_Fraunhofer"
 lastUpdated: "2026-02-21"

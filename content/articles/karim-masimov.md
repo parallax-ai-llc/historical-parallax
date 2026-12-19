@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Kazakhstan"
 occupation: ["Treason", "Security Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Karim_Masimov.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKarim_Masimov.jpg"
+imageCredit: "United States Department of State, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Karim_Masimov"
 lastUpdated: "2026-02-26"

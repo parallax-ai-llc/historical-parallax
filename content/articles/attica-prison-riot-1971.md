@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Incident"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/61/Attica_Prison_Riot%2C_1971.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAttica_Prison_Riot%2C_1971.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Attica_Prison_Riot_1971"
 lastUpdated: "2026-02-26"

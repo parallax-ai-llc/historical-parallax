@@ -5,7 +5,9 @@ birth: "2010-12-17"
 death: "2011-01-14"
 nationality: "Tunisia"
 occupation: ["Criminal Incident"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Zabadehors.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zabadehors.JPG"
+imageCredit: "Skotch 79, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tunisian_Revolution"
 lastUpdated: "2026-02-26"

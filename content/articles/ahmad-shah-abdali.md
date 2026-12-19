@@ -5,7 +5,9 @@ birth: "1722-01-01"
 death: "1772-10-16"
 nationality: "Afghanistan"
 occupation: ["Historical Criminal", "Conqueror"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Portrait_of_Ahmad-Shah_Durrani._Mughal_miniature._ca._1757%2C_Biblioth%C3%A8que_nationale_de_France_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portrait_of_Ahmad-Shah_Durrani._Mughal_miniature._ca._1757%2C_Biblioth%C3%A8que_nationale_de_France_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ahmad_Shah_Abdali"
 lastUpdated: "2026-02-26"

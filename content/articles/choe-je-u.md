@@ -6,6 +6,8 @@ death: "1864-03-10"
 nationality: "Korean"
 occupation: ["Religious Founder", "Revolutionary"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Choe_Je-u.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChoe_Je-u.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Choe_Je-u"
 lastUpdated: "2026-02-21"

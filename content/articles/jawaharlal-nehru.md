@@ -6,6 +6,8 @@ death: "1964-05-27"
 nationality: "India"
 occupation: ["Prime Minister", "Freedom Fighter", "Author", "Lawyer", "Statesman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Jawaharlal_Nehru_1946.jpg/800px-Jawaharlal_Nehru_1946.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJawaharlal_Nehru_1946.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jawaharlal_Nehru"
 lastUpdated: "2025-12-20"

@@ -5,6 +5,8 @@ birth: "1947-01-23"
 nationality: "Indonesia"
 occupation: ["Politician", "President", "Vice President", "Political Party Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Megawati_Soekarnoputri%2C_Official_President_portrait_%282001%29.jpg/800px-Megawati_Soekarnoputri%2C_Official_President_portrait_%282001%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMegawati_Soekarnoputri%2C_Official_President_portrait_(2001).jpg"
+imageCredit: "Govt. of Indonesia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Megawati_Sukarnoputri"
 lastUpdated: "2025-01-15"

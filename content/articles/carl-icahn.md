@@ -5,7 +5,9 @@ birth: "1936-02-16"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Financier"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Carl_Icahn%2C_1980s.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carl_Icahn%2C_1980s.jpg"
+imageCredit: "AviateHistory, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carl_Icahn"
 lastUpdated: "2026-12-19"

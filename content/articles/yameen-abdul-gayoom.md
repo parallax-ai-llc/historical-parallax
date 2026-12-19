@@ -5,7 +5,9 @@ birth: "1959-10-21"
 death: "Unknown"
 nationality: "Maldives"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/48/Abdulla_Yameen_presidential_portrait_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Abdulla_Yameen_presidential_portrait_(cropped).jpg"
+imageCredit: "The President's Office, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yameen_Abdul_Gayoom"
 lastUpdated: "2026-02-26"

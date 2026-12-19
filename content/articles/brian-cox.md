@@ -6,6 +6,9 @@ occupation: ["Physicist", "Author", "Television Presenter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brian_Cox_(physicist)"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dc/Professor_Brian_Cox_OBE_FRS_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Professor_Brian_Cox_OBE_FRS_(cropped).jpg"
+imageCredit: "Duncan.Hull, CC BY-SA 4.0"
 ---
 
 ## Summary

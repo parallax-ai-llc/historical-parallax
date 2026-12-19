@@ -5,7 +5,9 @@ birth: "1892-01-01"
 death: "1937-11-26"
 nationality: "Mongolia"
 occupation: ["Political Leader", "Revolutionary", "Prime Minister", "President"]
-image: "https://www.alamy.com/mongolia-peljidiin-genden-18921895-november-26-1937-was-the-second-president-1924-to-1927-and-the-ninth-prime-minister-19321936-of-the-mongolian-peoples-republic-genden-has-been-described-as-imprudent-shrewd-full-of-guile-quick-tempered-loquacious-straightforward-belligerent-and-arrogant-he-publicly-criticized-stalin-and-the-soviet-union-during-moments-of-intoxication-for-example-he-once-openly-called-the-soviet-union-red-imperialists-he-became-famous-for-fearlessly-confronting-stalin-during-their-public-meetings-in-moscow-and-was-one-of-the-few-to-stand-up-to-him-image344230114.html"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Genden.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Genden.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peljidiin_Genden"
 lastUpdated: "2026-01-08"

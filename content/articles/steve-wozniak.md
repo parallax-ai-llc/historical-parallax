@@ -5,6 +5,8 @@ birth: "1950-08-11"
 nationality: "United States"
 occupation: ["Computer Engineer", "Entrepreneur", "Inventor", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Steve_Wozniak_by_Gage_Skidmore_3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASteve_Wozniak_by_Gage_Skidmore_3.jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Steve_Wozniak"
 lastUpdated: "2025-12-31"

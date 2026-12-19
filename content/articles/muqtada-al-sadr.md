@@ -5,7 +5,9 @@ birth: "1974-08-12"
 death: "Unknown"
 nationality: "Iraq"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/28/%D8%A7%D9%84%D8%B3%D9%8A%D8%AF_%D9%85%D9%82%D8%AA%D8%AF%D9%89_%D8%A7%D9%84%D8%B5%D8%AF%D8%B1_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B3%D9%8A%D8%AF_%D9%85%D9%82%D8%AA%D8%AF%D9%89_%D8%A7%D9%84%D8%B5%D8%AF%D8%B1_(cropped).jpg"
+imageCredit: "AlTaghier TV Channel, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Muqtada_al-Sadr"
 lastUpdated: "2026-02-26"

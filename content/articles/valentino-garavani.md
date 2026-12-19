@@ -6,6 +6,9 @@ occupation: ["Fashion Designer", "Couturier", "Icon"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Valentino_(fashion_designer)"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Valentino_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Valentino_(cropped).jpg"
+imageCredit: "Georges Biard, CC BY-SA 3.0"
 ---
 
 ## Summary

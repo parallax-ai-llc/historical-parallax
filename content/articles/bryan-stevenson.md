@@ -6,6 +6,9 @@ occupation: ["Lawyer", "Social Justice Activist", "Author"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bryan_Stevenson"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/P20230321CS-0782_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:P20230321CS-0782_(cropped).jpg"
+imageCredit: "The White House, Public domain"
 ---
 
 ## Summary

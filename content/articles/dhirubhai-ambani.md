@@ -7,6 +7,8 @@ death: "2002-07-06"
 nationality: "India"
 occupation: ["Businessman", "Industrialist", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Dhirubhai_Ambani_2002_stamp_of_India.jpg/237px-Dhirubhai_Ambani_2002_stamp_of_India.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADhirubhai_Ambani_2002_stamp_of_India.jpg"
+imageCredit: "India Post, Government of India, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dhirubhai_Ambani"
 lastUpdated: "2026-12-19"

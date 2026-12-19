@@ -4,6 +4,8 @@ birth: "1954-04-07"
 nationality: "Hong Kong"
 occupation: ["Actor", "Martial Artist", "Stuntman", "Director"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Jackie_Chan_July_2016.jpg/800px-Jackie_Chan_July_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJackie_Chan_July_2016.jpg"
+imageCredit: "Eva Rinaldi, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jackie_Chan"
 lastUpdated: "2026-03-12"

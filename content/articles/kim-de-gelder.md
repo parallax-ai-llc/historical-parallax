@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Belgium"
 occupation: ["Mass Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Dendermonde_location_map.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADendermonde_location_map.png"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_De_Gelder"
 lastUpdated: "2026-02-26"

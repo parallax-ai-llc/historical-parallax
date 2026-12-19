@@ -6,6 +6,8 @@ death: "1688-08-31"
 nationality: "English"
 occupation: ["Preacher", "Author", "Puritan"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/John_Bunyan_by_Thomas_Sadler_1684.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Bunyan_by_Thomas_Sadler_1684.jpg"
+imageCredit: "Thomas Sadler, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Bunyan"
 lastUpdated: "2026-02-21"

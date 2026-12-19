@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Nigeria"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Islamic_State_flag.svg/1280px-Islamic_State_flag.svg.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIslamic_State_flag.svg"
+imageCredit: "Yo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Boko_Haram"
 lastUpdated: "2026-02-26"

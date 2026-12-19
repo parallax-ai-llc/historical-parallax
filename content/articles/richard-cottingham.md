@@ -5,7 +5,9 @@ birth: "1946-11-25"
 death: "N/A (Imprisoned)"
 nationality: "United States"
 occupation: ["Serial Killer", "Rapist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/98/Richard_Francis_Cottingham_Mug_Shot%2C_1980%2C_Bergen_County_Prosecutor%27s_Office%2C_New_Jersey.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Richard_Francis_Cottingham_Mug_Shot%2C_1980%2C_Bergen_County_Prosecutor's_Office%2C_New_Jersey.jpg"
+imageCredit: "Bergen County Prosecutor's Office, New Jersey, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Cottingham"
 lastUpdated: "2026-02-21"

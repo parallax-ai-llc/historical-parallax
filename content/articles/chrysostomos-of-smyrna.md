@@ -6,6 +6,8 @@ death: "1922-09-10"
 nationality: "Greek"
 occupation: ["Metropolitan", "Martyr"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Chrysostomos_of_Smyrna.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChrysostomos_of_Smyrna.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chrysostomos_of_Smyrna"
 lastUpdated: "2026-02-21"

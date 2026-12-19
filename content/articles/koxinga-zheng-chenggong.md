@@ -6,6 +6,8 @@ death: "1662-06-23"
 nationality: "China"
 occupation: ["Military General", "Ming Loyalist", "King of Tungning"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/The_Portrait_of_Koxinga.jpg/537px-The_Portrait_of_Koxinga.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThe_Portrait_of_Koxinga.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Koxinga"
 lastUpdated: "2026-01-07"

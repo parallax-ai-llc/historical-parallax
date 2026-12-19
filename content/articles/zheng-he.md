@@ -7,6 +7,9 @@ occupation: ["Admiral", "Explorer", "Diplomat"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zheng_He"
 lastUpdated: "2025-12-22"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/2016_Malakka%2C_Stadhuys_%2809%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2016_Malakka%2C_Stadhuys_(09).jpg"
+imageCredit: "Marcin Konsek, CC BY-SA 4.0"
 ---
 
 ## Summary

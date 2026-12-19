@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Brazil"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Paulo_Maluf_em_setembro_de_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaulo_Maluf_em_setembro_de_2015.jpg"
+imageCredit: "Gustavo Lima, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paulo_Maluf"
 lastUpdated: "2026-02-26"

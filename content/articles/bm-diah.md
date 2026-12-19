@@ -5,7 +5,9 @@ birth: "1917-04-07"
 death: "1996-06-10"
 nationality: "Indonesia"
 occupation: ["Journalist", "Diplomat", "Businessman", "Minister of Information"]
-image: "https://commons.wikimedia.org/wiki/Category:Burhanuddin_Mohammad_Diah"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c7/Indonesian_Ambassador_to_the_United_Kingdom%2C_Boerhanoeddin_Mohammad_Diah.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Indonesian_Ambassador_to_the_United_Kingdom%2C_Boerhanoeddin_Mohammad_Diah.jpg"
+imageCredit: "Embassy of the Republic of Indonesia in London, United Kingdom, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/B.M._Diah"
 lastUpdated: "2026-01-15"

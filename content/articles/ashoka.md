@@ -5,6 +5,8 @@ death: "232 BC"
 nationality: "Indian"
 occupation: ["Emperor", "Patron of Buddhism"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/28/Ashoka%27s_visit_to_the_Ramagrama_stupa_Sanchi_Stupa_1_Southern_gateway.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAshoka's_visit_to_the_Ramagrama_stupa_Sanchi_Stupa_1_Southern_gateway.jpg"
+imageCredit: "Photo Dharma from Sadao, Thailand, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ashoka"
 lastUpdated: "2026-03-12"

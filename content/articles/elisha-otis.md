@@ -6,6 +6,8 @@ death: "1861-04-08"
 nationality: "American"
 occupation: ["Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1e/Otis.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOtis.jpg"
+imageCredit: "Unknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elisha_Otis"
 lastUpdated: "2026-02-26"

@@ -4,6 +4,8 @@ birth: "1990-06-06"
 nationality: "American"
 occupation: ["YouTuber", "Comedian", "Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Ryan_Higa_by_Gage_Skidmore.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARyan_Higa_by_Gage_Skidmore.jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ryan_Higa"
 lastUpdated: "2026-03-11"

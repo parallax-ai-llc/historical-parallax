@@ -6,6 +6,8 @@ death: "1029-01-01"
 nationality: "Persian"
 occupation: ["Mathematician", "Astronomer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/21/Flowers_1-5-2-2-1_by_Hamid_Naderi_Yeganeh.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFlowers_1-5-2-2-1_by_Hamid_Naderi_Yeganeh.png"
+imageCredit: "Hamid Naderi Yeganeh, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kushyar_Gilani"
 lastUpdated: "2026-02-21"

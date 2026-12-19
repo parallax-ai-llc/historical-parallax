@@ -6,6 +6,8 @@ death: "1978-02-24"
 nationality: "American"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Portrait_of_a_Lady_%28Alma_Thomas%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_a_Lady_(Alma_Thomas).jpg"
+imageCredit: "Laura Wheeler Waring, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alma_Woodsey_Thomas"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "2025-09-10"
 nationality: "United States"
 occupation: ["Assassination", "Political Violence"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Charlie_Kirk_shooting_scene_aerial_view_close_up.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharlie_Kirk_shooting_scene_aerial_view_close_up.png"
+imageCredit: "KSL News Utah, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Assassination_of_Charlie_Kirk"
 lastUpdated: "2026-10-02"

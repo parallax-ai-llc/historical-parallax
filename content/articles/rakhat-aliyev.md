@@ -5,7 +5,9 @@ birth: "1962-08-14"
 death: "2015-02-24"
 nationality: "Kazakhstan"
 occupation: ["Murderer", "Crime Boss"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6f/Rakhat_Aliyev.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rakhat_Aliyev.jpg"
+imageCredit: "Evstafiev, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rakhat_Aliyev"
 lastUpdated: "2026-02-26"

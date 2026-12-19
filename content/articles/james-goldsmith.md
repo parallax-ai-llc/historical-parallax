@@ -5,7 +5,9 @@ birth: "1933-02-26"
 death: "1997-07-18"
 nationality: "British-French"
 occupation: ["Entrepreneur", "Financier"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Jimmy_Goldsmith_1994_%281%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jimmy_Goldsmith_1994_(1).jpg"
+imageCredit: "European Parliament, European Parliament"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Goldsmith"
 lastUpdated: "2026-02-21"

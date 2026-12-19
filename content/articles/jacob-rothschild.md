@@ -5,7 +5,9 @@ birth: "1936-04-29"
 death: "2024-02-26"
 nationality: "British"
 occupation: ["Banker", "Philanthropist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Jacob_Rothschild_Amana_nli_%28cropped_2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jacob_Rothschild_Amana_nli_(cropped_2).jpg"
+imageCredit: "National Library of Israel| Photography: Hanan Cohen, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jacob_Rothschild"
 lastUpdated: "2026-02-21"

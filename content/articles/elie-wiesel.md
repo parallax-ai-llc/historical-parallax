@@ -6,6 +6,8 @@ death: "2016-07-02"
 nationality: "United States"
 occupation: ["Writer", "Professor", "Human Rights Activist", "Holocaust Survivor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/da/ELIE_WIESEL_%285112581267%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AELIE_WIESEL_(5112581267).jpg"
+imageCredit: "John Mathew Smith &amp; www.celebrity-photos.com from Laurel Maryland, USA, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elie_Wiesel"
 lastUpdated: "2026-12-19"

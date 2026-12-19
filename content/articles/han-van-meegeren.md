@@ -6,6 +6,8 @@ death: "1947-12-30"
 nationality: "Netherlands"
 occupation: ["Counterfeiter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/af/Han_van_Meegeren_1945_%28retouched%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHan_van_Meegeren_1945_(retouched).jpg"
+imageCredit: "Photographer Koos Raucamp, Copyrighted free use"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Han_van_Meegeren"
 lastUpdated: "2026-12-19"

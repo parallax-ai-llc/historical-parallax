@@ -5,7 +5,9 @@ birth: "1911-08-15"
 death: "1992-07-27"
 nationality: "United States"
 occupation: ["Crime Boss", "Drug Trafficker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Anthony_Salerno_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Anthony_Salerno_(cropped).jpg"
+imageCredit: "FBI, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fat_Tony_Salerno"
 lastUpdated: "2026-02-21"

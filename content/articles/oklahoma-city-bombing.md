@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Oklahomacitybombing-DF-ST-98-01356.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Oklahomacitybombing-DF-ST-98-01356.jpg"
+imageCredit: "Staff Sergeant Preston Chasteen, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oklahoma_City_Bombing"
 lastUpdated: "2026-02-26"

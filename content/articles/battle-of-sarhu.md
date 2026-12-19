@@ -5,7 +5,9 @@ birth: "1619-04-14"
 death: "1619-04-18"
 nationality: "Manchuria"
 occupation: ["Historical Event", "Battle", "Early Modern War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/40/Minggunbattle.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Minggunbattle.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Sarhu"
 lastUpdated: "2026-02-21"

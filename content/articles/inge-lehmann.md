@@ -6,6 +6,8 @@ death: "1993-02-21"
 nationality: "Danish"
 occupation: ["Seismologist", "Geophysicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/20/Inge_Lehman.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AInge_Lehman.jpg"
+imageCredit: "Even Neuhaus (6.2.1863-20.4.1946), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Inge_Lehmann"
 lastUpdated: "2026-02-21"

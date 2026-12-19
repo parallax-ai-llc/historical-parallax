@@ -5,7 +5,9 @@ birth: "1925-07-26"
 death: "2009-07-02"
 nationality: "Indian"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Tyeb_Mehta.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tyeb_Mehta.jpg"
+imageCredit: "Cea, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tyeb_Mehta"
 lastUpdated: "2026-02-21"

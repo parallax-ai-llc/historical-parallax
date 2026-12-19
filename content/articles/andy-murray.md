@@ -4,6 +4,8 @@ birth: "1987-05-15"
 nationality: "British"
 occupation: ["Tennis Player", "Athlete"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/2015_Australian_Open_-_Andy_Murray_12_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2015_Australian_Open_-_Andy_Murray_12_(cropped).jpg"
+imageCredit: "Brendan Dennis, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andy_Murray"
 lastUpdated: "2026-03-12"

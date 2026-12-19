@@ -6,6 +6,8 @@ death: "1022-01-01"
 nationality: "Byzantine"
 occupation: ["Monk", "Mystic", "Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/41/Simeon_novyj.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASimeon_novyj.jpg"
+imageCredit: "anonimous, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Symeon_the_New_Theologian"
 lastUpdated: "2026-02-21"

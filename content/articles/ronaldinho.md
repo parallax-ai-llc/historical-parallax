@@ -5,6 +5,8 @@ birth: "1980-03-21"
 nationality: "Brazil"
 occupation: ["Professional Footballer", "Attacking Midfielder", "Winger"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ronaldinho_by_Vicario.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARonaldinho_by_Vicario.JPG"
+imageCredit: "Roberto Vicario, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ronaldinho"
 lastUpdated: "2025-12-31"

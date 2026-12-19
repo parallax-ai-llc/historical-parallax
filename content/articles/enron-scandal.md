@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Logo_de_Enron.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALogo_de_Enron.svg"
+imageCredit: "Paul Rand, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Enron_Scandal"
 lastUpdated: "2026-02-26"

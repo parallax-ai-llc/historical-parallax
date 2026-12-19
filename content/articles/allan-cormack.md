@@ -6,6 +6,8 @@ death: "1998-05-07"
 nationality: "South African-American"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/34._Tagung_1984_Mediziner%3B_Verabschiedung_H.-H._Kunckel%2C_Allen_Cormack_-_W134Nr.123006_-_Willy_Pragher_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A34._Tagung_1984_Mediziner%3B_Verabschiedung_H.-H._Kunckel%2C_Allen_Cormack_-_W134Nr.123006_-_Willy_Pragher_(cropped).jpg"
+imageCredit: "Willy Pragher, CC BY 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Allan_Cormack"
 lastUpdated: "2026-02-21"

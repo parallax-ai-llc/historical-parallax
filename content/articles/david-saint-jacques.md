@@ -6,6 +6,8 @@ death: "living"
 nationality: "Canadian"
 occupation: ["Astronaut", "Physician", "Astrophysicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/David_Saint-Jacques_official_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavid_Saint-Jacques_official_portrait.jpg"
+imageCredit: "Robert Markowitz, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Saint-Jacques"
 lastUpdated: "2026-02-21"

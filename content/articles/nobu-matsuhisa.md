@@ -5,7 +5,9 @@ birth: "1949-03-10"
 death: "Unknown"
 nationality: "Japanese"
 occupation: ["Chef", "Entrepreneur"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/Nobu_Matsuhisa_with_sushi.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nobu_Matsuhisa_with_sushi.png"
+imageCredit: "https://www.youtube.com/@Sethluifoodtravel, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nobu_Matsuhisa"
 lastUpdated: "2026-02-21"

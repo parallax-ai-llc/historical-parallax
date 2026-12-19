@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Electronics engineer", "LED researcher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Bae_Yong_Joon.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABae_Yong_Joon.jpg"
+imageCredit: "skinnylawyer, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bae_Yong-chan"
 lastUpdated: "2026-02-21"

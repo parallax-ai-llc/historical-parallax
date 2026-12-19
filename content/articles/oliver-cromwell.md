@@ -6,6 +6,8 @@ death: "1658-09-03"
 nationality: "England"
 occupation: ["Military Commander", "Statesman", "Lord Protector"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Oliver_Cromwell_by_Samuel_Cooper.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOliver_Cromwell_by_Samuel_Cooper.jpg"
+imageCredit: "After Samuel Cooper, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oliver_Cromwell"
 lastUpdated: "2025-12-20"

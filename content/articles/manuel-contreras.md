@@ -5,7 +5,9 @@ birth: "1929-04-04"
 death: "2015-08-07"
 nationality: "Chile"
 occupation: ["Spy", "War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Manuel_mamo_contreras.PNG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Manuel_mamo_contreras.PNG"
+imageCredit: "National Security Archive, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Manuel_Contreras"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1932-07-23"
 nationality: "Brazilian"
 occupation: ["Aviator", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Alberto_Santos-Dumont_by_Zaida_Ben-Yusuf.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlberto_Santos-Dumont_by_Zaida_Ben-Yusuf.jpg"
+imageCredit: "Zaida Ben-Yusuf / Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Santos-Dumont"
 lastUpdated: "2026-02-21"

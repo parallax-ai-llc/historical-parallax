@@ -6,6 +6,8 @@ death: "1453-05-29"
 nationality: "Turkey"
 occupation: ["Historical Event", "Religion", "War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Zonaro_GatesofConst.jpg/1280px-Zonaro_GatesofConst.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AZonaro_GatesofConst.jpg"
+imageCredit: "Fausto Zonaro, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fall_of_Constantinople"
 lastUpdated: "2026-03-11"

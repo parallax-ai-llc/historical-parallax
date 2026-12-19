@@ -6,6 +6,8 @@ death: "2019-12-14"
 nationality: "South Korean"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d8/Cha_Eun-woo%2C_March_31%2C_2025.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACha_Eun-woo%2C_March_31%2C_2025.png"
+imageCredit: "K-POPIT 케이팝잇, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ku_Cha-kyung"
 lastUpdated: "2026-02-21"

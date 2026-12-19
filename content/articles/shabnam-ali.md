@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "India"
 occupation: ["Mass Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Standard_legirons_taiwan01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AStandard_legirons_taiwan01.jpg"
+imageCredit: "User:Klaus with K, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shabnam_Ali"
 lastUpdated: "2026-02-26"

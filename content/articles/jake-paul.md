@@ -6,6 +6,9 @@ occupation: ["Content Creator", "Boxer", "Entrepreneur"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jake_Paul"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/33/Jake_Paul_March_2026_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jake_Paul_March_2026_(3x4_cropped).jpg"
+imageCredit: "The White House, Public domain"
 ---
 
 ## Summary

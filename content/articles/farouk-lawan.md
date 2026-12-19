@@ -5,7 +5,9 @@ birth: "1959-01-01"
 death: "Unknown"
 nationality: "Nigeria"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Farouk_Lawan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Farouk_Lawan.jpg"
+imageCredit: "Gwanki, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Farouk_Lawan"
 lastUpdated: "2026-02-26"

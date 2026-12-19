@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Brazilian"
 occupation: ["Athlete", "MMA Fighter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a2/Anderson_Silva.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnderson_Silva.png"
+imageCredit: "Conselho Nacional do Ministério Público CNMP, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anderson_Silva"
 lastUpdated: "2026-02-26"

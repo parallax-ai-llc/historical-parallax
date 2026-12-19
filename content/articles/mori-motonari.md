@@ -6,6 +6,8 @@ death: "1571-07-06"
 nationality: "Japan"
 occupation: ["Daimyo", "Military Commander", "Strategist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Mori_Motonari.jpg/800px-Mori_Motonari.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMori_Motonari.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/M%C5%8Dri_Motonari"
 lastUpdated: "2026-01-07"

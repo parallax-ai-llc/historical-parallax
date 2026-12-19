@@ -6,6 +6,8 @@ death: "1997-09-06"
 nationality: "Indian"
 occupation: ["Sage", "Teacher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Papaji_1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APapaji_1.jpg"
+imageCredit: "Unknown author, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Papaji"
 lastUpdated: "2026-02-21"

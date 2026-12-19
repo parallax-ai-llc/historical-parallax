@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Egypt"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Achille39_b.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAchille39_b.jpg"
+imageCredit: "D. R. Walker derivative work: Georgfotoart, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Achille_Lauro_Hijacking"
 lastUpdated: "2026-02-26"

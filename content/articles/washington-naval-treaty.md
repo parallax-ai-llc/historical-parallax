@@ -6,6 +6,8 @@ death: "1922-02-06"
 nationality: "United States"
 occupation: ["Historical Event", "Treaty", "Arms Control"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/18/Washington_Naval_Treaty.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWashington_Naval_Treaty.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Washington_Naval_Treaty"
 lastUpdated: "2026-02-21"

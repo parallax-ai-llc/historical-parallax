@@ -5,7 +5,9 @@ birth: "1959-04-17"
 death: "Unknown"
 nationality: "British"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Peter_Doig_-_%27No_Foreign_Lands%27_Presser_-_2013-08-01.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Peter_Doig_-_'No_Foreign_Lands'_Presser_-_2013-08-01.jpeg"
+imageCredit: "Brian McNeil, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_Doig"
 lastUpdated: "2026-02-21"

@@ -7,6 +7,9 @@ occupation: ["Violinist", "Conductor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yehudi_Menuhin"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Yehudi_Menuhin_1976.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yehudi_Menuhin_1976.jpg"
+imageCredit: "Yehudi_Menuhin_&amp;_Stephane_Grappelli_Allan_Warren.jpg: Allan warren derivative work: Parzi, CC BY-SA 3.0"
 ---
 
 ## Summary

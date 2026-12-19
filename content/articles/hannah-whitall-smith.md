@@ -6,6 +6,8 @@ death: "1911-05-01"
 nationality: "American"
 occupation: ["Author", "Evangelist", "Holiness Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Hannah_Whitall_Smith.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHannah_Whitall_Smith.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hannah_Whitall_Smith"
 lastUpdated: "2026-02-21"

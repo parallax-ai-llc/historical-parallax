@@ -6,6 +6,8 @@ death: "N/A (Executed)"
 nationality: "China"
 occupation: ["Drug Lord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/43/Charles_Li.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_Li.jpg"
+imageCredit: "中国新闻网, CC BY 3.0"
 socialLinks:
   wikipedia: ""
 lastUpdated: "2026-02-21"

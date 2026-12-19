@@ -6,6 +6,8 @@ death: "1976-11-11"
 nationality: "American"
 occupation: ["Sculptor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Alexander_Calder_1947_-_Photo_by_Carl_Van_Vechten.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlexander_Calder_1947_-_Photo_by_Carl_Van_Vechten.jpg"
+imageCredit: "Carl Van Vechten, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alexander_Calder"
 lastUpdated: "2026-02-21"

@@ -7,6 +7,8 @@ coordinates: [-75.5636, 6.2442]
 category: ["Organized Crime", "Cartel", "Colombia", "Drugs"]
 outcome: "Escobar killed by Search Bloc; Medellín Cartel dismantled"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Pablo_Escobar_Mug.jpg/800px-Pablo_Escobar_Mug.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pablo_Escobar_Mug.jpg"
+imageCredit: "Colombian National Police, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pablo_Escobar"
 lastUpdated: "2025-12-22"

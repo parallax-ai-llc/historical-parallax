@@ -6,6 +6,8 @@ death: "2024-07-29"
 nationality: "United States"
 occupation: ["Technology Failure", "IT Outage"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/94/CrowdStrike_BSOD_at_LGA.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACrowdStrike_BSOD_at_LGA.jpg"
+imageCredit: "Smishra1, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2024_CrowdStrike-related_IT_outages"
 lastUpdated: "2026-10-02"

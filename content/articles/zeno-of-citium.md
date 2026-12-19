@@ -6,6 +6,8 @@ death: "262-BC"
 nationality: "Greece"
 occupation: ["Philosopher", "Founder of Stoicism"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Paolo_Monti_-_Servizio_fotografico_%28Napoli%2C_1969%29_-_BEIC_6353768.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APaolo_Monti_-_Servizio_fotografico_(Napoli%2C_1969)_-_BEIC_6353768.jpg"
+imageCredit: "Paolo Monti, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zeno_of_Citium"
 lastUpdated: "2025-12-29"

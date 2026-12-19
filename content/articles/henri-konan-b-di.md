@@ -6,6 +6,8 @@ death: "2023-08-01"
 nationality: "Ivory Coast"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Henri_Konan_B%C3%A9di%C3%A9_%28P001954018AH%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHenri_Konan_B%C3%A9di%C3%A9_(P001954018AH).jpg"
+imageCredit: "Benoît Bourgeois / European Communities, 1997 / EC - Audiovisual Service, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henri_Konan_B%C3%A9di%C3%A9"
 lastUpdated: "2026-02-26"

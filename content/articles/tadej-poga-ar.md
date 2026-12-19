@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Slovenian"
 occupation: ["Athlete", "Cyclist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/2022_Tour_of_Slovenia_%28Stage_3%2C_Tadej_Poga%C4%8Dar_celebrating_victory_on_Celje_Castle_v2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2022_Tour_of_Slovenia_(Stage_3%2C_Tadej_Poga%C4%8Dar_celebrating_victory_on_Celje_Castle_v2).jpg"
+imageCredit: "Petar Milošević, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tadej_Poga%C4%8Dar"
 lastUpdated: "2026-02-26"

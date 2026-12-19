@@ -5,6 +5,8 @@ death: "1978-12-08"
 nationality: "Israeli (Ukrainian-born)"
 occupation: ["Prime Minister", "Politician", "Diplomat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Golda_Meir_03265u.jpg/800px-Golda_Meir_03265u.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGolda_Meir_03265u.jpg"
+imageCredit: "Marion S. Trikosko, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Golda_Meir"
 lastUpdated: "2025-12-22"

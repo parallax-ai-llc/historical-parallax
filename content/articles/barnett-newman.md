@@ -5,7 +5,9 @@ birth: "1905-01-29"
 death: "1970-07-04"
 nationality: "American"
 occupation: ["Painter", "Sculptor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Newman_Barnett.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Newman_Barnett.jpg"
+imageCredit: "Bernard Gotfryd, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Barnett_Newman"
 lastUpdated: "2026-02-21"

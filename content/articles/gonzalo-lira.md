@@ -5,7 +5,9 @@ birth: "1968-02-29"
 death: "2024-01-11"
 nationality: "Chile"
 occupation: ["Fraudster"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Gonzalo_Lira_L%C3%B3pez.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gonzalo_Lira_L%C3%B3pez.jpg"
+imageCredit: "Gonzalo Lira, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gonzalo_Lira"
 lastUpdated: "2026-02-26"

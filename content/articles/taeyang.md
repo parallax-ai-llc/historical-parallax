@@ -6,6 +6,9 @@ occupation: ["Singer", "Rapper", "Dancer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Taeyang"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Taeyang_-_MADE_THE_MOVIE_Premiere_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Taeyang_-_MADE_THE_MOVIE_Premiere_(cropped).jpg"
+imageCredit: "File:Taeyang - MADE THE MOVIE Premiere.jpg: GOM derivative work: Alexataylor07, CC BY 4.0"
 ---
 
 ## Summary

@@ -5,7 +5,9 @@ birth: "1970-01-01"
 death: "Unknown"
 nationality: "Russia"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/19/Flag_of_Caucasian_Emirate.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Flag_of_Caucasian_Emirate.svg"
+imageCredit: "ArnoldPlaton, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Magomed_Suleimanov"
 lastUpdated: "2026-02-26"

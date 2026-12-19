@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indian"
 occupation: ["Space scientist", "Astrophysicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8b/K._Kasturirangan_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AK._Kasturirangan_(cropped).jpg"
+imageCredit: "Ministry of Earth Sciences, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Krishnaswamy_Kasturirangan"
 lastUpdated: "2026-02-21"

@@ -7,6 +7,8 @@ coordinates: [-73.8654, 41.1578]
 category: ["Espionage", "Cold War", "USA", "Atomic Bomb"]
 outcome: "Julius and Ethel Rosenberg executed by electric chair"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Julius_and_Ethel_Rosenberg_NYWTS.jpg/800px-Julius_and_Ethel_Rosenberg_NYWTS.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Julius_and_Ethel_Rosenberg_NYWTS.jpg"
+imageCredit: "Roger Higgins, photographer from \"New York World-Telegram and the Sun\", Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Julius_and_Ethel_Rosenberg"
 lastUpdated: "2025-12-22"

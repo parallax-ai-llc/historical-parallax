@@ -6,6 +6,8 @@ death: "1990-03-20"
 nationality: "Soviet/Russian"
 occupation: ["Athlete", "Football Player", "Goalkeeper"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/LevYashin.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALevYashin.JPG"
+imageCredit: "Kroon, Ron for Anefo, CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lev_Yashin"
 lastUpdated: "2026-02-26"

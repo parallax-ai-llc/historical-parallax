@@ -6,6 +6,8 @@ death: "1834-07-25"
 nationality: "England"
 occupation: ["Poet", "Philosopher", "Literary Critic", "Theologian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Samuel_Taylor_Coleridge_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASamuel_Taylor_Coleridge_portrait.jpg"
+imageCredit: "Artist unidentified, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Samuel_Taylor_Coleridge"
 lastUpdated: "2025-12-30"

@@ -5,7 +5,9 @@ birth: "1884-01-01"
 death: "1921-12-16"
 nationality: "Egypt"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Raya_and_Sakina.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Raya_and_Sakina.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Raya_and_Sakina"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,9 @@ occupation: ["Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tom_Holland"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/18/TomHolland-byPhilipRomano.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:TomHolland-byPhilipRomano.jpg"
+imageCredit: "PhilipRomano, CC BY-SA 4.0"
 ---
 
 ## Summary

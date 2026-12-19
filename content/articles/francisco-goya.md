@@ -6,6 +6,8 @@ death: "1828-04-16"
 nationality: "Spain"
 occupation: ["Painter", "Printmaker", "Court Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Vicente_L%C3%B3pez_Porta%C3%B1a_-_el_pintor_Francisco_de_Goya.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVicente_L%C3%B3pez_Porta%C3%B1a_-_el_pintor_Francisco_de_Goya.jpg"
+imageCredit: "Vicente López Portaña, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Francisco_Goya"
 lastUpdated: "2025-12-29"

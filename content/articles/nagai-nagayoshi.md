@@ -5,7 +5,9 @@ birth: "1844-07-24"
 death: "1929-02-10"
 nationality: "Japanese"
 occupation: ["Chemist", "Pharmacologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Nagayoshi_Nagai.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nagayoshi_Nagai.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nagai_Nagayoshi"
 lastUpdated: "2026-02-21"

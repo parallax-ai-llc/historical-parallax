@@ -6,6 +6,8 @@ death: null
 nationality: "United States"
 occupation: ["Business Magnate", "Entrepreneur", "Technology Executive", "Investor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/00/Larry_Ellison_picture.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALarry_Ellison_picture.png"
+imageCredit: "Oracle PR Hartmann Studios, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Larry_Ellison"
 lastUpdated: "2026-12-19"

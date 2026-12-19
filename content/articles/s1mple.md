@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ukrainian"
 occupation: ["Esports Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Oleksandr_s1mple_Kostyliev.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOleksandr_s1mple_Kostyliev.jpg"
+imageCredit: "Esports Kingdom, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/s1mple"
 lastUpdated: "2026-02-26"

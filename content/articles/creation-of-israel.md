@@ -6,6 +6,8 @@ death: "1948-05-14"
 nationality: "Palestine"
 occupation: ["Historical Event", "Political", "Middle East"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/Arthur_Szyk_%281894-1951%29._Visual_History_of_Nations%2C_Israel_%281948%29%2C_New_Canaan%2C_CT.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AArthur_Szyk_(1894-1951)._Visual_History_of_Nations%2C_Israel_(1948)%2C_New_Canaan%2C_CT.jpg"
+imageCredit: "Arthur Szyk, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Creation_of_Israel"
 lastUpdated: "2026-02-21"

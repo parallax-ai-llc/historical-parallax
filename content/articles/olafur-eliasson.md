@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Danish-Icelandic"
 occupation: ["Sculptor", "Installation Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/13/%C3%93lafur_El%C3%ADasson_Internationale_Jury_Berlinale_2017_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%C3%93lafur_El%C3%ADasson_Internationale_Jury_Berlinale_2017_(cropped).jpg"
+imageCredit: "Maximilian Bühn, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Olafur_Eliasson"
 lastUpdated: "2026-02-21"

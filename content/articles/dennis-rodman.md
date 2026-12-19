@@ -5,7 +5,9 @@ birth: "1961-05-13"
 death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Basketball Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/99/Dennis_Rodman_02_%2834649289162%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dennis_Rodman_02_(34649289162)_(cropped).jpg"
+imageCredit: "GabboT, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dennis_Rodman"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "2022-08-30"
 nationality: "Soviet Union"
 occupation: ["Politician", "Statesman", "General Secretary of the Communist Party"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev_%28crop%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev_(crop).jpg"
+imageCredit: "RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev.jpg: Vladimir Vyatkin / Владимир Вяткин derivative wor, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mikhail_Gorbachev"
 lastUpdated: "2025-12-21"

@@ -6,6 +6,8 @@ death: "1905-11-30"
 nationality: "Korea"
 occupation: ["Diplomat", "Politician", "Military General", "Government Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Min_Yeong-hwan_Portrait.jpg/800px-Min_Yeong-hwan_Portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMin_Yeong-hwan_Portrait.jpg"
+imageCredit: "The_passing_of_Korea.djvu: Homer Hulbert. Original uploader was Ryuch at en.wikisource derivative work: — billinghurst s, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Min_Young-hwan"
 lastUpdated: "2026-01-07"

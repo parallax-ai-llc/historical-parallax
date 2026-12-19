@@ -6,6 +6,8 @@ death: "1916-12-30"
 nationality: "Russian"
 occupation: ["Mystic", "Religious Figure", "Political Advisor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Rasputin_PA.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARasputin_PA.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Grigori_Rasputin"
 lastUpdated: "2026-03-18"

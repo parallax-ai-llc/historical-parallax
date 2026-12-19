@@ -6,6 +6,8 @@ death: "2014-05-23"
 nationality: "United States / United Kingdom"
 occupation: ["Mass Murderer", "Incel"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/21/Vigil_for_Isla_Vista.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVigil_for_Isla_Vista.jpg"
+imageCredit: "Glenn Beltz, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2014_Isla_Vista_killings"
 lastUpdated: "2026-02-26"

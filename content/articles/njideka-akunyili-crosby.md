@@ -5,7 +5,9 @@ birth: "1983-01-01"
 death: "Unknown"
 nationality: "Nigerian-American"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/Njideka_Akunyili_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Njideka_Akunyili_2014.jpg"
+imageCredit: "Bronx Museum Teen Council, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Njideka_Akunyili_Crosby"
 lastUpdated: "2026-02-21"

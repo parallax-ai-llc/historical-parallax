@@ -5,7 +5,9 @@ birth: "1900-01-01"
 death: "1973-09-11"
 nationality: "Indian"
 occupation: ["Hindu Saint", "Guru"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/66/Neemkaroli_14.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Neemkaroli_14.jpg"
+imageCredit: "Prabhard, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Neem_Karoli_Baba"
 lastUpdated: "2026-02-21"

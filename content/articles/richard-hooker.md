@@ -5,7 +5,9 @@ birth: "1554-03-01"
 death: "1600-11-03"
 nationality: "English"
 occupation: ["Theologian", "Priest"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Statue_of_Richard_Hooker%2C_Exeter_Cathedral%2C_Devon_%289230617266%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Statue_of_Richard_Hooker%2C_Exeter_Cathedral%2C_Devon_(9230617266).jpg"
+imageCredit: "James Clark from London, United Kingdom, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Hooker"
 lastUpdated: "2026-02-21"

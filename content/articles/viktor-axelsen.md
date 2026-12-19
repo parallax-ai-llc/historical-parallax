@@ -5,7 +5,9 @@ birth: "1994-01-04"
 death: "Unknown"
 nationality: "Danish"
 occupation: ["Athlete", "Olympic Champion", "Badminton Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/Viktor_Axelsen_-_Indonesia_Masters_2018.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Viktor_Axelsen_-_Indonesia_Masters_2018.jpg"
+imageCredit: "Fauziananta, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Viktor_Axelsen"
 lastUpdated: "2026-02-26"

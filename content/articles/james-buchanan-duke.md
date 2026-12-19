@@ -5,7 +5,9 @@ birth: "1856-12-23"
 death: "1925-10-10"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/49/BuckDuke.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:BuckDuke.jpg"
+imageCredit: "N/A, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Buchanan_Duke"
 lastUpdated: "2026-02-21"

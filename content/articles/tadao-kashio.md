@@ -6,6 +6,8 @@ death: "1993-03-03"
 nationality: "Japanese"
 occupation: ["Entrepreneur", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/58/Casio_HQ2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACasio_HQ2.jpg"
+imageCredit: "Akonnchiroll, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tadao_Kashio"
 lastUpdated: "2026-02-21"

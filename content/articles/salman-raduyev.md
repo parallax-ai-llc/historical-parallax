@@ -5,7 +5,9 @@ birth: "1967-02-13"
 death: "2002-12-14"
 nationality: "Russia"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Salman_Raduyev.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Salman_Raduyev.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Salman_Raduyev"
 lastUpdated: "2026-02-26"

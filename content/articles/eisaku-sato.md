@@ -6,6 +6,8 @@ death: "1975-06-03"
 nationality: "Japan"
 occupation: ["Politician", "Prime Minister", "Diplomat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/08/Eisaku_Sato_1960.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEisaku_Sato_1960.jpg"
+imageCredit: "Jack de Nijs for Anefo, CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eisaku_Sat%C5%8D"
 lastUpdated: "2025-12-21"

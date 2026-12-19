@@ -6,6 +6,8 @@ death: "1057-08-28"
 nationality: "Japan"
 occupation: ["Military Commander", "Provincial Magistrate", "Clan Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/安倍賴時向源賴義進獻錢與馬匹.png/800px-安倍賴時向源賴義進獻錢與馬匹.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%80%8D%E8%B3%B4%E6%99%82%E5%90%91%E6%BA%90%E8%B3%B4%E7%BE%A9%E9%80%B2%E7%8D%BB%E9%8C%A2%E8%88%87%E9%A6%AC%E5%8C%B9.png"
+imageCredit: "Tokyo National Museum, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abe_no_Yoritoki"
 lastUpdated: "2026-01-07"

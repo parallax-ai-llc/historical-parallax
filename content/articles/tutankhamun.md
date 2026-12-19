@@ -6,6 +6,8 @@ death: "1323-01-01"
 nationality: "Egypt"
 occupation: ["Pharaoh", "King of Upper and Lower Egypt"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/TUT-Ausstellung_FFM_2012_47_%287117819557%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATUT-Ausstellung_FFM_2012_47_(7117819557).jpg"
+imageCredit: "Carsten Frenzl from Obernburg, Derutschland, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tutankhamun"
 lastUpdated: "2025-12-20"

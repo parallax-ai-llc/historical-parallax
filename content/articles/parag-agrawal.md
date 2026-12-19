@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indian-American"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/90/ParagAgrawal.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AParagAgrawal.png"
+imageCredit: "Lukaslevert, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Parag_Agrawal"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japanese"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Esaki_leo_Gakushiin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEsaki_leo_Gakushiin.jpg"
+imageCredit: "日本学士院, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Leo_Esaki"
 lastUpdated: "2026-02-21"

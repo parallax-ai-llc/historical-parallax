@@ -7,6 +7,9 @@ occupation: ["Aviator", "Adventurer", "Businessman"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Steve_Fossett"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/20/Steve_Fossett_1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Steve_Fossett_1.jpg"
+imageCredit: "John Mathew Smith &amp; www.celebrity-photos.com from Laurel Maryland, USA, CC BY-SA 2.0"
 ---
 
 ## Summary

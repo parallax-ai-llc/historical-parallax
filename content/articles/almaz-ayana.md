@@ -5,7 +5,9 @@ birth: "1991-11-21"
 death: "Unknown"
 nationality: "Ethiopian"
 occupation: ["Athlete", "Olympic Champion", "Long-Distance Runner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Almaz_Ayana_Beijing_2015.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Almaz_Ayana_Beijing_2015.jpg"
+imageCredit: "Erik van Leeuwen, attribution: Erik van Leeuwen (bron: Wikipedia)., GFDL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Almaz_Ayana"
 lastUpdated: "2026-02-26"

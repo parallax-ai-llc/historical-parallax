@@ -5,7 +5,9 @@ birth: "0329-01-01"
 death: "0390-01-01"
 nationality: "Cappadocian"
 occupation: ["Bishop", "Theologian", "Poet"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Gregor-Chora_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gregor-Chora_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Copyrighted free use"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gregory_of_Nazianzus"
 lastUpdated: "2026-02-21"

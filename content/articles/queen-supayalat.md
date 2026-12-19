@@ -6,6 +6,8 @@ death: "1925-11-24"
 nationality: "Myanmar"
 occupation: ["Queen Consort", "Political Leader", "Last Queen of Burma"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Queen_Supayalat.jpg/800px-Queen_Supayalat.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AQueen_Supayalat.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Supayalat"
 lastUpdated: "2026-01-08"

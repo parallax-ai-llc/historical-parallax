@@ -5,7 +5,9 @@ birth: "1965-05-15"
 death: "2004-04-16"
 nationality: "Colombia"
 occupation: ["Paramilitary Leader", "Drug Trafficker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bb/Carlos-Casta%C3%B1o.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carlos-Casta%C3%B1o.jpg"
+imageCredit: "CamiloVillescas, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carlos_Casta%C3%B1o_Gil"
 lastUpdated: "2026-12-19"

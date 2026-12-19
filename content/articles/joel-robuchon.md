@@ -4,6 +4,8 @@ birth: "1945-04-07"
 nationality: "French"
 occupation: ["Chef", "Restaurateur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Jo%C3%ABl_Robuchon.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJo%C3%ABl_Robuchon.jpg"
+imageCredit: "Ohconfucius, CC BY 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jo%C3%ABl_Robuchon"
 lastUpdated: "2026-03-12"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Peru"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Emblem_of_the_PCP-Shining_Path.svg/500px-Emblem_of_the_PCP-Shining_Path.svg.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmblem_of_the_PCP-Shining_Path.svg"
+imageCredit: "Cesar David MP, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shining_Path"
 lastUpdated: "2026-02-26"

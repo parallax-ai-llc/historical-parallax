@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Iran"
 occupation: ["Assassination Victim"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/69/Saeed_Hajjarian_1394.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASaeed_Hajjarian_1394.jpg"
+imageCredit: "Erfan Khouchari, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Saeed_Hajjarian"
 lastUpdated: "2026-02-26"

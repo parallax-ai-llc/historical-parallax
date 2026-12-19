@@ -5,7 +5,9 @@ birth: "1967-09-25"
 death: "Unknown"
 nationality: "Nigeria"
 occupation: ["Separatist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Nnamdi_Kanu.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nnamdi_Kanu.png"
+imageCredit: "Ipob Rapture Media, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nnamdi_Kanu"
 lastUpdated: "2026-02-26"

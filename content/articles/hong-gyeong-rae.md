@@ -6,6 +6,8 @@ death: "1812-05-29"
 nationality: "Korea"
 occupation: ["Rebel Leader", "Geomancer", "Military Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Flag_of_South_Korea.svg/320px-Flag_of_South_Korea.svg.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFlag_of_South_Korea.svg"
+imageCredit: "Original: Government of the Republic of Korea Vector: Great Brightstar and others, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hong_Gyeong-rae"
 lastUpdated: "2025-12-31"

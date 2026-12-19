@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Syria"
 occupation: ["Criminal Conflict"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/59/Bombed_out_vehicles_Aleppo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABombed_out_vehicles_Aleppo.jpg"
+imageCredit: "Voice of America News: Scott Bobb reports from Aleppo, Syria, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Syrian_Civil_War"
 lastUpdated: "2026-02-26"

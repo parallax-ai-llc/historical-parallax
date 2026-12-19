@@ -6,6 +6,8 @@ death: "2003-01-01"
 nationality: "Japanese"
 occupation: ["Geochemist", "Oceanographer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Kinki_Proportional_Block.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKinki_Proportional_Block.svg"
+imageCredit: "沁水湾, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Miyake_Setsuya"
 lastUpdated: "2026-02-21"

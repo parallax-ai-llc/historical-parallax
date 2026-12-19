@@ -8,6 +8,9 @@ occupation: ["Historical Event", "Revolution", "Civil Unrest", "Geopolitics"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arab_Spring"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9e/Tunisian_Revolution_Protest.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tunisian_Revolution_Protest.jpg"
+imageCredit: "cjb, CC BY 2.0"
 ---
 
 ## Summary

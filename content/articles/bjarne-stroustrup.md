@@ -5,7 +5,9 @@ birth: "1950-12-30"
 death: "Unknown"
 nationality: "Danish"
 occupation: ["Computer Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5c/Bjarne_Stroustrup_%282013%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bjarne_Stroustrup_(2013).jpg"
+imageCredit: "ICPCNews, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bjarne_Stroustrup"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1912-07-17"
 nationality: "France"
 occupation: ["Mathematician", "Physicist", "Philosopher of Science"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/73/Henri_Poincar%C3%A9-2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHenri_Poincar%C3%A9-2.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henri_Poincar%C3%A9"
 lastUpdated: "2026-12-19"

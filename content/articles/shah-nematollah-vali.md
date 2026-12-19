@@ -6,6 +6,8 @@ death: "1431-01-01"
 nationality: "Persian"
 occupation: ["Sufi Master", "Poet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/03/Portrait_of_Shah_Nematollah_Vali.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_Shah_Nematollah_Vali.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shah_Nematollah_Vali"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "living"
 nationality: "American"
 occupation: ["Animal Scientist", "Inventor", "Autism Advocate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/47/TempleGrandin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATempleGrandin.jpg"
+imageCredit: "Jonathunder, GFDL 1.2"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Temple_Grandin"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1985-01-03"
 death: "2016-07-14"
 nationality: "Tunisia / France"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Nice_Promenade_des_Anglais_FRANCE-cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nice_Promenade_des_Anglais_FRANCE-cropped.jpg"
+imageCredit: "Lspigon, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2016_Nice_truck_attack"
 lastUpdated: "2026-02-21"

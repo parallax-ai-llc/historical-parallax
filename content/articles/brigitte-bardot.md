@@ -6,6 +6,9 @@ occupation: ["Actress", "Model", "Singer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brigitte_Bardot"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Reproduktion-_Filmschauspielerin_%28Bardot%29_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._036134b.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Reproduktion-_Filmschauspielerin_(Bardot)_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._036134b.jpg"
+imageCredit: "Willy Pragher, CC BY 4.0"
 ---
 
 ## Summary

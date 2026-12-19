@@ -6,6 +6,9 @@ occupation: ["Actor", "Director", "Producer", "Screenwriter", "Politician"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kamal_Haasan"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a3/Kamal_Haasan_at_2023_San_Diego_Comic-Con_International_by_Gage_Skidmore%2C_005_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kamal_Haasan_at_2023_San_Diego_Comic-Con_International_by_Gage_Skidmore%2C_005_(cropped).jpg"
+imageCredit: "Gage Skidmore, CC BY-SA 2.0"
 ---
 
 ## Summary

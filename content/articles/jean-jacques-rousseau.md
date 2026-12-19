@@ -6,6 +6,8 @@ death: "1778-07-02"
 nationality: "Switzerland"
 occupation: ["Philosopher", "Writer", "Composer", "Political Theorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/Jean-Jacques_Rousseau_%28painted_portrait%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJean-Jacques_Rousseau_(painted_portrait).jpg"
+imageCredit: "Maurice Quentin de La Tour, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau"
 lastUpdated: "2025-12-29"

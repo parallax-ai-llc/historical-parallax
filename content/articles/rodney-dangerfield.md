@@ -5,6 +5,8 @@ death: "2004-10-05"
 nationality: "American"
 occupation: ["Comedian", "Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Rodney_Dangerfield_1972-1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARodney_Dangerfield_1972-1.jpg"
+imageCredit: "Press photo, photographer unknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rodney_Dangerfield"
 lastUpdated: "2026-03-12"

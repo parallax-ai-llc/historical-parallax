@@ -6,6 +6,8 @@ death: "1325-10-01"
 nationality: "Indian"
 occupation: ["Poet", "Musician", "Sufi"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Amir_Khusro.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAmir_Khusro.jpg"
+imageCredit: "Anonymous artist from Bokhara, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Amir_Khusro"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Italian"
 occupation: ["Athlete", "Olympic Champion", "Short Track Speed Skater"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2d/Arianna_Fontana_Sochi_ST1500m_09_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AArianna_Fontana_Sochi_ST1500m_09_(cropped).jpg"
+imageCredit: "Korea.net / Korean Culture and Information Service (Korean Olympic Committee), CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arianna_Fontana"
 lastUpdated: "2026-02-26"

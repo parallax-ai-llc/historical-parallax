@@ -6,6 +6,8 @@ death: "2010-09-29"
 nationality: "Polish-French"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/CHARPAK_Georges-24x50-2005_cropped.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:CHARPAK_Georges-24x50-2005_cropped.JPG"
+imageCredit: "CHARPAK_Georges-24x50-2005.jpg: Studio Harcourt derivative work: Spatulli, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Georges_Charpak"
 lastUpdated: "2026-12-19"

@@ -6,6 +6,8 @@ death: "2006-12-10"
 nationality: "Chile"
 occupation: ["Military Officer", "Dictator", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/43/Augusto_Pinochet_foto_oficial_%28cropped%29%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAugusto_Pinochet_foto_oficial_(cropped)(2).jpg"
+imageCredit: "Ministerio de Relaciones Exteriores de Chile, CC BY 2.0 cl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Augusto_Pinochet"
 lastUpdated: "2025-12-20"

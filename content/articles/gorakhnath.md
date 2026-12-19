@@ -6,6 +6,8 @@ death: "1100-01-01"
 nationality: "Indian"
 occupation: ["Yogi", "Saint", "Philosopher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/03/Gorakshanath.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGorakshanath.jpg"
+imageCredit: "Anandanath, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gorakhnath"
 lastUpdated: "2026-02-21"

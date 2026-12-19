@@ -5,7 +5,9 @@ birth: "1891-04-14"
 death: "1956-12-06"
 nationality: "Indian"
 occupation: ["Jurist", "Social Reformer", "Buddhist Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/Dr._Bhimrao_Ambedkar_%28lighting%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dr._Bhimrao_Ambedkar_(lighting).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bhimrao_Ramji_Ambedkar"
 lastUpdated: "2026-02-21"

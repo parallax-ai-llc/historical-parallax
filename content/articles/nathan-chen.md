@@ -5,7 +5,9 @@ birth: "1999-05-05"
 death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Figure Skater"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/54/Nathan_Chen_at_the_2018_Internationaux_de_France_-_Awarding_ceremony.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nathan_Chen_at_the_2018_Internationaux_de_France_-_Awarding_ceremony.jpg"
+imageCredit: "David W. Carmichael, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nathan_Chen"
 lastUpdated: "2026-02-26"

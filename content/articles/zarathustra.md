@@ -5,7 +5,9 @@ birth: "-1500-01-01"
 death: "-1400-01-01"
 nationality: "Persian"
 occupation: ["Prophet", "Religious Founder"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Yazd%2C_Templo_del_Fuego_%282000%29_02_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yazd%2C_Templo_del_Fuego_(2000)_02_(cropped).jpg"
+imageCredit: "LBM1948, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zarathustra"
 lastUpdated: "2026-02-21"

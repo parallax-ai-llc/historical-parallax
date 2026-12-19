@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "United States"
 occupation: ["Serial Killer", "Rapist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d9/KennethBianchi_1979.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKennethBianchi_1979.jpg"
+imageCredit: "Los Angeles Sheriff's Department, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kenneth_Bianchi"
 lastUpdated: "2026-02-21"

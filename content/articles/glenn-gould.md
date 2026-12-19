@@ -5,7 +5,9 @@ birth: "1932-09-25"
 death: "1982-10-04"
 nationality: "Canadian"
 occupation: ["Pianist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Glenn_Gould_1961_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Glenn_Gould_1961_(cropped).jpg"
+imageCredit: "Richard Avedon, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Glenn_Gould"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Rapper", "Singer", "Producer", "Songwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/77/Missy_Elliot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMissy_Elliot.jpg"
+imageCredit: "Atlantic Records, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Missy_Elliott"
 lastUpdated: "2026-02-21"

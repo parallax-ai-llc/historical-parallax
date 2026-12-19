@@ -6,6 +6,8 @@ death: "1947-07-17"
 nationality: "Sweden"
 occupation: ["Diplomat", "Businessman", "Humanitarian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Raoul_Wallenberg.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARaoul_Wallenberg.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Raoul_Wallenberg"
 lastUpdated: "2026-12-19"

@@ -4,6 +4,8 @@ birth: "2002-11-25"
 nationality: "Spanish"
 occupation: ["Footballer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/13/Pedri.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APedri.jpg"
+imageCredit: "Biso, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pedri"
 lastUpdated: "2026-03-12"

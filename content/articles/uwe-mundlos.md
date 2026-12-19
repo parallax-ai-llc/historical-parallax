@@ -5,7 +5,9 @@ birth: "1973-08-11"
 death: "2011-11-04"
 nationality: "Germany"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8b/Truppenausweis_Uwe_Mundlos_bpb.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Truppenausweis_Uwe_Mundlos_bpb.jpg"
+imageCredit: "unknown member of the German Army, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Uwe_Mundlos"
 lastUpdated: "2026-02-26"

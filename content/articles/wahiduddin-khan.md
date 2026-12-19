@@ -6,6 +6,8 @@ death: "2021-04-21"
 nationality: "Indian"
 occupation: ["Scholar", "Author", "Peace Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1e/Maulanawahiduddin.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMaulanawahiduddin.jpg"
+imageCredit: "No machine-readable author provided. Goodword1~commonswiki assumed (based on copyright claims)., CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wahiduddin_Khan"
 lastUpdated: "2026-02-21"

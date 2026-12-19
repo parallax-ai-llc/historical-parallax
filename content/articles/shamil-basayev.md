@@ -6,6 +6,8 @@ death: "2006-07-10"
 nationality: "Russia / Chechnya"
 occupation: ["Terrorist", "Rebel Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Shamil_Basaev2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShamil_Basaev2.jpg"
+imageCredit: "Natalia Medvedeva, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shamil_Basayev"
 lastUpdated: "2026-02-21"

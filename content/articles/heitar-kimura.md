@@ -6,6 +6,8 @@ death: "1948-12-23"
 nationality: "Japan"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/29/Kimura_Heitaro.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKimura_Heitaro.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Heitar%C5%8D_Kimura"
 lastUpdated: "2026-02-26"

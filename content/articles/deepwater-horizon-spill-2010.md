@@ -7,6 +7,8 @@ coordinates: [-88.3659, 28.7366]
 category: ["Disasters", "Industrial", "Environment", "Modern"]
 outcome: "Largest marine oil spill in history; 11 deaths; 134 million gallons of oil released; BP fined billions"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg/800px-Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADeepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deepwater_Horizon_oil_spill"
 lastUpdated: "2025-12-22"

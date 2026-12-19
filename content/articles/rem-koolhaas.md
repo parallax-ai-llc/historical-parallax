@@ -5,7 +5,9 @@ birth: "1944-11-17"
 death: "Unknown"
 nationality: "Dutch"
 occupation: ["Architect", "Urbanist", "Writer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Rem_Koolhaas_2013.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rem_Koolhaas_2013.jpg"
+imageCredit: "Strelka Institute for Media, Architecture and Design from Moscow, Russia, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rem_Koolhaas"
 lastUpdated: "2026-02-21"

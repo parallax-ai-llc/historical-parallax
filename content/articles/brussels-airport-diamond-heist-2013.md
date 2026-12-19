@@ -6,7 +6,9 @@ location: "Brussels, Belgium"
 coordinates: [4.49, 50.9]
 category: ["Crime", "Belgium"]
 outcome: "$50 million in diamonds stolen"
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Brussels_Airport_Runway_25_R.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Brussels_Airport_Runway_25_R.jpg"
+imageCredit: "Lucash, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brussels_Airport_diamond_heist"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indonesia"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d8/Santa_Cruz_Cemetery_%286395937961%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASanta_Cruz_Cemetery_(6395937961).jpg"
+imageCredit: "David Stanley from Nanaimo, Canada, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/East_Timor_Genocide"
 lastUpdated: "2026-02-26"

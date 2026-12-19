@@ -6,6 +6,8 @@ death: "2012-12-05"
 nationality: "Brazilian"
 occupation: ["Architect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/70/Oscar_Niemeyer_1968b.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOscar_Niemeyer_1968b.jpg"
+imageCredit: "Unknown (Mondadori Publishers), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oscar_Niemeyer"
 lastUpdated: "2026-02-21"

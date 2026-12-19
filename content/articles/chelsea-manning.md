@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Spy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/Chelsea_Manning_2022.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChelsea_Manning_2022.jpg"
+imageCredit: "Matt Barnes, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chelsea_Manning"
 lastUpdated: "2026-02-26"

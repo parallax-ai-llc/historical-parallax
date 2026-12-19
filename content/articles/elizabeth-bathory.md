@@ -7,6 +7,8 @@ death: "1614-08-21"
 nationality: "Hungary"
 occupation: ["Serial Killer", "Noblewoman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/Elizabeth_B%C3%A1thory.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AElizabeth_B%C3%A1thory.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elizabeth_B%C3%A1thory"
 lastUpdated: "2026-12-19"

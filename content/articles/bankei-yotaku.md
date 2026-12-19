@@ -6,6 +6,8 @@ death: "1693-10-02"
 nationality: "Japanese"
 occupation: ["Zen Master"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/50/BankeiYotaku.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABankeiYotaku.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bankei_Yotaku"
 lastUpdated: "2026-02-21"

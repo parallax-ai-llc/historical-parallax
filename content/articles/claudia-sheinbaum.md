@@ -6,6 +6,9 @@ occupation: ["Politician", "President", "Scientist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Claudia_Sheinbaum"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b2/Claudia_Sheinbaum_%282025%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_(2025)_(cropped).jpg"
+imageCredit: "Eneas, CC BY 4.0"
 ---
 
 ## Summary

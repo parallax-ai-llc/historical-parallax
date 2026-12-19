@@ -5,7 +5,9 @@ birth: "1840-12-12"
 death: "1912-12-24"
 nationality: "American"
 occupation: ["Missionary", "Educator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/63/Lottie_Moon-1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Lottie_Moon-1.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lottie_Moon"
 lastUpdated: "2026-02-21"

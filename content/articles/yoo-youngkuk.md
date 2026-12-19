@@ -5,7 +5,9 @@ birth: "1916-11-09"
 death: "2002-11-11"
 nationality: "Korean"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Yoo_Youngkuk%2C_around_1979.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yoo_Youngkuk%2C_around_1979.jpg"
+imageCredit: "Yooyoungkuk official, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yoo_Youngkuk"
 lastUpdated: "2026-02-21"

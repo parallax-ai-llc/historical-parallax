@@ -6,6 +6,8 @@ death: "1899-05-25"
 nationality: "French"
 occupation: ["Painter", "Sculptor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Rosa_Bonheur_agee.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rosa_Bonheur_agee.jpg"
+imageCredit: "Musée Rosa Bonheur, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rosa_Bonheur"
 lastUpdated: "2026-02-21"

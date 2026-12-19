@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Hong Kong Chinese"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/Rimsky_Yuen_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARimsky_Yuen_2016.jpg"
+imageCredit: "VOA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kwok_family_representative%3A_Thomas_Kwok"
 lastUpdated: "2026-02-21"

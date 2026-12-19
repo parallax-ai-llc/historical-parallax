@@ -4,6 +4,8 @@ birth: "1971-10-25"
 nationality: "Japanese-American"
 occupation: ["Violinist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Midori_2021.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMidori_2021.jpg"
+imageCredit: "The White House, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Midori_(violinist)"
 lastUpdated: "2026-03-12"

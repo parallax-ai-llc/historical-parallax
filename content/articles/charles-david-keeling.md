@@ -6,6 +6,8 @@ death: "2005-06-20"
 nationality: "American"
 occupation: ["Chemist", "Climatologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/56/Charles_David_Keeling_2001.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_David_Keeling_2001.jpg"
+imageCredit: "National Science Foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_David_Keeling"
 lastUpdated: "2026-02-21"

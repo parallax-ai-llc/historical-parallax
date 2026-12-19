@@ -6,6 +6,8 @@ death: "1958-10-11"
 nationality: "French"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Derain_et_Vlaminck_en_1942.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Derain_et_Vlaminck_en_1942.jpg"
+imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maurice_de_Vlaminck"
 lastUpdated: "2026-02-21"

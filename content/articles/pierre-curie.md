@@ -6,6 +6,8 @@ death: "1906-04-19"
 nationality: "France"
 occupation: ["Physicist", "Chemist", "Crystallographer", "Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/Pierrecurie.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APierrecurie.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pierre_Curie"
 lastUpdated: "2025-12-28"

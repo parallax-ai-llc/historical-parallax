@@ -6,6 +6,8 @@ death: "1494-11-17"
 nationality: "Italy"
 occupation: ["Philosopher", "Nobleman", "Humanist Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Pico1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APico1.jpg"
+imageCredit: "Cristofano dell'Altissimo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giovanni_Pico_della_Mirandola"
 lastUpdated: "2026-12-19"

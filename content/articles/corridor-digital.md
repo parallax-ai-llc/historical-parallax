@@ -4,6 +4,8 @@ birth: "2010-10-28"
 nationality: "American"
 occupation: ["YouTube Group", "VFX Artists", "Filmmakers"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Corridor_Digital_Logo.svg/960px-Corridor_Digital_Logo.svg.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACorridor_Digital_Logo.svg"
+imageCredit: "™/®Corridor Digital, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corridor_Digital"
 lastUpdated: "2026-03-12"

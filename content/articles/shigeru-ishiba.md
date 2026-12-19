@@ -6,6 +6,9 @@ occupation: ["Politician", "Prime Minister", "Former Defense Minister"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shigeru_Ishiba"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/17/Ishiba_Shigeru_20241001_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ishiba_Shigeru_20241001_(cropped).jpg"
+imageCredit: "Cabinet Public Relations Office of the Cabinet Secretariat, CC BY 4.0"
 ---
 
 ## Summary

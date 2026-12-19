@@ -6,6 +6,8 @@ death: "1994-10-20"
 nationality: "Austrian-American Jewish"
 occupation: ["Rabbi", "Singer", "Songwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Shlomo_Carlebach.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AShlomo_Carlebach.jpg"
+imageCredit: "From the album Rabbis by Raziel Yohai Seckbach, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shlomo_Carlebach"
 lastUpdated: "2026-02-21"

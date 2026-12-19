@@ -5,6 +5,8 @@ birth: "1999-06-29"
 nationality: "Australian"
 occupation: ["Esports Player", "Dota 2 Pro", "Carry"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Ana_The_International_2018.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAna_The_International_2018.jpg"
+imageCredit: "Dota 2 The International, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ana_(gamer)"
 lastUpdated: "2026-12-19"

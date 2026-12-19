@@ -6,6 +6,9 @@ occupation: ["Game Designer", "Game Director"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Masahiro_Sakurai"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Masahiro_Sakurai_2021.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Masahiro_Sakurai_2021.jpg"
+imageCredit: "Katsuhiro Harada, CC BY 3.0"
 ---
 
 ## Summary

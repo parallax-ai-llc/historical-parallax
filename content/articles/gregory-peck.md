@@ -4,6 +4,8 @@ birth: "1916-04-05"
 nationality: "American"
 occupation: ["Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/28/Gregory_Peck_1948.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGregory_Peck_1948.jpg"
+imageCredit: "Studio, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gregory_Peck"
 lastUpdated: "2026-03-12"

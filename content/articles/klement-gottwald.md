@@ -5,7 +5,9 @@ birth: "1896-11-23"
 death: "1953-03-14"
 nationality: "Czechoslovakia"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5c/Bundesarchiv_Bild_183-R90009%2C_Budapest%2C_II._Weltfestspiele%2C_Festumzug%2C_tschechische_Delegation_%28cropped_KG%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R90009%2C_Budapest%2C_II._Weltfestspiele%2C_Festumzug%2C_tschechische_Delegation_(cropped_KG).jpg"
+imageCredit: "UnknownUnknown, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Klement_Gottwald"
 lastUpdated: "2026-02-26"

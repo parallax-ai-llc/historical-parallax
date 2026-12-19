@@ -6,6 +6,8 @@ death: "1980-02-22"
 nationality: "Austrian"
 occupation: ["Painter", "Playwright"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/df/Oskar_Kokoschka_%281963%29_by_Erling_Mandelmann.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOskar_Kokoschka_(1963)_by_Erling_Mandelmann.jpg"
+imageCredit: "Erling Mandelmann, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oskar_Kokoschka"
 lastUpdated: "2026-02-21"

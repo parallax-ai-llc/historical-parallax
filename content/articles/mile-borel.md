@@ -6,6 +6,8 @@ death: "1956-02-03"
 nationality: "French"
 occupation: ["Mathematician", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/Emile_Borel-1932.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmile_Borel-1932.jpg"
+imageCredit: "Agence de presse Mondial Photo-Presse, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/%C3%89mile_Borel"
 lastUpdated: "2026-02-21"

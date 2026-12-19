@@ -6,6 +6,8 @@ death: "1815-06-09"
 nationality: "Austria"
 occupation: ["Historical Event", "Treaty", "Diplomacy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ac/Europe_1815_map_en.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEurope_1815_map_en.png"
+imageCredit: "Alexander Altenhof, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Congress_of_Vienna"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1575-04-24"
 death: "1624-11-17"
 nationality: "German"
 occupation: ["Mystic", "Theologian", "Shoemaker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Jacob-B%C3%B6hme.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jacob-B%C3%B6hme.jpg"
+imageCredit: "Christoph Gottlob Glymann, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jakob_Bohme"
 lastUpdated: "2026-02-21"

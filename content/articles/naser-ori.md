@@ -5,7 +5,9 @@ birth: "1967-03-03"
 death: "Unknown"
 nationality: "Bosnia and Herzegovina"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Naser_Ori%C4%87_%282008%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Naser_Ori%C4%87_(2008).jpg"
+imageCredit: "ICTY staff. Original uploader was Srebrenica Genocide Blog at www.icty.org, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Naser_Ori%C4%87"
 lastUpdated: "2026-02-26"

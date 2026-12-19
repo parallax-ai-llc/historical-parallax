@@ -6,6 +6,8 @@ death: "1910-04-21"
 nationality: "United States"
 occupation: ["Author", "Humorist", "Journalist", "Lecturer", "Riverboat Pilot"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mark_Twain_by_AF_Bradley.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mark_Twain_by_AF_Bradley.jpg"
+imageCredit: "A.F. Bradley, New York, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mark_Twain"
 lastUpdated: "2025-12-30"

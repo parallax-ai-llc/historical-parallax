@@ -6,6 +6,8 @@ death: "1972-07-07"
 nationality: "Greek-Turkish"
 occupation: ["Patriarch", "Religious Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Archbishop_Athenagoras_1936.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AArchbishop_Athenagoras_1936.jpg"
+imageCredit: "Los Angeles Times, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Patriarch_Athenagoras_I"
 lastUpdated: "2026-02-21"

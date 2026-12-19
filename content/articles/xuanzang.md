@@ -6,6 +6,8 @@ death: "664-02-05"
 nationality: "China"
 occupation: ["Buddhist Monk", "Scholar", "Translator", "Traveler", "Philosopher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Xuanzang_w.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AXuanzang_w.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Xuanzang"
 lastUpdated: "2025-12-31"

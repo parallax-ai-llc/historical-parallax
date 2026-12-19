@@ -4,7 +4,9 @@ name: "Fei-Fei Li"
 birth: "1976-03-15"
 nationality: "Chinese-American"
 occupation: ["Computer Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c7/Fei-Fei_Li_at_AI_for_Good_2017.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fei-Fei_Li_at_AI_for_Good_2017.jpg"
+imageCredit: "ITU Pictures, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fei-Fei_Li"
 lastUpdated: "2026-12-19"

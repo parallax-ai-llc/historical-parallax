@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Russia"
 occupation: ["Arms Dealer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c4/Arcadi_Gaydamak.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AArcadi_Gaydamak.JPG"
+imageCredit: "Deror avi, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arcadi_Gaydamak"
 lastUpdated: "2026-02-26"

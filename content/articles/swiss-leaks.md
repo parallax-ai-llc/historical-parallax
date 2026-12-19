@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Switzerland"
 occupation: ["Tax Evasion"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Swissleaks_-_the_map_of_the_bank_accounts.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASwissleaks_-_the_map_of_the_bank_accounts.jpg"
+imageCredit: "Martin Grandjean, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Swiss_Leaks"
 lastUpdated: "2026-02-26"

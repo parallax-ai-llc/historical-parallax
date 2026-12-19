@@ -6,6 +6,8 @@ death: "1970-11-21"
 nationality: "Indian"
 occupation: ["Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Sir_CV_Raman.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASir_CV_Raman.JPG"
+imageCredit: "Nobel Foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/C._V._Raman"
 lastUpdated: "2026-12-19"

@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "India"
 occupation: ["Sacred Site", "Buddhist Temple", "UNESCO World Heritage Site", "Pilgrimage Destination"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Mahabodhitemple.jpg/800px-Mahabodhitemple.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMahabodhitemple.jpg"
+imageCredit: "Bpilgrim, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mahabodhi_Temple"
 lastUpdated: "2026-03-11"

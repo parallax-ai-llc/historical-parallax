@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South African"
 occupation: ["Athlete", "Cricket Player"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/AB_de_villiers_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAB_de_villiers_(cropped).jpg"
+imageCredit: "Deon Maritz from Cape Town, South Africa, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/AB_de_Villiers"
 lastUpdated: "2026-02-26"

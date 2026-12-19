@@ -6,7 +6,9 @@ birth: "1966-05-11"
 death: "Unknown"
 nationality: "American"
 occupation: ["Investor", "Philanthropist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/07/Valeant_Pharmaceuticals%27_Business_Model_%28headshot%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Valeant_Pharmaceuticals'_Business_Model_(headshot).jpg"
+imageCredit: "Senate Democrats, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bill_Ackman"
 lastUpdated: "2026-02-21"

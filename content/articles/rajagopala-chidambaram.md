@@ -5,7 +5,9 @@ birth: "1936-11-12"
 death: "Unknown"
 nationality: "Indian"
 occupation: ["Nuclear physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Rajagopala_Chidambaram.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rajagopala_Chidambaram.jpg"
+imageCredit: "World Economic Forum from Cologny, Switzerland, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rajagopala_Chidambaram"
 lastUpdated: "2026-02-21"

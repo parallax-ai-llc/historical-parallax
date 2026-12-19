@@ -4,6 +4,8 @@ birth: "2004-03-13"
 nationality: "American"
 occupation: ["Tennis Player", "Athlete"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bb/Coco_Gauff_Miami_Open.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACoco_Gauff_Miami_Open.jpg"
+imageCredit: "Rick Munroe, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Coco_Gauff"
 lastUpdated: "2026-03-12"

@@ -6,6 +6,8 @@ death: "1863-05-10"
 nationality: "United States"
 occupation: ["Military Officer", "Confederate General", "Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Stonewall_Jackson_-_National_Portrait_Gallery.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AStonewall_Jackson_-_National_Portrait_Gallery.JPG"
+imageCredit: "AgnosticPreachersKid, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stonewall_Jackson"
 lastUpdated: "2025-12-27"

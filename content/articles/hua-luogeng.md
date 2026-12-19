@@ -5,7 +5,9 @@ birth: "1910-11-12"
 death: "1985-06-12"
 nationality: "Chinese"
 occupation: ["Mathematician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Hua_Luogeng_1956.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hua_Luogeng_1956.jpg"
+imageCredit: "牛畏予, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hua_Luogeng"
 lastUpdated: "2026-02-21"

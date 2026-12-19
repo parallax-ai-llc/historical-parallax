@@ -6,6 +6,8 @@ death: "1879-02-25"
 nationality: "United Kingdom"
 occupation: ["Thief", "Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/C.Peace.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AC.Peace.jpg"
+imageCredit: "ThroaphamHistory, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Peace"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1957-12-16"
 death: "Unknown"
 nationality: "Greece"
 occupation: ["Neo-Nazi"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/%CE%9D%CE%B9%CE%BA%CF%8C%CE%BB%CE%B1%CE%BF%CF%82_%CE%9C%CE%B9%CF%87%CE%B1%CE%BB%CE%BF%CE%BB%CE%B9%CE%AC%CE%BA%CE%BF%CF%82_2020.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%CE%9D%CE%B9%CE%BA%CF%8C%CE%BB%CE%B1%CE%BF%CF%82_%CE%9C%CE%B9%CF%87%CE%B1%CE%BB%CE%BF%CE%BB%CE%B9%CE%AC%CE%BA%CE%BF%CF%82_2020.jpg"
+imageCredit: "Νικόλαος Μιχαλολιάκος, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nikos_Michaloliakos"
 lastUpdated: "2026-02-26"

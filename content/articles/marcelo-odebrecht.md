@@ -5,7 +5,9 @@ birth: "1968-06-04"
 death: "Unknown"
 nationality: "Brazil"
 occupation: ["Corrupt Politician", "Fraudster"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/Marcelo_Bahia_Odebrecht.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marcelo_Bahia_Odebrecht.jpg"
+imageCredit: "World Economic Forum from Cologny, Switzerland, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marcelo_Odebrecht"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Yemen"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/ISN_00039%2C_Ali_Hamza_Ismail.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AISN_00039%2C_Ali_Hamza_Ismail.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ali_Hamza_Ahmad_Sulayman_al-Bahlul"
 lastUpdated: "2026-02-26"

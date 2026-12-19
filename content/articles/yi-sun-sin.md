@@ -6,6 +6,8 @@ death: "1598-12-16"
 nationality: "Korean"
 occupation: ["Admiral", "Naval engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Bust_of_Yi_Sun-sin_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABust_of_Yi_Sun-sin_01.jpg"
+imageCredit: "Unknown, War Memorial of Korea, KOGL Type 1"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yi_Sun-sin"
 lastUpdated: "2026-02-21"

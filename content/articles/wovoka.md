@@ -5,7 +5,9 @@ birth: "1856-01-01"
 death: "1932-09-20"
 nationality: "Paiute (American)"
 occupation: ["Prophet", "Religious Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a0/Wovoka_Paiute_Shaman.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wovoka_Paiute_Shaman.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wovoka"
 lastUpdated: "2026-02-21"

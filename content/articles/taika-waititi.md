@@ -6,6 +6,9 @@ occupation: ["Film Director", "Screenwriter", "Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Taika_Waititi"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/Taika_Waititi_at_Venice_Film_Festival_2026-4.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Taika_Waititi_at_Venice_Film_Festival_2026-4.jpg"
+imageCredit: "CaseyJNewell, CC BY-SA 4.0"
 ---
 
 ## Summary

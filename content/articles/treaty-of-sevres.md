@@ -5,7 +5,9 @@ birth: "1920-08-10"
 death: "1920-08-10"
 nationality: "France"
 occupation: ["Historical Event", "Treaty", "Post-WWI"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/17/Traitedepaix-sevres10081920-webaram.pdf"
+imageSource: "https://commons.wikimedia.org/wiki/File:Traitedepaix-sevres10081920-webaram.pdf"
+imageCredit: "Collective, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treaty_of_Sevres"
 lastUpdated: "2026-02-21"

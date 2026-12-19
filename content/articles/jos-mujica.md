@@ -5,7 +5,9 @@ birth: "1935-05-20"
 death: "Unknown"
 nationality: "Uruguay"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Mujica.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mujica.jpg"
+imageCredit: "Senado Federal, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jos%C3%A9_Mujica"
 lastUpdated: "2026-02-26"

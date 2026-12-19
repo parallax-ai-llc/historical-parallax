@@ -6,6 +6,8 @@ death: "1546-01-01"
 nationality: "Indian"
 occupation: ["Poet", "Saint", "Mystic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Kangra_painting_of_Mirabai%2C_the_female_Bhakti_saint.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKangra_painting_of_Mirabai%2C_the_female_Bhakti_saint.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mirabai"
 lastUpdated: "2026-02-21"

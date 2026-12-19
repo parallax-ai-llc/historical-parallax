@@ -5,7 +5,9 @@ birth: "1962-02-25"
 death: "Unknown"
 nationality: "Ukraine"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/%D0%91%D0%BE%D1%80%D0%B8%D1%81_%D0%9A%D0%BE%D0%BB%D0%B5%D1%81%D0%BD%D1%96%D0%BA%D0%BE%D0%B2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D1%80%D0%B8%D1%81_%D0%9A%D0%BE%D0%BB%D0%B5%D1%81%D0%BD%D1%96%D0%BA%D0%BE%D0%B2.jpg"
+imageCredit: "Міністерство інфраструктури України, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Borys_Kolesnikov"
 lastUpdated: "2026-02-26"

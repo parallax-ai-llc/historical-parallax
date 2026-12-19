@@ -6,6 +6,8 @@ death: "1975-06-19"
 nationality: "United States"
 occupation: ["Crime Boss", "Mafioso"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/72/Sam_Giancana.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASam_Giancana.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sam_Giancana"
 lastUpdated: "2026-02-21"

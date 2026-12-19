@@ -5,7 +5,9 @@ birth: "1503-11-17"
 death: "1572-11-23"
 nationality: "Italian"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Alessandro_Allori%2C_santissima_trinit%C3%A0%2C_1567-1571_circa%2C_ritratto_dei_maestri%2C_bronzino_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alessandro_Allori%2C_santissima_trinit%C3%A0%2C_1567-1571_circa%2C_ritratto_dei_maestri%2C_bronzino_(cropped).jpg"
+imageCredit: "Sailko, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bronzino"
 lastUpdated: "2026-02-21"

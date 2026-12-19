@@ -5,6 +5,8 @@ birth: "1956-12-07"
 nationality: "United States"
 occupation: ["Professional Basketball Player", "Coach", "Basketball Executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/Larry_Bird_Lipofsky.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALarry_Bird_Lipofsky.jpg"
+imageCredit: "Steve Lipofsky www.Basketballphoto.com, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Larry_Bird"
 lastUpdated: "2025-12-31"

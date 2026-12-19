@@ -6,6 +6,8 @@ death: "0030-08-12"
 nationality: "Egypt"
 occupation: ["Pharaoh", "Queen", "Political Leader", "Diplomat"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Posthumous_painted_portrait_of_Cleopatra_VII_of_Egypt%2C_from_Herculaneum%2C_Italy.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APosthumous_painted_portrait_of_Cleopatra_VII_of_Egypt%2C_from_Herculaneum%2C_Italy.jpg"
+imageCredit: "Ancient Roman artist from Herculaneum, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cleopatra"
 lastUpdated: "2026-12-19"

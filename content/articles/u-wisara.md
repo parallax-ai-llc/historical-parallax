@@ -6,6 +6,8 @@ death: "1929-09-19"
 nationality: "Myanmar"
 occupation: ["Buddhist Monk", "Independence Activist", "Political Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/U_Wisara_Sayadaw.jpg/220px-U_Wisara_Sayadaw.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AU_Wisara_Sayadaw.jpg"
+imageCredit: "Chaungoothar, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/U_Wisara"
 lastUpdated: "2026-01-08"

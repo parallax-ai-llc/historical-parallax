@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South African"
 occupation: ["Epidemiologist", "HIV researcher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Slim_portrait_2020.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASlim_portrait_2020.jpg"
+imageCredit: "Nikita Devnarain, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Salim_Abdool_Karim"
 lastUpdated: "2026-02-21"

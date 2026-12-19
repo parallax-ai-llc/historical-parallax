@@ -6,6 +6,8 @@ death: "2005-02-10"
 nationality: "United States"
 occupation: ["Playwright", "Essayist", "Author", "Political Activist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Arthur_Miller_1966.jpg/800px-Arthur_Miller_1966.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Arthur_Miller_1966.jpg"
+imageCredit: "Eric Koch for Anefo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arthur_Miller"
 lastUpdated: "2025-12-30"

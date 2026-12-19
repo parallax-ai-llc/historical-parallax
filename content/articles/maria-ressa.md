@@ -5,7 +5,9 @@ birth: "1963-10-02"
 death: "Unknown"
 nationality: "Philippines"
 occupation: ["Persecuted Journalist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cc/Serica_Trailblazers_2025_-_Maria_Ressa_01_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Serica_Trailblazers_2025_-_Maria_Ressa_01_cropped.jpg"
+imageCredit: "Xuthoria, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maria_Ressa"
 lastUpdated: "2026-02-26"

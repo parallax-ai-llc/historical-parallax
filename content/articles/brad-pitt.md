@@ -5,6 +5,8 @@ birth: "1963-12-18"
 nationality: "United States"
 occupation: ["Actor", "Film Producer", "Entertainment Executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Brad_Pitt_2019_by_Glenn_Francis.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABrad_Pitt_2019_by_Glenn_Francis.jpg"
+imageCredit: "Toglenn, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brad_Pitt"
 lastUpdated: "2025-12-31"

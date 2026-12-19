@@ -5,7 +5,9 @@ birth: "1833-12-03"
 death: "1915-08-20"
 nationality: "Cuban"
 occupation: ["Physician", "Epidemiologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8b/Finlay_Carlos_1833-1915.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Finlay_Carlos_1833-1915.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carlos_Finlay"
 lastUpdated: "2026-02-21"

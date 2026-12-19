@@ -6,6 +6,8 @@ death: "2008-11-10"
 nationality: "Japanese"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Kiyoshi_Ito_cropped_3_Kiyosi_Ito.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKiyoshi_Ito_cropped_3_Kiyosi_Ito.jpg"
+imageCredit: "Jacobs, Konrad (photos provided by Jacobs, Konrad), CC BY-SA 2.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kiyosi_Ito"
 lastUpdated: "2026-02-21"

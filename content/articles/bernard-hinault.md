@@ -5,7 +5,9 @@ birth: "1954-11-14"
 death: "Unknown"
 nationality: "French"
 occupation: ["Athlete", "Cyclist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Bernard_Hinault_-_Crit%C3%A9rium_du_Dauphin%C3%A9_2012_-_Prologue_%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bernard_Hinault_-_Crit%C3%A9rium_du_Dauphin%C3%A9_2012_-_Prologue_(2).jpg"
+imageCredit: "English : This photo has been taken by Matthieu Riegler (User:Kyro) and released under the licenses stated below. You ar, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bernard_Hinault"
 lastUpdated: "2026-02-26"

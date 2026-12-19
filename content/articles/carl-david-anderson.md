@@ -5,7 +5,9 @@ birth: "1905-09-03"
 death: "1991-01-11"
 nationality: "American"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/45/Carl_David_Anderson.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carl_David_Anderson.jpg"
+imageCredit: "Smithsonian Institution, No restrictions"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carl_David_Anderson"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1871-02-14"
 death: "1947-07-25"
 nationality: "Indonesia (East Java)"
 occupation: ["Islamic Scholar", "Educator", "National Hero", "Religious Leader", "Founder of Nahdlatul Ulama"]
-image: "https://en.wikipedia.org/wiki/Hasyim_Asy%27ari#/media/File:Hasyim_Asyari.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/92/Hasyim_Asyari.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hasyim_Asyari.jpg"
+imageCredit: "National Information and Communication Agency Republic of Indonesia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hasyim_Asy%27ari"
 lastUpdated: "2026-01-08"

@@ -6,6 +6,8 @@ death: "2016-02-19"
 nationality: "Italy"
 occupation: ["Novelist", "Semiotician", "Philosopher", "Medievalist", "Cultural Critic", "Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Umberto_Eco_in_his_house.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AUmberto_Eco_in_his_house.JPG"
+imageCredit: "Aubrey, CC BY-SA 1.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Umberto_Eco"
 lastUpdated: "2025-12-30"

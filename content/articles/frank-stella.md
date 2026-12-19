@@ -5,7 +5,9 @@ birth: "1936-05-12"
 death: "2024-05-04"
 nationality: "American"
 occupation: ["Painter", "Sculptor", "Printmaker"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Frank_Stella%2C_Baltimore_Sun_1976.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Frank_Stella%2C_Baltimore_Sun_1976.jpg"
+imageCredit: "Richard Childress for Sunpapers, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frank_Stella"
 lastUpdated: "2026-02-21"

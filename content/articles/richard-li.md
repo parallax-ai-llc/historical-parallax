@@ -5,7 +5,9 @@ birth: "1966-11-08"
 death: "Unknown"
 nationality: "Hong Kong Chinese"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Richard_Li_20230430.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Richard_Li_20230430.jpg"
+imageCredit: "Will629, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Li"
 lastUpdated: "2026-02-21"

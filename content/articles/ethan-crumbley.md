@@ -5,7 +5,9 @@ birth: "2006-04-28"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Mass Murderer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Oxford_High_School_December_30_2007.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Oxford_High_School_December_30_2007.jpg"
+imageCredit: "Adrienne of Oxford, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ethan_Crumbley"
 lastUpdated: "2026-02-26"

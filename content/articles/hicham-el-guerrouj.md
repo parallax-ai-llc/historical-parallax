@@ -5,7 +5,9 @@ birth: "1974-09-14"
 death: "Unknown"
 nationality: "Moroccan"
 occupation: ["Athlete", "Olympic Champion", "Middle-Distance Runner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Hicham_El_Guerrouj_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Hicham_El_Guerrouj_cropped.jpg"
+imageCredit: "Sebastien from Montreal, Canada, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hicham_El_Guerrouj"
 lastUpdated: "2026-02-26"

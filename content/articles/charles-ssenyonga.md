@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Uganda"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fb/Supreme_court_of_Canada_in_summer.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASupreme_court_of_Canada_in_summer.jpg"
+imageCredit: "Dig deeper, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Ssenyonga"
 lastUpdated: "2026-02-26"

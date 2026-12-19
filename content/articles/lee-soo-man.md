@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Entrepreneur", "Music Producer", "Business Executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Lee_Soo-man_in_2024.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALee_Soo-man_in_2024.jpg"
+imageCredit: "K-POPIT 케이팝잇, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Soo-man"
 lastUpdated: "2026-12-19"

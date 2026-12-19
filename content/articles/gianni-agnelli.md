@@ -5,7 +5,9 @@ birth: "1921-03-12"
 death: "2003-01-24"
 nationality: "Italian"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Gianni_Agnelli_01_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gianni_Agnelli_01_(cropped).jpg"
+imageCredit: "Gorupdebesanez, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gianni_Agnelli"
 lastUpdated: "2026-02-21"

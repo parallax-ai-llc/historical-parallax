@@ -6,6 +6,8 @@ death: "1936-04-27"
 nationality: "English"
 occupation: ["Mathematician", "Statistician", "Biometrician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/29/Karl_Pearson%2C_1910_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKarl_Pearson%2C_1910_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Karl_Pearson"
 lastUpdated: "2026-02-21"

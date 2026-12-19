@@ -6,6 +6,9 @@ occupation: ["Actress"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sophia_Loren"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Gala_de_%C3%8Enchidere_TIFF_2016_%2827490660976%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gala_de_%C3%8Enchidere_TIFF_2016_(27490660976)_(cropped).jpg"
+imageCredit: "Nuță Lucian from Cluj-Napoca, Romania, CC BY 2.0"
 ---
 
 ## Summary

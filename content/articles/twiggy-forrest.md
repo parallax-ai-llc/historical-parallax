@@ -5,7 +5,9 @@ birth: "1961-11-18"
 death: "Unknown"
 nationality: "Australian"
 occupation: ["Entrepreneur", "Mining Magnate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/NYCW_2025_-_Andrew_Forrest_02_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:NYCW_2025_-_Andrew_Forrest_02_(cropped).jpg"
+imageCredit: "Xuthoria, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Twiggy_Forrest"
 lastUpdated: "2026-02-21"

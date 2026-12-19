@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Pakistan"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/06/N656PA_Boeing_747-121%2C_Miami_International%2C_1983.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:N656PA_Boeing_747-121%2C_Miami_International%2C_1983.jpg"
+imageCredit: "Leslie Snelleman, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pan_Am_Flight_73_Hijacking"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "India"
 occupation: ["Fraudster"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/BitConnect.svg/960px-BitConnect.svg.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABitConnect.svg"
+imageCredit: "BitConnect, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Satish_Kumbhani"
 lastUpdated: "2026-02-26"

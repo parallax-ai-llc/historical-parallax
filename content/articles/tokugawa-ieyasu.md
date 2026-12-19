@@ -6,6 +6,8 @@ death: "1616-06-01"
 nationality: "Japan"
 occupation: ["Shogun", "Military Commander", "Daimyo", "Statesman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Tokugawa_Ieyasu2.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATokugawa_Ieyasu2.JPG"
+imageCredit: "Kanō Tan'yū, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tokugawa_Ieyasu"
 lastUpdated: "2025-12-21"

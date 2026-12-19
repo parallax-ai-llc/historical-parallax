@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American-Lebanese"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a2/E.J.Coreyx240.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AE.J.Coreyx240.jpg"
+imageCredit: "Creator: Trvthchem personal photo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elias_James_Corey"
 lastUpdated: "2026-02-26"

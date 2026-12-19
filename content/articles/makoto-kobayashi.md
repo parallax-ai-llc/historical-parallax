@@ -5,7 +5,9 @@ birth: "1944-04-07"
 death: "Unknown"
 nationality: "Japanese"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Makoto_Kobayashi_20101223.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Makoto_Kobayashi_20101223.jpg"
+imageCredit: "日本学士院, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Makoto_Kobayashi"
 lastUpdated: "2026-02-21"

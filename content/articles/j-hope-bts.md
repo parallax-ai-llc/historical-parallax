@@ -6,6 +6,9 @@ occupation: ["Rapper", "Dancer", "Singer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/J-Hope"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/57/J-Hope_at_W_Korea_Breast_Cancer_Campaign%2C_15_October_2025.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:J-Hope_at_W_Korea_Breast_Cancer_Campaign%2C_15_October_2025.png"
+imageCredit: "TV10, CC BY 4.0"
 ---
 
 ## Summary

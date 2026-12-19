@@ -7,6 +7,8 @@ death: "1896-05-07"
 nationality: "United States"
 occupation: ["Serial Killer", "Con Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/53/H._H._Holmes.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AH._H._Holmes.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/H._H._Holmes"
 lastUpdated: "2026-12-19"

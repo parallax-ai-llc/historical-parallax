@@ -6,6 +6,8 @@ death: "1717-05-08"
 nationality: "English"
 occupation: ["Ironmaster", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Koks_Brennstoff.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKoks_Brennstoff.jpg"
+imageCredit: "Stahlkocher, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abraham_Darby_I"
 lastUpdated: "2026-02-21"

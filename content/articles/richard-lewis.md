@@ -7,6 +7,9 @@ occupation: ["Comedian", "Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Richard_Lewis_(comedian)"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Richard_Lewis_2015_chicago_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Richard_Lewis_2015_chicago_(cropped).jpg"
+imageCredit: "AllinLewis, CC BY-SA 4.0"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "1585-05-15"
 nationality: "Japan"
 occupation: ["Daimyo", "Military Commander", "Administrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Niwa_Nagahide.jpg/250px-Niwa_Nagahide.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ANiwa_Nagahide.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Niwa_Nagahide"
 lastUpdated: "2026-01-08"

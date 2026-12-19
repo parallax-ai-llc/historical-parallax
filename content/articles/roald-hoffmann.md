@@ -5,7 +5,9 @@ birth: "1937-07-18"
 death: "Unknown"
 nationality: "Polish-American"
 occupation: ["Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Roald_Hoffman_in_2025_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Roald_Hoffman_in_2025_01.jpg"
+imageCredit: "Cmichel67, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roald_Hoffmann"
 lastUpdated: "2026-02-21"

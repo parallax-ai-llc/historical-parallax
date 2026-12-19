@@ -5,7 +5,9 @@ birth: "1913-11-22"
 death: "1976-12-04"
 nationality: "British"
 occupation: ["Composer", "Pianist", "Conductor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Fortepan_137711_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fortepan_137711_(cropped).jpg"
+imageCredit: "Szalay Zoltán, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Benjamin_Britten"
 lastUpdated: "2026-02-21"

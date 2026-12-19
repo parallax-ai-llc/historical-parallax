@@ -5,6 +5,8 @@ birth: "1960-11-01"
 nationality: "United States"
 occupation: ["Business Executive", "CEO of Apple Inc."]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Tim_Cook_2009_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATim_Cook_2009_cropped.jpg"
+imageCredit: "Tim_Cook_2009.jpg: Kindly granted by Valery Marchive (LeMagIT) derivative work: RanZag, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tim_Cook"
 lastUpdated: "2026-12-19"

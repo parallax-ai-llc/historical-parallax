@@ -5,6 +5,8 @@ birth: "1962-08-21"
 nationality: "United States"
 occupation: ["Secretary of the Treasury", "Hedge Fund Manager", "Investor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Official_portrait_of_Treasury_Secretary_Scott_Bessent_%28borderless%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOfficial_portrait_of_Treasury_Secretary_Scott_Bessent_(borderless)_(cropped).jpg"
+imageCredit: "U.S. Department of the Treasury, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Scott_Bessent"
 lastUpdated: "2026-12-19"

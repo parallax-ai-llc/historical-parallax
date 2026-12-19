@@ -6,6 +6,8 @@ death: "2021-10-10"
 nationality: "Pakistan"
 occupation: ["Nuclear Proliferator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/30/Kader_Khan_Sahab.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kader_Khan_Sahab.jpg"
+imageCredit: "Bollywood Hungama, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdul_Kadir_Khan"
 lastUpdated: "2026-02-26"

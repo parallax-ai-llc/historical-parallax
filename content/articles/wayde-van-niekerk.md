@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South African"
 occupation: ["Athlete", "Olympic Champion", "Sprinter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Wayde_van_Niekerk_080817_London_2017ceopped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWayde_van_Niekerk_080817_London_2017ceopped.jpg"
+imageCredit: "Erik van Leeuwen, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wayde_van_Niekerk"
 lastUpdated: "2026-02-26"

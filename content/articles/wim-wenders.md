@@ -5,7 +5,9 @@ birth: "1945-08-14"
 death: "Unknown"
 nationality: "German"
 occupation: ["Film Director", "Screenwriter", "Photographer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Wim_Wenders_at_Berlinale_2026.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wim_Wenders_at_Berlinale_2026.jpg"
+imageCredit: "Elena Ternovaja, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wim_Wenders"
 lastUpdated: "2026-02-21"

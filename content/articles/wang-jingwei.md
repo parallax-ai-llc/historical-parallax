@@ -6,6 +6,8 @@ death: "1944-11-10"
 nationality: "China"
 occupation: ["Politician", "Revolutionary", "Poet", "Calligrapher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Wang_Jingwei.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wang_Jingwei.jpg"
+imageCredit: "Wang_and_Nazis.jpg: Photographer working for the government of the Republic of China (collaborationist government) deriv, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wang_Jingwei"
 lastUpdated: "2026-01-08"

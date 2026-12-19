@@ -6,6 +6,8 @@ death: "1980-03-24"
 nationality: "Salvadoran"
 occupation: ["Archbishop", "Theologian", "Martyr"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Monse%C3%B1or_Romero_%28colour%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMonse%C3%B1or_Romero_(colour).jpg"
+imageCredit: "Arzobispado de San Salvador; Congregatio de Causis Sanctorum, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oscar_Romero"
 lastUpdated: "2026-02-21"

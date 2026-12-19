@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Uzbekistan"
 occupation: ["Mafia"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/72/Alimzhan_Tokhtakhunov.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAlimzhan_Tokhtakhunov.jpg"
+imageCredit: "Mikhail Popov. Original uploader was Dogad75 at ru.wikipedia, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alimzhan_Tokhtakhounov"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Kazakhstan"
 occupation: ["Security Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/13/2022_Kazakh_Presidential_Election_Results_Map_-_Vote_Share.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2022_Kazakh_Presidential_Election_Results_Map_-_Vote_Share.svg"
+imageCredit: "ShadZ01, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Samat_Abish"
 lastUpdated: "2026-02-26"

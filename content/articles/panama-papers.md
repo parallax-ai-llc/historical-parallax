@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Panama"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/40/Countries_implicated_in_the_Panama_Papers.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACountries_implicated_in_the_Panama_Papers.svg"
+imageCredit: "JayCoop, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Panama_Papers"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1532-11-16"
 death: "1532-11-16"
 nationality: "Peru"
 occupation: ["Historical Event", "Battle", "Colonial Conquest"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/La_Captura_de_Atahualpa_-_Juan_Lepiani_1920s.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:La_Captura_de_Atahualpa_-_Juan_Lepiani_1920s.png"
+imageCredit: "Juan Lepiani, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Cajamarca"
 lastUpdated: "2026-02-21"

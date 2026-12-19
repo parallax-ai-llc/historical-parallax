@@ -6,6 +6,9 @@ occupation: ["DJ", "Producer", "Singer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Skrillex"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/99/From_First_To_Last_-_Emo_Nite_2_-_PH_Carl_Pocket_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:From_First_To_Last_-_Emo_Nite_2_-_PH_Carl_Pocket_(cropped).jpg"
+imageCredit: "Carl Pocket, CC BY-SA 4.0"
 ---
 
 ## Summary

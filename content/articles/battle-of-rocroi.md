@@ -5,7 +5,9 @@ birth: "1643-05-19"
 death: "1643-05-19"
 nationality: "France"
 occupation: ["Historical Event", "Battle", "Early Modern War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/La_Bataille_de_Rocroi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:La_Bataille_de_Rocroi.jpg"
+imageCredit: "Sauveur Lecomte, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Rocroi"
 lastUpdated: "2026-02-21"

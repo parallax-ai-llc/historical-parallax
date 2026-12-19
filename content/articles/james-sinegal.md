@@ -5,7 +5,9 @@ birth: "1936-01-01"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Retail"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/17/James_Sinegal_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:James_Sinegal_(cropped).jpg"
+imageCredit: "US Department of Labor, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Sinegal"
 lastUpdated: "2026-02-21"

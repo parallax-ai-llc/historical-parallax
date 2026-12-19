@@ -5,7 +5,9 @@ birth: "1957-01-18"
 death: "Unknown"
 nationality: "South Africa"
 occupation: ["Corporate Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b9/Ivan_Glasenberg.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ivan_Glasenberg.jpg"
+imageCredit: "Financial Times photos c/o: Dianna Bonner, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ivan_Glasenberg"
 lastUpdated: "2026-02-26"

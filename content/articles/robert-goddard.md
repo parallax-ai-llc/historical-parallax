@@ -6,6 +6,8 @@ death: "1945-08-10"
 nationality: "American"
 occupation: ["Physicist", "Engineer", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Dr._Robert_H._Goddard_-_GPN-2002-000131.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADr._Robert_H._Goddard_-_GPN-2002-000131.jpg"
+imageCredit: "NASA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Goddard"
 lastUpdated: "2026-02-21"

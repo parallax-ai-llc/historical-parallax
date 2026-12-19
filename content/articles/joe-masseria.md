@@ -6,6 +6,8 @@ death: "1931-04-15"
 nationality: "Italy / United States"
 occupation: ["Crime Boss", "Mafioso"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Giuseppe_%E2%80%9EJoe%E2%80%9C_Masseria.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGiuseppe_%E2%80%9EJoe%E2%80%9C_Masseria.jpg"
+imageCredit: "New York Police Department, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joe_Masseria"
 lastUpdated: "2026-02-21"

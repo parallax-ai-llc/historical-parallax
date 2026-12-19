@@ -7,6 +7,8 @@ death: "N/A (Imprisoned)"
 nationality: "Mexico"
 occupation: ["Drug Lord", "Cartel Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Mugshot_miguel_%C3%A1ngel_f%C3%A9lix_gallardo.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMugshot_miguel_%C3%A1ngel_f%C3%A9lix_gallardo.png"
+imageCredit: "US Federal Government, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Miguel_Angel_Felix_Gallardo"
 lastUpdated: "2026-12-19"

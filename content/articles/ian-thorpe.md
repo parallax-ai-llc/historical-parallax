@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Australian"
 occupation: ["Athlete", "Olympic Champion", "Swimmer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/27/Ian_Thorpe_2012.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AIan_Thorpe_2012.jpg"
+imageCredit: "Doha Stadium Plus Qatar from Doha, Qatar, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ian_Thorpe"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1954-05-22"
 death: "Unknown"
 nationality: "Japanese"
 occupation: ["Engineer", "Nobel laureate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Shuji_Nakamura_Nobel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Shuji_Nakamura_Nobel.jpg"
+imageCredit: "文部科学省, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nakamura_Shuji"
 lastUpdated: "2026-02-21"

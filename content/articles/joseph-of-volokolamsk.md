@@ -5,7 +5,9 @@ birth: "1439-01-01"
 death: "1515-09-09"
 nationality: "Russian"
 occupation: ["Monk", "Theologian", "Abbot"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/62/Josephvolotsk.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Josephvolotsk.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_of_Volokolamsk"
 lastUpdated: "2026-02-21"

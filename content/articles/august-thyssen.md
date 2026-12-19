@@ -6,6 +6,8 @@ death: "1926-04-04"
 nationality: "German"
 occupation: ["Entrepreneur", "Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/August_Thyssen%2C_Captain-General_of_German_industry.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAugust_Thyssen%2C_Captain-General_of_German_industry.jpg"
+imageCredit: "Internet Archive Book Images, No restrictions"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/August_Thyssen"
 lastUpdated: "2026-02-21"

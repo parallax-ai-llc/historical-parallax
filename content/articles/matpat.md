@@ -6,6 +6,9 @@ occupation: ["YouTuber", "Content Creator", "Theorist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/MatPat"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/40/MatPat_Creator_Economy_Caucus_launch%2C_2025_%283x4_cropped%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:MatPat_Creator_Economy_Caucus_launch%2C_2025_(3x4_cropped)_(cropped).jpg"
+imageCredit: "Yvette Clarke, Public domain"
 ---
 
 ## Summary

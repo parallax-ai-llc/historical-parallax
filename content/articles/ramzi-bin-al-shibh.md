@@ -5,7 +5,9 @@ birth: "1972-05-01"
 death: "Unknown"
 nationality: "Yemen"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/91/Ramzi_bin_al-Shibh_circa_2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ramzi_bin_al-Shibh_circa_2023.jpg"
+imageCredit: "United States Department of Defense, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ramzi_bin_al-Shibh"
 lastUpdated: "2026-02-26"

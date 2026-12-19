@@ -6,6 +6,9 @@ occupation: ["Baseball Player", "Outfielder", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ronald_Acu%C3%B1a_Jr."
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Ronald_Acuna_Jr._HR_from_Nationals_vs._Braves_at_Nationals_Park%2C_April_6th%2C_2021_%28All-Pro_Reels_Photography%29_%2851102624580%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ronald_Acuna_Jr._HR_from_Nationals_vs._Braves_at_Nationals_Park%2C_April_6th%2C_2021_(All-Pro_Reels_Photography)_(51102624580).png"
+imageCredit: "All-Pro Reels from District of Columbia, USA, CC BY-SA 2.0"
 ---
 
 ## Summary

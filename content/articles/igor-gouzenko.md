@@ -5,7 +5,9 @@ birth: "1919-01-13"
 death: "1982-06-25"
 nationality: "Russia"
 occupation: ["Spy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Igor_Gouzenko_1946.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Igor_Gouzenko_1946.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Igor_Gouzenko"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ukrainian-Russian"
 occupation: ["Entrepreneur", "Financier"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Mikhail_Fridman%2C_Petr_Aven_and_Lord_Browne_at_the_L1_Energy_launch_New_York_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMikhail_Fridman%2C_Petr_Aven_and_Lord_Browne_at_the_L1_Energy_launch_New_York_(cropped).jpg"
+imageCredit: "LetterOne Group, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mikhail_Fridman"
 lastUpdated: "2026-02-21"

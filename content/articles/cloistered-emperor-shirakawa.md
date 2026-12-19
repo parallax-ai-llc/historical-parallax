@@ -5,7 +5,9 @@ birth: "1053-07-07"
 death: "1129-07-24"
 nationality: "Japan"
 occupation: ["Emperor", "Cloistered Emperor", "Buddhist Monk", "Political Leader"]
-image: "https://commons.wikimedia.org/wiki/Category:Emperor_Shirakawa"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Emperor_Shirakawa.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Emperor_Shirakawa.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emperor_Shirakawa"
 lastUpdated: "2026-01-07"

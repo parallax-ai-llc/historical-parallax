@@ -6,6 +6,8 @@ death: "1928-04-02"
 nationality: "American"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Theodore_william_richards.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATheodore_william_richards.jpg"
+imageCredit: "Nobel Foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theodore_William_Richards"
 lastUpdated: "2026-02-21"

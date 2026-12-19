@@ -5,7 +5,9 @@ birth: "1945-01-20"
 death: "2020-09-15"
 nationality: "Bosnia and Herzegovina"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Mom%C4%8Dilo_Kraji%C5%A1nik_-_DF-SD-01-09501_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mom%C4%8Dilo_Kraji%C5%A1nik_-_DF-SD-01-09501_(cropped).jpg"
+imageCredit: "White House Press Office, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mom%C4%8Dilo_Kraji%C5%A1nik"
 lastUpdated: "2026-02-26"

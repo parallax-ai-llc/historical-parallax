@@ -5,7 +5,9 @@ birth: "1951-05-08"
 death: "Unknown"
 nationality: "Cameroon"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/07/Marafa_Hamidou_Yaya.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marafa_Hamidou_Yaya.jpg"
+imageCredit: "Jean750001, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marafa_Hamidou_Yaya"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1916-04-30"
 nationality: "Ireland"
 occupation: ["Historical Event", "Revolution", "Independence"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/The_shell_of_the_G.P.O._on_Sackville_Street_after_the_Easter_Rising_%286937669789%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThe_shell_of_the_G.P.O._on_Sackville_Street_after_the_Easter_Rising_(6937669789).jpg"
+imageCredit: "Keogh Brothers Ltd., photographers [1], No restrictions"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Easter_Rising"
 lastUpdated: "2026-02-21"

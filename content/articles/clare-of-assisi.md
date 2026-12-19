@@ -6,6 +6,8 @@ death: "1253-08-11"
 nationality: "Italian"
 occupation: ["Nun", "Religious Founder", "Saint"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/Simone_Martini_047.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASimone_Martini_047.jpg"
+imageCredit: "Simone Martini, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Clare_of_Assisi"
 lastUpdated: "2026-02-21"

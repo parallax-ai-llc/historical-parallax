@@ -6,6 +6,8 @@ death: "1984-04-05"
 nationality: "Great Britain"
 occupation: ["Air Chief Marshal", "Military Commander", "Royal Air Force Officer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Air_Chief_Marshal_Sir_Arthur_Harris.jpg/800px-Air_Chief_Marshal_Sir_Arthur_Harris.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Air_Chief_Marshal_Sir_Arthur_Harris.jpg"
+imageCredit: "Fg Off Stannus, Royal Air Force official photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arthur_Harris"
 lastUpdated: "2025-12-27"

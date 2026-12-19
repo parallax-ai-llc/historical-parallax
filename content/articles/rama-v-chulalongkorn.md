@@ -6,6 +6,8 @@ death: "1910-10-23"
 nationality: "Thailand (Siam)"
 occupation: ["King", "Reformer", "Diplomat", "Modernizer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/51/Chulalongkorn_LoC.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChulalongkorn_LoC.jpg"
+imageCredit: "Bain News Service, publisher., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chulalongkorn"
 lastUpdated: "2026-01-08"

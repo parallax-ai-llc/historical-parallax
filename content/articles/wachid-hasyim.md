@@ -6,7 +6,9 @@ birth: "1914-06-01"
 death: "1953-04-19"
 nationality: "Indonesia (East Java)"
 occupation: ["Islamic Scholar", "Religious Leader", "Politician", "Minister of Religious Affairs", "Educational Reformer"]
-image: "https://commons.wikimedia.org/wiki/Category:Wahid_Hasyim"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/KHA_Wahid_Hasyim%2C_Pekan_Buku_Indonesia_1954%2C_p242.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:KHA_Wahid_Hasyim%2C_Pekan_Buku_Indonesia_1954%2C_p242.jpg"
+imageCredit: "Uncredited, possibly employee(s) of Gunung Agung, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wahid_Hasyim"
 lastUpdated: "2025-01-15"

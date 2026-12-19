@@ -5,7 +5,9 @@ birth: "1581-04-24"
 death: "1660-09-27"
 nationality: "French"
 occupation: ["Priest", "Saint", "Founder"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Simon_Fran%C3%A7ois_de_Tours_-_Portrait_Vincent_de_Paul_%284x5_cropped%29.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Simon_Fran%C3%A7ois_de_Tours_-_Portrait_Vincent_de_Paul_(4x5_cropped).jpeg"
+imageCredit: "Simon François de Tours (1606-1671), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vincent_de_Paul"
 lastUpdated: "2026-02-21"

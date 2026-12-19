@@ -4,6 +4,8 @@ birth: "1947-08-29"
 nationality: "British"
 occupation: ["Racing Driver", "F1 World Champion", "Commentator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/12/J._Hunt_in_1977_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJ._Hunt_in_1977_(cropped).jpg"
+imageCredit: "Uploader's father, digitized and altered by Mr.choppers, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Hunt"
 lastUpdated: "2026-03-12"

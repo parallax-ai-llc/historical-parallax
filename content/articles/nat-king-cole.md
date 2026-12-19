@@ -6,6 +6,9 @@ occupation: ["Musician", "Singer", "Pianist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nat_King_Cole"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Nat_King_Cole_1947.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nat_King_Cole_1947.jpg"
+imageCredit: "General Artists Corporation (management), Public domain"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Robotic surgeon", "Medical engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c2/Crystal_Clear_app_Login_Manager_2.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACrystal_Clear_app_Login_Manager_2.png"
+imageCredit: "Crystal Clear app Login Manager.svg: Everaldo Coelho and YellowIcon / derivative work: Quest for Truth, LGPL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Hyun-jun"
 lastUpdated: "2026-02-21"

@@ -6,7 +6,9 @@ birth: "1971-02-12"
 death: "Unknown"
 nationality: "France"
 occupation: ["Thief"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/48/St%C3%A9phane_Breitwieser.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:St%C3%A9phane_Breitwieser.jpg"
+imageCredit: "Jef-Infojef (talk · contribs), CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stephane_Breitwieser"
 lastUpdated: "2026-12-19"

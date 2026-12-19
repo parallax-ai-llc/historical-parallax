@@ -5,7 +5,9 @@ birth: "1939-05-02"
 death: "living"
 nationality: "Japanese"
 occupation: ["Physicist", "Materials Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/42/%E5%90%8D%E5%9F%8E2010F%E3%81%A8%E3%81%A8%E3%82%82%E3%81%AB.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%E5%90%8D%E5%9F%8E2010F%E3%81%A8%E3%81%A8%E3%82%82%E3%81%AB.jpg"
+imageCredit: "齋藤千絵, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sumio_Iijima"
 lastUpdated: "2026-02-21"

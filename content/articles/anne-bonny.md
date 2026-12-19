@@ -6,6 +6,8 @@ death: "1721 (disputed)"
 nationality: "Ireland"
 occupation: ["Pirate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Ann_Bonny%2C_Cole_1724.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnn_Bonny%2C_Cole_1724.jpg"
+imageCredit: "Engraved by Benjamin Cole[2] (1695–1766), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anne_Bonny"
 lastUpdated: "2026-02-21"

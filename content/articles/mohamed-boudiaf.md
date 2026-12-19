@@ -5,7 +5,9 @@ birth: "1919-06-23"
 death: "1992-06-29"
 nationality: "Algeria"
 occupation: ["Assassination Victim"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Le_jeun_Mohamed_Boudiaf.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Le_jeun_Mohamed_Boudiaf.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mohamed_Boudiaf"
 lastUpdated: "2026-02-26"

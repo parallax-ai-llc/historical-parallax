@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Golfer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/2009_LPGA_Championship_-_Se-ri_Pak_%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2009_LPGA_Championship_-_Se-ri_Pak_(2).jpg"
+imageCredit: "Keith Allison, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Park_Se-ri"
 lastUpdated: "2026-02-26"

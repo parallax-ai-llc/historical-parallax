@@ -5,7 +5,9 @@ birth: "1946-02-18"
 death: "Unknown"
 nationality: "Indian"
 occupation: ["Painter", "Video Artist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/61/Nalini_Malani.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nalini_Malani.jpg"
+imageCredit: "सुहास बहुळकर, दीपक घारे, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nalini_Malani"
 lastUpdated: "2026-02-21"

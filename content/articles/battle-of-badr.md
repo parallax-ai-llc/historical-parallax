@@ -5,7 +5,9 @@ birth: "0624-03-13"
 death: "0624-03-13"
 nationality: "Arabia"
 occupation: ["Historical Event", "Battle", "Early Islamic History"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Siyer-i_Nebi_-_Imam_Ali_und_Hamza_bei_dem_vorgezogenen_Einzelkampf_in_Badr_gegen_die_G%C3%B6tzendiener.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Siyer-i_Nebi_-_Imam_Ali_und_Hamza_bei_dem_vorgezogenen_Einzelkampf_in_Badr_gegen_die_G%C3%B6tzendiener.jpg"
+imageCredit: "Lütfi Abdullah, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Badr"
 lastUpdated: "2026-02-21"

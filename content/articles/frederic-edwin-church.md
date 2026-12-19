@@ -5,7 +5,9 @@ birth: "1826-05-04"
 death: "1900-04-07"
 nationality: "American"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b2/Photograph_of_Frederic_Edwin_Church_by_Napoleon_Sarony.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Photograph_of_Frederic_Edwin_Church_by_Napoleon_Sarony.jpg"
+imageCredit: "Napoleon Sarony / Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Frederic_Edwin_Church"
 lastUpdated: "2026-02-21"

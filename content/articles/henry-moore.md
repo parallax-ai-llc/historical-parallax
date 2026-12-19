@@ -6,6 +6,8 @@ death: "1986-08-31"
 nationality: "British"
 occupation: ["Sculptor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/17/Henry_Moore_in_workshop_Allan_Warren_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHenry_Moore_in_workshop_Allan_Warren_(cropped).jpg"
+imageCredit: "Allan warren, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_Moore"
 lastUpdated: "2026-02-21"

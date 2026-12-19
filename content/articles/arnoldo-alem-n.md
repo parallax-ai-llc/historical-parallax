@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Nicaragua"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Arnoldo_Alem%C3%A1n_%28cropped_3x4%29.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Arnoldo_Alem%C3%A1n_(cropped_3x4).JPG"
+imageCredit: "Marvin Jiménez/Agencia Conexiones (pie de foto), CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arnoldo_Alem%C3%A1n"
 lastUpdated: "2026-02-26"

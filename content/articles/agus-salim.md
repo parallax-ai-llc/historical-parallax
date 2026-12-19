@@ -6,6 +6,8 @@ death: "1954-11-04"
 nationality: "Indonesia"
 occupation: ["Diplomat", "Statesman", "Journalist", "Islamic Scholar", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Haji_A._Salim.jpg/800px-Haji_A._Salim.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHaji_A._Salim.jpg"
+imageCredit: "Sport &amp; General, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Agus_Salim"
 lastUpdated: "2025-01-15"

@@ -6,6 +6,8 @@ death: "1779-02-14"
 nationality: "England"
 occupation: ["Explorer", "Navigator", "Cartographer", "Royal Navy Captain"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Captainjamescookportrait.jpg/800px-Captainjamescookportrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACaptainjamescookportrait.jpg"
+imageCredit: "Nathaniel Dance-Holland, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Cook"
 lastUpdated: "2025-12-31"

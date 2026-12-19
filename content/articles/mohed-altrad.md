@@ -5,7 +5,9 @@ birth: "1948-01-01"
 death: "Unknown"
 nationality: "Syrian-French"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/92/Mohed_ALTRAD_-_riac_2012_-_20505_-_01_septembre_2012_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mohed_ALTRAD_-_riac_2012_-_20505_-_01_septembre_2012_cropped.jpg"
+imageCredit: "Alliance Internationale, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mohed_Altrad"
 lastUpdated: "2026-02-21"

@@ -5,6 +5,8 @@ birth: "1958-08-16"
 nationality: "United States"
 occupation: ["Singer", "Songwriter", "Actress", "Businesswoman", "Cultural Icon"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Madonna_Rebel_Heart_Tour_2015_-_Stockholm_%2823051472299%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMadonna_Rebel_Heart_Tour_2015_-_Stockholm_(23051472299)_(cropped).jpg"
+imageCredit: "chrisweger, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Madonna"
 lastUpdated: "2025-12-31"

@@ -6,6 +6,8 @@ death: "1980-04-15"
 nationality: "France"
 occupation: ["Philosopher", "Novelist", "Playwright", "Political Activist", "Literary Critic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/77/Sartre_1967_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sartre_1967_crop.jpg"
+imageCredit: "https://www.flickr.com/people/69061470@N05, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jean-Paul_Sartre"
 lastUpdated: "2025-12-29"

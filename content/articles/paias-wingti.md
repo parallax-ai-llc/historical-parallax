@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Papua New Guinea"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Paias_Wingti_in_Hagen_02_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Paias_Wingti_in_Hagen_02_(cropped).jpg"
+imageCredit: "Australian High Commission in Papua New Guinea, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paias_Wingti"
 lastUpdated: "2026-02-26"

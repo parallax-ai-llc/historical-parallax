@@ -6,6 +6,8 @@ death: "0930-10-23"
 nationality: "Japan"
 occupation: ["Emperor", "Statesman", "Poetry Patron"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Emperor_Daigo.jpg/800px-Emperor_Daigo.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmperor_Daigo.jpg"
+imageCredit: "Unknown artistUnknown artist, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emperor_Daigo"
 lastUpdated: "2026-01-07"

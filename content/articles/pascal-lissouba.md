@@ -6,6 +6,8 @@ death: "2020-08-24"
 nationality: "Congo-Brazzaville"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/70/Visit_of_Pascal_Lissouba%2C_President_of_Congo%2C_to_the_EC_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AVisit_of_Pascal_Lissouba%2C_President_of_Congo%2C_to_the_EC_(cropped).jpg"
+imageCredit: "Thierry Dauwe, European Commission, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pascal_Lissouba"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1983-04-15"
 nationality: "Dutch"
 occupation: ["Author", "Evangelist", "Holocaust Survivor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a6/CorrieTenBoom.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACorrieTenBoom.jpg"
+imageCredit: "Unknown photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corrie_ten_Boom"
 lastUpdated: "2026-02-21"

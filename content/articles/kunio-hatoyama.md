@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Japan"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/Official_portrait_of_Kunio_Hatoyama_2008.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOfficial_portrait_of_Kunio_Hatoyama_2008.jpg"
+imageCredit: "総務省, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kunio_Hatoyama"
 lastUpdated: "2026-02-26"

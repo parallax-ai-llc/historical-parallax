@@ -6,6 +6,8 @@ death: "2008-01-26"
 nationality: "Palestine"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Dr._George_Habash%2C_leader_of_the_Popular_Front_for_the_Liberation_of_Palestine_Crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dr._George_Habash%2C_leader_of_the_Popular_Front_for_the_Liberation_of_Palestine_Crop.jpg"
+imageCredit: "AP Wire, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Habash"
 lastUpdated: "2026-12-19"

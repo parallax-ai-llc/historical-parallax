@@ -6,6 +6,8 @@ death: "1984-04-13"
 nationality: "Indonesia"
 occupation: ["Activist", "Seamstress", "Entrepreneur", "Independence Movement Supporter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Inggit_Garnasih_%2870_tahun%29.jpg/800px-Inggit_Garnasih_%2870_tahun%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AInggit_Garnasih_(70_tahun).jpg"
+imageCredit: "AntaraTV, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Inggit_Garnasih"
 lastUpdated: "2026-01-15"

@@ -6,6 +6,8 @@ death: "0070-09-07"
 nationality: "Judea"
 occupation: ["Historical Event", "Religion", "War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Arch_of_Titus_Menorah.png/1280px-Arch_of_Titus_Menorah.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AArch_of_Titus_Menorah.png"
+imageCredit: "derivative work: Steerpike Arc_de_Triumph_copy.jpg: user: בית השלום, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Destruction_of_the_Temple_in_Jerusalem"
 lastUpdated: "2026-03-11"

@@ -6,6 +6,8 @@ death: "1724-01-01"
 nationality: "England"
 occupation: ["Pirate"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Edwardlowepicture.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Edwardlowepicture.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Edward_Low"
 lastUpdated: "2026-02-21"

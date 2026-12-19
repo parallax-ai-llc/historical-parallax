@@ -5,7 +5,9 @@ birth: "1965-01-01"
 death: "Unknown"
 nationality: "Mauritania"
 occupation: ["Anti-Slavery Activist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c2/Biram_Dah_Abeid.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Biram_Dah_Abeid.png"
+imageCredit: "Pressenza Francophone, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Biram_Dah_Abeid"
 lastUpdated: "2026-02-26"

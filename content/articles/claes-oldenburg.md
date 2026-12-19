@@ -6,6 +6,8 @@ death: "2022-07-18"
 nationality: "Swedish-American"
 occupation: ["Sculptor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/39/Claes_Oldenburg_-_2012.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AClaes_Oldenburg_-_2012.jpg"
+imageCredit: "Photo:Raimond Spekking, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Claes_Oldenburg"
 lastUpdated: "2026-02-21"

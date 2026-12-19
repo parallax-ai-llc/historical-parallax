@@ -5,7 +5,9 @@ birth: "0208-11-01"
 death: "0208-12-01"
 nationality: "China"
 occupation: ["Historical Event", "Battle", "Ancient War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/51/Chibi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Chibi.jpg"
+imageCredit: "User Jie on en.wikipedia, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Red_Cliffs"
 lastUpdated: "2026-02-21"

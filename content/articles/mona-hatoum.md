@@ -5,7 +5,9 @@ birth: "1952-02-11"
 death: "Unknown"
 nationality: "Palestinian-British"
 occupation: ["Sculptor", "Installation Artist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fb/IVAM_-_Mona_Hatoum.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:IVAM_-_Mona_Hatoum.jpg"
+imageCredit: "Miguel Lorenzo, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mona_Hatoum"
 lastUpdated: "2026-02-21"

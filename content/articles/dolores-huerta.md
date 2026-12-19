@@ -4,7 +4,9 @@ name: "Dolores Huerta"
 birth: "1930-04-10"
 nationality: "United States"
 occupation: ["Labor Leader", "Civil Rights Activist", "Community Organizer", "Feminist Activist"]
-image: "https://commons.wikimedia.org/wiki/Category:Dolores_Huerta"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cf/Rally_for_Impeachment_of_Richard_Nixon%2C_Whitman_Auditorim%2C_Brooklyn_College._Photos_by_Bill_Andrews._Apr_17%2C_1974_Slide_30_Edit.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Rally_for_Impeachment_of_Richard_Nixon%2C_Whitman_Auditorim%2C_Brooklyn_College._Photos_by_Bill_Andrews._Apr_17%2C_1974_Slide_30_Edit.png"
+imageCredit: "Bill Andrews for the Daily World, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dolores_Huerta"
 lastUpdated: "2025-12-31"

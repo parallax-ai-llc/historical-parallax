@@ -4,6 +4,8 @@ birth: "1983-11-20"
 nationality: "American"
 occupation: ["Rapper", "Singer", "Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/93/Future_-_Openair_Frauenfeld_2019_01_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFuture_-_Openair_Frauenfeld_2019_01_(cropped).jpg"
+imageCredit: "Frank Schwichtenberg, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Future_(rapper)"
 lastUpdated: "2026-03-12"

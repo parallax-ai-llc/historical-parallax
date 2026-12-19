@@ -6,6 +6,8 @@ death: "1945-05-23"
 nationality: "Germany"
 occupation: ["Reichsführer-SS", "Chief of German Police", "Minister of the Interior", "Military Commander"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Bundesarchiv_Bild_183-S72707%2C_Heinrich_Himmler.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_183-S72707%2C_Heinrich_Himmler.jpg"
+imageCredit: "Friedrich Franz Bauer, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Heinrich_Himmler"
 lastUpdated: "2025-12-27"

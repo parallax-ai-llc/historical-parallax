@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Soviet Union"
 occupation: ["Environmental Crime"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/75/AralSea1989_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAralSea1989_2014.jpg"
+imageCredit: "NASA. Collage by Producercunningham., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aral_Sea_Disaster"
 lastUpdated: "2026-02-26"

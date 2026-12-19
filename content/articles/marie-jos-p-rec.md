@@ -5,7 +5,9 @@ birth: "1968-05-09"
 death: "Unknown"
 nationality: "French"
 occupation: ["Athlete", "Olympic Champion", "Sprinter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Marie-Jos%C3%A9_P%C3%A9rec_Cannes_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marie-Jos%C3%A9_P%C3%A9rec_Cannes_2016.jpg"
+imageCredit: "Georges Biard, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marie-Jos%C3%A9_P%C3%A9rec"
 lastUpdated: "2026-02-26"

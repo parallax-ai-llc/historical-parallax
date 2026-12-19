@@ -5,7 +5,9 @@ birth: "1901-08-08"
 death: "1958-08-27"
 nationality: "American"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Ernest_Lawrence.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ernest_Lawrence.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ernest_Lawrence"
 lastUpdated: "2026-02-21"

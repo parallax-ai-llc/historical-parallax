@@ -5,7 +5,9 @@ birth: "2004-01-01"
 death: "Unknown"
 nationality: "Brazil"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/60/Sede_Petrobras_en_R%C3%ADo_de_Janeiro.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sede_Petrobras_en_R%C3%ADo_de_Janeiro.jpg"
+imageCredit: "Wilfredo Rodríguez (Wilfredor), CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Petrobras_scandal"
 lastUpdated: "2026-02-26"

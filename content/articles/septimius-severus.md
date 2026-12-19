@@ -6,6 +6,8 @@ death: "0211-02-04"
 nationality: "Roman Empire"
 occupation: ["Roman Emperor", "Military Commander", "Administrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Septimius_Severus_Glyptothek_Munich_357.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASeptimius_Severus_Glyptothek_Munich_357.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Septimius_Severus"
 lastUpdated: "2025-12-20"

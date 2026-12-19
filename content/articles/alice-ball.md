@@ -5,7 +5,9 @@ birth: "1892-07-24"
 death: "1916-12-31"
 nationality: "American"
 occupation: ["Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Alice_Augusta_Ball.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Alice_Augusta_Ball.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alice_Ball"
 lastUpdated: "2026-02-21"

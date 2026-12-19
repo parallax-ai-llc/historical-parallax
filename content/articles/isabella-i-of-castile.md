@@ -6,6 +6,8 @@ death: "1504-11-26"
 nationality: "Spain"
 occupation: ["Queen", "Monarch", "Religious Reformer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/79/Michel_Sittow_004.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMichel_Sittow_004.jpg"
+imageCredit: "Michael Sittow, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Isabella_I_of_Castile"
 lastUpdated: "2025-12-21"

@@ -6,6 +6,8 @@ death: "1882-04-27"
 nationality: "United States"
 occupation: ["Essayist", "Lecturer", "Philosopher", "Poet", "Minister", "Abolitionist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Ralph_Waldo_Emerson_ca1857_retouched.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARalph_Waldo_Emerson_ca1857_retouched.jpg"
+imageCredit: "User:Scewing derivative work: 2009, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ralph_Waldo_Emerson"
 lastUpdated: "2025-12-29"

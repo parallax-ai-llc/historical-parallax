@@ -5,7 +5,9 @@ birth: "1966-02-16"
 death: "Unknown"
 nationality: "Swedish"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Niklas_Zennstrom_TC_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Niklas_Zennstrom_TC_2016.jpg"
+imageCredit: "TechCrunch, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Niklas_Zennstrom"
 lastUpdated: "2026-02-21"

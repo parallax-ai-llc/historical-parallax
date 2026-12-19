@@ -5,7 +5,9 @@ birth: "1734-07-25"
 death: "1809-08-08"
 nationality: "Japanese"
 occupation: ["Writer", "Herbalist", "Physician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/03/Ueda_Akinari.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ueda_Akinari.jpg"
+imageCredit: "甲賀文麗 (KoKa Bunrei), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ueda_Akinari"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1025-01-01"
 nationality: "Japan"
 occupation: ["Court Lady", "Writer", "Poet", "Essayist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ec/Sei_Shonagon.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASei_Shonagon.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sei_Sh%C5%8Dnagon"
 lastUpdated: "2026-01-07"

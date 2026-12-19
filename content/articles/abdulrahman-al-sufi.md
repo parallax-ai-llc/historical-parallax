@@ -6,6 +6,8 @@ death: "0986-05-25"
 nationality: "Persian"
 occupation: ["Astronomer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Omar_Abdulrahman_-_Zob_Ahan_vs._Al-Ain.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Omar_Abdulrahman_-_Zob_Ahan_vs._Al-Ain.jpg"
+imageCredit: "Ali Khodaei, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdulrahman_Al-Sufi"
 lastUpdated: "2026-02-21"

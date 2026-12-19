@@ -6,6 +6,8 @@ death: "1975-08-29"
 nationality: "Ireland"
 occupation: ["Politician", "Revolutionary", "President", "Taoiseach", "Mathematics Teacher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Eamon_de_Valera_c_1922-30.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEamon_de_Valera_c_1922-30.jpg"
+imageCredit: "National Photo Company, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/%C3%89amon_de_Valera"
 lastUpdated: "2025-12-25"

@@ -5,7 +5,9 @@ birth: "1971-07-06"
 death: "Unknown"
 nationality: "India"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/81/Shri_Madhu_Kora%2C_Chief_Minister_of_Jharkhand_meeting_with_the_Union_Minister_of_Chemicals_%26_Fertilizers_and_Steel%2C_Shri_Ram_Vilas_Paswan%2C_in_New_Delhi_on_December_8%2C_2006_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Shri_Madhu_Kora%2C_Chief_Minister_of_Jharkhand_meeting_with_the_Union_Minister_of_Chemicals_%26_Fertilizers_and_Steel%2C_Shri_Ram_Vilas_Paswan%2C_in_New_Delhi_on_December_8%2C_2006_(cropped).jpg"
+imageCredit: "Ministry of Chemicals and Fertilizers, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Madhu_Koda"
 lastUpdated: "2026-02-26"

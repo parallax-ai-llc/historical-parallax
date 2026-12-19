@@ -5,7 +5,9 @@ birth: "1962-10-29"
 death: "2024-10-16"
 nationality: "Palestine"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Yahya_Sinwar_portrait_3x4.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yahya_Sinwar_portrait_3x4.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yahya_Sinwar"
 lastUpdated: "2026-02-21"

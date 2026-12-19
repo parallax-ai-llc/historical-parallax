@@ -5,7 +5,9 @@ birth: "1950-09-01"
 death: "Unknown"
 nationality: "Azerbaijani-Russian"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/%D0%92%D0%B0%D0%B3%D0%B8%D1%82_%D0%90%D0%BB%D0%B5%D0%BA%D0%BF%D0%B5%D1%80%D0%BE%D0%B2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B0%D0%B3%D0%B8%D1%82_%D0%90%D0%BB%D0%B5%D0%BA%D0%BF%D0%B5%D1%80%D0%BE%D0%B2.jpg"
+imageCredit: "Russian Presidential Press and Information Office, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vagit_Alekperov"
 lastUpdated: "2026-02-21"

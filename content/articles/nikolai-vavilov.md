@@ -5,7 +5,9 @@ birth: "1887-11-25"
 death: "1943-01-26"
 nationality: "Russian"
 occupation: ["Botanist", "Geneticist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Nikolai_Vavilov_NYWTS.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nikolai_Vavilov_NYWTS.jpg"
+imageCredit: "World Telegram staff photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nikolai_Vavilov"
 lastUpdated: "2026-02-21"

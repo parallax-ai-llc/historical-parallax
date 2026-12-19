@@ -6,6 +6,8 @@ death: "2016-03-15"
 nationality: "Japanese"
 occupation: ["Pianist", "Composer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Ryo_Fukui.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARyo_Fukui.png"
+imageCredit: "ShahnazShahnaz, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ryo_Fukui"
 lastUpdated: "2026-02-21"

@@ -5,6 +5,8 @@ birth: "1937-01-31"
 nationality: "United States"
 occupation: ["Composer", "Pianist", "Film Score Composer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Philip_Glass_in_Florence%2C_Italy_-_1993.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APhilip_Glass_in_Florence%2C_Italy_-_1993.jpg"
+imageCredit: "Pasquale Salerno, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Philip_Glass"
 lastUpdated: "2025-12-29"

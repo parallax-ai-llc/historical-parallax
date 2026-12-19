@@ -5,7 +5,9 @@ birth: "1809-11-18"
 death: "1863-12-14"
 nationality: "Spain"
 occupation: ["Serial Killer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/68/Manuel_Blanco_Romasanta.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Manuel_Blanco_Romasanta.jpg"
+imageCredit: "Luís García Mañá, CC BY 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Manuel_Blanco_Romasanta"
 lastUpdated: "2026-02-26"

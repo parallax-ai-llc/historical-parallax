@@ -5,7 +5,9 @@ birth: "1898-02-14"
 death: "1974-02-08"
 nationality: "Swiss-American"
 occupation: ["Astronomer", "Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2a/Fritz_Zwicky_in_1970_%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fritz_Zwicky_in_1970_(2).jpg"
+imageCredit: "Comet Photo AG (Zürich), CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fritz_Zwicky"
 lastUpdated: "2026-02-21"

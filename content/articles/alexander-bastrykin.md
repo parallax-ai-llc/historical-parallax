@@ -5,7 +5,9 @@ birth: "1953-08-27"
 death: "Unknown"
 nationality: "Russia"
 occupation: ["Suspected Corrupt Official"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Bastrykin_2026-03-07.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bastrykin_2026-03-07.png"
+imageCredit: "kremlin.ru, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alexander_Bastrykin"
 lastUpdated: "2026-02-26"

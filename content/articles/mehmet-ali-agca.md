@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Turkey"
 occupation: ["Assassin"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Mehmet_Ali_A%C4%9Fca_02_%28cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMehmet_Ali_A%C4%9Fca_02_(cropped).png"
+imageCredit: "evrensel, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mehmet_Ali_A%C4%9Fca"
 lastUpdated: "2026-12-19"

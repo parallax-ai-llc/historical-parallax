@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Brazilian-Singaporean"
 occupation: ["Entrepreneur", "Investor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/Eduardo_Saverin_CHINICT.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File:Eduardo_Saverin_CHINICT.JPG"
+imageCredit: "Gravesv38, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eduardo_Saverin"
 lastUpdated: "2026-02-21"

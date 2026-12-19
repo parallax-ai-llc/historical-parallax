@@ -4,6 +4,8 @@ birth: "1956-09-16"
 nationality: American
 occupation: ["Magician", "Illusionist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/DCatAGT.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADCatAGT.JPG"
+imageCredit: "Homer Liwag, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Copperfield_(illusionist)"
 lastUpdated: "2025-12-22"

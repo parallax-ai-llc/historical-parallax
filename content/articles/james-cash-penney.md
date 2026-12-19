@@ -5,7 +5,9 @@ birth: "1875-09-16"
 death: "1971-02-12"
 nationality: "American"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/54/James_Cash_Penney_%28ca._1902%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:James_Cash_Penney_(ca._1902).jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Cash_Penney"
 lastUpdated: "2026-12-19"

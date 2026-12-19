@@ -5,7 +5,9 @@ birth: "1187-07-04"
 death: "1187-07-04"
 nationality: "Crusader States"
 occupation: ["Historical Event", "Battle", "Medieval War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Saladin_Guy.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Saladin_Guy.jpg"
+imageCredit: "Matthew Paris, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Hattin"
 lastUpdated: "2026-02-21"

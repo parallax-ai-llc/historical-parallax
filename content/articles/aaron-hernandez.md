@@ -6,6 +6,8 @@ death: "2017-04-19"
 nationality: "United States"
 occupation: ["Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Aaron_Hernandez.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAaron_Hernandez.JPG"
+imageCredit: "Jeffrey Beall, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aaron_Hernandez"
 lastUpdated: "2026-02-26"

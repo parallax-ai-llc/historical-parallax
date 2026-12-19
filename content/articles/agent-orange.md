@@ -5,7 +5,9 @@ birth: "1961-01-01"
 death: "1971-01-01"
 nationality: "Vietnam"
 occupation: ["War Crime"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/20130526234147%21US-Huey-helicopter-spraying-Agent-Orange-in-Vietnam_b.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:20130526234147!US-Huey-helicopter-spraying-Agent-Orange-in-Vietnam_b.jpg"
+imageCredit: "File:US-Huey-helicopter-spraying-Agent-Orange-in-Vietnam.jpg: US Army derivative work: Georgfotoart, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Agent_Orange"
 lastUpdated: "2026-02-26"

@@ -7,6 +7,9 @@ occupation: ["Mathematician"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carl_Gustav_Jacob_Jacobi"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/90/Carl_Jacobi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Carl_Jacobi.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 ---
 
 ## Summary

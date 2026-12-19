@@ -6,6 +6,8 @@ death: "1919-12-02"
 nationality: "United States"
 occupation: ["Industrialist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/Henry_Clay_Frick.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHenry_Clay_Frick.jpg"
+imageCredit: "Bain News Service, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henry_Frick"
 lastUpdated: "2026-02-26"

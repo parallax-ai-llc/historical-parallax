@@ -4,6 +4,8 @@ birth: "1933-03-15"
 nationality: "American"
 occupation: ["Jurist", "Associate Justice"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Ruth_Bader_Ginsburg_2016_portrait.jpg/800px-Ruth_Bader_Ginsburg_2016_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARuth_Bader_Ginsburg_2016_portrait.jpg"
+imageCredit: "Supreme Court of the United States, Photographer: Steve Petteway [1], Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ruth_Bader_Ginsburg"
 lastUpdated: "2026-03-12"

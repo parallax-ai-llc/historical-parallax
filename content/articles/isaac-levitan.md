@@ -5,7 +5,9 @@ birth: "1860-08-30"
 death: "1900-08-04"
 nationality: "Russian"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/58/Shurygin_Levitan_1889.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Shurygin_Levitan_1889.jpg"
+imageCredit: "Alexander Shurygin (1862 - ?), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Isaac_Levitan"
 lastUpdated: "2026-02-21"

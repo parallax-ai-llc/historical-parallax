@@ -5,7 +5,9 @@ birth: "1932-02-08"
 death: "Unknown"
 nationality: "American"
 occupation: ["Composer", "Conductor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/John_Williams_2024.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:John_Williams_2024.jpg"
+imageCredit: "Lindseysharpe, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Williams"
 lastUpdated: "2026-02-21"

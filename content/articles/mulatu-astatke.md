@@ -5,7 +5,9 @@ birth: "1943-12-19"
 death: "Unknown"
 nationality: "Ethiopian"
 occupation: ["Musician", "Composer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Mulatu_Astatke_Cosmopolite_2017_%28221840%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mulatu_Astatke_Cosmopolite_2017_(221840).jpg"
+imageCredit: "Tore Sætre, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mulatu_Astatke"
 lastUpdated: "2026-02-21"

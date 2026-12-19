@@ -6,6 +6,8 @@ death: "44 BC-03-15"
 nationality: "Roman Empire"
 occupation: ["Military General", "Military Commander", "Statesman", "Politician", "Dictator", "Dictator of Rome", "Consul", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Gaius_Iulius_Caesar_%28Vatican_Museum%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGaius_Iulius_Caesar_(Vatican_Museum).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Julius_Caesar"
 lastUpdated: "2026-12-19"

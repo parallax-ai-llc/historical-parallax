@@ -6,6 +6,9 @@ occupation: ["Esports Player", "Fighting Game Pro", "Content Creator"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/SonicFox"
 lastUpdated: "2026-03-11"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8a/SonicFox_at_Anthro_SoCal_2026_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:SonicFox_at_Anthro_SoCal_2026_(cropped).jpg"
+imageCredit: "beals, CC BY 4.0"
 ---
 
 ## Summary

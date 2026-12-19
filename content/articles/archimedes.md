@@ -6,6 +6,8 @@ death: "212-01-01"
 nationality: "Greece"
 occupation: ["Mathematician", "Physicist", "Engineer", "Inventor", "Astronomer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e7/Domenico-Fetti_Archimedes_1620.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADomenico-Fetti_Archimedes_1620.jpg"
+imageCredit: "Domenico Fetti, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Archimedes"
 lastUpdated: "2025-12-27"

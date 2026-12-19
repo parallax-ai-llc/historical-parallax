@@ -5,7 +5,9 @@ birth: "1977-01-01"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Insurrectionist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/87/Proud_Boy_Dominic_Pezzola_photo_of_January_30%2C_2021.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Proud_Boy_Dominic_Pezzola_photo_of_January_30%2C_2021.png"
+imageCredit: "FBI, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dominic_Pezzola"
 lastUpdated: "2026-02-26"

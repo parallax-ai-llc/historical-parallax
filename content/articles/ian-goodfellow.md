@@ -5,7 +5,9 @@ birth: "1985-06-01"
 death: "living"
 nationality: "American"
 occupation: ["Computer Scientist", "AI Researcher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Ian_Goodfellow.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ian_Goodfellow.jpg"
+imageCredit: "Ian Goodfellow, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ian_Goodfellow"
 lastUpdated: "2026-02-21"

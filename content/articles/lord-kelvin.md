@@ -6,6 +6,8 @@ death: "1907-12-17"
 nationality: "Scotland"
 occupation: ["Physicist", "Mathematician", "Engineer", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a0/Lord_Kelvin_photograph.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALord_Kelvin_photograph.jpg"
+imageCredit: "\"Photo by Messrs. Dickinson, London, New Bond Street\" (according to http://www.sil.si.edu/DigitalCollections/hst/scienti, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_Thomson,_1st_Baron_Kelvin"
 lastUpdated: "2025-12-28"

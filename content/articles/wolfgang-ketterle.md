@@ -5,7 +5,9 @@ birth: "1957-10-21"
 death: "Unknown"
 nationality: "German-American"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ketterle.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ketterle.jpg"
+imageCredit: "Kzirkel, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wolfgang_Ketterle"
 lastUpdated: "2026-02-26"

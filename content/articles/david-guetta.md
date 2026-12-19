@@ -6,6 +6,9 @@ occupation: ["DJ", "Music Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Guetta"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/2023-11-16_Gala_de_los_Latin_Grammy%2C_22_%28David_Guetta%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2023-11-16_Gala_de_los_Latin_Grammy%2C_22_(David_Guetta).jpg"
+imageCredit: "Junta de Andalucía, CC BY-SA 2.0"
 ---
 
 ## Summary

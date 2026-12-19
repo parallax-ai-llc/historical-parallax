@@ -6,6 +6,8 @@ death: "1812-12-27"
 nationality: "Russian Jewish"
 occupation: ["Rabbi", "Philosopher", "Hasidic Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/62/Schneur_Zalman_of_Liadi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASchneur_Zalman_of_Liadi.jpg"
+imageCredit: "Kirill Golovachevskiy, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shneur_Zalman_of_Liadi"
 lastUpdated: "2026-02-21"

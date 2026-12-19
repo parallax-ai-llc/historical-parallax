@@ -5,6 +5,8 @@ birth: "1985-03-11"
 nationality: "Mongolian/Japanese"
 occupation: ["Athlete", "Sumo Wrestler"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Hakuho_2012_January.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHakuho_2012_January.JPG"
+imageCredit: "FourTildes, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hakuho"
 lastUpdated: "2026-12-19"

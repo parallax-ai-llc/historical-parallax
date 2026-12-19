@@ -6,6 +6,8 @@ death: "891-02-25"
 nationality: "Japan"
 occupation: ["Regent", "Statesman", "Court Noble"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fujiwara_no_Mototsune.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFujiwara_no_Mototsune.jpg"
+imageCredit: "Kikuchi Yōsai, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fujiwara_no_Mototsune"
 lastUpdated: "2026-01-07"

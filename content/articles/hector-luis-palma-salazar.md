@@ -7,6 +7,8 @@ death: "Unknown"
 nationality: "Mexico"
 occupation: ["Drug Trafficker", "Drug Lord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/92/H%C3%A9ctor_Luis_Palma_Salazar.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AH%C3%A9ctor_Luis_Palma_Salazar.jpg"
+imageCredit: "U.S. Government, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/H%C3%A9ctor_Luis_Palma_Salazar"
 lastUpdated: "2026-12-19"

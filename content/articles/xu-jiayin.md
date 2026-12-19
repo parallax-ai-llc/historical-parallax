@@ -6,7 +6,9 @@ birth: "1958-10-09"
 death: "Unknown"
 nationality: "Chinese"
 occupation: ["Entrepreneur", "Real Estate"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Xu_Jiayin_in_Aug%2C_2026_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Xu_Jiayin_in_Aug%2C_2026_(cropped).jpg"
+imageCredit: "China News Service, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Xu_Jiayin"
 lastUpdated: "2026-12-19"

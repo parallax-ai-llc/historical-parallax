@@ -6,6 +6,8 @@ death: "2019-12-28"
 nationality: "Haiti"
 occupation: ["Gang Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/2019_Haitian_protests_tire_fire.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:2019_Haitian_protests_tire_fire.png"
+imageCredit: "Voice of America, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arnel_Joseph"
 lastUpdated: "2026-02-26"

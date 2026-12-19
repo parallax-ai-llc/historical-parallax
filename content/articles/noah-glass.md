@@ -5,7 +5,9 @@ birth: "1975-07-01"
 death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Noah_Glass.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Noah_Glass.jpg"
+imageCredit: "Jack Dorsey, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Noah_Glass"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1948-09-11"
 nationality: "Pakistan"
 occupation: ["Lawyer", "Politician", "Statesman", "Founder of Pakistan"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/00/Jinnah1945c.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJinnah1945c.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah"
 lastUpdated: "2025-12-21"

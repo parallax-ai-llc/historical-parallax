@@ -7,6 +7,8 @@ death: "1989-04-27"
 nationality: "Japan"
 occupation: ["Industrialist", "Entrepreneur", "Business Philosopher", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Matsushita_K%C5%8Dnosuke_in_middle_age.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMatsushita_K%C5%8Dnosuke_in_middle_age.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/K%C5%8Dnosuke_Matsushita"
 lastUpdated: "2025-12-31"

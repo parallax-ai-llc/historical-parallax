@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Boxer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/92/Claressa_GWOAT_Shields.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AClaressa_GWOAT_Shields.jpg"
+imageCredit: "Collision Conf, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Claressa_Shields"
 lastUpdated: "2026-02-26"

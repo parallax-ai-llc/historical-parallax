@@ -5,7 +5,9 @@ birth: "1924-10-13"
 death: "2005-10-02"
 nationality: "American"
 occupation: ["Comedian", "Actor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Nipsey_Russell_1971.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nipsey_Russell_1971.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nipsey_Russell"
 lastUpdated: "2026-02-26"

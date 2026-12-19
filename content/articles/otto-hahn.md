@@ -6,6 +6,8 @@ death: "1968-07-28"
 nationality: "German"
 occupation: ["Chemist", "Nuclear Scientist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/64/Otto_Hahn_1970.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOtto_Hahn_1970.jpg"
+imageCredit: "Basch, [...] / Opdracht Anefo, CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Otto_Hahn"
 lastUpdated: "2026-02-21"

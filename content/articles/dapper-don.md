@@ -6,6 +6,8 @@ death: "2002-06-10"
 nationality: "United States"
 occupation: ["Mafia"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b6/John_Gotti_FBI_booking_%28cropped%29_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_Gotti_FBI_booking_(cropped)_2.jpg"
+imageCredit: "FBI New York, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dapper_Don"
 lastUpdated: "2026-02-26"

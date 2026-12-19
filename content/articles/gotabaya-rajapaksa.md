@@ -5,6 +5,8 @@ birth: "1949-06-20"
 nationality: "Sri Lanka"
 occupation: ["War Criminal", "Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/50/Gotabaya_Rajapaksa_November_2019_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gotabaya_Rajapaksa_November_2019_crop.jpg"
+imageCredit: "Government of India, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gotabaya_Rajapaksa"
 lastUpdated: "2026-12-19"

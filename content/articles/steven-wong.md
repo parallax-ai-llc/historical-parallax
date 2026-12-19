@@ -5,7 +5,9 @@ birth: "1960-01-01"
 death: "Unknown"
 nationality: "Hong Kong"
 occupation: ["Triad Boss"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/EAG.BMX001.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:EAG.BMX001.jpg"
+imageCredit: "HKBMXPark, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Steven_Wong"
 lastUpdated: "2026-02-26"

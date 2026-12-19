@@ -6,6 +6,8 @@ death: "1899-02-11"
 nationality: "Indonesia (Aceh)"
 occupation: ["Military Commander", "Independence Fighter", "Strategic Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Teuku_Umar.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATeuku_Umar.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Teuku_Umar"
 lastUpdated: "2026-01-08"

@@ -5,7 +5,9 @@ birth: "1930-03-07"
 death: "2007-05-20"
 nationality: "American"
 occupation: ["Chemist", "Biologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d9/Miller1999.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Miller1999.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stanley_Miller"
 lastUpdated: "2026-02-21"

@@ -5,7 +5,9 @@ birth: "1961-06-08"
 death: "Unknown"
 nationality: "Colombia"
 occupation: ["Organized Crime", "War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/56/Berna1-2-3.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Berna1-2-3.jpg"
+imageCredit: "DEA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diego_Fernando_Murillo"
 lastUpdated: "2026-02-26"

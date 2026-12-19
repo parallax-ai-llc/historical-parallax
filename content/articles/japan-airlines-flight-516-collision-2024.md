@@ -6,6 +6,8 @@ death: "2024-01-02"
 nationality: "Japan"
 occupation: ["Aviation Accident", "Runway Collision"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/49/2024_Haneda_Airport_runway_collision.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A2024_Haneda_Airport_runway_collision.png"
+imageCredit: "「海上保安庁所属ボンバルディア式ＤＨＣ－８－３１５型ＪＡ７２２Ａ及び日本航空株式会社所属エアバス式Ａ３５０－９４１型ＪＡ１３ＸＪの航空事故調査について（経過報告）」（運輸安全委員会） （https://jtsb.mlit.go.jp/air, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2024_Haneda_Airport_runway_collision"
 lastUpdated: "2026-10-02"

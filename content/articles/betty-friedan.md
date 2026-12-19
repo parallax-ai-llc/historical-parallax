@@ -6,6 +6,8 @@ death: "2006-02-04"
 nationality: "United States"
 occupation: ["Writer", "Activist", "Feminist Leader", "Journalist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Betty_Friedan_1960.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ABetty_Friedan_1960.jpg"
+imageCredit: "Fred Palumbo, World Telegram staff photographer. Restored by Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Betty_Friedan"
 lastUpdated: "2025-12-31"

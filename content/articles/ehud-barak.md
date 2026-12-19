@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Israel"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/98/Ehud_Barak_1999.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEhud_Barak_1999.jpg"
+imageCredit: "Yaakov Saar, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ehud_Barak"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1888-12-31"
 nationality: "German Jewish"
 occupation: ["Rabbi", "Author", "Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d1/Samson_Raphael_Hirsch_%28FL12173324%29.crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASamson_Raphael_Hirsch_(FL12173324).crop.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Samson_Raphael_Hirsch"
 lastUpdated: "2026-02-21"

@@ -5,6 +5,8 @@ death: "1929-08-19"
 nationality: "Russian"
 occupation: ["Ballet Impresario", "Art Critic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Dyagilev_SP.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADyagilev_SP.jpg"
+imageCredit: "Ж. де Стрелецки, СПб., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sergei_Diaghilev"
 lastUpdated: "2026-03-12"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Sweden"
 occupation: ["Bank Robber", "Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Clark_Olofsson.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AClark_Olofsson.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Clark_Olofsson"
 lastUpdated: "2026-02-26"

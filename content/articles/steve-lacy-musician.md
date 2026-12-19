@@ -6,6 +6,9 @@ occupation: ["Singer", "Guitarist", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Steve_Lacy_(musician)"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Steve_Lacy_%40_Rialto_Theatre.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Steve_Lacy_%40_Rialto_Theatre.jpg"
+imageCredit: "C Elliott, CC0"
 ---
 
 ## Summary

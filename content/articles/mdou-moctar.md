@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Nigerien"
 occupation: ["Guitarist", "Singer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5a/Mdou_Moctar_%2815609545012%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMdou_Moctar_(15609545012).jpg"
+imageCredit: "Rafael Ojea Perez from Vigo, Galicia, España, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mdou_Moctar"
 lastUpdated: "2026-02-21"

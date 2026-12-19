@@ -6,6 +6,9 @@ occupation: ["Musician", "Singer", "Songwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tom_Petty"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5a/Tom_Petty_Live_in_Horsens_%28cropped2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tom_Petty_Live_in_Horsens_(cropped2).jpg"
+imageCredit: "Ирина Лепнёва, CC BY-SA 3.0"
 ---
 
 ## Summary

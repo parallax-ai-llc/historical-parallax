@@ -5,6 +5,8 @@ death: "1959-08-16"
 nationality: "Polish"
 occupation: ["Harpsichordist", "Pianist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Landowska_we_lwowie.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Landowska_we_lwowie.jpg"
+imageCredit: "Koncern Ilustrowany Kurier Codzienny - Archiwum Ilustracji, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wanda_Landowska"
 lastUpdated: "2026-03-12"

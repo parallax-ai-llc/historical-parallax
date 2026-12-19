@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mexican"
 occupation: ["Architect"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/Tatiana_Bilbao.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATatiana_Bilbao.jpg"
+imageCredit: "Giuliano Pastorelli, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tatiana_Bilbao"
 lastUpdated: "2026-02-21"

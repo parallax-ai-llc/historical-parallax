@@ -5,7 +5,9 @@ birth: "1946-11-03"
 death: "Unknown"
 nationality: "Colombian"
 occupation: ["Immunologist", "Vaccine researcher"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/89/Manuel_Patarroyo_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Manuel_Patarroyo_(cropped).jpg"
+imageCredit: "Irekia, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Manuel_Elkin_Patarroyo"
 lastUpdated: "2026-02-21"

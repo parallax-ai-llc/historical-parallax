@@ -6,6 +6,8 @@ death: "1896-08-10"
 nationality: "German"
 occupation: ["Aviation Pioneer", "Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/81/Otto-lilienthal.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AOtto-lilienthal.jpg"
+imageCredit: "Photographer: A. Regis, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Otto_Lilienthal"
 lastUpdated: "2026-02-21"

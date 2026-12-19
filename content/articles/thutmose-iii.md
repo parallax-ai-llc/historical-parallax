@@ -6,6 +6,8 @@ death: "1425-BC-03-11"
 nationality: "Egypt"
 occupation: ["Pharaoh", "Military Commander", "Empire Builder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Thutmosis_III.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AThutmosis_III.jpg"
+imageCredit: "Hajor, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thutmose_III"
 lastUpdated: "2025-12-20"

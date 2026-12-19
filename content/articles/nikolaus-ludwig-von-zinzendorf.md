@@ -5,7 +5,9 @@ birth: "1700-05-26"
 death: "1760-05-09"
 nationality: "German"
 occupation: ["Religious Leader", "Bishop", "Theologian"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/Nikolaus_Ludwig_von_Zinzendorf_%28portrait_by_Balthasar_Denner%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nikolaus_Ludwig_von_Zinzendorf_(portrait_by_Balthasar_Denner).jpg"
+imageCredit: "Balthasar Denner, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nikolaus_Ludwig_von_Zinzendorf"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1778-02-20"
 nationality: "Italian"
 occupation: ["Physicist", "Academician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Carlo_Vandi_-_Ritratto_di_Laura_Bassi_-_Museo_Europeo_degli_Studenti.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACarlo_Vandi_-_Ritratto_di_Laura_Bassi_-_Museo_Europeo_degli_Studenti.png"
+imageCredit: "Carlo Vandi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Laura_Bassi"
 lastUpdated: "2026-02-21"

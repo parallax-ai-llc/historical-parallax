@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korea"
 occupation: ["Negligent Captain"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/Lee_Jun-seok.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALee_Jun-seok.jpg"
+imageCredit: "대한민국 국회, KOGL Type 1"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Jun-seok"
 lastUpdated: "2026-02-26"

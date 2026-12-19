@@ -5,7 +5,9 @@ birth: "1931-01-10"
 death: "2014-05-27"
 nationality: "Italian-American"
 occupation: ["Graphic Designer", "Industrial Designer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Massimo_Vignelli_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Massimo_Vignelli_2.jpg"
+imageCredit: "Wikimassimovignelli, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Massimo_Vignelli"
 lastUpdated: "2026-02-21"

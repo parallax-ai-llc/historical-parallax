@@ -5,7 +5,9 @@ birth: "1823-11-08"
 death: "1906-03-13"
 nationality: "French"
 occupation: ["Gardener", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c0/Joseph_Monier.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Joseph_Monier.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Monier"
 lastUpdated: "2026-02-21"

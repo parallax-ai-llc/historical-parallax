@@ -5,7 +5,9 @@ birth: "1964-06-18"
 death: "2003-07-22"
 nationality: "Iraq"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/12/Yunkurin_Kashe_Uday_Hussein_a_Bagadaza_a_1996.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yunkurin_Kashe_Uday_Hussein_a_Bagadaza_a_1996.jpg"
+imageCredit: "HK RIGASA2, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Uday_Hussein"
 lastUpdated: "2026-02-26"

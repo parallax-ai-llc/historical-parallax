@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Religious Founder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Wallace_Fard_Muhammad.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wallace_Fard_Muhammad.jpg"
+imageCredit: "Nation of Islam, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wallace_Fard_Muhammad"
 lastUpdated: "2026-02-21"

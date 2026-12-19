@@ -5,7 +5,9 @@ birth: "1965-07-23"
 death: "Unknown"
 nationality: "Zimbabwe"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Grace_Mugabe_2013-08-04_11-53_%28cropped%29.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Grace_Mugabe_2013-08-04_11-53_(cropped).jpeg"
+imageCredit: "User:DandjkRoberts, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Grace_Mugabe"
 lastUpdated: "2026-02-26"

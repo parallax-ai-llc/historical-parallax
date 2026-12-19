@@ -5,7 +5,9 @@ birth: "1890-05-10"
 death: "1946-10-16"
 nationality: "Germany"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Bundesarchiv_Bild_146-1971-033-01%2C_Alfred_Jodl_%28cropped%29_%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1971-033-01%2C_Alfred_Jodl_(cropped)_(2).jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alfred_Jodl"
 lastUpdated: "2026-02-26"

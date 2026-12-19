@@ -6,6 +6,8 @@ death: "1993-10-04"
 nationality: "Romanian"
 occupation: ["Theologian", "Priest"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Stamps_of_Romania%2C_2003-37.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AStamps_of_Romania%2C_2003-37.jpg"
+imageCredit: "Post of Romania, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dumitru_St%C4%83niloae"
 lastUpdated: "2026-02-21"

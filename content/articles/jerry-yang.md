@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Taiwanese-American"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Jerry_yang_2010%284555102908%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJerry_yang_2010(4555102908).jpg"
+imageCredit: "Yahoo from Sunnyvale, California, USA, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jerry_Yang"
 lastUpdated: "2026-02-21"

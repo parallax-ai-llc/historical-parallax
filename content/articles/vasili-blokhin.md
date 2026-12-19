@@ -5,7 +5,9 @@ birth: "1895-01-07"
 death: "1955-02-03"
 nationality: "Soviet Union"
 occupation: ["Mass Executioner"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Vasilij_Michajlovic_Blochin_%281895_1955%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vasilij_Michajlovic_Blochin_(1895_1955).jpg"
+imageCredit: "Author of this photo is unknown person., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vasili_Blokhin"
 lastUpdated: "2026-02-26"

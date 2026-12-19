@@ -6,6 +6,9 @@ occupation: ["Opera Singer", "Tenor", "Musician"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Andrea_Bocelli"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/2025_Andrea_Bocelli_in_the_White_House_Oval_Office_on_October_17_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:2025_Andrea_Bocelli_in_the_White_House_Oval_Office_on_October_17_(cropped).jpg"
+imageCredit: "The White House, Public domain"
 ---
 
 ## Summary

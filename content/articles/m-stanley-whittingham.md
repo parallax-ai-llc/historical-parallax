@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "British-American"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/84/Stanley_Whittingham_2020_%283x4_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AStanley_Whittingham_2020_(3x4_cropped).jpg"
+imageCredit: "Stanford Energy, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/M._Stanley_Whittingham"
 lastUpdated: "2026-02-21"

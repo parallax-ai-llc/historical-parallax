@@ -5,7 +5,9 @@ birth: "1807-12-18"
 death: "1874-11-02"
 nationality: "American"
 occupation: ["Evangelist", "Author", "Theologian"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Phoebe_Palmer_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Phoebe_Palmer_(cropped).jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Phoebe_Palmer"
 lastUpdated: "2026-02-21"

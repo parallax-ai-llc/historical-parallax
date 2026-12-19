@@ -6,6 +6,8 @@ death: "2013-10-05"
 nationality: "American"
 occupation: ["Chemist", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/95/Ruth_R._Benerito.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARuth_R._Benerito.jpg"
+imageCredit: "USDA, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ruth_Benerito"
 lastUpdated: "2026-02-21"

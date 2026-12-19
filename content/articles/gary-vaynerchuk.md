@@ -6,6 +6,9 @@ occupation: ["Entrepreneur", "Author", "Social Media Personality"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gary_Vaynerchuk"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Gary_Vaynerchuk_public_domain.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gary_Vaynerchuk_public_domain.jpg"
+imageCredit: "Vaynermedia, CC0"
 ---
 
 ## Summary

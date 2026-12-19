@@ -5,7 +5,9 @@ birth: "1951-09-08"
 death: "Unknown"
 nationality: "India"
 occupation: ["Cult Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/Spiritual_Leader_Jagatguru_Saint_Rampal_Ji_Maharaj.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Spiritual_Leader_Jagatguru_Saint_Rampal_Ji_Maharaj.jpg"
+imageCredit: "Jagat Guru Sant Rampal Ji Maharaj, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rampal_Ji_Maharaj"
 lastUpdated: "2026-02-26"

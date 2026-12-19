@@ -6,6 +6,8 @@ death: "1941-04-13"
 nationality: "American"
 occupation: ["Astronomer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Annie_Jump_Cannon_1922_Portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAnnie_Jump_Cannon_1922_Portrait.jpg"
+imageCredit: "New York World-Telegram and the Sun Newspaper, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Annie_Jump_Cannon"
 lastUpdated: "2026-02-21"

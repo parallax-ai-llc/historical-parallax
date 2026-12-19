@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Brazil"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Lula_-_foto_oficial05012007.jpg/800px-Lula_-_foto_oficial05012007.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALula_-_foto_oficial05012007.jpg"
+imageCredit: "Ricardo Stuckert / Presidência da República., CC BY 3.0 br"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lula_da_Silva"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,9 @@ occupation: ["Singer", "Rapper", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bang_Chan"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6c/Bang_Chan_of_Stray_Kids%2C_February_23%2C_2026_%281%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bang_Chan_of_Stray_Kids%2C_February_23%2C_2026_(1).png"
+imageCredit: "K-POPIT 케이팝잇, CC BY 4.0"
 ---
 
 ## Summary

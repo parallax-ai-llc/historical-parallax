@@ -6,6 +6,8 @@ death: "2012-02-18"
 nationality: "Algeria"
 occupation: ["Terrorist Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Coptic_cross.svg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACoptic_cross.svg"
+imageCredit: "Sagredo, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Habib_Ghali"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "-160-01-01"
 death: "-104-01-01"
 nationality: "Numidia"
 occupation: ["Usurper", "Murderer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/23/Faustus_Cornelius_Sulla%2C_AR_denarius%2C_56_BC%2C_RRC_426-1.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Faustus_Cornelius_Sulla%2C_AR_denarius%2C_56_BC%2C_RRC_426-1.jpg"
+imageCredit: "CNG, CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jugurtha"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1825-04-01"
 nationality: "Myanmar"
 occupation: ["Military Commander", "General", "Minister", "Governor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Statute_of_Maha_Bandula.jpg/800px-Statute_of_Maha_Bandula.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AStatute_of_Maha_Bandula.jpg"
+imageCredit: "Kantabon, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maha_Bandula"
 lastUpdated: "2026-01-08"

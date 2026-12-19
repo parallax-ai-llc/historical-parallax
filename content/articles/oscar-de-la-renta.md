@@ -6,6 +6,9 @@ occupation: ["Fashion Designer", "Couturier", "Philanthropist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Oscar_de_la_Renta"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Oscar_de_la_Renta.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Oscar_de_la_Renta.jpg"
+imageCredit: "Matti Hillig, CC BY-SA 3.0"
 ---
 
 ## Summary

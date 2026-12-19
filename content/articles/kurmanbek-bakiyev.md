@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Kyrgyzstan"
 occupation: ["Dictator", "Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/30/President_of_Kyrgyzstan%2C_Kurmanbek_Bakiyev_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APresident_of_Kyrgyzstan%2C_Kurmanbek_Bakiyev_(cropped).jpg"
+imageCredit: "Steele C. G. Britton, U.S. Air Force, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kurmanbek_Bakiyev"
 lastUpdated: "2026-02-26"

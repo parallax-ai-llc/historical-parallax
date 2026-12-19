@@ -6,6 +6,8 @@ death: "1947-01-25"
 nationality: "United States / Italy"
 occupation: ["Gangster", "Crime Boss"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Al_Capone_in_1930.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAl_Capone_in_1930.jpg"
+imageCredit: "Chicago Bureau (Federal Bureau of Investigation) - Wide World Photos., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Al_Capone"
 lastUpdated: "2026-02-26"

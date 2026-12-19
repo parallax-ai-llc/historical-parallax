@@ -5,6 +5,8 @@ birth: "1977-02-24"
 nationality: "United States"
 occupation: ["Professional Boxer", "Boxing Promoter", "Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Floyd_Mayweather%2C_Jr._at_DeWalt_event_%285888721735%29_%28rotated_4%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFloyd_Mayweather%2C_Jr._at_DeWalt_event_(5888721735)_(rotated_4).jpg"
+imageCredit: "DEWALT POWER TOOLS FIGHT NIGHT CLUB 2010, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Floyd_Mayweather_Jr."
 lastUpdated: "2025-12-31"

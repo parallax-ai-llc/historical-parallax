@@ -6,6 +6,8 @@ death: "1981-08-05"
 nationality: "Polish-American"
 occupation: ["Mathematician", "Statistician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Jerzy_Neyman2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJerzy_Neyman2.jpg"
+imageCredit: "Konrad Jacobs, Erlangen, Copyright is MFO, CC BY-SA 2.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jerzy_Neyman"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "2011-07-23"
 nationality: "British"
 occupation: ["Singer", "Songwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cf/Amy_Winehouse_f4962007_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAmy_Winehouse_f4962007_crop.jpg"
+imageCredit: "Rama, CC BY-SA 2.0 fr"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Amy_Winehouse"
 lastUpdated: "2026-02-21"

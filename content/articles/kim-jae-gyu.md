@@ -6,6 +6,8 @@ death: "1980-05-24"
 nationality: "South Korea"
 occupation: ["Assassin"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/19681021%E9%87%91%E8%BC%89%E5%9C%AD.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A19681021%E9%87%91%E8%BC%89%E5%9C%AD.jpg"
+imageCredit: "​中央通訊社, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Jae-gyu"
 lastUpdated: "2026-02-26"

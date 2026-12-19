@@ -5,7 +5,9 @@ birth: "1944-10-01"
 death: "Unknown"
 nationality: "India"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b2/Suresh_Kalmadi_2009.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Suresh_Kalmadi_2009.jpg"
+imageCredit: "Ministry of Youth Affairs and Sports, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Suresh_Kalmadi"
 lastUpdated: "2026-02-26"

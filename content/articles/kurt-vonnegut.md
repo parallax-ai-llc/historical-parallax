@@ -6,6 +6,8 @@ death: "2007-04-11"
 nationality: "United States"
 occupation: ["Novelist", "Short Story Writer", "Essayist", "Playwright"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/Kurt_Vonnegut_1972.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKurt_Vonnegut_1972.jpg"
+imageCredit: "WNET-TV/ PBS, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kurt_Vonnegut"
 lastUpdated: "2025-12-30"

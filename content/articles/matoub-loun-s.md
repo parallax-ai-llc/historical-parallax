@@ -5,7 +5,9 @@ birth: "1956-01-24"
 death: "1998-06-25"
 nationality: "Algeria"
 occupation: ["Assassination Victim"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2a/Loun%C3%A8s_Matoub_%28ANP%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Loun%C3%A8s_Matoub_(ANP).jpg"
+imageCredit: "Saber68, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Matoub_Loun%C3%A8s"
 lastUpdated: "2026-02-26"

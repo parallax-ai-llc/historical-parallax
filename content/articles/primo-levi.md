@@ -5,7 +5,9 @@ birth: "1919-07-31"
 death: "1987-04-11"
 nationality: "Italian"
 occupation: ["Chemist", "Writer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Primo_Levi_artwork.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Primo_Levi_artwork.jpg"
+imageCredit: "Monozigote, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Primo_Levi"
 lastUpdated: "2026-02-21"

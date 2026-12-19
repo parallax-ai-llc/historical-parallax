@@ -5,7 +5,9 @@ birth: "1741-01-14"
 death: "1801-06-14"
 nationality: "United States"
 occupation: ["Traitor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/62/Benedict_Arnold_1color.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Benedict_Arnold_1color.jpg"
+imageCredit: "Thomas Hart, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Benedict_Arnold"
 lastUpdated: "2026-02-26"

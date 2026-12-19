@@ -6,6 +6,8 @@ death: "1962-06-01"
 nationality: "Germany"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Adolf_Eichmann%2C_1942_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAdolf_Eichmann%2C_1942_(cropped).jpg"
+imageCredit: "Author and location unknown. Bettina Stangneth's caption for the image says: \"Unknown photographer, undated (1941), AKG, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adolf_Eichmann"
 lastUpdated: "2026-02-26"

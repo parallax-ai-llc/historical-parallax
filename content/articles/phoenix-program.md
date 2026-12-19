@@ -5,7 +5,9 @@ birth: "1965-01-01"
 death: "1972-01-01"
 nationality: "Vietnam"
 occupation: ["Government Crime"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/89/Patch_of_the_Phoenix_Program.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Patch_of_the_Phoenix_Program.png"
+imageCredit: "Tuxxmeister @ Wikimedia Commons, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Phoenix_Program"
 lastUpdated: "2026-02-26"

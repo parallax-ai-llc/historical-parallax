@@ -6,6 +6,8 @@ death: "1753-01-14"
 nationality: "Ireland"
 occupation: ["Philosopher", "Bishop", "Mathematician", "Economist", "Theologian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/66/George_Berkeley_by_John_Smibert.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGeorge_Berkeley_by_John_Smibert.jpg"
+imageCredit: "John Smibert, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Berkeley"
 lastUpdated: "2025-12-29"

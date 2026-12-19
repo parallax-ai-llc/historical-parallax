@@ -5,7 +5,9 @@ birth: "1945-01-07"
 death: "Unknown"
 nationality: "Kenya"
 occupation: ["Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Raila_Amolo_Odinga_2009_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Raila_Amolo_Odinga_2009_(cropped).jpg"
+imageCredit: "World Economic Forum from Cologny, Switzerland, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Raila_Odinga"
 lastUpdated: "2026-02-26"

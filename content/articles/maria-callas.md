@@ -5,7 +5,9 @@ birth: "1923-12-02"
 death: "1977-09-16"
 nationality: "Greek-American"
 occupation: ["Soprano", "Opera Singer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/85/Maria_Callas_1958_%28higher_resolution_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Maria_Callas_1958_(higher_resolution_cropped).jpg"
+imageCredit: "CBS Television, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maria_Callas"
 lastUpdated: "2026-02-21"

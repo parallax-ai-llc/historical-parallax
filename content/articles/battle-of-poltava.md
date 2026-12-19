@@ -5,7 +5,9 @@ birth: "1709-06-27"
 death: "1709-06-27"
 nationality: "Ukraine"
 occupation: ["Historical Event", "Battle", "Great Northern War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Marten%27s_Poltava.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marten's_Poltava.jpg"
+imageCredit: "Pierre-Denis Martin, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Poltava"
 lastUpdated: "2026-02-21"

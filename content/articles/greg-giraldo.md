@@ -7,6 +7,9 @@ occupation: ["Comedian", "Lawyer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Greg_Giraldo"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Giraldo.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Giraldo.png"
+imageCredit: "GregMan3, Public domain"
 ---
 
 ## Summary

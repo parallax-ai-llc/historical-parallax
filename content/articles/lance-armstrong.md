@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Cyclist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/47/Lance_Armstrong_%28Tour_Down_Under_2009%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALance_Armstrong_(Tour_Down_Under_2009).jpg"
+imageCredit: "Paul Coster, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lance_Armstrong"
 lastUpdated: "2026-02-26"

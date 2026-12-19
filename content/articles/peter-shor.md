@@ -5,7 +5,9 @@ birth: "1959-08-14"
 death: "living"
 nationality: "American"
 occupation: ["Mathematician", "Computer Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/Peter_Shor_2017_Dirac_Medal_Award_Ceremony.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Peter_Shor_2017_Dirac_Medal_Award_Ceremony.png"
+imageCredit: "International Centre for Theoretical Physics, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_Shor"
 lastUpdated: "2026-02-21"

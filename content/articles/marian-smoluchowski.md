@@ -5,7 +5,9 @@ birth: "1872-05-28"
 death: "1917-09-05"
 nationality: "Polish-Austrian"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Marian_Smoluchowski_%28-1913%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marian_Smoluchowski_(-1913).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marian_Smoluchowski"
 lastUpdated: "2026-02-21"

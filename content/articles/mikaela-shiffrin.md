@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Alpine Skier"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Mikaela_Shiffrin_%28Portrait%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMikaela_Shiffrin_(Portrait).jpg"
+imageCredit: "Manfred Werner (Tsui), CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mikaela_Shiffrin"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1925-03-25"
 death: "1964-08-03"
 nationality: "American"
 occupation: ["Author", "Catholic Intellectual"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Flannery-O%27Connor_1947.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Flannery-O'Connor_1947.jpg"
+imageCredit: "Cmacauley, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Flannery_O'Connor"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Spy"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Daniel_Everette_Hale_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADaniel_Everette_Hale_(cropped).jpg"
+imageCredit: "Stand with Daniel Hale / Bob Hayes, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daniel_Hale"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "1973-03-31"
 nationality: "Korea"
 occupation: ["Politician", "Gangster", "Businessman", "Member of Japanese Imperial Diet"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Portrait_of_Park_Choon-Geum.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_Park_Choon-Geum.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://ko.wikipedia.org/wiki/박춘금"
 lastUpdated: "2025-12-31"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Egypt"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Abu_Hamza_al-Masri_mugshot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAbu_Hamza_al-Masri_mugshot.jpg"
+imageCredit: "BOP employee, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abu_Hamza_al-Masri"
 lastUpdated: "2026-02-26"

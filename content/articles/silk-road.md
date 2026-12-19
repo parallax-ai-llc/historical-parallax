@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Silk_road_Kazakhstan.svg/960px-Silk_road_Kazakhstan.svg.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASilk_road_Kazakhstan.svg"
+imageCredit: "User:Kelvin Case User:Turkish Flame User:SmallJarsWithGreenLabels, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Silk_Road"
 lastUpdated: "2026-02-26"

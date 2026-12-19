@@ -6,6 +6,8 @@ death: "2019-08-28"
 nationality: "Tibetan"
 occupation: ["Buddhist Teacher", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/96/SR_for_wiki_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:SR_for_wiki_(cropped).jpg"
+imageCredit: "Lotsawa108, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sogyal_Rinpoche"
 lastUpdated: "2026-02-21"

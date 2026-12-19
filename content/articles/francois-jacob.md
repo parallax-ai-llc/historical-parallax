@@ -6,7 +6,9 @@ birth: "1920-06-17"
 death: "2013-04-19"
 nationality: "French"
 occupation: ["Geneticist", "Biologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8b/Fran%C3%A7ois_Jacob_nobel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Jacob_nobel.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Francois_Jacob"
 lastUpdated: "2026-12-19"

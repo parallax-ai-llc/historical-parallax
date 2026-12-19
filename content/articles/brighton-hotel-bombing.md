@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Grand-Hotel-Following-Bomb-Attack-1984-10-12.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Grand-Hotel-Following-Bomb-Attack-1984-10-12.jpg"
+imageCredit: "D4444n at en.wikipedia, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brighton_Hotel_Bombing"
 lastUpdated: "2026-02-26"

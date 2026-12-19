@@ -7,6 +7,8 @@ coordinates: [-75.6681, 36.0128]
 category: ["Science", "Aviation", "20th Century", "Invention"]
 outcome: "First controlled, powered, heavier-than-air flight"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/First_flight2.jpg/800px-First_flight2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFirst_flight2.jpg"
+imageCredit: "John T. Daniels, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wright_brothers"
 lastUpdated: "2025-12-22"

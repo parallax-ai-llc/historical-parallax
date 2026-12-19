@@ -6,6 +6,8 @@ death: "54-10-13"
 nationality: "Roman Empire"
 occupation: ["Roman Emperor", "Historian", "Scholar"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/88/Claudius_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AClaudius_crop.jpg"
+imageCredit: "Unknown author, CC BY 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Claudius"
 lastUpdated: "2025-12-20"

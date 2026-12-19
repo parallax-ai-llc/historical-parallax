@@ -5,7 +5,9 @@ birth: "1945-11-03"
 death: "2021-08-15"
 nationality: "German"
 occupation: ["Athlete", "Football Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Gerd_M%C3%BCller_c1973_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gerd_M%C3%BCller_c1973_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gerd_M%C3%BCller"
 lastUpdated: "2026-02-26"

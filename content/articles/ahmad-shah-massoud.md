@@ -6,6 +6,8 @@ death: "2001-09-09"
 nationality: "Afghanistan"
 occupation: ["Warlord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/39/Ahmad_Shah_Massoud_EP_2001_%285%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAhmad_Shah_Massoud_EP_2001_(5)_(cropped).jpg"
+imageCredit: "European Parliament, European Parliament"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ahmad_Shah_Massoud"
 lastUpdated: "2026-02-26"

@@ -5,7 +5,9 @@ birth: "1938-10-15"
 death: "2023-08-09"
 nationality: "American"
 occupation: ["Painter"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Brice_Marden_1975.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Brice_Marden_1975.jpg"
+imageCredit: "Kraemer.Chris, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Brice_Marden"
 lastUpdated: "2026-02-26"

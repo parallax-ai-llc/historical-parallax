@@ -6,6 +6,8 @@ death: "1226-10-03"
 nationality: "Italy"
 occupation: ["Catholic Friar", "Mystic", "Religious Reformer", "Founder of Franciscan Order"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/El_Greco_013.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEl_Greco_013.jpg"
+imageCredit: "El Greco, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Francis_of_Assisi"
 lastUpdated: "2025-12-30"

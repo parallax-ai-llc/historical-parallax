@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Chinese-American"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Eric_Yuan_2025_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEric_Yuan_2025_(cropped).jpg"
+imageCredit: "TechCrunch, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eric_Yuan"
 lastUpdated: "2026-02-21"

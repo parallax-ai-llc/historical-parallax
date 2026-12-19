@@ -5,7 +5,9 @@ birth: "1953-05-08"
 death: "Unknown"
 nationality: "Indian"
 occupation: ["Entrepreneur", "Surgeon"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Devi_Shetty.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Devi_Shetty.jpg"
+imageCredit: "Financial Times photos, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Devi_Shetty"
 lastUpdated: "2026-02-21"

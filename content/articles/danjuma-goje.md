@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Nigeria"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Muhammad_Damjuma_Goje.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMuhammad_Damjuma_Goje.jpg"
+imageCredit: "AB-Babayo, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Danjuma_Goje"
 lastUpdated: "2026-02-26"

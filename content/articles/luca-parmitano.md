@@ -5,7 +5,9 @@ birth: "1976-09-27"
 death: "living"
 nationality: "Italian"
 occupation: ["Astronaut", "Test Pilot"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/03/Luca_Parmitano_Artemis_III_%28portrait_crop%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Luca_Parmitano_Artemis_III_(portrait_crop).jpg"
+imageCredit: "NASA/Luna Posadas Nava, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luca_Parmitano"
 lastUpdated: "2026-02-21"

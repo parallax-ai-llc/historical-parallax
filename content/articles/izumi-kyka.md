@@ -6,7 +6,9 @@ birth: "1873-11-04"
 death: "1939-09-07"
 nationality: "Japan"
 occupation: ["Novelist", "Playwright", "Short Story Writer"]
-image: "https://www.ndl.go.jp/portrait/e/datas/230/"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/84/Kyoka_Izumi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kyoka_Izumi.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ky%C5%8Dka_Izumi"
 lastUpdated: "2026-01-08"

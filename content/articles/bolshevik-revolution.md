@@ -5,7 +5,9 @@ birth: "1917-11-07"
 death: "1917-11-08"
 nationality: "Russia"
 occupation: ["Historical Event", "Revolution", "Communist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/After_the_capture_of_the_Winter_Palace_26_October_1917.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:After_the_capture_of_the_Winter_Palace_26_October_1917.jpg"
+imageCredit: "Pyotr Novitsky, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bolshevik_Revolution"
 lastUpdated: "2026-02-21"

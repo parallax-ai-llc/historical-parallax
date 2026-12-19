@@ -6,6 +6,8 @@ death: "2016-04-30"
 nationality: "British"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/93/Harry_Kroto_1c389_8471.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHarry_Kroto_1c389_8471.jpg"
+imageCredit: "Janwikifoto, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Harold_Kroto"
 lastUpdated: "2026-02-21"

@@ -4,6 +4,8 @@ birth: "1957-12-01"
 nationality: "Russian"
 occupation: ["Singer", "Composer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Schamrock_Festival_2014_39.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASchamrock_Festival_2014_39.JPG"
+imageCredit: "Kritzolina, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sainkho_Namtchylak"
 lastUpdated: "2026-03-12"

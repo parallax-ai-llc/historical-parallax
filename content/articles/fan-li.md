@@ -5,7 +5,9 @@ birth: "-536-01-01"
 death: "-448-01-01"
 nationality: "Chinese"
 occupation: ["Merchant", "Statesman"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/10/Fanli.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Fanli.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fan_Li"
 lastUpdated: "2026-02-21"

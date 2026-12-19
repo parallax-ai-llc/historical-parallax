@@ -5,7 +5,9 @@ birth: "1157-01-01"
 death: "1247-01-01"
 nationality: "Japan"
 occupation: ["Warrior"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7f/Kokon_hime_kagami_Tomoe_onna_by_Tsukioka_Yoshitoshi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kokon_hime_kagami_Tomoe_onna_by_Tsukioka_Yoshitoshi.jpg"
+imageCredit: "Yoshitoshi, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tomoe_Gozen"
 lastUpdated: "2026-02-26"

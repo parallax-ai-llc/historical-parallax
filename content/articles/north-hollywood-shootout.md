@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Mugshot_of_Larry_Phillips_Jr._in_1993.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mugshot_of_Larry_Phillips_Jr._in_1993.jpg"
+imageCredit: "California Glendale Police Department., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/North_Hollywood_Shootout"
 lastUpdated: "2026-02-26"

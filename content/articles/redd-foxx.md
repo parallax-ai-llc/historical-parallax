@@ -5,6 +5,8 @@ death: "1991-10-11"
 nationality: "American"
 occupation: ["Comedian", "Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Redd_Foxx_1966.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARedd_Foxx_1966.JPG"
+imageCredit: "Coast Artists Inc. (management); photographer: John E. Reed, Hollywood., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Redd_Foxx"
 lastUpdated: "2026-03-12"

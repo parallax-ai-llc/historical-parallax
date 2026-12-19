@@ -5,7 +5,9 @@ birth: "1909-06-19"
 death: "1948-06-13"
 nationality: "Japan"
 occupation: ["Novelist", "Writer", "Short Story Author"]
-image: "https://commons.wikimedia.org/wiki/Category:Osamu_Dazai"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/77/Osamu_Dazai.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Osamu_Dazai.jpg"
+imageCredit: "Shigeru Tamura, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Osamu_Dazai"
 lastUpdated: "2026-01-08"

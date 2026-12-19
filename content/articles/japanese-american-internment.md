@@ -5,7 +5,9 @@ birth: "1942-02-19"
 death: "1945-01-01"
 nationality: "United States"
 occupation: ["Government Crime"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Woodland%2C_California._Evacuees_of_Japanese_ancestry_are_boarding_a_special_train_for_Merced_Assembl_._._._-_NARA_-_537818_%28cropped2%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Woodland%2C_California._Evacuees_of_Japanese_ancestry_are_boarding_a_special_train_for_Merced_Assembl_._._._-_NARA_-_537818_(cropped2).jpg"
+imageCredit: "Dorothea Lange, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Japanese-American_Internment"
 lastUpdated: "2026-02-26"

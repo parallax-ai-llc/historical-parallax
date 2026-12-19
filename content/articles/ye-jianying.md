@@ -6,6 +6,8 @@ death: "1986-10-22"
 nationality: "China"
 occupation: ["Military Leader", "Politician", "Revolutionary", "Marshal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Ye_Jianying.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYe_Jianying.jpg"
+imageCredit: "解放军画报 刘峰, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ye_Jianying"
 lastUpdated: "2026-01-07"

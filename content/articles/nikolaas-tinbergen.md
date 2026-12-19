@@ -5,7 +5,9 @@ birth: "1907-04-15"
 death: "1988-12-21"
 nationality: "Dutch-British"
 occupation: ["Ethologist", "Ornithologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/89/1978_Medizin_26._Juni_bis_30._Juni%3B_Diskussionen-_Nikolaas_Tinbergen_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._111242d.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File:1978_Medizin_26._Juni_bis_30._Juni%3B_Diskussionen-_Nikolaas_Tinbergen_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._111242d.jpeg"
+imageCredit: "Willy Pragher, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nikolaas_Tinbergen"
 lastUpdated: "2026-02-21"

@@ -5,6 +5,8 @@ death: "2023-12-21"
 nationality: "American"
 occupation: ["Economist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Robert_Solow_by_Olaf_Storbeck_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_Solow_by_Olaf_Storbeck_(cropped).jpg"
+imageCredit: "Olaf Storbeck from Düsseldorf, Deutschland, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Solow"
 lastUpdated: "2026-03-12"

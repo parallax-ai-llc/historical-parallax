@@ -6,6 +6,8 @@ death: "1908-08-25"
 nationality: "France"
 occupation: ["Physicist", "Engineer", "Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Portrait_of_Antoine-Henri_Becquerel.jpg/800px-Portrait_of_Antoine-Henri_Becquerel.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_Antoine-Henri_Becquerel.jpg"
+imageCredit: "Paul Nadar, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henri_Becquerel"
 lastUpdated: "2025-12-28"

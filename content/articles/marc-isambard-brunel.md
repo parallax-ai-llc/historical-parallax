@@ -5,7 +5,9 @@ birth: "1769-04-25"
 death: "1849-12-12"
 nationality: "French-British"
 occupation: ["Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d8/Sir_Marc_Isambard_Brunel_by_James_Northcote.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sir_Marc_Isambard_Brunel_by_James_Northcote.jpg"
+imageCredit: "James Northcote, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marc_Isambard_Brunel"
 lastUpdated: "2026-02-26"

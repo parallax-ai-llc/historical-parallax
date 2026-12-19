@@ -6,6 +6,8 @@ death: "1882-04-03"
 nationality: "United States"
 occupation: ["Outlaw", "Bank Robber"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Jesse_James_NYPost.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJesse_James_NYPost.jpg"
+imageCredit: "Photographer unknown. Scan by LoC., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jesse_James"
 lastUpdated: "2026-02-21"

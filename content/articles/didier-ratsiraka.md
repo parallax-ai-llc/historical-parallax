@@ -5,7 +5,9 @@ birth: "1936-11-04"
 death: "2021-03-28"
 nationality: "Madagascar"
 occupation: ["Dictator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Didier_Ratsiraka_1997.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Didier_Ratsiraka_1997.jpg"
+imageCredit: "Benoît Bourgeois / European Commission, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Didier_Ratsiraka"
 lastUpdated: "2026-02-26"

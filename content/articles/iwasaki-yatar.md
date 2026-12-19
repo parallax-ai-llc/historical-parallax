@@ -7,6 +7,8 @@ death: "1885-02-07"
 nationality: "Japan"
 occupation: ["Industrialist", "Financier", "Business Magnate", "Shipping Entrepreneur"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Yataro_Iwasaki_Portrait_Closeup_1874.png/800px-Yataro_Iwasaki_Portrait_Closeup_1874.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYataro_Iwasaki_Portrait_Closeup_1874.png"
+imageCredit: "Unknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Iwasaki_Yatar%C5%8D"
 lastUpdated: "2026-01-08"

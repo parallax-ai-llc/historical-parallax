@@ -6,6 +6,9 @@ occupation: ["Chef", "Restaurateur", "Culinary Writer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Auguste_Escoffier"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/92/Auguste_Escoffier_01.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Auguste_Escoffier_01.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 ---
 
 ## Summary

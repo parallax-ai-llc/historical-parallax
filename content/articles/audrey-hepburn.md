@@ -6,6 +6,8 @@ death: "1993-01-20"
 nationality: "Belgium"
 occupation: ["Actress", "Humanitarian", "Dancer", "Model"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/35/Audrey_Hepburn_1956.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAudrey_Hepburn_1956.jpg"
+imageCredit: "Paramount-photo by Bud Fraker, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Audrey_Hepburn"
 lastUpdated: "2025-12-31"

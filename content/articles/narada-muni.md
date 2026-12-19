@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "Indian"
 occupation: ["Sage", "Musician", "Storyteller"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c0/Narad_-_Vintage_Print.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Narad_-_Vintage_Print.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Narada_Muni"
 lastUpdated: "2026-02-26"

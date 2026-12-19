@@ -5,7 +5,9 @@ birth: "1905-01-07"
 death: "1962-09-05"
 nationality: "Indonesia"
 occupation: ["Islamic Political Leader", "Revolutionary", "Imam", "Educator"]
-image: "https://commons.wikimedia.org/wiki/File:Kartosuwirjo_17_August_1950_KR.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Kartosuwirjo_17_August_1950_KR.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kartosuwirjo_17_August_1950_KR.jpg"
+imageCredit: "Uncredited, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sekarmadji_Maridjan_Kartosoewirjo"
 lastUpdated: "2025-01-15"

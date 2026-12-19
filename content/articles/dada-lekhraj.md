@@ -6,6 +6,8 @@ death: "1969-01-18"
 nationality: "Indian"
 occupation: ["Religious Founder"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Lekhraj_Kripalani.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALekhraj_Kripalani.jpg"
+imageCredit: "BKWSU, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dada_Lekhraj"
 lastUpdated: "2026-02-21"

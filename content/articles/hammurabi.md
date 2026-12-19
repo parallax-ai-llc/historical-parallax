@@ -6,6 +6,8 @@ death: "1750-01-01"
 nationality: "Babylon"
 occupation: ["King", "Lawgiver", "Military Leader", "Administrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/P1050763_Louvre_code_Hammurabi_face_rwk.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AP1050763_Louvre_code_Hammurabi_face_rwk.JPG"
+imageCredit: "Mbzt, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hammurabi"
 lastUpdated: "2025-12-20"

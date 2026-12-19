@@ -6,6 +6,8 @@ death: "1839-07-01"
 nationality: "Ottoman Empire"
 occupation: ["Sultan", "Military Reformer", "Statesman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/89/Mahmud_II.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMahmud_II.jpg"
+imageCredit: "Henry Guillaume Schlesinger, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mahmud_II"
 lastUpdated: "2025-12-21"

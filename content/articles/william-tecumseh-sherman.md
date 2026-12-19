@@ -6,6 +6,8 @@ death: "1891-02-14"
 nationality: "United States"
 occupation: ["Military General", "Author", "Educator", "Administrator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/19/William-Tecumseh-Sherman.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AWilliam-Tecumseh-Sherman.jpg"
+imageCredit: "Mathew Brady (1823–1896), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/William_Tecumseh_Sherman"
 lastUpdated: "2025-12-27"

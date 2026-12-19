@@ -5,7 +5,9 @@ birth: "1789-03-16"
 death: "1854-07-06"
 nationality: "German"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Georg_Simon_Ohm_%281789-1854%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Georg_Simon_Ohm_(1789-1854).jpg"
+imageCredit: "Original: unknown, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Georg_Ohm"
 lastUpdated: "2026-02-26"

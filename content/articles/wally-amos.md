@@ -6,6 +6,8 @@ death: "2024-08-13"
 nationality: "American"
 occupation: ["Entrepreneur", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/Wally_Amos_2007_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Wally_Amos_2007_(cropped).jpg"
+imageCredit: "Tech. Sgt. Shane A. Cuomo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wally_Amos"
 lastUpdated: "2026-02-21"

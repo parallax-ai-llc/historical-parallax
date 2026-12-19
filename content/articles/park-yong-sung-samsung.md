@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korea"
 occupation: ["Corrupt Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/de/Lee_Jae-yong_in_2016.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALee_Jae-yong_in_2016.jpg"
+imageCredit: "KBS, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Park_Yong-sung_Samsung"
 lastUpdated: "2026-02-26"

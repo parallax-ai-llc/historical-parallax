@@ -6,6 +6,8 @@ death: "1408-06-27"
 nationality: "Korea"
 occupation: ["Military Commander", "King", "Dynasty Founder", "Statesman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/King_Taejo_Yi_02.jpg/800px-King_Taejo_Yi_02.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKing_Taejo_Yi_02.jpg"
+imageCredit: "Jo Jung-muk(?-?), Pak Gijun(?-?), Baek Eunbae(1820-?), Yu Suk(1827-1873), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Taejo_of_Joseon"
 lastUpdated: "2025-12-31"

@@ -6,6 +6,9 @@ occupation: ["Anime Director", "Animator", "Screenwriter"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hideaki_Anno"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/91/Godzilla_Resurgence_World_Premiere_Red_Carpet-_Anno_Hideaki_%2828526527191%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Godzilla_Resurgence_World_Premiere_Red_Carpet-_Anno_Hideaki_(28526527191).jpg"
+imageCredit: "Dick Thomas Johnson from Tokyo, Japan54e589ydruioxdhkkcxxbmm nm m, CC BY 2.0"
 ---
 
 ## Summary

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Indian-American"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Jay_Chaudhry.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJay_Chaudhry.png"
+imageCredit: "BluBayou, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jay_Chaudhry"
 lastUpdated: "2026-02-21"

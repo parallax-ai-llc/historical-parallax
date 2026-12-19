@@ -5,7 +5,9 @@ birth: "1927-11-30"
 death: "2003-08-08"
 nationality: "American"
 occupation: ["Geneticist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Martha_Chase.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Martha_Chase.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Martha_Chase"
 lastUpdated: "2026-02-21"

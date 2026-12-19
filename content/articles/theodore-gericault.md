@@ -6,6 +6,8 @@ death: "1824-01-26"
 nationality: "French"
 occupation: ["Painter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/9b/Horace_Vernet%2C_Jean-Louis-Andr%C3%A9-Th%C3%A9odore_Gericault%2C_probably_1822_or_1823%2C_1998.84%2C_MET.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHorace_Vernet%2C_Jean-Louis-Andr%C3%A9-Th%C3%A9odore_Gericault%2C_probably_1822_or_1823%2C_1998.84%2C_MET.jpg"
+imageCredit: "Horace Vernet, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theodore_Gericault"
 lastUpdated: "2026-02-21"

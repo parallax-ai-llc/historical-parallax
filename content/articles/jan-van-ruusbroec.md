@@ -5,7 +5,9 @@ birth: "1293-01-01"
 death: "1381-12-02"
 nationality: "Flemish"
 occupation: ["Mystic", "Priest", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bc/Jan_Van_Ruysbroeck.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jan_Van_Ruysbroeck.jpg"
+imageCredit: "The original uploader was Polylerus at English Wikipedia., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jan_van_Ruusbroec"
 lastUpdated: "2026-02-21"

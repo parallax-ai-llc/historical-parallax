@@ -6,6 +6,8 @@ death: "1801-12-27"
 nationality: "Russia"
 occupation: ["Serial Killer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Darya_Nikolayevna_Saltykova_-_GRpergament.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADarya_Nikolayevna_Saltykova_-_GRpergament.jpg"
+imageCredit: "П. В. Курдюмов, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daria_Nikolayevna_Saltykova"
 lastUpdated: "2026-02-26"

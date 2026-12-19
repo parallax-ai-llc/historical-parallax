@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Murderer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Tributes_to_Nicola_Hughes_%26_Fiona_Bone_-_geograph.org.uk_-_3141738.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATributes_to_Nicola_Hughes_%26_Fiona_Bone_-_geograph.org.uk_-_3141738.jpg"
+imageCredit: "Gerald England, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dale_Cregan"
 lastUpdated: "2026-02-26"

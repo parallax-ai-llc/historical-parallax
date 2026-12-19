@@ -5,7 +5,9 @@ birth: "1942-12-06"
 death: "Unknown"
 nationality: "Austrian"
 occupation: ["Novelist", "Playwright"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Peter-handke.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Peter-handke.jpg"
+imageCredit: "\"Wild + Team Agentur - UNI Salzburg\", CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_Handke"
 lastUpdated: "2026-02-21"

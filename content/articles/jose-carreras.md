@@ -6,6 +6,9 @@ occupation: ["Opera Singer", "Tenor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jos%C3%A9_Carreras"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9d/27.02.1972._Don_Carlos_avec_Jos%C3%A9_Carreras._%281972%29_-_53Fi4217_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:27.02.1972._Don_Carlos_avec_Jos%C3%A9_Carreras._(1972)_-_53Fi4217_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 4.0"
 ---
 
 ## Summary

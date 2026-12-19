@@ -6,6 +6,9 @@ occupation: ["Baseball Player", "Pitcher", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paul_Skenes"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Paul_Skenes_Pitching_2026.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Paul_Skenes_Pitching_2026.jpg"
+imageCredit: "Yeroc3103, CC BY 4.0"
 ---
 
 ## Summary

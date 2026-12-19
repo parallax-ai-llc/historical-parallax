@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/St_Valentine%27s_Day_Massacre_-_view_from_above.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASt_Valentine's_Day_Massacre_-_view_from_above.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Saint_Valentines_Day_Massacre"
 lastUpdated: "2026-02-26"

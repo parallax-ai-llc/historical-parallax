@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Myanmar"
 occupation: ["Drug Lord"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c9/Myint_Swe_-_02_%2813-12-2018%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMyint_Swe_-_02_(13-12-2018).jpg"
+imageCredit: "Presidency of India, GODL-India"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kyaw_Myint"
 lastUpdated: "2026-02-26"

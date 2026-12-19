@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Media Mogul"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Ted_Turner_at_the_LBJ_Foundation_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATed_Turner_at_the_LBJ_Foundation_(cropped).jpg"
+imageCredit: "LBJ Library from Austin, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ted_Turner"
 lastUpdated: "2026-02-21"

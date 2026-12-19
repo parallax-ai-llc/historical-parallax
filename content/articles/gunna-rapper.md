@@ -4,6 +4,8 @@ birth: "1993-06-14"
 nationality: "American"
 occupation: ["Rapper", "Singer", "Songwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Gunna_June_2025.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gunna_June_2025.png"
+imageCredit: "HOTSPOTATL, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gunna_(rapper)"
 lastUpdated: "2026-03-12"

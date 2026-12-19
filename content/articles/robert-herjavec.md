@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Croatian-Canadian"
 occupation: ["Entrepreneur", "Investor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/RobertHerjavec2023.jpg/3840px-RobertHerjavec2023.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobertHerjavec2023.jpg"
+imageCredit: "Philip Romano, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Herjavec"
 lastUpdated: "2026-02-21"

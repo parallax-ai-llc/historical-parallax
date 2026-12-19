@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Poet", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Sv%C4%9Bt_knihy_2011_-_Ko_Un.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASv%C4%9Bt_knihy_2011_-_Ko_Un.jpg"
+imageCredit: "Matěj Baťha, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ko_Eun"
 lastUpdated: "2026-02-21"

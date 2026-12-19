@@ -5,7 +5,9 @@ birth: "1940-12-21"
 death: "N/A"
 nationality: "American"
 occupation: ["Priest", "Theologian", "Author"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6f/Matthew_Fox_actor_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Matthew_Fox_actor_(cropped).jpg"
+imageCredit: "anna Hanks from Austin, Texas, USA, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Matthew_Fox"
 lastUpdated: "2026-02-21"

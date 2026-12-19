@@ -6,6 +6,8 @@ death: "1884-12-02"
 nationality: "Tanzania"
 occupation: ["Warlord", "Slave Trader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a0/Map_of_Unyamwezi_c_1880s.jpeg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMap_of_Unyamwezi_c_1880s.jpeg"
+imageCredit: "Mnazini, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mirambo"
 lastUpdated: "2026-02-26"

@@ -5,6 +5,8 @@ birth: "1931-08-08"
 nationality: "England"
 occupation: ["Mathematical Physicist", "Mathematician", "Philosopher of Science"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/81/Roger_Penrose_at_Festival_della_Scienza_Oct_29_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARoger_Penrose_at_Festival_della_Scienza_Oct_29_2011.jpg"
+imageCredit: "Cirone-Musi, Festival della Scienza, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Roger_Penrose"
 lastUpdated: "2025-12-28"

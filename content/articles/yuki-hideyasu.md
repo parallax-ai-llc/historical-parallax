@@ -6,6 +6,8 @@ death: "1607-06-02"
 nationality: "Japan"
 occupation: ["Daimyo", "Military Commander", "Samurai"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Yuki_Hideyasu.jpg/800px-Yuki_Hideyasu.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYuki_Hideyasu.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Y%C5%ABki_Hideyasu"
 lastUpdated: "2026-01-08"

@@ -5,7 +5,9 @@ birth: "1952-03-10"
 death: "2018-02-14"
 nationality: "Zimbabwe"
 occupation: ["Opposition Leader"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Morgan_Tsvangirai_2009.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Morgan_Tsvangirai_2009.png"
+imageCredit: "Christian Lambiotte (photographer), CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Morgan_Tsvangirai"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,9 @@ occupation: ["Baseball Player", "Outfielder", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yordan_Alvarez"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Yordan_Alvarez_%2848784546838%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Yordan_Alvarez_(48784546838)_(cropped).jpg"
+imageCredit: "Flickr user thatlostdog--, CC BY 2.0"
 ---
 
 ## Summary

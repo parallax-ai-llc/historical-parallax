@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "South Korean"
 occupation: ["Athlete", "Olympic Champion", "Short Track Speed Skater"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/15/Korea_Park_Seunghi_Gold_Sochi_ShortTrack_1000m_08.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKorea_Park_Seunghi_Gold_Sochi_ShortTrack_1000m_08.jpg"
+imageCredit: "Korea.net / Korean Culture and Information Service (Korean Olympic Committee), CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Park_Seung-hi"
 lastUpdated: "2026-02-26"

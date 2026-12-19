@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Philippines"
 occupation: ["Controversial Official"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/14/Harry_Roque_in_2017_-_2017111-ph01-ALCAIN-1_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHarry_Roque_in_2017_-_2017111-ph01-ALCAIN-1_(cropped).jpg"
+imageCredit: "Albert Alcain, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Duterte_Harry_Roque"
 lastUpdated: "2026-02-26"

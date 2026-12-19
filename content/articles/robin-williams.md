@@ -4,6 +4,8 @@ birth: "1951-07-21"
 nationality: "American"
 occupation: ["Comedian", "Actor", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/Robin_Williams_1996_%28cropped%29_2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobin_Williams_1996_(cropped)_2.jpg"
+imageCredit: "Kingkongphoto &amp; www.celebrity-photos.com from Laurel, Maryland, USA, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robin_Williams"
 lastUpdated: "2026-03-12"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Electronics engineer", "Semiconductor executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/69/Choi_Ji-Sung_from_acrofan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChoi_Ji-Sung_from_acrofan.jpg"
+imageCredit: "acrofan.com, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Choi_Gee-sung"
 lastUpdated: "2026-02-21"

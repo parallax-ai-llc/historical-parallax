@@ -5,7 +5,9 @@ birth: "1965-05-02"
 death: "Unknown"
 nationality: "Ukraine"
 occupation: ["Oligarch"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Dmytro_Firtash_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dmytro_Firtash_(cropped).jpg"
+imageCredit: "Authorized Ukrainian TV channel «Inter» Youtube stream, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dmytro_Firtash"
 lastUpdated: "2026-02-26"

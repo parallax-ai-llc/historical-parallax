@@ -6,6 +6,8 @@ death: "1875-08-16"
 nationality: "American"
 occupation: ["Evangelist", "Theologian", "Educator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Charles_g_finney.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_g_finney.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Finney"
 lastUpdated: "2026-02-21"

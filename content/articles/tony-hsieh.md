@@ -5,7 +5,9 @@ birth: "1973-12-12"
 death: "2020-11-27"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Tony_hsieh.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Tony_hsieh.jpg"
+imageCredit: "Delivering Happiness Book, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tony_Hsieh"
 lastUpdated: "2026-02-21"

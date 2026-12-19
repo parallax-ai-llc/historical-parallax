@@ -6,6 +6,8 @@ death: "-0931-01-01"
 nationality: "Israelite"
 occupation: ["King", "Wisdom Teacher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/65/Simeon_Solomon%2C_King_Solomon%2C_1872_or_1874%2C_NGA_76152_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Simeon_Solomon%2C_King_Solomon%2C_1872_or_1874%2C_NGA_76152_(cropped).jpg"
+imageCredit: "Simeon Solomon, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/King_Solomon"
 lastUpdated: "2026-02-21"

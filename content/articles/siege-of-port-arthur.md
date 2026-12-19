@@ -6,6 +6,8 @@ death: "1905-01-02"
 nationality: "China"
 occupation: ["Historical Event", "Siege", "Russo-Japanese War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ac/RusShellJapLine1905.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARusShellJapLine1905.jpg"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Siege_of_Port_Arthur"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,9 @@ occupation: ["Singer", "Songwriter", "Musician"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Raye_(singer)"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/12/Raye8888.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Raye8888.jpg"
+imageCredit: "Genesis7777777, CC0"
 ---
 
 ## Summary

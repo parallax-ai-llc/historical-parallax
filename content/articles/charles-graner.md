@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/28/CharlesGraner2003.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACharlesGraner2003.jpg"
+imageCredit: "Prepared by an officer or employee of the United States Government as part of that person’s official duties under the te, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Graner"
 lastUpdated: "2026-02-26"

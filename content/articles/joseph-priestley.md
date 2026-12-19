@@ -6,6 +6,8 @@ death: "1804-02-06"
 nationality: "England"
 occupation: ["Natural Philosopher", "Chemist", "Theologian", "Educator", "Political Theorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Joseph_Priestley.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJoseph_Priestley.jpg"
+imageCredit: "Unknown authorUnknown author, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joseph_Priestley"
 lastUpdated: "2025-12-28"

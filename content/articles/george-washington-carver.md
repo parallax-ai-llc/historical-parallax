@@ -5,7 +5,9 @@ birth: "1864-01-01"
 death: "1943-01-05"
 nationality: "American"
 occupation: ["Agricultural Scientist", "Botanist", "Inventor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d0/George_Washington_Carver_c1910_-_Restoration.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:George_Washington_Carver_c1910_-_Restoration.jpg"
+imageCredit: "Adam Cuerden, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Washington_Carver"
 lastUpdated: "2026-02-21"

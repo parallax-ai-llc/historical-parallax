@@ -5,7 +5,9 @@ birth: "1974-10-02"
 death: "Unknown"
 nationality: "Danish"
 occupation: ["Architect"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Bjarke_Ingels_in_Frankfurt.20150617.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bjarke_Ingels_in_Frankfurt.20150617.jpg"
+imageCredit: "Epizentrum, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bjarke_Ingels"
 lastUpdated: "2026-02-21"

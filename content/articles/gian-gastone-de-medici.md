@@ -5,7 +5,9 @@ birth: "1671-05-24"
 death: "1737-07-09"
 nationality: "Italy"
 occupation: ["Historical Criminal", "Corrupt Ruler"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Richter%2C_Franz_Ferdinand_-_Official_portrait_of_Gian_Gastone_de%27_Medici_in_grand_ducal_robes.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Richter%2C_Franz_Ferdinand_-_Official_portrait_of_Gian_Gastone_de'_Medici_in_grand_ducal_robes.jpg"
+imageCredit: "Kaho Mitsuki, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gian_Gastone_de'_Medici"
 lastUpdated: "2026-02-26"

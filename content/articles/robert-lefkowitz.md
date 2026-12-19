@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Physician", "Biochemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Robert_Lefkowitz_2_2012.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ARobert_Lefkowitz_2_2012.jpg"
+imageCredit: "Bengt Nyman, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Lefkowitz"
 lastUpdated: "2026-02-21"

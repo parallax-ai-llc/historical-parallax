@@ -5,7 +5,9 @@ birth: "1905-11-14"
 death: "1968-01-02"
 nationality: "Indonesia"
 occupation: ["Writer", "Journalist", "Historian", "Poet", "Playwright", "Editor"]
-image: "https://en.wikipedia.org/wiki/Sanusi_Pane#/media/File:Sanusi_Pane_Kesusastraan_Modern_Indonesia_p12.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/Sanusi_Pane_Kesusastraan_Modern_Indonesia_p12.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sanusi_Pane_Kesusastraan_Modern_Indonesia_p12.jpg"
+imageCredit: "Ministry of Education (Kempen), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sanusi_Pane"
 lastUpdated: "2026-01-15"

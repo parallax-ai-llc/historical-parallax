@@ -6,6 +6,8 @@ death: "1980-06-18"
 nationality: "Polish"
 occupation: ["Mathematician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/92/Kazimierz_Kuratowski_Polish_scientist.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKazimierz_Kuratowski_Polish_scientist.jpg"
+imageCredit: "Unknown photographer, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kazimierz_Kuratowski"
 lastUpdated: "2026-02-21"

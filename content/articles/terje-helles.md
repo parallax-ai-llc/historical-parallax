@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Norway"
 occupation: ["Serial Rapist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/54/Terje_Eide_Recalibrate_pic2_1080px140ppi.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATerje_Eide_Recalibrate_pic2_1080px140ppi.jpg"
+imageCredit: "Ellen Ringstad, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Terje_Helles%C3%B8"
 lastUpdated: "2026-02-26"

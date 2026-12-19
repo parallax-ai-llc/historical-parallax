@@ -6,6 +6,8 @@ death: "1970-02-25"
 nationality: "United States"
 occupation: ["Painter", "Artist", "Abstract Expressionist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/40/Mark_Rothko.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mark_Rothko.jpg"
+imageCredit: "Pocheco, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mark_Rothko"
 lastUpdated: "2025-12-29"

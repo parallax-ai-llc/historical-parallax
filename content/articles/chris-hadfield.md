@@ -6,6 +6,8 @@ death: "living"
 nationality: "Canadian"
 occupation: ["Astronaut", "Pilot", "Author"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Chris_Hadfield_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AChris_Hadfield_2011.jpg"
+imageCredit: "Robert Markowitz, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chris_Hadfield"
 lastUpdated: "2026-02-21"

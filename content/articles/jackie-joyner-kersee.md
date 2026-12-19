@@ -5,7 +5,9 @@ birth: "1962-03-03"
 death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Olympic Champion", "Heptathlete"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Jackie_Joyner-Kersee_Eugene_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Jackie_Joyner-Kersee_Eugene_2014.jpg"
+imageCredit: "Erik van Leeuwen, attribution: Erik van Leeuwд . en (bron: Wikipedia)., GFDL"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jackie_Joyner-Kersee"
 lastUpdated: "2026-02-26"

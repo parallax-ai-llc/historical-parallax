@@ -5,7 +5,9 @@ birth: "1956-09-22"
 death: "Unknown"
 nationality: "Angola"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d0/Manuel_Vicente_2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Manuel_Vicente_2014.jpg"
+imageCredit: "Office of the White House (Amanda Lucidon), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Manuel_Vicente"
 lastUpdated: "2026-02-26"

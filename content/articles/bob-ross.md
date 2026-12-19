@@ -6,6 +6,9 @@ occupation: ["Painter", "Television Host"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bob_Ross"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/87/Bob_Ross_publicity_photo_%28c._1982%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Bob_Ross_publicity_photo_(c._1982)_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 ---
 
 ## Summary

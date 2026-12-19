@@ -6,6 +6,8 @@ death: "1971-04-21"
 nationality: "Haiti"
 occupation: ["Dictator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c6/Fran%C3%A7ois_Duvalier_Presidential_Portrait_%281957%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AFran%C3%A7ois_Duvalier_Presidential_Portrait_(1957).png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Papa_Doc"
 lastUpdated: "2026-02-26"

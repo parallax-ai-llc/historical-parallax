@@ -5,7 +5,9 @@ birth: "1918-03-03"
 death: "1918-03-03"
 nationality: "Russia"
 occupation: ["Historical Event", "Treaty", "Diplomacy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Traktat_brzeski_1918.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Traktat_brzeski_1918.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treaty_of_Brest-Litovsk"
 lastUpdated: "2026-02-21"

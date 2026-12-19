@@ -6,6 +6,8 @@ death: "1931-08-04"
 nationality: "American"
 occupation: ["Surgeon"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Daniel_Hale_Williams.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADaniel_Hale_Williams.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Daniel_Hale_Williams"
 lastUpdated: "2026-02-21"

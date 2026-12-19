@@ -4,7 +4,9 @@ name: "Chou Tzu-yu (Zhou Ziyu)"
 birth: "1999-06-14"
 nationality: "Taiwan"
 occupation: ["Singer", "Dancer", "Model", "Brand Ambassador"]
-image: "https://commons.wikimedia.org/wiki/Category:Tzuyu"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/19/Twice_in_Seattle_2026_-_TWICE._Tzuyu_%2855045325500%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Twice_in_Seattle_2026_-_TWICE._Tzuyu_(55045325500)_(cropped).jpg"
+imageCredit: "David Lee from Redmond, WA, USA, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tzuyu"
 lastUpdated: "2026-01-08"

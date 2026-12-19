@@ -6,6 +6,8 @@ death: "N/A"
 nationality: "American"
 occupation: ["Scholar", "Educator"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d9/Hamza_Yusuf_%282025%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHamza_Yusuf_(2025).png"
+imageCredit: "Unknown authorUnknown author, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hamza_Yusuf_Hanson"
 lastUpdated: "2026-02-21"

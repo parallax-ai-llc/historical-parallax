@@ -5,6 +5,8 @@ birth: "1956-07-09"
 nationality: "United States"
 occupation: ["Actor", "Producer", "Director", "Screenwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/Tom_Hanks_TIFF_2019.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ATom_Hanks_TIFF_2019.jpg"
+imageCredit: "John Bauld from Toronto, Canada, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tom_Hanks"
 lastUpdated: "2025-12-31"

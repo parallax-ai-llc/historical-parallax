@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Ivory Coast"
 occupation: ["Militia Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Mohini_01.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMohini_01.JPG"
+imageCredit: "Nomu420, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Bl%C3%A9_Goud%C3%A9"
 lastUpdated: "2026-02-26"

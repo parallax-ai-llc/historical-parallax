@@ -5,7 +5,9 @@ birth: "1377-04-15"
 death: "1446-04-15"
 nationality: "Italian"
 occupation: ["Architect", "Engineer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/72/Masaccio%2C_cappella_brancacci%2C_san_pietro_in_cattedra._ritratto_di_filippo_brunelleschi-184.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Masaccio%2C_cappella_brancacci%2C_san_pietro_in_cattedra._ritratto_di_filippo_brunelleschi-184.jpg"
+imageCredit: "scan uploaded by Sailko, cropped by MenkinAlRire, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Filippo_Brunelleschi"
 lastUpdated: "2026-02-21"

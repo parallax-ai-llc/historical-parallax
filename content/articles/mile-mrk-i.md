@@ -6,6 +6,8 @@ death: "2015-08-16"
 nationality: "Serbia"
 occupation: ["War Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Accused_Mile_Mrk%C5%A1i%C4%87.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAccused_Mile_Mrk%C5%A1i%C4%87.jpg"
+imageCredit: "ICTY staff, Attribution"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mile_Mrk%C5%A1i%C4%87"
 lastUpdated: "2026-02-26"

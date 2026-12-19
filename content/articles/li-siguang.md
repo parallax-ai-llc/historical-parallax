@@ -6,6 +6,8 @@ death: "1971-04-29"
 nationality: "Chinese"
 occupation: ["Geologist", "Geomechanist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Li_Siguang.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALi_Siguang.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Li_Siguang"
 lastUpdated: "2026-02-21"

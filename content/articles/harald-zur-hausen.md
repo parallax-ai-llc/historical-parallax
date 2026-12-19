@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "German"
 occupation: ["Virologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/99/Harald_zur_Hausen_03.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHarald_zur_Hausen_03.jpg"
+imageCredit: "Kuebi = Armin Kuebelbeck, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Harald_zur_Hausen"
 lastUpdated: "2026-02-26"

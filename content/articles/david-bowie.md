@@ -6,6 +6,8 @@ death: "2016-01-10"
 nationality: "England"
 occupation: ["Musician", "Singer-Songwriter", "Actor", "Record Producer", "Visual Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADavid-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg"
+imageCredit: "Adam Bielawski, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/David_Bowie"
 lastUpdated: "2025-12-31"

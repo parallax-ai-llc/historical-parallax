@@ -5,6 +5,8 @@ birth: "1977-12-21"
 nationality: "France"
 occupation: ["Politician", "Investment Banker", "Civil Servant", "President of France"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Emmanuel_Macron_in_2019.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEmmanuel_Macron_in_2019.jpg"
+imageCredit: "The White House from Washington, DC, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emmanuel_Macron"
 lastUpdated: "2026-12-19"

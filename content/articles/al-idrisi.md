@@ -6,6 +6,8 @@ death: "1165-01-01"
 nationality: "Arab-Sicilian"
 occupation: ["Geographer", "Cartographer", "Botanist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d8/Estatua_de_Al-Idrisi_bajo_el_baluarte_de_los_Mallorquines%2C_Ceuta_%285%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEstatua_de_Al-Idrisi_bajo_el_baluarte_de_los_Mallorquines%2C_Ceuta_(5).jpg"
+imageCredit: "Estatua_de_Al-Idrisi_bajo_el_baluarte_de_los_Mallorquines,_Ceuta_(3).jpg: Mario Sánchez Bueno derivative work: Ecemaml, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Al-Idrisi"
 lastUpdated: "2026-02-21"

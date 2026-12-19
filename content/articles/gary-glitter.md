@@ -5,7 +5,9 @@ birth: "1944-05-08"
 death: "Unknown"
 nationality: "United Kingdom"
 occupation: ["Child Abuser", "Rapist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Gary_Glitter_TopPop_1974_5_%283x4_cropped%29.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Gary_Glitter_TopPop_1974_5_(3x4_cropped).png"
+imageCredit: "AVRO, CC BY-SA 3.0 nl"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gary_Glitter"
 lastUpdated: "2026-02-26"

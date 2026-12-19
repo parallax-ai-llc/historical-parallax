@@ -8,6 +8,9 @@ occupation: ["Basketball Player", "Athlete", "Center"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nikola_Joki%C4%87"
 lastUpdated: "2026-12-19"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Nikola_Jokic_free_throw_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nikola_Jokic_free_throw_(cropped).jpg"
+imageCredit: "All-Pro Reels, CC BY-SA 2.0"
 ---
 
 ## Summary

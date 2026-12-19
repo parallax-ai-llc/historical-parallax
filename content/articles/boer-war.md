@@ -5,7 +5,9 @@ birth: "1899-10-11"
 death: "1902-05-31"
 nationality: "South Africa"
 occupation: ["Historical Event", "War", "Colonial War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/85/Second_Boer_War_Collage.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Second_Boer_War_Collage.png"
+imageCredit: "The British Army and The Illustrated London News, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Boer_War"
 lastUpdated: "2026-02-21"

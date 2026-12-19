@@ -5,7 +5,9 @@ birth: "1591-08-12"
 death: "1660-03-15"
 nationality: "French"
 occupation: ["Co-Founder", "Saint"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/02/Louise_de_Marillac_Le_Gras._Line_engraving_by_Sisco._Wellcome_L0006155.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Louise_de_Marillac_Le_Gras._Line_engraving_by_Sisco._Wellcome_L0006155.jpg"
+imageCredit: "Louis Hercule Sisco (1778-1861), CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Louise_de_Marillac"
 lastUpdated: "2026-02-21"

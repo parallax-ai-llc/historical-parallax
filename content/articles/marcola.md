@@ -5,7 +5,9 @@ birth: "1968-04-01"
 death: "Unknown"
 nationality: "Brazil"
 occupation: ["Mafia"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Marcola.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Marcola.jpg"
+imageCredit: "Polícia Federal / ABIN / Interpol, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marcola"
 lastUpdated: "2026-02-26"

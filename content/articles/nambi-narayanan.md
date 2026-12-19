@@ -5,7 +5,9 @@ birth: "1941-12-12"
 death: "living"
 nationality: "Indian"
 occupation: ["Aerospace Engineer", "Rocket Scientist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Nambi_Narayanan.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nambi_Narayanan.jpg"
+imageCredit: "Vicharam, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nambi_Narayanan"
 lastUpdated: "2026-02-21"

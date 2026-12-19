@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Mexico"
 occupation: ["Smuggler"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/87/Cora_language.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACora_language.png"
+imageCredit: "user: Noahedits, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/El_Negro_Dur%C3%A1n"
 lastUpdated: "2026-02-26"

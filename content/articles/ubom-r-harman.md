@@ -5,7 +5,9 @@ birth: "1973-01-01"
 death: "Unknown"
 nationality: "Slovakia"
 occupation: ["Mass Murderer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Slovakia_Bratislava_DevinskaNovaVes02_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Slovakia_Bratislava_DevinskaNovaVes02_(cropped).jpg"
+imageCredit: "Voloda, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/%C4%BDubom%C3%ADr_Harman"
 lastUpdated: "2026-02-26"

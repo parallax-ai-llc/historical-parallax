@@ -5,7 +5,9 @@ birth: "-164-01-01"
 death: "-113-01-01"
 nationality: "Chinese"
 occupation: ["Explorer", "Diplomat"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/38/ZhangQianTravels.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:ZhangQianTravels.jpg"
+imageCredit: "PHG, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhang_Qian"
 lastUpdated: "2026-02-21"

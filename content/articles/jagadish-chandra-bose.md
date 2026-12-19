@@ -6,6 +6,8 @@ death: "1937-11-23"
 nationality: "Indian"
 occupation: ["Physicist", "Biologist", "Biophysicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/56/J.C.Bose.JPG"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJ.C.Bose.JPG"
+imageCredit: "The Birth Centenary Committee, printed by P.C. Ray, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jagadish_Chandra_Bose"
 lastUpdated: "2026-02-21"

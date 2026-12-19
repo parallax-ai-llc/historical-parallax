@@ -5,7 +5,9 @@ birth: "1954-01-08"
 death: "Unknown"
 nationality: "Serbia"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Dragan_Vasiljkovi%C4%87_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Dragan_Vasiljkovi%C4%87_(cropped).jpg"
+imageCredit: "Medija centar Beograd, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dragan_Vasiljkovi%C4%87"
 lastUpdated: "2026-02-26"

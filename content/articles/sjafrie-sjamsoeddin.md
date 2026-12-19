@@ -5,7 +5,9 @@ birth: "1945-01-01"
 death: "Unknown"
 nationality: "Indonesia"
 occupation: ["Military Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d3/Sjafrie_Sjamsoeddin_2025_Portrait.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sjafrie_Sjamsoeddin_2025_Portrait.png"
+imageCredit: "Indonesian Ministry of Defence (Kemhan), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sjafrie_Sjamsoeddin"
 lastUpdated: "2026-02-26"

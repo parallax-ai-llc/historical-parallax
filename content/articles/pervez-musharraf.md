@@ -6,6 +6,8 @@ death: "2023-02-05"
 nationality: "Pakistan"
 occupation: ["Military Leader", "President", "Chief of Army Staff"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/91/Pervez_Musharraf_2004.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APervez_Musharraf_2004.jpg"
+imageCredit: "Antônio Cruz/ABr, CC BY 3.0 br"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pervez_Musharraf"
 lastUpdated: "2025-12-20"

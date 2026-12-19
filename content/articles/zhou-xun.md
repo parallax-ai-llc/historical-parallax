@@ -6,6 +6,9 @@ occupation: ["Actress", "Singer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhou_Xun"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/78/Zhou_Xun_at_2026_Busan_International_Film_Festival.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Zhou_Xun_at_2026_Busan_International_Film_Festival.jpg"
+imageCredit: "Arielaortizb, CC BY-SA 4.0"
 ---
 
 ## Summary

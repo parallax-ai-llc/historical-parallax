@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Australian"
 occupation: ["Athlete", "Olympic Champion", "Swimmer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Dawn_Fraser.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ADawn_Fraser.jpg"
+imageCredit: "Eva Rinaldi, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dawn_Fraser"
 lastUpdated: "2026-02-26"

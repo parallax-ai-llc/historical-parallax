@@ -6,6 +6,9 @@ occupation: ["American Football Player", "Quarterback", "Athlete"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Patrick_Mahomes"
 lastUpdated: "2026-09-14"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/92/Patrick_Mahomes_%2851615475056%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Patrick_Mahomes_(51615475056).jpg"
+imageCredit: "All-Pro Reels from District of Columbia, USA, CC BY-SA 2.0"
 ---
 
 ## Summary

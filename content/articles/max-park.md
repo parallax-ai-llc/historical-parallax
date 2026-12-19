@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Athlete", "Speedcuber"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Max_Park_WR_Average.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMax_Park_WR_Average.jpg"
+imageCredit: "Just a cuber, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Max_Park"
 lastUpdated: "2026-02-26"

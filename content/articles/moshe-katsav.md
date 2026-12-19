@@ -5,7 +5,9 @@ birth: "1945-12-05"
 death: "Unknown"
 nationality: "Israel"
 occupation: ["Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/07/Moshe_Katsav_%2800310100%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Moshe_Katsav_(00310100).jpg"
+imageCredit: "Knesset photographer, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Moshe_Katsav"
 lastUpdated: "2026-02-26"

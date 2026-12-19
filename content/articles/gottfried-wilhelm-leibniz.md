@@ -6,6 +6,8 @@ death: "1716-11-14"
 nationality: "Germany"
 occupation: ["Philosopher", "Mathematician", "Polymath", "Diplomat", "Librarian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Gottfried_Wilhelm_Leibniz%2C_Bernhard_Christoph_Francke.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGottfried_Wilhelm_Leibniz%2C_Bernhard_Christoph_Francke.jpg"
+imageCredit: "Christoph Bernhard Francke, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz"
 lastUpdated: "2025-12-28"

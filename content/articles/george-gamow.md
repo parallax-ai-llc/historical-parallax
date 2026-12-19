@@ -5,7 +5,9 @@ birth: "1904-03-04"
 death: "1968-08-19"
 nationality: "Soviet-American"
 occupation: ["Physicist", "Cosmologist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ed/WMAP_2012.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:WMAP_2012.png"
+imageCredit: "NASA / WMAP Science Team, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Gamow"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "American"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Ginni_Rometty_at_the_Fortune_MPW_Summit_in_2011.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGinni_Rometty_at_the_Fortune_MPW_Summit_in_2011.jpg"
+imageCredit: "Asa Mathat / Fortune Live Media, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ginni_Rometty"
 lastUpdated: "2026-02-21"

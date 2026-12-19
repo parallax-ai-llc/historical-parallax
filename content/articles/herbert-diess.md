@@ -5,7 +5,9 @@ birth: "1958-10-24"
 death: "Unknown"
 nationality: "Austrian"
 occupation: ["Entrepreneur", "Automotive Executive"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c4/Herbert_Diess_at_IAA_2019_IMG_0200.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Herbert_Diess_at_IAA_2019_IMG_0200.jpg"
+imageCredit: "Alexander Migl, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Herbert_Diess"
 lastUpdated: "2026-02-21"

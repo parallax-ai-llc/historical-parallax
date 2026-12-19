@@ -6,6 +6,8 @@ death: "1985-03-28"
 nationality: "Russia"
 occupation: ["Painter", "Stained Glass Artist", "Printmaker", "Theatre Set Designer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Marc_Chagall_1941.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMarc_Chagall_1941.jpg"
+imageCredit: "Carl Van Vechten, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marc_Chagall"
 lastUpdated: "2025-12-29"

@@ -5,7 +5,9 @@ birth: "1970-04-20"
 death: "2020-06-03"
 nationality: "Algeria"
 occupation: ["Terrorist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Abdelmalek_Droukdel_in_2007.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Abdelmalek_Droukdel_in_2007.png"
+imageCredit: "Unknown authorUnknown author, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdelmalek_Droukdel"
 lastUpdated: "2026-02-26"

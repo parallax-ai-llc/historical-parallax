@@ -6,6 +6,8 @@ death: "1926-06-08"
 nationality: "United Kingdom"
 occupation: ["Whistleblower"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/be/Hobhouse2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHobhouse2.jpg"
+imageCredit: "Henry Walter Barnett, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emily_Hobhouse"
 lastUpdated: "2026-02-26"

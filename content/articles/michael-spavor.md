@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Canada"
 occupation: ["Hostage Diplomacy Victim"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/78/Michael-Spavor-2010_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMichael-Spavor-2010_(cropped).jpg"
+imageCredit: "Daehanmindecline, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michael_Spavor"
 lastUpdated: "2026-02-26"

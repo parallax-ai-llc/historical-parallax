@@ -5,7 +5,9 @@ birth: "1952-03-07"
 death: "Unknown"
 nationality: "Antiguan"
 occupation: ["Athlete", "Cricket Player"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Vivian_richards_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Vivian_richards_crop.jpg"
+imageCredit: "Original image by Pamri, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sir_Vivian_Richards"
 lastUpdated: "2026-02-26"

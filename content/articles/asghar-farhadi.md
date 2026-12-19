@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Iranian"
 occupation: ["Film Director", "Screenwriter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/47/Asghar_Farhadi_in_2018-2_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Asghar_Farhadi_in_2018-2_(cropped).jpg"
+imageCredit: "Frankie Fouganthin, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Asghar_Farhadi"
 lastUpdated: "2026-02-21"

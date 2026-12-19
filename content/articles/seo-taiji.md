@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Korean"
 occupation: ["Singer", "Songwriter", "Producer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/81/Seo_Taiji_on_October_20%2C_2014_%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASeo_Taiji_on_October_20%2C_2014_(2).jpg"
+imageCredit: "acrofan.com, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Seo_Taiji"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "United States"
 occupation: ["Insurrectionist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/Jessica_Watkins_Astronaut_portrait_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJessica_Watkins_Astronaut_portrait_(cropped).jpg"
+imageCredit: "Bill Stafford, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jessica_Watkins"
 lastUpdated: "2026-02-26"

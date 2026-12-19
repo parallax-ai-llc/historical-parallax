@@ -5,7 +5,9 @@ birth: "1917-09-14"
 death: "2007-12-31"
 nationality: "Italian-Austrian"
 occupation: ["Designer", "Architect"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Ettore_Sottsass_1969.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ettore_Sottsass_1969.jpg"
+imageCredit: "Giuseppe Pino (Mondadori Publishers), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ettore_Sottsass"
 lastUpdated: "2026-02-21"

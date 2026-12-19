@@ -6,6 +6,8 @@ death: "1723-08-26"
 nationality: "Netherlands"
 occupation: ["Microscopist", "Scientist", "Cloth Merchant", "City Official"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Jan_Verkolje_-_Antonie_van_Leeuwenhoek.jpg/800px-Jan_Verkolje_-_Antonie_van_Leeuwenhoek.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJan_Verkolje_-_Antonie_van_Leeuwenhoek.jpg"
+imageCredit: "Jan Verkolje, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek"
 lastUpdated: "2025-12-28"

@@ -6,6 +6,8 @@ death: "2020-07-06"
 nationality: "Italian"
 occupation: ["Composer", "Conductor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Ennio_Morricone_Cannes_2007.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AEnnio_Morricone_Cannes_2007.jpg"
+imageCredit: "Olivier Strecker, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ennio_Morricone"
 lastUpdated: "2026-02-21"

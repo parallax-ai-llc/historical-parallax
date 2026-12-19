@@ -5,7 +5,9 @@ birth: "1608-04-21"
 death: "1648-10-11"
 nationality: "Japanese"
 occupation: ["Philosopher", "Confucian", "Educator"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Nakae_Toju_portrait.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nakae_Toju_portrait.jpg"
+imageCredit: "photo by Reggaeman, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nakae_Toju"
 lastUpdated: "2026-02-21"

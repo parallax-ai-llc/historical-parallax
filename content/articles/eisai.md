@@ -6,6 +6,8 @@ death: "1215-07-05"
 nationality: "Japanese"
 occupation: ["Zen Master", "Writer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5c/Myoan-Eisai-Kennin-ji-Portrait.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMyoan-Eisai-Kennin-ji-Portrait.png"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eisai"
 lastUpdated: "2026-02-21"

@@ -6,6 +6,8 @@ death: "1926-04-11"
 nationality: "American"
 occupation: ["Botanist", "Horticulturist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/93/Luther_Burbank_cph.3a00184.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALuther_Burbank_cph.3a00184.jpg"
+imageCredit: "Fred Hartsook, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Luther_Burbank"
 lastUpdated: "2026-02-21"

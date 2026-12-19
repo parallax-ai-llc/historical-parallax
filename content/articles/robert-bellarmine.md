@@ -5,7 +5,9 @@ birth: "1542-10-04"
 death: "1621-09-17"
 nationality: "Italian"
 occupation: ["Cardinal", "Theologian", "Inquisitor"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Portret_van_kardinaal_Robertus_Bellarminus%2C_onbekend%2C_schilderij%2C_Museum_Plantin-Moretus_%28Antwerpen%29_-_MPM_V_IV_110_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portret_van_kardinaal_Robertus_Bellarminus%2C_onbekend%2C_schilderij%2C_Museum_Plantin-Moretus_(Antwerpen)_-_MPM_V_IV_110_(cropped).jpg"
+imageCredit: "Unknown authorUnknown author, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Bellarmine"
 lastUpdated: "2026-02-21"

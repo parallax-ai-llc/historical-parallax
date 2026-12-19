@@ -6,6 +6,8 @@ death: "1676-09-17"
 nationality: "Ottoman"
 occupation: ["Rabbi", "Kabbalist", "Messianic Claimant", "Religious Leader"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a1/%C5%A0abb%C9%99%E1%B9%AFay_%E1%B9%A2%C9%99%E1%B8%87%C4%AB_1669_V01-1.1_cropped.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3A%C5%A0abb%C9%99%E1%B9%AFay_%E1%B9%A2%C9%99%E1%B8%87%C4%AB_1669_V01-1.1_cropped.jpg"
+imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sabbatai_Zevi"
 lastUpdated: "2026-12-19"

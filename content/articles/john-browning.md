@@ -6,6 +6,8 @@ death: "1926-11-26"
 nationality: "American"
 occupation: ["Firearms Designer", "Inventor", "Gunsmith"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/JOHN_M._BROWNING.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AJOHN_M._BROWNING.jpg"
+imageCredit: "unknown/Browning, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/John_Browning"
 lastUpdated: "2026-12-19"

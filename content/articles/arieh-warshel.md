@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Israeli-American"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/21/AW_TW_PS.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAW_TW_PS.jpg"
+imageCredit: "Tomasz A. Wesolowski, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arieh_Warshel"
 lastUpdated: "2026-02-26"

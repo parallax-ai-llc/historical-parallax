@@ -5,7 +5,9 @@ birth: "1952-10-14"
 death: "2023-06-02"
 nationality: "Finnish"
 occupation: ["Composer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Kaija_Saariaho_in_2022.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Kaija_Saariaho_in_2022.png"
+imageCredit: "Ministère de l'Europe et des Affaires étrangères, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kaija_Saariaho"
 lastUpdated: "2026-02-21"

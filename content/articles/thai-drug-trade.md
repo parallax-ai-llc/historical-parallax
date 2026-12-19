@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Thailand"
 occupation: ["Criminal Event"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/Yaba_Tablet_%28Pill%29_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AYaba_Tablet_(Pill)_(cropped).jpg"
+imageCredit: "Labib Ittihadul, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Thai_Drug_Trade"
 lastUpdated: "2026-02-26"

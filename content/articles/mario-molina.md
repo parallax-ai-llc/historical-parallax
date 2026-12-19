@@ -5,7 +5,9 @@ birth: "1943-03-19"
 death: "2020-10-07"
 nationality: "Mexican"
 occupation: ["Chemist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/db/Mario_Molina_1c389_8387.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Mario_Molina_1c389_8387.jpg"
+imageCredit: "Janwikifoto, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mario_Molina"
 lastUpdated: "2026-02-21"

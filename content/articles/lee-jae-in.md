@@ -5,6 +5,8 @@ birth: "1959-08-24"
 nationality: "Korea"
 occupation: ["Sociologist", "Politician", "Public Official", "Academic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Lee_Jae-in_%28%EC%9D%B4%EC%9E%AC%EC%9D%B8%29_in_February_2024.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ALee_Jae-in_(%EC%9D%B4%EC%9E%AC%EC%9D%B8)_in_February_2024.png"
+imageCredit: "K-POPIT 케이팝잇, CC BY 3.0"
 socialLinks:
   wikipedia: ""
 lastUpdated: "2025-12-31"

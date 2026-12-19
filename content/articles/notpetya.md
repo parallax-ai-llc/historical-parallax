@@ -5,7 +5,9 @@ birth: "2017-06-27"
 death: "Unknown"
 nationality: "Russia"
 occupation: ["Cybercrime Incident"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/65/2017_Petya_cyberattack_screenshot.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:2017_Petya_cyberattack_screenshot.png"
+imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/NotPetya"
 lastUpdated: "2026-02-26"

@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Brazilian"
 occupation: ["Athlete", "MMA Fighter"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Ceremonial_weigh_ins_-_Amanda_Nunes_vs_Julianna_Pe%C3%B1a_UFC_269_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACeremonial_weigh_ins_-_Amanda_Nunes_vs_Julianna_Pe%C3%B1a_UFC_269_(cropped).jpg"
+imageCredit: "MMAnytt, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Amanda_Nunes"
 lastUpdated: "2026-02-26"

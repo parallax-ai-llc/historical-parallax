@@ -7,6 +7,8 @@ coordinates: [36.8, -1.26]
 category: ["Terrorism", "Kenya"]
 outcome: "67 killed, 175 injured"
 image: "https://upload.wikimedia.org/wikipedia/commons/0/03/Smoke_above_Westgate_mall.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASmoke_above_Westgate_mall.jpg"
+imageCredit: "Anne Knight, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Westgate_shopping_mall_attack"
 lastUpdated: "2026-02-26"

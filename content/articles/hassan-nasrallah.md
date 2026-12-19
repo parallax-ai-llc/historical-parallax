@@ -6,6 +6,8 @@ death: "2024-09-27"
 nationality: "Lebanon"
 occupation: ["Terrorist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/88/Sayyid_Hassan_Nasrallah_2019_%284x5_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ASayyid_Hassan_Nasrallah_2019_(4x5_cropped).jpg"
+imageCredit: "Unknown authorUnknown author, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hassan_Nasrallah"
 lastUpdated: "2026-12-19"

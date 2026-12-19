@@ -7,6 +7,9 @@ occupation: ["Conductor", "Pianist"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Georg_Solti"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Sir_George_Solti_6_Allan_Allan_Warren.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Sir_George_Solti_6_Allan_Allan_Warren.jpg"
+imageCredit: "Allan warren, CC BY-SA 3.0"
 ---
 
 ## Summary

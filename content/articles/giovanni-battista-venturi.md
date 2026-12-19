@@ -5,7 +5,9 @@ birth: "1746-03-11"
 death: "1822-04-24"
 nationality: "Italian"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/46/Portret_van_natuurkundige_Giovanni_Battista_Venturi%2C_RP-P-1909-5266_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Portret_van_natuurkundige_Giovanni_Battista_Venturi%2C_RP-P-1909-5266_(cropped).jpg"
+imageCredit: "Rijksmuseum, CC0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Giovanni_Battista_Venturi"
 lastUpdated: "2026-02-21"

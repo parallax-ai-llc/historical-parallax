@@ -5,7 +5,9 @@ birth: "1937-12-12"
 death: "Unknown"
 nationality: "Haiti"
 occupation: ["War Criminal", "Corrupt Politician"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Prosper_Avril_in_2021.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:Prosper_Avril_in_2021.png"
+imageCredit: "Mache Prese TV, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prosper_Avril"
 lastUpdated: "2026-02-26"

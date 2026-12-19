@@ -5,7 +5,9 @@ birth: "Unknown"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Criminal Event"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/09/Plaque_Dedicated_to_the_Location_of_the_Stanford_Prison_Experiment.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Plaque_Dedicated_to_the_Location_of_the_Stanford_Prison_Experiment.jpg"
+imageCredit: "Eric. E. Castro, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stanford_Prison_Experiment"
 lastUpdated: "2026-02-26"

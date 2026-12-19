@@ -6,6 +6,8 @@ death: "1926-12-05"
 nationality: "France"
 occupation: ["Painter", "Founder of Impressionism", "Landscape Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Claude_Monet_1899_Nadar_crop.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AClaude_Monet_1899_Nadar_crop.jpg"
+imageCredit: "Nadar, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Claude_Monet"
 lastUpdated: "2025-12-29"

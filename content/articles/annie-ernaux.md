@@ -5,7 +5,9 @@ birth: "1940-09-01"
 death: "Unknown"
 nationality: "French"
 occupation: ["Writer"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Annie_Ernaux_in_2022_%284_av_11%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Annie_Ernaux_in_2022_(4_av_11).jpg"
+imageCredit: "Frankie Fouganthin, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Annie_Ernaux"
 lastUpdated: "2026-02-21"

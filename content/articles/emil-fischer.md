@@ -6,6 +6,8 @@ death: "1919-07-15"
 nationality: "German"
 occupation: ["Chemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Hermann_Emil_Fischer._Photograph_by_Atelier_Victoria%2C_1895._Wellcome_V0027668_%28cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AHermann_Emil_Fischer._Photograph_by_Atelier_Victoria%2C_1895._Wellcome_V0027668_(cropped).jpg"
+imageCredit: "Unknown author, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emil_Fischer"
 lastUpdated: "2026-02-26"

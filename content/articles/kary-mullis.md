@@ -6,6 +6,8 @@ death: "2019-08-07"
 nationality: "American"
 occupation: ["Biochemist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7f/Kary_Mullis.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AKary_Mullis.jpg"
+imageCredit: "Dona Mapston, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kary_Mullis"
 lastUpdated: "2026-02-21"

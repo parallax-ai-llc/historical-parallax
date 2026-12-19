@@ -5,6 +5,8 @@ death: "2006-11-16"
 nationality: "American"
 occupation: ["Economist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Portrait_of_Milton_Friedman_%284x5_cropped%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_Milton_Friedman_(4x5_cropped).jpg"
+imageCredit: "Bachrach Studios, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Milton_Friedman"
 lastUpdated: "2026-03-12"

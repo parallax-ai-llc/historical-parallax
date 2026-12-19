@@ -5,7 +5,9 @@ birth: "1900-10-07"
 death: "1945-05-23"
 nationality: "Germany"
 occupation: ["War Criminal"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Heinrich_Himmler_%283x4_cropped%29_%282%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Heinrich_Himmler_(3x4_cropped)_(2).jpg"
+imageCredit: "Friedrich Franz Bauer, CC BY-SA 3.0 de"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Himmler"
 lastUpdated: "2026-02-26"

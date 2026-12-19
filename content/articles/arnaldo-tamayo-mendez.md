@@ -6,6 +6,8 @@ death: "living"
 nationality: "Cuban"
 occupation: ["Astronaut", "Pilot"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/2022_Arnaldo_Tamayo_M%C3%A9ndez.png"
+imageSource: "https://commons.wikimedia.org/wiki/File:2022_Arnaldo_Tamayo_M%C3%A9ndez.png"
+imageCredit: "duma.gov.ru, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arnaldo_Tamayo_Mendez"
 lastUpdated: "2026-02-21"

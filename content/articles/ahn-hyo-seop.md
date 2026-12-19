@@ -6,6 +6,9 @@ occupation: ["Actor"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ahn_Hyo-seop"
 lastUpdated: "2026-03-12"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/83/20240514_Ahn_Hyo-seop_%EC%95%88%ED%9A%A8%EC%84%AD_06.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:20240514_Ahn_Hyo-seop_%EC%95%88%ED%9A%A8%EC%84%AD_06.jpg"
+imageCredit: "K-POPIT 케이팝잇, CC BY 3.0"
 ---
 
 ## Summary

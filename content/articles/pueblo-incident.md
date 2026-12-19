@@ -5,7 +5,9 @@ birth: "1968-01-23"
 death: "Unknown"
 nationality: "North Korea"
 occupation: ["Criminal Incident"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Pueblo-at-Pyongyang-Museum-2014.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Pueblo-at-Pyongyang-Museum-2014.jpg"
+imageCredit: "Bjørn Christian Tørrissen, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pueblo_Incident"
 lastUpdated: "2026-02-26"

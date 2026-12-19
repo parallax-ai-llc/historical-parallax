@@ -6,6 +6,8 @@ death: "1120-01-01"
 nationality: "Spanish Jewish"
 occupation: ["Rabbi", "Philosopher", "Ethicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/28/Guide_for_the_Perplexed_by_Maimonides.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AGuide_for_the_Perplexed_by_Maimonides.jpg"
+imageCredit: "Moshe ben Maimon, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bahya_ibn_Paquda"
 lastUpdated: "2026-02-21"

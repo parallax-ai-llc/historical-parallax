@@ -6,6 +6,8 @@ death: "N/A (Imprisoned)"
 nationality: "Belgium"
 occupation: ["Serial Killer", "Child Rapist", "Kidnapper"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Pencil_sketch_of_Marc_Dutroux.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3APencil_sketch_of_Marc_Dutroux.jpg"
+imageCredit: "W.carter, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marc_Dutroux"
 lastUpdated: "2026-02-21"

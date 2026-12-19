@@ -5,7 +5,9 @@ birth: "1954-09-16"
 death: "Unknown"
 nationality: "India"
 occupation: ["Fraudster"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Ramalinga_Raju_at_the_2008_Indian_Economic_Summit.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Ramalinga_Raju_at_the_2008_Indian_Economic_Summit.jpg"
+imageCredit: "Economic Forum, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ramalinga_Raju"
 lastUpdated: "2026-02-26"

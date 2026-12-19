@@ -5,7 +5,9 @@ birth: "1950-03-24"
 death: "Unknown"
 nationality: "United States"
 occupation: ["Fraudster"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Allen_Stanford_mug_shot.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Allen_Stanford_mug_shot.jpg"
+imageCredit: "United States Marshals Service, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/R._Allen_Stanford"
 lastUpdated: "2026-02-26"

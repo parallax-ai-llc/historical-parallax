@@ -5,7 +5,9 @@ birth: "1955-10-28"
 death: "Unknown"
 nationality: "Indian-American"
 occupation: ["Entrepreneur", "Industrialist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/42/IndraNooyiDavos2010ver2.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:IndraNooyiDavos2010ver2.jpg"
+imageCredit: "JeffBedford from Arlington, Virginia, United States, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Indra_Nooyi"
 lastUpdated: "2026-12-19"

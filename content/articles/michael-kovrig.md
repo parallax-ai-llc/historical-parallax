@@ -6,6 +6,8 @@ death: "Unknown"
 nationality: "Canada"
 occupation: ["Hostage Diplomacy Victim"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Michael_Kovrig.png"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AMichael_Kovrig.png"
+imageCredit: "International Crisis Group, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Michael_Kovrig"
 lastUpdated: "2026-02-26"

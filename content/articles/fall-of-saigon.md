@@ -5,7 +5,9 @@ birth: "1975-04-30"
 death: "1975-04-30"
 nationality: "Vietnam"
 occupation: ["Historical Event", "Political", "Vietnam War"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/d/d9/Helicopter_evacuation_of_Saigon_atop_22_Gia_Long_Street.webp"
+imageSource: "https://commons.wikimedia.org/wiki/File:Helicopter_evacuation_of_Saigon_atop_22_Gia_Long_Street.webp"
+imageCredit: "Hubert van Es, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fall_of_Saigon"
 lastUpdated: "2026-02-21"
