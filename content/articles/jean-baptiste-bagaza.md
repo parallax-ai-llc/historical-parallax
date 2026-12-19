@@ -5,7 +5,7 @@ birth: "1946-09-29"
 death: "2016-05-04"
 nationality: "Burundi"
 occupation: ["Corrupt Politician"]
-image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Jean_Baptiste_Bagaza_-_1978.tiff"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Jean_Baptiste_Bagaza_-_1978.tiff/lossy-page1-960px-Jean_Baptiste_Bagaza_-_1978.tiff.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File%3AJean_Baptiste_Bagaza_-_1978.tiff"
 imageCredit: "Jean-Louis Debaize, CC BY 4.0"
 socialLinks:

@@ -5,7 +5,7 @@ birth: "1924-07-11"
 death: "2005-03-08"
 nationality: "Brazilian"
 occupation: ["Physicist"]
-image: "https://upload.wikimedia.org/wikipedia/commons/7/76/C%C3%A9sar_Lattes_%281954%29.tif"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/C%C3%A9sar_Lattes_%281954%29.tif/lossy-page1-960px-C%C3%A9sar_Lattes_%281954%29.tif.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File%3AC%C3%A9sar_Lattes_(1954).tif"
 imageCredit: "UnknownUnknown, Public domain"
 socialLinks:

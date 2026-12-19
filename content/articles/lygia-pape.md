@@ -5,7 +5,7 @@ birth: "1927-04-07"
 death: "2004-05-03"
 nationality: "Brazilian"
 occupation: ["Sculptor", "Filmmaker", "Artist"]
-image: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Lygia_Pape%2C_sem_data_%28cropped%29.tif"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Lygia_Pape%2C_sem_data_%28cropped%29.tif/lossy-page1-960px-Lygia_Pape%2C_sem_data_%28cropped%29.tif.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File:Lygia_Pape%2C_sem_data_(cropped).tif"
 imageCredit: "UnknownUnknown, Public domain"
 socialLinks:

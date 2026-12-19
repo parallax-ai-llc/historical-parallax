@@ -5,7 +5,7 @@ birth: "1430-01-01"
 death: "1505-01-01"
 nationality: "Germany"
 occupation: ["Inquisitor", "Witch Hunter"]
-image: "https://upload.wikimedia.org/wikipedia/commons/6/63/Sprenger_-_Malleus_maleficarum%2C_1669_-_BEIC_9477645.tiff"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Sprenger_-_Malleus_maleficarum%2C_1669_-_BEIC_9477645.tiff/lossy-page1-960px-Sprenger_-_Malleus_maleficarum%2C_1669_-_BEIC_9477645.tiff.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File%3ASprenger_-_Malleus_maleficarum%2C_1669_-_BEIC_9477645.tiff"
 imageCredit: "Sprenger, Jakob, Public domain"
 socialLinks:

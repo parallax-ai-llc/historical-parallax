@@ -5,7 +5,7 @@ birth: "1707-05-23"
 death: "1778-01-10"
 nationality: "Swedish"
 occupation: ["Botanist"]
-image: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Carl_von_Linn%C3%A9%2C_1707-1778%2C_botanist%2C_professor_%28Alexander_Roslin%29_-_Nationalmuseum_-_15723_%28cropped%29.tif"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Carl_von_Linn%C3%A9%2C_1707-1778%2C_botanist%2C_professor_%28Alexander_Roslin%29_-_Nationalmuseum_-_15723_%28cropped%29.tif/lossy-page1-960px-Carl_von_Linn%C3%A9%2C_1707-1778%2C_botanist%2C_professor_%28Alexander_Roslin%29_-_Nationalmuseum_-_15723_%28cropped%29.tif.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File:Carl_von_Linn%C3%A9%2C_1707-1778%2C_botanist%2C_professor_(Alexander_Roslin)_-_Nationalmuseum_-_15723_(cropped).tif"
 imageCredit: "Alexander Roslin, Public domain"
 socialLinks:

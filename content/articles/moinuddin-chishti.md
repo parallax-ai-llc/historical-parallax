@@ -5,7 +5,7 @@ birth: "1141-01-01"
 death: "1236-03-15"
 nationality: "Persian-Indian"
 occupation: ["Sufi Master", "Missionary"]
-image: "https://upload.wikimedia.org/wikipedia/commons/8/85/Medieval_image_of_Muinuddin_Chishti.tif"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Medieval_image_of_Muinuddin_Chishti.tif/lossy-page1-960px-Medieval_image_of_Muinuddin_Chishti.tif.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File:Medieval_image_of_Muinuddin_Chishti.tif"
 imageCredit: "Bichitr, Public domain"
 socialLinks:

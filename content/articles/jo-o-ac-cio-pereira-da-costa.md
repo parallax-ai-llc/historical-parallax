@@ -5,7 +5,7 @@ birth: "1942-01-01"
 death: "Unknown"
 nationality: "Brazil"
 occupation: ["Serial Killer"]
-image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Jo%C3%A3o_Ac%C3%A1cio_Pereira_da_Costa%2C_1967.tif"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Jo%C3%A3o_Ac%C3%A1cio_Pereira_da_Costa%2C_1967.tif/lossy-page1-960px-Jo%C3%A3o_Ac%C3%A1cio_Pereira_da_Costa%2C_1967.tif.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File%3AJo%C3%A3o_Ac%C3%A1cio_Pereira_da_Costa%2C_1967.tif"
 imageCredit: "UnknownUnknown, Public domain"
 socialLinks:

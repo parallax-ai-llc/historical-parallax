@@ -5,7 +5,7 @@ birth: "1909-04-13"
 death: "1984-05-13"
 nationality: "Polish-American"
 occupation: ["Mathematician"]
-image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Stanislaw_Ulam.tif"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Stanislaw_Ulam.tif/lossy-page1-960px-Stanislaw_Ulam.tif.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File:Stanislaw_Ulam.tif"
 imageCredit: "Los Alamos National Laboratory, Attribution"
 socialLinks:

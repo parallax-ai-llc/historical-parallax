@@ -5,7 +5,7 @@ birth: "1961-01-09"
 death: "Unknown"
 nationality: "Spanish-Italian"
 occupation: ["Designer", "Architect"]
-image: "https://upload.wikimedia.org/wikipedia/commons/5/5b/PATRICIA_URQUIOLA_05_040_%28cropped%29.tif"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/PATRICIA_URQUIOLA_05_040_%28cropped%29.tif/lossy-page1-960px-PATRICIA_URQUIOLA_05_040_%28cropped%29.tif.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File%3APATRICIA_URQUIOLA_05_040_(cropped).tif"
 imageCredit: "Simon 171, CC0"
 socialLinks:

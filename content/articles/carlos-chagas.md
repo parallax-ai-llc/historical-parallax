@@ -5,7 +5,7 @@ birth: "1879-07-09"
 death: "1934-11-08"
 nationality: "Brazilian"
 occupation: ["Physician", "Infectious Disease Researcher"]
-image: "https://upload.wikimedia.org/wikipedia/commons/2/26/Carlos_Chagas%2C_sem_data.tif"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Carlos_Chagas%2C_sem_data.tif/lossy-page1-960px-Carlos_Chagas%2C_sem_data.tif.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File:Carlos_Chagas%2C_sem_data.tif"
 imageCredit: "UnknownUnknown, Public domain"
 socialLinks:

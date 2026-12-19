@@ -6,7 +6,7 @@ occupation: ["DJ", "Music Producer", "Singer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Calvin_Harris"
 lastUpdated: "2026-09-14"
-image: "https://upload.wikimedia.org/wikipedia/commons/f/ff/Calvin_Harris_-_Press_Image_1.tif"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Calvin_Harris_-_Press_Image_1.tif/lossy-page1-960px-Calvin_Harris_-_Press_Image_1.tif.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File:Calvin_Harris_-_Press_Image_1.tif"
 imageCredit: "Sony BMG, CC BY 3.0"
 ---

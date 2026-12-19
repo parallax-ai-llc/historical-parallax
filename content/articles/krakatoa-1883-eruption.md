@@ -5,7 +5,7 @@ birth: "1883-08-27"
 death: "1883-08-27"
 nationality: "Indonesia"
 occupation: ["Historical Event", "Disaster", "Volcanic"]
-image: "https://upload.wikimedia.org/wikipedia/commons/a/a3/De_uitbarsting_van_de_Krakatau%2C_KITLV_5888.tiff"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/De_uitbarsting_van_de_Krakatau%2C_KITLV_5888.tiff/lossy-page1-960px-De_uitbarsting_van_de_Krakatau%2C_KITLV_5888.tiff.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File%3ADe_uitbarsting_van_de_Krakatau%2C_KITLV_5888.tiff"
 imageCredit: "AnonymousUnknown author, Public domain"
 socialLinks:

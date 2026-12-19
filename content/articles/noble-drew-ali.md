@@ -5,7 +5,7 @@ birth: "1886-01-08"
 death: "1929-07-20"
 nationality: "American"
 occupation: ["Religious Founder"]
-image: "https://upload.wikimedia.org/wikipedia/commons/9/93/Prophet_Noble_Drew_Ali%2C_Founder_of_Moorish_Science_Temple_of_America_-_Collection_of_the_National_Museum_of_African_American_History_and_Culture_%28cropped%29.tif"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Prophet_Noble_Drew_Ali%2C_Founder_of_Moorish_Science_Temple_of_America_-_Collection_of_the_National_Museum_of_African_American_History_and_Culture_%28cropped%29.tif/lossy-page1-960px-Prophet_Noble_Drew_Ali%2C_Founder_of_Moorish_Science_Temple_of_America_-_Collection_of_the_National_Museum_of_African_American_History_and_Culture_%28cropped%29.tif.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File:Prophet_Noble_Drew_Ali%2C_Founder_of_Moorish_Science_Temple_of_America_-_Collection_of_the_National_Museum_of_African_American_History_and_Culture_(cropped).tif"
 imageCredit: "R. D. Jones, CC0"
 socialLinks:

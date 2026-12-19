@@ -6,7 +6,7 @@ birth: "1964-12-28"
 death: "Unknown"
 nationality: "Democratic Republic of the Congo"
 occupation: ["Corrupt Politician", "Businessman", "Politician"]
-image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Mo%C3%AFse_Katumbi_en_2016.tiff"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Mo%C3%AFse_Katumbi_en_2016.tiff/lossy-page1-960px-Mo%C3%AFse_Katumbi_en_2016.tiff.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File:Mo%C3%AFse_Katumbi_en_2016.tiff"
 imageCredit: "Mmalembo, CC BY-SA 4.0"
 socialLinks:
