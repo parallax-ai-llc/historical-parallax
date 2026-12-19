@@ -7,7 +7,7 @@ occupation: ["Lawyer", "Politician", "14th President of South Korea"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Lee_Jae-myung_2024.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Jae-myung"
-lastUpdated: "2025-12-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -113,6 +113,17 @@ As a sitting president, Lee's legacy is active. He represents the first South Ko
 
 ---
 
+## Recent News
+
+- **June–July 2025:** After Lee took office, courts postponed his pending criminal cases; on July 22, 2025, the Suwon District Court suspended the illegal-remittances-to-North-Korea trial, putting all five criminal trials filed before his election on hold so that he could focus on his duties as head of state.[^28]
+- **October 29, 2025:** At a summit with U.S. President Donald Trump in Gyeongju on the sidelines of APEC, Seoul and Washington agreed on details of a tariff deal: South Korea committed a $350 billion investment package ($200 billion in cash, capped at $20 billion a year, plus $150 billion for shipbuilding cooperation) and the U.S. lowered tariffs on Korean goods, including cars, from 25% to 15%.[^29]
+- **January 5, 2026:** During a state visit to China, Lee held a summit with Xi Jinping at the Great Hall of the People in Beijing; the leaders agreed to expand cultural exchanges, hold annual summits, restore strategic dialogue channels and keep consulting on Chinese structures in the West (Yellow) Sea, and signed memorandums covering 14 areas of cooperation.[^30]
+- **June 3, 2026:** In the first nationwide vote of his presidency, Lee's Democratic Party won 12 of 16 mayoral and gubernatorial races and 9 of 14 parliamentary by-elections, but lost Seoul, where incumbent Oh Se-hoon of the People Power Party narrowly won a fifth term.[^31]
+- **December 2026:** At the G20 summit at Trump National Doral in Florida, Lee pitched a "Growth for All" agenda built on emerging technologies and deregulation, and said South Korea, as 2028 G20 chair, would work at "Making the G20 Great Again."[^32]
+- **December 17, 2026:** Two polls put Lee's approval below 30% (29.4% in a Jowon C&I survey and 29.8% in a Hangil Research survey) for the first time in his term, after the Democratic Party pushed an impeachment motion against Supreme Court Chief Justice Jo Hee-de.[^33]
+
+---
+
 ## Timeline
 
 | Year  | Event                                                                                         |
@@ -126,6 +137,8 @@ As a sitting president, Lee's legacy is active. He represents the first South Ko
 | 2022  | Lost presidential election to Yoon Suk-yeol.                                                  |
 | 2024  | **Assassinated Attempt** (Jan); **Climbs National Assembly Fence** to stop Martial Law (Dec). |
 | 2025  | **Elected 14th President** (June).                                                            |
+| 2025  | Tariff and investment deal with the U.S. agreed at Gyeongju APEC summit (Oct).                |
+| 2026  | State visit to China and summit with Xi Jinping (Jan); Democratic Party wins local elections (June). |
 
 ---
 
@@ -196,3 +209,15 @@ As a sitting president, Lee's legacy is active. He represents the first South Ko
 [^26]: [Kim Hye-kyung Scandal](https://www.donga.com/)
 
 [^27]: [Lee Jae-myung Quotes](https://www.wikiquote.org/)
+
+[^28]: [Court Suspends All Five Criminal Cases Against President Lee (The Korea Herald, 2025)](https://www.koreaherald.com/article/10537143)
+
+[^29]: [Seoul and Washington agree on details of tariff deal (The Korea Times, 2025)](https://www.koreatimes.co.kr/foreignaffairs/20251029/seoul-and-washington-agree-on-details-of-tariff-deal)
+
+[^30]: [Leaders of Korea, China agree to expand cultural exchanges, address West Sea structure issue (The Korea Times, 2026)](https://www.koreatimes.co.kr/foreignaffairs/20260105/leaders-of-korea-china-hold-summit-in-beijing-as-lee-casts-2026-as-turning-point-in-ties)
+
+[^31]: [DPK dominates local elections, wins 12 of 16 mayoral, provincial races (The Korea Times, 2026)](https://www.koreatimes.co.kr/southkorea/2026localelections/20260604/dpk-dominates-local-elections-wins-12-of-16-mayoral-provincial-races)
+
+[^32]: [Lee invokes Trump's MAGA slogan to pitch inclusive growth at G20 (The Korea Herald, 2026)](https://www.koreaherald.com/article/10970049)
+
+[^33]: [Lee's approval rating falls to 20 percent range after 18 months in office (Korea JoongAng Daily, 2026)](https://www.koreajoongangdaily.com/korea/lees-approval-rating-falls-to-20-percent-range-after-18-months-in-office/13026790)

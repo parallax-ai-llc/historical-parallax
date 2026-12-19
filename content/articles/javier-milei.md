@@ -7,7 +7,7 @@ occupation: ["Economist", "Politician", "Author", "Professor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/91/Javier_Milei_2023_%28cropped%29.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Javier_Milei"
-lastUpdated: "2025-12-20"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -144,6 +144,18 @@ The scholarly consensus among critics appears to be that while Milei has achieve
 
 ---
 
+## Recent News
+
+- **February 2025:** Milei promoted the $LIBRA cryptocurrency token on X; it briefly reached a market capitalisation of about $4 billion before collapsing. He deleted the post, his office said he had not been involved in developing the token, and fraud complaints led to an investigation assigned to federal judge María Servini.[^143]
+- **April 11, 2025:** The IMF approved a new four-year, $20 billion programme for Argentina, and Milei announced the lifting of most of the country's currency and capital controls (the "cepo"), effective the following Monday.[^144]
+- **September 7, 2025:** Milei's La Libertad Avanza lost the Buenos Aires province legislative election, taking nearly 34% against about 47% for the Peronist Fuerza Patria coalition, a gap far larger than polls had predicted.[^145]
+- **October 9, 2025:** U.S. Treasury Secretary Scott Bessent announced a $20 billion currency swap framework with Argentina's central bank and U.S. purchases of Argentine pesos, citing "a moment of acute illiquidity."[^146]
+- **February 27, 2026:** Congress gave final approval to Milei's labour reform, with the Senate voting 42-28; the law gives employers more flexibility on hiring, firing, severance and collective bargaining. Unions staged a 24-hour general strike and protesters clashed with police outside Congress.[^147]
+- **December 2026:** Argentina entered a technical recession in the third quarter of 2026. Official figures put poverty at 32.3% in the first half of 2026, up from 28.2% in the previous half-year, while annual inflation had fallen from 211% to 33% during Milei's first three years in office.[^148] The Catholic University of Argentina (UCA) estimated poverty at 43.4% in the third quarter.[^149]
+- **December 15, 2026:** The U.S. Treasury confirmed it had renewed the $20 billion swap line in October, extending it through Argentina's October 2027 presidential election, as markets worried about more than $20 billion in debt due in 2027.[^150]
+
+---
+
 ## Timeline
 
 | Year  | Event                                                                                                                                                                                                                                                                                                                      |
@@ -161,6 +173,7 @@ The scholarly consensus among critics appears to be that while Milei has achieve
 | 2023  | Wins PASO primary on August 13 with 29.86% of vote; places second in first round on October 22; defeats Sergio Massa in runoff on November 19 with 55.69% of vote; meets outgoing President Alberto Fernández on November 21; inaugurated as President on December 10                                                      |
 | 2024  | Closes half of Argentina's ministries; devalues peso by 50%; attends World Economic Forum Davos in January; visits Israel in February; announces plan to move embassy to Jerusalem; monthly inflation drops from 25.5% to 2.4% by November; achieves first budget surplus in 14 years; speaks at CPAC in the United States |
 | 2025  | Returns to Davos in January; delivers controversial speech about "LGBT agenda"; monthly inflation hits five-year low of 1.5% in May; wins landslide midterm election victory in October with over 40% of vote                                                                                                              |
+| 2026  | Congress approves labour reform (February); economy enters technical recession in the third quarter; U.S. renews $20 billion swap line (October)                                                                                                                                                                           |
 
 ---
 
@@ -473,3 +486,19 @@ The scholarly consensus among critics appears to be that while Milei has achieve
 [^141]: https://www.batimes.com.ar/news/argentina/government-attempts-to-cool-backlash-to-mileis-davos-remarks.phtml
 
 [^142]: https://globelivemedia.com/people/javier-milei/
+
+[^143]: https://www.aljazeera.com/news/2025/2/18/argentinas-javier-milei-faces-fraud-allegations-over-cryptocurrency-post
+
+[^144]: https://www.pbs.org/newshour/world/argentina-secures-imf-loan-and-ends-most-capital-controls-in-key-milestones-for-president-milei
+
+[^145]: https://www.batimes.com.ar/news/argentina/milei-suffers-major-setback-in-bellwether-vote.phtml
+
+[^146]: https://aljazeera.com/news/2025/10/9/us-buys-argentinian-pesos-finalises-20bn-currency-swap-says-us-treasury
+
+[^147]: https://www.click2houston.com/business/2026/02/27/argentinas-senate-convenes-for-final-labor-reform-vote-as-unions-and-opposition-march-in-protest/
+
+[^148]: https://batimes.com.ar/news/economy/argentinas-economic-troubles-test-mileis-re-election-ambitions.phtml
+
+[^149]: https://aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina
+
+[^150]: https://lanacion.com.ar/usa/us-confirms-it-renewed-20-billion-lifeline-for-argentina-as-debt-fears-grip-markets-nid15122026

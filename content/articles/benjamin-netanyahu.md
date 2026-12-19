@@ -6,12 +6,12 @@ occupation: ["Prime Minister of Israel", "Politician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Benjamin_Netanyahu_portrait.jpg/800px-Benjamin_Netanyahu_portrait.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Benjamin_Netanyahu"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
 
-Benjamin "Bibi" Netanyahu (born October 21, 1949) has served as Prime Minister of Israel for longer than anyone else (1996-1999, 2009-2021, 2022-present), making him the dominant figure in Israeli politics for a generation. A master political survivor, Netanyahu has championed right-wing policies, expanded settlements, opposed Palestinian statehood, aligned closely with the Republican Party in the U.S., faced multiple corruption indictments, and presided over the October 7, 2023 Hamas attack and subsequent Gaza war.
+Benjamin "Bibi" Netanyahu (born October 21, 1949) served as Prime Minister of Israel for longer than anyone else (1996-1999, 2009-2021, 2022-2026),[^6] making him the dominant figure in Israeli politics for a generation. A master political survivor, Netanyahu has championed right-wing policies, expanded settlements, opposed Palestinian statehood, aligned closely with the Republican Party in the U.S., faced multiple corruption indictments, and presided over the October 7, 2023 Hamas attack and subsequent Gaza war.
 
 ---
 
@@ -308,6 +308,17 @@ Born October 21, 1949, in Tel Aviv:
 
 ---
 
+## Recent News
+
+- **June 13, 2025**: Netanyahu authorized Israeli airstrikes on Iran, beginning what became known as the Twelve-Day War.[^1]
+- **October 13, 2025**: Under the first phase of U.S. President Donald Trump's Gaza plan, Hamas freed all 20 remaining living hostages while Israel released roughly 250 sentenced Palestinian prisoners and about 1,700 detainees. Netanyahu welcomed Trump to Israel but did not attend the signing summit in Sharm el-Sheikh, citing the Sukkot holiday.[^2]
+- **November 30, 2025**: Netanyahu formally asked President Isaac Herzog for a pardon in his three corruption cases, following a letter from Trump to Herzog seeking one. Columnist Nahum Barnea called the request "purely a political move."[^3][^1]
+- **February 28, 2026**: The United States and Israel launched coordinated strikes on Iran (Israel's "Operation Roaring Lion"), with regime change among the stated aims; the opening strikes killed Supreme Leader Ali Khamenei.[^4]
+- **October 27, 2026**: In the Knesset election, Likud remained the largest party with 27 of 120 seats, down nine, but Netanyahu's bloc won only 53 seats. Netanyahu said he did not view the result as a defeat.[^5][^6]
+- **December 10, 2026**: The Knesset approved a government led by former IDF chief of staff Gadi Eisenkot by 58 to 50, ending Netanyahu's premiership. Netanyahu, who had led Israel for 19 of the previous 30 years, moved into opposition, called the new government "evil, leftist and dangerous," and vowed to return to power.[^6][^7]
+
+---
+
 ## Timeline
 
 | Year | Event |
@@ -321,6 +332,8 @@ Born October 21, 1949, in Tel Aviv:
 | 2022 | Returned as PM (far-right coalition) |
 | 2023 | Judicial overhaul crisis; October 7 attack |
 | 2024 | ICC arrest warrant; Gaza war continues |
+| 2025 | Twelve-Day War with Iran (June); Gaza ceasefire and release of last living hostages (October); requested presidential pardon (November) |
+| 2026 | U.S.-Israeli war on Iran begins (February); Likud largest party in October election but bloc loses majority; replaced as PM by Gadi Eisenkot (December 10) |
 
 ---
 
@@ -331,3 +344,11 @@ Born October 21, 1949, in Tel Aviv:
 - ICC warrant
 - News archives
 - Multiple biographies
+
+[^1]: Wikipedia, "Benjamin Netanyahu" (2026). https://en.wikipedia.org/wiki/Benjamin_Netanyahu
+[^2]: Deseret News, "Hostages released as Trump visits Israel" (2025). https://www.deseret.com/politics/2025/10/13/hostages-released-trump-in-israel/
+[^3]: France 24 / AFP, "Netanyahu pardon plea seen as bid to ensure survival ahead of 2026 vote" (2025). https://www.france24.com/en/live-news/20251203-netanyahu-pardon-plea-seen-as-bid-to-ensure-survival-ahead-of-2026-vote
+[^4]: Wikipedia, "2026 Iran war" (2026). https://en.wikipedia.org/wiki/2026_Iran_war
+[^5]: Wikipedia, "2026 Israeli legislative election" (2026). https://en.wikipedia.org/wiki/2026_Israeli_legislative_election
+[^6]: Al Jazeera, "Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu" (2026). https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm
+[^7]: PBS NewsHour, "Eisenkot sworn in as Israel's next prime minister after winning vote in parliament" (2026). https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament

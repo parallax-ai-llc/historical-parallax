@@ -8,7 +8,7 @@ occupation: ["Entrepreneur", "Investor", "Technology Executive"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Masayoshi_Son_at_Mobile_World_Congress_2017.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Masayoshi_Son"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -137,6 +137,18 @@ The ethical dimensions of Son's partnerships have also attracted criticism. Beyo
 
 ---
 
+## Recent News
+
+- **January 21, 2025:** OpenAI announced The Stargate Project, a plan to invest $500 billion over four years in U.S. AI infrastructure, with SoftBank, OpenAI, Oracle and MGX as initial equity funders; SoftBank took financial responsibility and Son was named chairman.[^94]
+- **August 18, 2025:** SoftBank agreed to invest $2 billion in Intel common stock at $23 per share; Son said the investment reflected SoftBank's belief that advanced semiconductor manufacturing would expand in the United States.[^95]
+- **October 8, 2025:** SoftBank agreed to acquire ABB's robotics business for about $5.4 billion, a deal described as part of Son's return to robotics investing, with closing expected in mid-to-late 2026.[^96]
+- **November 2025:** SoftBank disclosed that it had sold its entire Nvidia stake for about $5.83 billion to help fund its OpenAI commitment.[^97] On November 25, 2025 (U.S. time), it completed the acquisition of chip designer Ampere Computing, which became a wholly owned subsidiary.[^98]
+- **December 2025:** SoftBank reportedly transferred a final $22.5 billion to OpenAI, completing the $40 billion investment announced in March 2025 and giving it a stake of about 11%; the funding was supported by the Nvidia sale, T-Mobile US share sales and a loan against its Arm shares.[^99]
+- **May 13, 2026:** SoftBank reported a more than threefold rise in January-March net profit to about $11.6 billion, driven by gains on OpenAI; it had said it would invest a further $30 billion in OpenAI during 2026, bringing its cumulative investment to $64.6 billion for a 13% stake.[^100]
+- **June 1, 2026:** SoftBank announced a plan to invest up to EUR 75 billion in AI data centres in France, with an initial EUR 45 billion phase delivering 3.1 GW in Hauts-de-France by 2031.[^101] The same day, its shares jumped and it overtook Toyota as Japan's most valuable company.[^102]
+
+---
+
 ## Timeline
 
 | Year | Event |
@@ -165,6 +177,8 @@ The ethical dimensions of Son's partnerships have also attracted criticism. Beyo
 | 2022 | Alibaba stake value plummets due to Chinese regulatory crackdown; Vision Fund reports losses |
 | 2023 | ARM Holdings returns to public markets via IPO |
 | 2024 | Continues to focus on AI investments and portfolio management |
+| 2025 | Named chairman of Stargate; completes Ampere acquisition; sells Nvidia stake; completes $40 billion OpenAI investment |
+| 2026 | Announces up to EUR 75 billion French AI data-centre plan; SoftBank overtakes Toyota as Japan's most valuable company |
 
 ---
 
@@ -279,3 +293,12 @@ The ethical dimensions of Son's partnerships have also attracted criticism. Beyo
 [^91]: SoftBank Group Corp. Earnings Call Transcript, November 6, 2019.
 [^92]: Masayoshi Son commencement speech, UC Berkeley Haas School of Business, 2016.
 [^93]: Interview with Nikkei Asian Review, "Lessons from Failure," 2018.
+[^94]: OpenAI, "Announcing The Stargate Project," 2025. https://openai.com/index/announcing-the-stargate-project/
+[^95]: TechCrunch, "SoftBank makes $2B investment in Intel," 2025. https://techcrunch.com/2025/08/18/softbank-makes-2b-investment-in-intel
+[^96]: RTE News, "ABB to sell robots business to SoftBank in $5.38 billion deal," 2025. https://www.rte.ie/news/business/2025/1008/1537391-softbank-abb-robots-deal
+[^97]: Tom's Hardware, "SoftBank offloads entire $5.83 billion stake in Nvidia," 2025. https://www.tomshardware.com/tech-industry/softbank-exits-nvidia-with-5-83-billion-sale
+[^98]: SoftBank Group Corp., "Completion of Acquisition of Ampere Computing Holdings LLC," press release, November 26, 2025. https://group.softbank/en/news/press/20251126
+[^99]: SiliconANGLE, "SoftBank reportedly finalizes OpenAI investment with $22.5B cash infusion," December 30, 2025. https://siliconangle.com/2025/12/30/softbank-reportedly-finalizes-openai-investment-22-5b-cash-infusion
+[^100]: Reuters via The Star, "SoftBank profit more than triples to $12 billion on OpenAI stake gains," May 13, 2026. https://www.thestar.com.my/tech/tech-news/2026/05/13/softbank-records-12-billion-fourth-quarter-profit
+[^101]: Euronews, "'Creating thousands of high-skilled jobs': SoftBank to invest EUR 75bn in French AI data centres," June 1, 2026. https://www.euronews.com/business/2026/06/01/creating-thousands-of-high-skilled-jobs-softbank-to-invest-75bn-in-french-ai-data-centres
+[^102]: The Star, "SoftBank overtakes Toyota as Japan's most valuable company," June 1, 2026. https://www.thestar.com.my/aseanplus/aseanplus-news/2026/06/01/softbank-overtakes-toyota-as-japan039s-most-valuable-company

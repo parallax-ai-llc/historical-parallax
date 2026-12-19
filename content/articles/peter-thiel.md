@@ -7,7 +7,7 @@ occupation: ["Entrepreneur", "Venture Capitalist", "Author", "Political Activist
 image: "https://commons.wikimedia.org/wiki/Category:Peter_Thiel?uselang=ko#/media/File:Peter_Thiel_by_Gage_Skidmore.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Peter_Thiel"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -432,6 +432,19 @@ Reflecting his emphasis on independent thinking.
 
 ---
 
+## Recent News
+
+- **June 2025:** Founders Fund invested $1 billion in the defense company Anduril as part of a $2.5 billion Series G round, described as the fund's largest investment to date.[^1]
+- **September 2025:** Thiel gave a sold-out series of lectures on the Antichrist in San Francisco, in which he framed the Antichrist as a figure who halts technological progress through a "one world government" of regulation.[^2]
+- **January and March 2026:** Thiel repeated the Antichrist lectures in Paris and in Rome; the Rome lectures drew pushback from Catholic commentators and Italian politicians.[^2]
+- **April 2026:** Thiel bought a mansion of roughly $12 million in the Barrio Parque neighborhood of Buenos Aires and temporarily moved his family there from California, meeting President Javier Milei and his ministers around the same time.[^3]
+- **September 2026:** On the *MDMEETS* podcast with Mathias Döpfner, Thiel argued that Germany suffers from a "fear of success" that keeps its entrepreneurs from scaling companies globally.[^4]
+- **September-October 2026:** In closed-door lectures in Nashville (28 September and 5 October), Thiel accused Barack Obama and Pope Leo XIV of exploiting public fears about AI, and argued that AI regulation is a path to centralized control.[^2]
+- **October 2026:** In a Guardian interview, Geoffrey Hinton accused Thiel, Marc Andreessen and Elon Musk of not believing in democracy and of viewing Donald Trump as a tool for their ambitions.[^5] *Forbes* estimated Thiel's net worth at US$37.7 billion as of October 2026.[^1]
+- **November 2026:** California voters rejected Proposition 40, a proposed one-time 5% tax on residents worth more than $1 billion; Fortune listed Thiel among the billionaires who opposed the measure and had already left the state.[^3][^6]
+
+---
+
 ## Timeline
 
 | Year | Event |
@@ -451,6 +464,8 @@ Reflecting his emphasis on independent thinking.
 | 2017 | Marries Matt Danzeisen |
 | 2020 | Palantir goes public |
 | 2022 | Steps down from Facebook (Meta) board |
+| 2025 | Founders Fund invests $1 billion in Anduril; Antichrist lecture series in San Francisco |
+| 2026 | Repeats Antichrist lectures in Paris, Rome and Nashville; buys a home in Buenos Aires |
 
 ---
 
@@ -463,3 +478,10 @@ Reflecting his emphasis on independent thinking.
 - Founders Fund website and publications
 - Palantir Technologies company information
 - News coverage from The New York Times, Wall Street Journal, Bloomberg, etc.
+
+[^1]: Wikipedia, "Peter Thiel" (accessed 2026). https://en.wikipedia.org/wiki/Peter_Thiel
+[^2]: Sasha Tuddenham, Fortune, "Peter Thiel says Obama and Pope Leo are exploiting AI fears in his latest Antichrist lectures" (2026). https://fortune.com/2026/10/15/peter-thiel-antichrist-lectures-obama-pope-leo-ai-regulation/
+[^3]: Molly A. Wallace, Fortune, "'We're already in World War Three': The tech billionaires building apocalypse refuges in Argentina" (2026). https://fortune.com/2026/12/04/billionaire-bunkers-peter-thiel-argentina-doomsday/
+[^4]: Preston Fore, Fortune, "Peter Thiel says Germany has a 'fear of success' problem" (2026). https://fortune.com/2026/09/25/billionaire-peter-thiel-germany-fear-of-success-failure-to-scale-global-companies-build-wealth-like-musk-zuckerberg/
+[^5]: Brad Reed, Common Dreams, "Geoffrey Hinton on Trump and AI" (2026). https://www.commondreams.org/news/geoffrey-hinton-trump-interview
+[^6]: Fortune, "Jensen Huang calls paying $8 billion in taxes a 'privilege' amid a billionaire fight against a tax hike" (2026). https://fortune.com/2026/10/20/as-billionaires-fight-tax-hike-jensen-huang-paying-8-billion-is-privilidge-just-afraid-of-being-poor/

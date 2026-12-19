@@ -7,7 +7,7 @@ occupation: ["Politician", "Investment Banker", "Civil Servant", "President of F
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Emmanuel_Macron_in_2019.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emmanuel_Macron"
-lastUpdated: "2025-12-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -154,6 +154,18 @@ Scholars of race and inequality in France argue that Macron's presidency has don
 
 ---
 
+## Recent News
+
+- **8-10 July 2025**: Macron made a state visit to the United Kingdom; addressing both houses of Parliament in English, he urged closer Franco-British cooperation, reduced "excessive dependencies" on the US and China, and British recognition of a Palestinian state.[^79]
+- **23 July 2025**: Emmanuel and Brigitte Macron filed a 22-count defamation suit in Delaware Superior Court against US commentator Candace Owens over her claims that Brigitte Macron was born male.[^80]
+- **8 September 2025**: Prime Minister François Bayrou lost a confidence vote he had called over his austerity budget by 364 votes to 194, the second French government to fall in under ten months.[^81]
+- **22 September 2025**: At a UN conference on the two-state solution in New York, co-chaired with Saudi Crown Prince Mohammed bin Salman, Macron announced that France recognises the State of Palestine.[^82]
+- **6-10 October 2025**: Sébastien Lecornu, appointed prime minister in September, resigned within hours of naming his cabinet amid criticism from left and right; Macron reappointed him four days later and tasked him with delivering the 2026 budget.[^83]
+- **2 March 2026**: In a speech at the Île Longue nuclear submarine base, Macron announced an increase in France's nuclear warhead count, an end to public disclosure of the arsenal's size, and an "advanced deterrence" partnership allowing temporary deployment of French nuclear-capable aircraft to eight European countries.[^84]
+- **10 December 2026**: Speaking at the 150th anniversary of the École de guerre in Paris, Macron urged Europe to rally behind French AI company Mistral AI, calling it "a European public good".[^85]
+
+---
+
 ## Timeline
 
 | Year      | Event                                                                             |
@@ -186,6 +198,9 @@ Scholars of race and inequality in France argue that Macron's presidency has don
 | 2023      | Riots following police killing of Nahel Merzouk                                   |
 | 2024      | State visit to Germany; addresses European Parliament                             |
 | 2025      | Continues second term with focus on European defense and economic competitiveness |
+| 2025      | Bayrou government falls (September); France recognises Palestine at the UN        |
+| 2025      | Lecornu resigns as PM and is reappointed days later (October)                     |
+| 2026      | Île Longue speech announces warhead increase and "advanced deterrence" (March)    |
 
 ---
 
@@ -378,3 +393,17 @@ Context: This controversial statement was later clarified but became ammunition 
 [^77]: "Macron's Sorbonne Speech on European Sovereignty." _Élysée Palace Official Transcript_, September 26, 2017.
 
 [^78]: "Macron's Immigration Comments Spark Controversy." _Le Monde_, December 10, 2016.
+
+[^79]: Al Jazeera, "France's Macron begins UK state visit, calls for support on Gaza, Ukraine" (2025). https://aljazeera.com/news/2025/7/9/frances-macron-begins-uk-state-visit-calls-for-support-on-gaza-ukraine
+
+[^80]: NBC News, "French President Macron sues Candace Owens over claim France's first lady was born male" (2025). https://www.nbcnews.com/world/europe/france-president-macron-sues-candace-owens-first-lady-male-rcna220550
+
+[^81]: The Irish Times, "French government collapses after losing confidence vote" (2025). https://www.irishtimes.com/world/europe/2025/09/08/french-prime-minister-loses-confidence-vote-prompting-fresh-government-collapse/
+
+[^82]: Élysée, "80th session of the United Nations General Assembly in New York: opening day" (2025). https://www.elysee.fr/en/emmanuel-macron/2025/09/22/80th-session-of-the-united-nations-general-assembly-in-new-york-opening-day
+
+[^83]: Al Jazeera, "France's Macron reappoints Sebastien Lecornu as prime minister" (2025). https://www.aljazeera.com/news/2025/10/10/frances-macron-re-appoints-sebastien-lecornu-as-prime-minister
+
+[^84]: Al Jazeera, "France to increase nuclear warheads, lend nuclear aircraft to Europe allies" (2026). https://www.aljazeera.com/news/2026/3/2/france-to-increase-nuclear-warheads-lend-nuclear-aircraft-to-europe-allies
+
+[^85]: DH/AFP, "Macron appelle l'Europe à soutenir Mistral AI, 'bien public européen'" (2026). https://www.dhnet.be/dernieres-depeches/2026/12/10/macron-appelle-leurope-a-soutenir-mistral-ai-bien-public-europeen-7NNZSEXMQBBCPHHU3KYLVHPEAQ/

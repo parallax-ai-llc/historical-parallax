@@ -7,7 +7,7 @@ occupation: ["Entrepreneur", "CEO", "Engineer", "Inventor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Elon_Musk_Royal_Society_%28crop2%29.jpg/800px-Elon_Musk_Royal_Society_%28crop2%29.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elon_Musk"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -417,6 +417,18 @@ Born June 28, 1971, in Pretoria, South Africa:
 
 ---
 
+## Recent News
+
+- **January 20 - May 30, 2025:** Served as a senior advisor to President Trump and de facto leader of the Department of Government Efficiency (DOGE); his claims of spending cuts were disputed by fact-checkers and budget experts. He left Washington on May 30, 2025.[^1]
+- **June 5, 2025:** A public feud with Trump erupted over Musk's criticism of the One Big Beautiful Bill Act; Musk floated forming an "America Party," later reported to have been shelved, and the two publicly reconciled at Charlie Kirk's memorial service in September 2025.[^2]
+- **November 2025:** Tesla shareholders approved a pay package for Musk worth about $1 trillion, payable over 10 years only if specified goals are met.[^3]
+- **December 11, 2025:** Included among the "Architects of AI" named TIME's collective 2025 Person of the Year.[^4]
+- **February 2026:** SpaceX acquired Musk's AI company xAI in a deal valuing xAI at $125 billion and SpaceX at $1 trillion.[^5]
+- **May 18, 2026:** A jury found Musk's lawsuit against Sam Altman, OpenAI and Microsoft time-barred, and the judge dismissed his claims; Musk said he would appeal.[^6]
+- **June 12, 2026:** SpaceX began trading on Nasdaq (ticker SPCX) after a record $75 billion IPO priced at $135 per share, closing its first day at about $161 for a market value of about $2.1 trillion; Musk retained about 82.4% of voting control.[^7] The listing briefly made Musk the first U.S.-dollar trillionaire, a status he lost by late July 2026 after the shares fell sharply.[^5]
+
+---
+
 ## Timeline
 
 | Year | Event |
@@ -433,6 +445,8 @@ Born June 28, 1971, in Pretoria, South Africa:
 | 2020 | First crewed Dragon flight |
 | 2021 | Became world's richest person |
 | 2022 | Acquired Twitter for $44B |
+| 2025 | Led DOGE as senior advisor to President Trump (January-May); public feud with Trump (June); Tesla shareholders approved a roughly $1 trillion pay package (November) |
+| 2026 | SpaceX acquired xAI (February); lost lawsuit against OpenAI (May); SpaceX IPO on Nasdaq (June) |
 
 ---
 
@@ -443,3 +457,11 @@ Born June 28, 1971, in Pretoria, South Africa:
 - Tesla and SpaceX SEC filings
 - Countless interviews and podcasts
 - @elonmusk Twitter/X archive
+
+[^1]: Wikipedia, "Department of Government Efficiency" (accessed December 19, 2026). https://en.wikipedia.org/wiki/Department_of_Government_Efficiency
+[^2]: Wikipedia, "Trump-Musk feud" (accessed December 19, 2026). https://en.wikipedia.org/wiki/Trump%E2%80%93Musk_feud
+[^3]: Wikipedia, "Tesla, Inc." (accessed December 19, 2026). https://en.wikipedia.org/wiki/Tesla,_Inc.
+[^4]: PBS NewsHour, "'Architects of AI' named Time magazine's 2025 person of the year" (December 11, 2025). https://www.pbs.org/newshour/nation/architects-of-ai-named-time-magazines-2025-person-of-the-year
+[^5]: Wikipedia, "Initial public offering of SpaceX" (accessed December 19, 2026). https://en.wikipedia.org/wiki/Initial_public_offering_of_SpaceX
+[^6]: Tim Fernholz, TechCrunch, "Elon Musk has lost his lawsuit against Sam Altman and OpenAI" (May 18, 2026). https://techcrunch.com/2026/05/18/elon-musk-has-lost-his-lawsuit-against-sam-altman-and-openai/
+[^7]: CNBC, "SpaceX IPO takeaways: SPCX closes at $161, jumping 19% after record debut" (June 12, 2026). https://www.cnbc.com/2026/06/12/spacex-ipo-spcx-live-updates.html

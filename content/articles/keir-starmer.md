@@ -2,16 +2,16 @@
 name: Keir Starmer
 birth: "1962-09-02"
 nationality: British
-occupation: ["Prime Minister of the United Kingdom", "Politician", "Former Director of Public Prosecutions", "Barrister"]
+occupation: ["Former Prime Minister of the United Kingdom", "Politician", "Former Director of Public Prosecutions", "Barrister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Keir_Starmer_official_portrait_%28cropped%29.jpg/800px-Keir_Starmer_official_portrait_%28cropped%29.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Keir_Starmer"
-lastUpdated: "2026-04-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
 
-Sir Keir Rodney Starmer (born September 2, 1962) became Prime Minister of the United Kingdom on July 5, 2024, after leading the Labour Party to its largest parliamentary majority since Tony Blair's 1997 victory. A former human rights barrister and Director of Public Prosecutions (2008-2013), Starmer entered Parliament in 2015 and replaced Jeremy Corbyn as Labour leader in April 2020, repositioning the party toward the political center after years of left-wing opposition.
+Sir Keir Rodney Starmer (born September 2, 1962) served as Prime Minister of the United Kingdom from July 5, 2024, to July 20, 2026, after leading the Labour Party to its largest parliamentary majority since Tony Blair's 1997 victory. A former human rights barrister and Director of Public Prosecutions (2008-2013), Starmer entered Parliament in 2015 and replaced Jeremy Corbyn as Labour leader in April 2020, repositioning the party toward the political center after years of left-wing opposition. After heavy Labour losses in the May 2026 local elections he announced his resignation, and Andy Burnham succeeded him as prime minister.[^5][^6]
 
 ---
 
@@ -243,6 +243,18 @@ Born September 2, 1962, in Southwark, London:
 
 ---
 
+## Recent News
+
+- **5 September 2025**: Deputy Prime Minister Angela Rayner resigned as deputy prime minister, housing secretary and deputy Labour leader after being found to have breached the ministerial code by underpaying stamp duty on a flat; David Lammy replaced her as deputy prime minister in the ensuing reshuffle, with Yvette Cooper becoming foreign secretary.[^1]
+- **21 September 2025**: The UK, alongside Canada and Australia, formally recognised the State of Palestine; the government said the step was taken to protect the viability of a two-state solution.[^2]
+- **8 February 2026**: Downing Street chief of staff Morgan McSweeney resigned over his role in the appointment of Peter Mandelson as ambassador to the United States, after newly released files revealed the extent of Mandelson's relationship with Jeffrey Epstein; Starmer had sacked Mandelson in September 2025.[^3]
+- **7 May 2026**: Labour suffered heavy losses in the English local elections, where Reform UK made major gains, and fell to nine seats in the Welsh Senedd; Starmer said he "would not walk away".[^4]
+- **22 June 2026**: Facing pressure from within the Parliamentary Labour Party after the May defeats, Starmer announced he would resign as Labour leader and remain prime minister until a successor was chosen.[^5]
+- **20 July 2026**: Starmer formally resigned to King Charles III and was succeeded as prime minister by Andy Burnham, who had returned to Parliament at a by-election and become Labour leader the previous week.[^6]
+- **1 September 2026**: Starmer announced he would stand down as MP for Holborn and St Pancras, triggering a by-election, saying he wished to focus on international affairs including defence, security, trade and technology.[^7]
+
+---
+
 ## Timeline
 
 | Year | Event |
@@ -256,6 +268,10 @@ Born September 2, 1962, in Southwark, London:
 | 2016 | Shadow Brexit Secretary |
 | 2020 | Elected Labour Leader |
 | 2024 | Won general election; became Prime Minister |
+| 2025 | Angela Rayner resigned as deputy PM; UK formally recognised Palestine |
+| 2026 | Chief of staff Morgan McSweeney resigned (February); heavy Labour losses in May elections |
+| 2026 | Announced resignation (22 June); succeeded as PM by Andy Burnham (20 July) |
+| 2026 | Announced he would stand down as an MP (1 September) |
 
 ---
 
@@ -266,3 +282,11 @@ Born September 2, 1962, in Southwark, London:
 - Labour Party documents
 - General Election 2024 results
 - "Keir Starmer: The Biography" by Tom Baldwin
+
+[^1]: Al Jazeera, "David Lammy named UK deputy prime minister amid Labour Party turmoil" (2025). https://www.aljazeera.com/news/2025/9/5/uk-deputy-prime-minister-resigns-amid-tax-scandal
+[^2]: GOV.UK (Foreign, Commonwealth & Development Office), "UK formally recognises Palestinian State" (2025). https://www.gov.uk/government/news/uk-formally-recognises-palestinian-state
+[^3]: Al Jazeera, "UK PM's top aide quits over Mandelson's links to Epstein" (2026). https://www.aljazeera.com/news/2026/2/8/uk-pms-top-aide-quits-over-mandelsons-links-to-epstein
+[^4]: The Irish Times, "UK elections: Labour suffers historic loss in Wales, Reform gains over 1,000 England seats" (2026). https://www.irishtimes.com/world/uk/2026/05/08/uk-election-results-latest-news-labour-party-reform-uk-keir-starmer-nigel-farage/
+[^5]: The National, "Keir Starmer resigns: Prime Minister to leave Downing Street within weeks" (2026). https://www.thenationalnews.com/news/uk/2026/06/22/keir-starmer-resign-prime-minister/
+[^6]: NPR via OPB, "Andy Burnham becomes U.K. prime minister" (2026). https://www.opb.org/article/2026/07/20/andy-burnham-succeeds-keir-starmer-as-the-u-k-s-7th-prime-minister-in-10-years/
+[^7]: Al Jazeera, "Ousted UK Prime Minister Keir Starmer to leave Parliament" (2026). https://www.aljazeera.com/news/2026/9/1/ousted-uk-prime-minister-keir-starmer-to-quit-domestic-politics

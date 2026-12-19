@@ -7,7 +7,7 @@ occupation: ["Business Executive", "CEO of Apple Inc."]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Tim_Cook_2009_cropped.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tim_Cook"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -128,6 +128,16 @@ Some technology analysts argue that Cook has made Apple complacent and risk-aver
 
 ---
 
+## Recent News
+
+- **August 6, 2025** – At the White House, Cook joined President Donald Trump to announce that Apple would raise its planned U.S. investment to about $600 billion over four years, including a new American Manufacturing Program; the announcement coincided with Trump saying Apple would be exempt from planned chip tariffs. NBC News reported that analysts questioned how much of the figure was new spending, and Cook said final iPhone assembly "will be elsewhere for a while."[^129][^130]
+- **October 28, 2025** – Apple's market value briefly passed $4 trillion for the first time, making it the third company to reach that level after Nvidia and Microsoft, amid strong demand for the iPhone 17 lineup.[^131]
+- **January 12, 2026** – Apple and Google announced a multi-year collaboration under which future Apple Foundation Models will be built on Google's Gemini models and cloud technology, supporting a more personalized Siri; the companies said Apple Intelligence would continue to run on-device and on Private Cloud Compute.[^132]
+- **April 20, 2026** – Apple announced that Cook would become executive chairman of its board and that John Ternus, senior vice president of Hardware Engineering, would succeed him as CEO effective September 1, 2026. The board approved the transition unanimously; Arthur Levinson moved from non-executive chairman to lead independent director. Apple said Cook would assist with certain matters, including engaging with policymakers around the world.[^133]
+- **September 1, 2026** – Ternus took over as CEO, ending Cook's 15-year tenure; Al Jazeera reported that Apple's stock rose about 2,258 percent under Cook's leadership.[^134]
+
+---
+
 ## Timeline
 
 | Year | Event |
@@ -152,6 +162,8 @@ Some technology analysts argue that Cook has made Apple complacent and risk-aver
 | 2023 | Apple introduced first carbon-neutral product (Apple Watch) |
 | 2024 | Vision Pro launched; Apple's services revenue approached $100 billion annually |
 | 2025 | Apple's market cap exceeded $3.7 trillion; federal judge rebuked Cook in Epic case |
+| 2025 | Announced $600 billion U.S. investment pledge at the White House (August); Apple briefly reached $4 trillion market value (October) |
+| 2026 | Apple–Google Gemini partnership for Siri announced (January); named executive chairman as John Ternus became CEO on September 1 |
 
 ---
 
@@ -303,3 +315,9 @@ Some technology analysts argue that Cook has made Apple complacent and risk-aver
 [^126]: [10 Quotes from Tim Cook on Inspiration, Intuition and Everything In Between](https://www.entrepreneur.com/leadership/10-quotes-from-tim-cook-on-inspiration-intuition-and/305313)
 [^127]: [Top 30 TIM COOK famous quotes and sayings](https://www.inspiringquotes.us/author/9446-tim-cook)
 [^128]: [TOP 25 QUOTES BY TIM COOK (of 126) | A-Z Quotes](https://www.azquotes.com/author/3224-Tim_Cook)
+[^129]: NBC News, "How Tim Cook convinced Trump to drop made-in-USA iPhone — for now" (2025). https://www.nbcnews.com/business/business-news/tim-cook-convinced-trump-drop-made-usa-iphone-now-rcna223961
+[^130]: The White House, "Apple's $600 Billion Commitment to Boost U.S. Manufacturing" (2025). https://www.whitehouse.gov/articles/2025/08/apples-600-billion-commitment-to-boost-u-s-manufacturing/
+[^131]: MacRumors, "Apple Hits $4 Trillion Market Value, Joining Nvidia and Microsoft" (2025). https://www.macrumors.com/2025/10/28/apple-4-trillion-market-cap/
+[^132]: Google, "Joint statement from Google and Apple" (2026). https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/
+[^133]: Apple Newsroom, "Tim Cook to become Apple Executive Chairman; John Ternus to become Apple CEO" (2026). https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/
+[^134]: Al Jazeera, "John Ternus succeeds Tim Cook as Apple CEO after 15 years" (2026). https://www.aljazeera.com/economy/2026/9/1/john-ternus-succeeds-tim-cook-as-apple-ceo-after-15-years

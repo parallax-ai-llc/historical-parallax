@@ -7,7 +7,7 @@ occupation: ["Singer-Songwriter", "Record Producer", "Actress", "Businesswoman"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b5/191125_Taylor_Swift_at_the_American_Music_Awards_2019.png"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Taylor_Swift"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -128,6 +128,17 @@ Political critics across the spectrum have raised concerns about Swift's elector
 
 ---
 
+## Recent News
+
+- **October 2025**: "The Life of a Showgirl" opened with 4.002 million equivalent album units in the U.S. in its first week, including 3,479,500 pure album sales, surpassing the record previously held by Adele's "25."[^99]
+- **June 5, 2026**: Swift released "I Knew It, I Knew You," written and produced with Jack Antonoff for the closing credits of Pixar's "Toy Story 5." The song debuted at No. 1 on the Billboard Global 200 and became her 15th No. 1 on the Billboard Hot 100.[^100]
+- **July 3, 2026**: Swift married Travis Kelce in a private ceremony at Madison Square Garden in Manhattan, officiated by Adam Sandler. In the week before the wedding the couple donated $26 million to more than 20 charities.[^101]
+- **July 10, 2026**: After criticism of the public resources involved in the wedding, New York City Mayor Zohran Mamdani confirmed that Swift and Kelce had already paid more than $160,000 to cover NYPD overtime.[^101]
+- **November 2026**: Swift received nominations at the 69th Annual Grammy Awards, including Album of the Year for "The Life of a Showgirl," Record of the Year for "The Fate of Ophelia," Best Pop Duo/Group Performance with Sabrina Carpenter, and Song of the Year and Best Song Written for Visual Media for "I Knew It, I Knew You."[^102][^100]
+- **December 2026**: "I Knew It, I Knew You" was nominated for Best Original Song at the 84th Golden Globe Awards, Swift's fifth nomination in that category.[^100]
+
+---
+
 ## Timeline
 
 | Year | Event |
@@ -150,6 +161,7 @@ Political critics across the spectrum have raised concerns about Swift's elector
 | 2023 | Launched Eras Tour, which would become highest-grossing tour of all time; named Time Person of the Year; released "Speak Now (Taylor's Version)" and "1989 (Taylor's Version)" |
 | 2024 | Won record-breaking fourth Album of the Year Grammy for "Midnights"; released "The Tortured Poets Department"; became billionaire with $1.1 billion net worth; Eras Tour concluded December 8 after 149 shows |
 | 2025 | Named Top Artist of 21st Century by Billboard (January); finalized purchase of masters to first six albums from Shamrock Holdings (May 30); released "The Life of a Showgirl" (October 3); announced engagement to Travis Kelce (August 26); released "The End of an Era" docuseries (December) |
+| 2026 | Released "I Knew It, I Knew You" for "Toy Story 5" (June); married Travis Kelce at Madison Square Garden (July 3); "The Life of a Showgirl" nominated for Album of the Year at the 69th Grammys (November); Golden Globe nomination (December) |
 
 ---
 
@@ -267,3 +279,7 @@ Political critics across the spectrum have raised concerns about Swift's elector
 [^96]: [Taylor Swift's Grammys Speech Inspires Powerful Video About Girls In Music](https://www.refinery29.com/en/2017/01/138706/taylor-swift-empowering-grammys-speech)
 [^97]: [Taylor Swift to Kanye West: Memorable acceptance speeches | GRAMMY.com](https://www.grammy.com/news/memorable-grammy-acceptance-speeches)
 [^98]: [A Look at Taylor Swift and Travis Kelce's Full Relationship Timeline](https://www.harpersbazaar.com/celebrity/latest/a45301082/taylor-swift-travis-kelce-full-relationship-timeline/)
+[^99]: ABC7 / Associated Press, "Taylor Swift's 'The Life of a Showgirl' makes history by selling 4M copies in first week" (2025). https://abc7.com/post/taylor-swifts-life-showgirl-makes-history-selling-4m-copies-first-week/18003996/
+[^100]: Wikipedia, "I Knew It, I Knew You" (2026). https://en.wikipedia.org/wiki/I_Knew_It,_I_Knew_You
+[^101]: Wikipedia, "Wedding of Taylor Swift and Travis Kelce" (2026). https://en.wikipedia.org/wiki/Wedding_of_Taylor_Swift_and_Travis_Kelce
+[^102]: Recording Academy, "The Life of a Showgirl: Grammy Wins and Nominations" (2026). https://www.grammy.com/albums/the-life-of-a-showgirl/

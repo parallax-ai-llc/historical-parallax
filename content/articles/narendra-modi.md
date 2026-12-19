@@ -8,7 +8,7 @@ occupation: ["Politician", "Prime Minister", "Former Chief Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/49/Narendra_Modi_2022.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Narendra_Modi"
-lastUpdated: "2025-12-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -167,6 +167,19 @@ Feminist and social justice scholars critique the government's record on women's
 
 ---
 
+## Recent News
+
+- **22 April - 10 May 2025**: After a militant attack near Pahalgam in Jammu and Kashmir killed 26 civilians, mostly Hindu tourists, India launched missile and air strikes on nine sites in Pakistan and Pakistan-administered Kashmir on 7 May ("Operation Sindoor"); after several days of hostilities the two militaries agreed a ceasefire on 10 May.[^82]
+- **24 July 2025**: Modi and UK Prime Minister Keir Starmer signed the India-United Kingdom Free Trade Agreement at Chequers; it entered into force on 15 July 2026.[^83]
+- **August 2025**: The United States imposed a 25% "reciprocal" tariff on Indian goods from 1 August and an additional 25% penalty over India's purchases of Russian oil from 27 August, bringing the total to 50%; India's foreign ministry called the measures "unjustified and unreasonable".[^84]
+- **14 November 2025**: The BJP-led National Democratic Alliance won 202 of 243 seats in the Bihar Legislative Assembly election, with the BJP taking 89.[^85]
+- **27 January 2026**: At a summit in New Delhi, Modi, Ursula von der Leyen and António Costa announced the conclusion of India-EU free trade negotiations; the agreement was signed in Brussels on 16 December 2026, pending ratification.[^86]
+- **2 February 2026**: President Trump announced that US tariffs on India would fall to 18%, dropping the Russian-oil penalty, and said Modi had agreed to stop buying Russian oil; the two governments issued a framework for an interim trade agreement on 6 February.[^84]
+- **4 May 2026**: The BJP won 208 of 294 seats in the West Bengal Legislative Assembly election, ending Mamata Banerjee's Trinamool Congress government; Suvendu Adhikari became the state's chief minister.[^87]
+- **14 December 2026**: India and the US announced an Interim Bilateral Trade Agreement on the sidelines of the G20 summit in Doral, Florida, under which India is to buy about $500 billion of US goods over five years; it takes effect only after the final text is signed and India completes domestic procedures.[^88]
+
+---
+
 ## Timeline
 
 | Year      | Event                                                                                                                                                   |
@@ -197,6 +210,8 @@ Feminist and social justice scholars critique the government's record on women's
 | 2022      | Mother Heeraben Modi passes away in December                                                                                                            |
 | 2024      | Wins third term, though BJP loses single-party majority; forms coalition government                                                                     |
 | 2025      | Continues as Prime Minister in third term                                                                                                               |
+| 2025      | Pahalgam attack and Operation Sindoor against Pakistan; India-UK FTA signed; US tariffs on India reach 50%; NDA wins Bihar                              |
+| 2026      | India-EU FTA concluded (January) and signed (December); BJP wins West Bengal; interim India-US trade deal at G20                                        |
 
 ---
 
@@ -377,3 +392,17 @@ Feminist and social justice scholars critique the government's record on women's
 [^80]: "Modi's Speech on Social Justice and Empowerment." _The Hindu_, August 2015.
 
 [^81]: "PM Modi at World Economic Forum: India's Unique Path." _Economic Times_, January 2018.
+
+[^82]: "2025 India-Pakistan conflict." _Wikipedia_, accessed December 2026. https://en.wikipedia.org/wiki/2025_India%E2%80%93Pakistan_conflict
+
+[^83]: "India-United Kingdom Free Trade Agreement." _Wikipedia_, accessed December 2026. https://en.wikipedia.org/wiki/India%E2%80%93United_Kingdom_Free_Trade_Agreement
+
+[^84]: "2025 United States-India diplomatic and trade crisis." _Wikipedia_, accessed December 2026. https://en.wikipedia.org/wiki/2025_United_States%E2%80%93India_diplomatic_and_trade_crisis
+
+[^85]: "2025 Bihar Legislative Assembly election." _Wikipedia_, accessed December 2026. https://en.wikipedia.org/wiki/2025_Bihar_Legislative_Assembly_election
+
+[^86]: "India-European Union Free Trade Agreement." _Wikipedia_, accessed December 2026. https://en.wikipedia.org/wiki/India%E2%80%93European_Union_Free_Trade_Agreement
+
+[^87]: "2026 West Bengal Legislative Assembly election." _Wikipedia_, accessed December 2026. https://en.wikipedia.org/wiki/2026_West_Bengal_Legislative_Assembly_election
+
+[^88]: "US and India announce trade deal at G20 summit." _Al Jazeera_, December 14, 2026. https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit

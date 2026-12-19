@@ -7,7 +7,7 @@ occupation: ["Business Executive", "Technology Leader", "Chief Executive Officer
 image: "https://upload.wikimedia.org/wikipedia/commons/7/78/MS-Exec-Nadella-Satya-2017-08-31-22_%28cropped%29.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Satya_Nadella"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -136,6 +136,18 @@ Former employees and industry observers have questioned whether Nadella's "growt
 
 ---
 
+## Recent News
+
+- **24 July 2025**: In a memo to employees, Nadella addressed layoffs that had been "weighing heavily" on him after Microsoft cut roughly 9,000 jobs in July, bringing 2025 reductions to more than 15,000; he described the contrast between record results and job cuts as the "enigma of success in an industry that has no franchise value."[^84]
+- **31 July 2025**: Microsoft became the second company, after Nvidia, to surpass a $4 trillion market valuation following quarterly results that showed Microsoft Cloud revenue of $46.7 billion, up 27% year over year.[^85]
+- **1 October 2025**: Nadella named Judson Althoff CEO of Microsoft's commercial business, saying the change would let him and the engineering leaders concentrate on "highest ambition technical work" such as datacenter buildout, systems architecture, AI science, and product innovation.[^86]
+- **28 October 2025**: Microsoft and OpenAI signed a new agreement under OpenAI's recapitalization, leaving Microsoft with a stake of about 27% (valued at roughly $135 billion), extending its model and product IP rights through 2032, and including an OpenAI commitment to buy an additional $250 billion of Azure services.[^87]
+- **20 February 2026**: Microsoft announced that Microsoft Gaming CEO Phil Spencer would retire and that Asha Sharma, previously president of the CoreAI product organization, would become EVP and CEO of Microsoft Gaming, reporting to Nadella; Xbox president Sarah Bond also left the company.[^88]
+- **10 October 2026**: In a post on X, Nadella called for advanced AI systems to include containment, independent controls, and an "emergency brake" allowing authorized people to pause or shut down a model mid-task.[^89]
+- **17 November 2026**: At Microsoft Ignite 2026, Nadella's opening keynote framed the company's approach around "keeping human ambition at the center"; announcements included new Copilot capabilities pitched as an "operating system for work," the Microsoft IQ enterprise context platform, and Agent 365 Business Analytics.[^90]
+
+---
+
 ## Timeline
 
 | Year | Event |
@@ -169,6 +181,11 @@ Former employees and industry observers have questioned whether Nadella's "growt
 | 2024 | Named to Time 100 most influential people (second time) |
 | 2024 | Received honorary PhD from Georgia Institute of Technology |
 | 2025 | Microsoft AI business reached $13 billion annualized revenue run rate |
+| 2025 | Microsoft passed $4 trillion in market value (July 31) |
+| 2025 | Named Judson Althoff CEO of Microsoft's commercial business (October 1) |
+| 2025 | Signed new definitive agreement with OpenAI giving Microsoft a stake of about 27% (October 28) |
+| 2026 | Announced Phil Spencer's retirement and Asha Sharma as CEO of Microsoft Gaming (February 20) |
+| 2026 | Delivered Microsoft Ignite 2026 opening keynote (November 17) |
 
 ---
 
@@ -277,3 +294,10 @@ Former employees and industry observers have questioned whether Nadella's "growt
 [^81]: https://qz.com/india/1122336/microsoft-ceo-satya-nadellas-leadership-mantra-is-all-about-empathy
 [^82]: https://quotefancy.com/satya-nadella-quotes
 [^83]: https://juanacatalinarodriguez.medium.com/10-life-lessons-from-satya-nadella-microsofts-ceo-about-empathy-growth-and-leadership-a2daa9ecc0c0
+[^84]: https://fortune.com/2025/07/24/satya-nadella-memo-microsoft-layoffs-enigma-of-success-artificial-intelligence/
+[^85]: https://www.aljazeera.com/economy/2025/7/31/microsoft-becomes-second-company-to-surpass-4-trillion-in-market-value
+[^86]: https://blogs.microsoft.com/blog/2025/10/01/accelerating-our-commercial-growth/
+[^87]: https://blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership/
+[^88]: https://gameinformer.com/2026/02/20/phil-spencer-is-retiring-xbox-president-sarah-bond-is-leaving-and-microsofts-coreai-head
+[^89]: https://www.cnbc.com/2026/10/10/microsoft-satya-nadella-ai-emergency-brake-safety.html
+[^90]: https://news.microsoft.com/source/2026/11/17/microsoft-ignite-2026-empowering-human-ambition-intelligence-and-trust/

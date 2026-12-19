@@ -14,7 +14,7 @@ occupation:
 image: "https://upload.wikimedia.org/wikipedia/commons/5/56/Donald_Trump_official_portrait.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Donald_Trump"
-lastUpdated: "2025-12-21"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -155,6 +155,19 @@ The transformation of the Republican Party into "the Party of Trump" concerns sc
 
 ---
 
+## Recent News
+
+- **April 2, 2025:** On what he called "Liberation Day," Trump announced a 10 percent baseline tariff on imports from all countries plus higher "reciprocal" rates on dozens of trading partners (for example 54 percent on China and 20 percent on the European Union), invoking the International Emergency Economic Powers Act (IEEPA) of 1977.[^188]
+- **July 4, 2025:** Trump signed the One Big Beautiful Bill Act, which extended the 2017 tax cuts, added temporary tax breaks on tips and overtime, and increased military and deportation spending, partly offset by cuts to Medicaid, SNAP and clean-energy funding. The Senate passed it 51-50 with Vice President JD Vance breaking the tie, and the House 218-214; the Congressional Budget Office projected it would add $3.3 trillion to the national debt over a decade.[^189]
+- **October 13, 2025:** Under the first phase of Trump's Gaza plan, Hamas freed the last 20 surviving hostages and Israel released 1,968 prisoners; at a summit in Sharm el-Sheikh, Egypt, Trump and the leaders of Egypt, Qatar and Turkey signed a declaration as guarantors of the deal.[^190]
+- **November 12, 2025:** Trump signed a funding bill ending a 43-day federal government shutdown, the longest in U.S. history; most operations were funded only through January 30, 2026.[^191]
+- **January 3, 2026:** In an overnight raid code-named "Absolute Resolve," U.S. forces seized Venezuelan President Nicolás Maduro and his wife, Cilia Flores, in Caracas to face a U.S. narco-terrorism indictment. Trump said the U.S. would run Venezuela until a new leader was chosen; the raid followed months of U.S. strikes on alleged drug boats.[^192]
+- **February 20, 2026:** In *Learning Resources, Inc. v. Trump*, the Supreme Court ruled 6-3 (opinion by Chief Justice John Roberts) that IEEPA does not authorize the president to impose tariffs, invalidating the "Liberation Day" duties; Justices Kavanaugh, Thomas and Alito dissented.[^193]
+- **February 28, 2026:** The United States and Israel launched strikes on Iran (the U.S. operation was named "Epic Fury"); an Israeli military official said the opening strikes killed Supreme Leader Ali Khamenei, which Trump announced on Truth Social.[^194] A ceasefire announced on April 7 was formalized in a 14-point memorandum of understanding on June 17, but it broke down in July after Iranian attacks on shipping in the Strait of Hormuz, and Trump declared the ceasefire deal "over."[^195]
+- **November 3, 2026:** In the midterm elections, Democrats won control of both the House and the Senate, flipping seven Republican-held Senate seats and ending Republican control of Congress for the remainder of Trump's term.[^196]
+
+---
+
 ## Timeline
 
 | Year | Event                                                                                                                                                              |
@@ -185,6 +198,8 @@ The transformation of the Republican Party into "the Party of Trump" concerns sc
 | 2023 | Indicted in four criminal cases (federal and state)                                                                                                                |
 | 2024 | Convicted on 34 felony counts in New York; elected 47th President                                                                                                  |
 | 2025 | Inaugurated for second term January 20; pardons all January 6 defendants                                                                                           |
+| 2025 | Announces "Liberation Day" tariffs (April); signs One Big Beautiful Bill Act (July 4); Gaza ceasefire and hostage release (October); 43-day government shutdown ends (November) |
+| 2026 | Maduro captured in U.S. raid (January); Supreme Court strikes down IEEPA tariffs (February); U.S.-Israeli war with Iran begins (February); Democrats win both chambers of Congress in midterms (November) |
 
 ---
 
@@ -577,3 +592,21 @@ The transformation of the Republican Party into "the Party of Trump" concerns sc
 [^186]: [100 Donald Trump Quotes: Insightful, Controversial, and Unforgettable Words from the 45th and 47th President](https://www.finestofthefine.com/post/donald-trump-quotes)
 
 [^187]: [Top 10 Donald Trump Quotes - BrainyQuote](https://www.brainyquote.com/lists/authors/top-10-donald-trump-quotes)
+
+[^188]: [Five key takeaways from Trump's 'Liberation Day' reciprocal tariffs | Al Jazeera (2025)](https://www.aljazeera.com/economy/2025/4/3/five-key-takeaways-from-trumps-liberation-day-reciprocal-tariffs)
+
+[^189]: [Trump signs 'big, beautiful bill' into law on July Fourth | NBC New York (2025)](https://www.nbcnewyork.com/news/national-international/trump-signs-big-beautiful-bill-into-law-july-fourth/6326066/)
+
+[^190]: [Trump hails 'tremendous day' for Middle East as leaders sign Gaza declaration | RNZ (2025)](https://www.rnz.co.nz/news/world/575855/trump-hails-tremendous-day-for-middle-east-as-leaders-sign-gaza-declaration)
+
+[^191]: [Trump makes it official: Historic 43-day government shutdown is over | Fortune (2025)](https://fortune.com/2025/11/13/trump-government-shutdown-over-43-days-historic-length/)
+
+[^192]: [How U.S. forces captured Venezuelan leader Nicolás Maduro in Caracas | PBS NewsHour (2026)](https://www.pbs.org/newshour/world/how-u-s-forces-captured-venezuelan-leader-nicolas-maduro-in-caracas)
+
+[^193]: [Supreme Court strikes down tariffs | SCOTUSblog (2026)](https://www.scotusblog.com/2026/02/supreme-court-strikes-down-tariffs/)
+
+[^194]: [This is how US-Israeli strikes on Iran played out | The Korea Times (2026)](https://www.koreatimes.co.kr/world/20260303/this-is-how-us-israeli-strikes-on-iran-played-out)
+
+[^195]: [US-Iran ceasefire MOU broke down: A timeline | ABC News / Good Morning America (2026)](https://www.goodmorningamerica.com/news/story/us-iran-ceasefire-mou-broke-timeline-134622392)
+
+[^196]: [Democrats win full control of Congress, ushering in a new era of divided government | NPR via OPB (2026)](https://www.opb.org/article/2026/11/04/2026-midterms-democrats-win-the-senate/)

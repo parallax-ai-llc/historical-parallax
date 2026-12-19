@@ -9,7 +9,7 @@ occupation: ["Business Executive", "Entrepreneur", "Electrical Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Jensen_Huang_Keynote_at_NVISION_08_%282821858374%29.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jensen_Huang"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -170,6 +170,19 @@ Critics of AI hype argue that Huang has been a leading promoter of inflated expe
 
 ---
 
+## Recent News
+
+- **July 2025:** Nvidia became the first company to reach a $4 trillion market capitalization.[^68]
+- **September 2025:** Nvidia announced plans to invest up to $100 billion in OpenAI, with the two companies intending to deploy 10 gigawatts of Nvidia systems.[^68]
+- **October 29, 2025:** Nvidia became the first public company worth $5 trillion; Huang said the company expected $500 billion in AI chip sales.[^68]
+- **December 11, 2025:** Huang was among the "Architects of AI" named TIME's collective 2025 Person of the Year.[^69]
+- **March 25, 2026:** President Trump announced Huang's appointment to the President's Council of Advisors on Science and Technology (PCAST).[^70]
+- **November 11-12, 2026:** Nvidia's board accepted Huang's resignation as president, CEO and director, effective immediately, and named CFO Colette Kress interim CEO and Harvey C. Jones the board's first chair.[^71] TechCrunch reported that the resignation came days after Huang admitted to a romantic affair with a woman it described as an alleged Chinese spy; Nvidia's shares fell nearly 12% in early trading after the announcement.[^72]
+- **November 23, 2026:** The board unanimously reinstated Huang as president, CEO and director, saying it had consulted senior U.S. government officials and concluded his return posed no national security risk. An independent committee continued to investigate reports that Huang had been targeted by a foreign intelligence effort, and the board created a National Security and Export Control Committee.[^73]
+- **December 2026:** Under terms approved by the compensation committee on December 7, Huang's base salary was cut to $1 a year with no cash bonus or new stock awards through fiscal 2028; he had also forfeited unvested equity worth about $189 million when he resigned.[^74]
+
+---
+
 ## Timeline
 
 | Year | Event |
@@ -192,6 +205,8 @@ Critics of AI hype argue that Huang has been a leading promoter of inflated expe
 | 2022 | Released H100 GPU for AI training |
 | 2023 | Nvidia market cap exceeds $1 trillion |
 | 2024 | Named world's best-performing CEO by Harvard Business Review; Nvidia briefly becomes most valuable company |
+| 2025 | Nvidia becomes first company valued at $4 trillion (July) and $5 trillion (October); Huang included in TIME's "Architects of AI" Person of the Year |
+| 2026 | Appointed to PCAST; resigns as CEO on November 11 and is reinstated by the board on November 23; salary cut to $1 through fiscal 2028 |
 
 ---
 
@@ -280,3 +295,10 @@ Critics of AI hype argue that Huang has been a leading promoter of inflated expe
 [^65]: Huang, J. (2020). Nvidia earnings call transcript. Q2 FY2021, August 2020.
 [^66]: Huang, J. (2023). Interview with The Information. "Jensen Huang on Life and Nvidia." July 2023.
 [^67]: Huang, J. (2021). GTC 2021 Keynote address. April 2021.
+[^68]: Ivan Mehta, TechCrunch, "Nvidia becomes first public company worth $5 trillion" (October 29, 2025). https://techcrunch.com/2025/10/29/nvidia-becomes-first-public-company-worth-5-trillion
+[^69]: PBS NewsHour, "'Architects of AI' named Time magazine's 2025 person of the year" (December 11, 2025). https://www.pbs.org/newshour/nation/architects-of-ai-named-time-magazines-2025-person-of-the-year
+[^70]: The White House, "President Trump Announces Appointments to President's Council of Advisors on Science and Technology" (March 25, 2026). https://www.whitehouse.gov/articles/2026/03/president-trump-announces-appointments-to-presidents-council-of-advisors-on-science-and-technology/
+[^71]: Nvidia, "NVIDIA Announces CEO Transition" (November 12, 2026). https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition ; see also Nvidia Form 8-K (November 12, 2026). https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm
+[^72]: Ram Iyer and Julie Bort, TechCrunch, "Nvidia's Jensen Huang resigns, chipmaker names CFO Colette Kress as interim CEO" (November 12, 2026). https://techcrunch.com/2026/11/12/nvidias-jensen-huang-resigns-chipmaker-names-cfo-colette-kress-as-interim-ceo/
+[^73]: Nvidia, "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director" (November 23, 2026). https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director
+[^74]: The Next Web, "Nvidia cuts Jensen Huang's salary to $1 with no bonuses until 2028" (December 10, 2026). https://thenextweb.com/news/nvidia-huang-salary-1-dollar-fiscal-2028

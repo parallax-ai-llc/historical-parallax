@@ -8,7 +8,7 @@ occupation: ["Technology Entrepreneur", "Investor", "CEO of OpenAI"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Sam_Altman_TechCrunch_2019.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sam_Altman"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -139,6 +139,18 @@ Critics also point to Altman's Worldcoin project as evidence of questionable jud
 
 ---
 
+## Recent News
+
+- **January 21, 2025:** Appeared at the White House with President Trump, SoftBank's Masayoshi Son and Oracle's Larry Ellison to announce Stargate, a joint venture of OpenAI, SoftBank and Oracle committing an initial $100 billion, rising to $500 billion over four years, for AI infrastructure.[^86]
+- **October 28, 2025:** OpenAI completed its restructuring into a public benefit corporation, OpenAI Group PBC, controlled by the nonprofit OpenAI Foundation; Microsoft took a stake of about 27% in a deal valuing OpenAI at $500 billion.[^87]
+- **December 11, 2025:** Included among the "Architects of AI" named TIME's collective 2025 Person of the Year.[^88]
+- **April 10, 2026:** A Molotov cocktail was thrown at the gate of Altman's San Francisco home; no one was hurt, and police arrested a 20-year-old man who allegedly then threatened to set OpenAI's headquarters on fire.[^89]
+- **May 18, 2026:** A nine-person jury in Elon Musk's lawsuit against Altman, Greg Brockman, OpenAI and Microsoft unanimously found the claims barred by the statute of limitations, and Judge Yvonne Gonzalez Rogers dismissed them; Musk said he would appeal.[^90]
+- **June 8, 2026:** OpenAI announced it had confidentially submitted a draft IPO registration statement to the SEC, saying timing was undecided; it had last been valued at $852 billion after raising $122 billion in March 2026.[^91]
+- **October 20, 2026:** A federal judge in Missouri dismissed the sexual abuse lawsuit filed against Altman by his sister Annie Altman in January 2025, after she refused to attend a court-ordered independent medical examination. Altman denies the accusations; the ruling did not decide the merits of the allegations.[^92]
+
+---
+
 ## Timeline
 
 | Year | Event |
@@ -157,7 +169,8 @@ Critics also point to Altman's Worldcoin project as evidence of questionable jud
 | 2022 | OpenAI launches ChatGPT in November, reaching 100 million users in two months |
 | 2023 | Named one of Time's 100 most influential people; named CEO of the Year by Time Magazine; fired by OpenAI board in November; reinstated after five days following employee and investor pressure |
 | 2024 | Marries Oliver Mulherin in January; OpenAI reaches $157 billion valuation |
-| 2025 | Becomes a father in February; ChatGPT reaches over 300 million weekly users |
+| 2025 | Becomes a father in February; ChatGPT reaches over 300 million weekly users; announces Stargate at the White House (January); OpenAI restructures into a public benefit corporation (October); included in TIME's "Architects of AI" Person of the Year |
+| 2026 | Home targeted in Molotov cocktail attack (April); prevails in Musk v. OpenAI trial (May); OpenAI confidentially files for IPO (June) |
 
 ---
 
@@ -264,3 +277,10 @@ Critics also point to Altman's Worldcoin project as evidence of questionable jud
 [^83]: [Sam Altman believes AI will change the world (and everything else) - MIT Sloan](https://mitsloan.mit.edu/ideas-made-to-matter/sam-altman-believes-ai-will-change-world-and-everything-else)
 [^84]: [10 Generative AI Quotes by OpenAI CEO Sam Altman](https://skimai.com/10-generative-ai-quotes-by-openai-ceo-sam-altman/)
 [^85]: [Sam Altman in 2025: 5 unforgettable quotes on AI and future](https://www.digit.in/features/general/sam-altman-in-2025-5-unforgettable-quotes-on-ai-and-future.html)
+[^86]: Al Jazeera, "Trump announces $500bn 'Stargate' venture to build up AI infrastructure" (January 22, 2025). https://www.aljazeera.com/news/2025/1/22/trump-announces-500bn-stargate-venture-to-build-up-ai-infrastucture
+[^87]: Al Jazeera, "OpenAI restructures into public-benefit firm, Microsoft takes 27% stake" (October 28, 2025). https://www.aljazeera.com/economy/2025/10/28/openai-restructures-into-public-benefit-firm-microsoft-takes-27-stake
+[^88]: PBS NewsHour, "'Architects of AI' named Time magazine's 2025 person of the year" (December 11, 2025). https://www.pbs.org/newshour/nation/architects-of-ai-named-time-magazines-2025-person-of-the-year
+[^89]: Al Jazeera, "OpenAI CEO Sam Altman's home targeted in Molotov cocktail attack" (April 10, 2026). https://www.aljazeera.com/amp/news/2026/4/10/openai-ceo-sam-altmans-home-targeted-in-molotov-cocktail-attack
+[^90]: Tim Fernholz, TechCrunch, "Elon Musk has lost his lawsuit against Sam Altman and OpenAI" (May 18, 2026). https://techcrunch.com/2026/05/18/elon-musk-has-lost-his-lawsuit-against-sam-altman-and-openai/
+[^91]: Rebecca Bellan, TechCrunch, "OpenAI files confidentially for IPO, following Anthropic" (June 8, 2026). https://techcrunch.com/2026/06/08/following-anthropic-openai-files-confidentially-for-ipo/
+[^92]: Luc Cohen, Reuters (via KSL.com), "US judge dismisses Sam Altman's sister's sexual abuse lawsuit" (October 20, 2026). https://www.ksl.com/article/51638637/us-judge-dismisses-sam-altmans-sisters-sexual-abuse-lawsuit

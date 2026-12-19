@@ -6,7 +6,7 @@ occupation: ["Politician", "President", "Former Actor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Volodymyr_Zelensky_Official_portrait.jpg/800px-Volodymyr_Zelensky_Official_portrait.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Volodymyr_Zelensky"
-lastUpdated: "2026-03-11"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -43,8 +43,27 @@ Zelensky's presidency has not been without controversy. Before the invasion, his
 
 Zelensky fundamentally altered the perception of Ukrainian national identity on the world stage, making Ukraine's sovereignty and Euro-Atlantic aspirations a central issue of 21st-century geopolitics. His wartime communication style — direct smartphone videos from Kyiv streets — established a new model of democratic leadership under fire. Regardless of how the conflict concludes, his choice to remain in Kyiv in February 2022 is widely regarded as a pivotal moment that stiffened Ukrainian resistance and sustained Western political will to support the country.
 
+## Recent News
+
+- **February 28, 2025:** A White House meeting with U.S. President Donald Trump and Vice President JD Vance, intended to finalize a minerals framework deal, turned into a public argument in the Oval Office; no deal was signed and a planned news conference was cancelled.[^1]
+- **April 30, 2025:** Ukraine and the United States signed an agreement creating the United States-Ukraine Reconstruction Investment Fund, with each side holding 50% of the voting rights and profits to be reinvested in Ukraine; the deal still required ratification by Ukraine's parliament.[^2]
+- **July 2025:** Zelensky signed a law on July 22 that critics said stripped the National Anti-Corruption Bureau (NABU) and the Specialized Anti-Corruption Prosecutor's Office (SAPO) of their autonomy, triggering the most widespread political protests since the full-scale invasion.[^3] After the backlash he submitted a new bill, which the Verkhovna Rada passed with 331 votes on July 31, restoring the agencies' independence.[^4]
+- **November 28, 2025:** Chief of staff Andriy Yermak submitted his resignation hours after anti-corruption investigators searched his home, amid a probe into an alleged $100 million kickback scheme at the state nuclear company Energoatom; investigators suspected Tymur Mindich, a former business partner of Zelensky, of being the scheme's mastermind. Zelensky said the presidential office would be reorganised.[^5]
+- **December 14, 2025:** At talks in Berlin with U.S. envoys Steve Witkoff and Jared Kushner, Zelensky offered to drop Ukraine's NATO membership bid in exchange for legally binding Western security guarantees, while rejecting a U.S. proposal to withdraw from Donetsk and instead calling for a freeze along the current front line.[^6]
+- **January 23, 2026:** Ukraine, Russia and the United States began their first trilateral peace talks in Abu Dhabi; Ukraine's delegation was led by Rustem Umerov and included the new head of the Presidential Office, Kyrylo Budanov.[^7]
+- **November 19, 2026:** After a Coalition of the Willing meeting in Berlin, Zelensky argued that the United States and China could end the war by stopping trade with Russia, said he expected a prisoner exchange of more than 1,000 people on each side, and said Ukraine needed €115 billion from partners for the coming year.[^8]
+
 ## References
 
 | Source | Link |
 |--------|------|
 | Wikipedia | https://en.wikipedia.org/wiki/Volodymyr_Zelensky |
+
+[^1]: Al Jazeera, "Key takeaways from the fiery White House meeting with Trump and Zelenskyy" (2025). https://www.aljazeera.com/news/2025/2/28/key-takeaways-from-the-fiery-white-house-meeting-with-trump-and-zelenskyy
+[^2]: RFE/RL, "Ukraine, US Sign Minerals Deal Creating Reconstruction Investment Fund" (2025). https://www.rferl.org/amp/ukraine-minerals-zelenskyy-trump-russia/33401501.html
+[^3]: RFE/RL, "Zelenskyy's Anti-Corruption Climbdown: What It Means For Ukraine" (2025). https://www.rferl.org/a/ukraine-corruption-zelenskyy-reversal-laws/33483850.html
+[^4]: Meduza, "Ukrainian parliament passes Zelensky's bill restoring anti-corruption agencies' independence" (2025). https://meduza.io/en/news/2025/07/31/ukrainian-parliament-passes-zelensky-s-bill-restoring-anti-corruption-agencies-independence
+[^5]: Al Jazeera, "Zelenskyy's top aide resigns after search by anticorruption investigators" (2025). https://www.aljazeera.com/news/2025/11/28/ukraine-anticorruption-investigators-search-home-of-zelenskyys-top-aide
+[^6]: PBS NewsHour / AP, "Zelenskyy offers to drop NATO bid in exchange for security guarantees, refuses to cede land" (2025). https://www.pbs.org/newshour/world/zelenskyy-offers-to-drop-nato-bid-in-exchange-for-security-guarantees-refuses-to-cede-land
+[^7]: NBC News, "Russia and Ukraine hold joint peace talks with U.S. for the first time" (2026). https://www.nbcnews.com/world/ukraine/russia-ukraine-triateral-peace-talks-trump-envoy-putin-kremlin-rcna255546
+[^8]: Kyiv Independent, "Zelensky tells world superpowers how they can end Russia's war against Ukraine" (2026). https://kyivindependent.com/zelensky-tells-world-superpowers-how-they-can-end-russias-war-against-ukraine-2/

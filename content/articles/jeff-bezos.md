@@ -8,7 +8,7 @@ occupation: ["Entrepreneur", "Business Magnate", "Investor"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Jeff_Bezos_at_Amazon_Spheres_Grand_Opening_in_Seattle_-_2018_%2839074799225%29_%28cropped%29.jpg/800px-Jeff_Bezos_at_Amazon_Spheres_Grand_Opening_in_Seattle_-_2018_%2839074799225%29_%28cropped%29.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jeff_Bezos"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -149,6 +149,16 @@ Day 2 is stasis, irrelevance, decline. Always maintain Day 1 startup mentality.
 
 ---
 
+## Recent News
+
+- **February 26, 2025** – Bezos announced on X that *The Washington Post*'s opinion section would write "in support and defense of two pillars: personal liberties and free markets," adding that opposing viewpoints "will be left to be published by others"; opinions editor David Shipley stepped away rather than lead the new direction.[^1]
+- **June 27, 2025** – Bezos married Lauren Sánchez on the island of San Giorgio Maggiore in Venice, Italy, as part of a multi-day celebration; local groups under the banner "No Space For Bezos" protested, citing overtourism and Amazon's labor and tax record.[^2]
+- **November 13, 2025** – Blue Origin's New Glenn rocket, on its second flight, launched NASA's twin ESCAPADE Mars probes and landed its first-stage booster on the barge *Jacklyn*, the company's first recovery of a New Glenn booster.[^3]
+- **November 17, 2025** – The New York Times reported, and Engadget relayed, that Bezos would serve as co-CEO, with former Google X executive Vik Bajaj, of Project Prometheus, an AI startup with a reported $6.2 billion in funding focused on AI for engineering and manufacturing, including vehicles and space technology.[^4]
+- **February 4, 2026** – *The Washington Post* laid off about one-third of its staff, with deep cuts to sports, books, metro and international coverage; former executive editor Marty Baron said the day "ranks among the darkest days" in the paper's history, and the Washington Post Guild criticized Bezos's stewardship.[^5]
+
+---
+
 ## Timeline
 
 | Year | Event |
@@ -161,6 +171,8 @@ Day 2 is stasis, irrelevance, decline. Always maintain Day 1 startup mentality.
 | 2013 | Bought Washington Post |
 | 2019 | Divorced MacKenzie |
 | 2021 | Stepped down as CEO; space flight |
+| 2025 | Reshaped Washington Post opinion section; married Lauren Sánchez; New Glenn first booster landing; co-CEO of Project Prometheus |
+| 2026 | Washington Post laid off about one-third of staff |
 
 ---
 
@@ -182,3 +194,9 @@ Day 2 is stasis, irrelevance, decline. Always maintain Day 1 startup mentality.
 - Amazon shareholder letters
 - News coverage
 - SEC filings
+
+[^1]: PBS NewsHour, "Washington Post owner Bezos says opinion pages shift from broad focus to will defend free market and personal liberties" (2025). https://www.pbs.org/newshour/politics/washington-post-owner-bezos-says-opinion-pages-shift-from-broad-focus-to-will-defend-free-market-and-personal-liberties
+[^2]: Euronews, "Bespoke bash for a billionaire: Jeff Bezos weds Lauren Sánchez in lavish Venice ceremony" (2025). https://www.euronews.com/2025/06/27/bespoke-bash-for-a-billionaire-jeff-bezos-weds-lauren-sanchez-in-lavish-venice-ceremony
+[^3]: Deseret News, "Blue Origin launches NASA's Mars-bound satellites — and sticks the landing" (2025). https://www.deseret.com/business/2025/11/13/blue-origin-launches-rocket-lands-booster
+[^4]: Engadget, "Jeff Bezos will head a new engineering-focused AI startup called Project Prometheus" (2025). https://www.engadget.com/ai/jeff-bezos-will-head-a-new-engineering-focused-ai-startup-called-project-prometheus-122115977.html
+[^5]: Al Jazeera, "Washington Post announces massive layoffs in blow to storied paper" (2026). https://www.aljazeera.com/news/2026/2/4/washington-post-announces-massive-layoffs-in-blow-to-storied-paper

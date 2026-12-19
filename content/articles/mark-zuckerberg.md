@@ -7,7 +7,7 @@ occupation: ["Entrepreneur", "Business Magnate", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Mark_Zuckerberg_F8_2019_Keynote_%2832830578717%29_%28cropped%29.jpg/800px-Mark_Zuckerberg_F8_2019_Keynote_%2832830578717%29_%28cropped%29.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mark_Zuckerberg"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -121,7 +121,7 @@ Interconnected virtual worlds; work, play, socialize in VR/AR.
 ## Personal Life
 
 **Marriage:**
-Priscilla Chan (married 2012). Met at Harvard. Two daughters.
+Priscilla Chan (married 2012). Met at Harvard. Four children: daughters Maxima (born 2015), August (2017), and Aurelia (2023), and son Leo (born December 2026).[^6]
 
 **Chan Zuckerberg Initiative (2015):**
 Pledged 99% of Facebook shares to philanthropy over lifetime. Focus: education, science, criminal justice.
@@ -143,6 +143,17 @@ Early motto (later modified to "Move fast with stable infrastructure").
 
 ---
 
+## Recent News
+
+- **7 January 2025**: Meta announced it would end its third-party fact-checking program, starting in the U.S., and replace it with a crowdsourced Community Notes system similar to X's, while loosening some restrictions on topics such as immigration and gender; Zuckerberg linked the shift partly to Donald Trump's election victory.[^1]
+- **30 June 2025**: Zuckerberg reorganized Meta's AI work into Meta Superintelligence Labs, naming former Scale AI CEO Alexandr Wang as the company's first chief AI officer, alongside former GitHub CEO Nat Friedman, after a $14.3 billion deal with Scale AI.[^2]
+- **18 November 2025**: U.S. District Judge James Boasberg ruled that the FTC had failed to show Meta currently holds monopoly power in social networking, so Meta would not have to spin off Instagram or WhatsApp; he cited TikTok as a major competitor.[^3]
+- **18 February 2026**: Zuckerberg testified before a jury for the first time, in a Los Angeles bellwether trial over claims that Instagram was designed to addict children; he said Meta had moved away from time-spent goals and restricts users under 13.[^4]
+- **25 March 2026**: The Los Angeles jury found Meta and Google negligent, treating Instagram and YouTube as defective products, and awarded $6 million in damages, with Meta responsible for 70%; a day earlier a New Mexico jury had ordered Meta to pay $375 million in a separate case over child safety and consumer protection.[^5]
+- **17 December 2026**: Zuckerberg and Priscilla Chan announced the birth of their fourth child, a son named Leo; one of the photos he posted appeared to show him wearing Meta's Ray-Ban AI glasses.[^6]
+
+---
+
 ## Timeline
 
 | Year | Event |
@@ -155,6 +166,12 @@ Early motto (later modified to "Move fast with stable infrastructure").
 | 2014 | Acquired WhatsApp |
 | 2018 | Cambridge Analytica scandal |
 | 2021 | Renamed company Meta |
+| 2025 | Ended U.S. third-party fact-checking in favor of Community Notes (January) |
+| 2025 | Created Meta Superintelligence Labs led by Alexandr Wang (June) |
+| 2025 | Won FTC antitrust case over Instagram and WhatsApp (November) |
+| 2026 | Testified before a jury in Los Angeles social media addiction trial (February) |
+| 2026 | Jury found Meta and YouTube negligent in that trial (March) |
+| 2026 | Son Leo born (December) |
 
 ---
 
@@ -177,3 +194,10 @@ Early motto (later modified to "Move fast with stable infrastructure").
 - News coverage
 - SEC filings
 - Congressional testimonies
+
+[^1]: PBS NewsHour, "Meta says it will follow X, replace fact-checking with community notes" (2025). https://www.pbs.org/newshour/nation/meta-says-it-will-follow-x-replace-fact-checking-with-community-notes
+[^2]: Fortune, "Mark Zuckerberg overhauled Meta's entire AI org in a risky, multibillion-dollar bet on 'superintelligence'" (2025). https://fortune.com/2025/06/30/mark-zuckerberg-overhauled-meta-ai-org-superintelligence-alexandr-wang/
+[^3]: PBS NewsHour, "Meta wins historic antitrust case and won't have to spin off WhatsApp, Instagram" (2025). https://www.pbs.org/newshour/nation/meta-wins-historic-antitrust-case-and-wont-have-to-spin-off-whatsapp-instagram
+[^4]: Fortune, "Zuckerberg testimony in Meta social media addiction trial" (2026). https://fortune.com/2026/02/18/zuckerberg-testimony-meta-social-media-addiction-youth-harm/
+[^5]: KUOW/NPR, "Jury finds Meta and Google negligent in social media harms trial" (2026). https://www.kuow.org/2026-03-25/jury-finds-meta-and-google-negligent-in-social-media-harms-trial
+[^6]: The National, "Mark Zuckerberg announces birth of son with photo in which he wears Meta glasses" (2026). https://www.thenationalnews.com/future/technology/2026/12/17/mark-zuckerberg-son-leo-meta-ray-ban-glasses/

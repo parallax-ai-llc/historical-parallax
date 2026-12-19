@@ -8,7 +8,7 @@ occupation: ["Business Magnate", "Entrepreneur", "Technology Executive", "Invest
 image: "https://upload.wikimedia.org/wikipedia/commons/0/00/Larry_Ellison_picture.png"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Larry_Ellison"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -145,6 +145,18 @@ Some technology analysts argue that Ellison's tenure as CEO was ultimately harmf
 
 ---
 
+## Recent News
+
+- **January 21, 2025:** OpenAI announced The Stargate Project, a planned $500 billion U.S. AI infrastructure venture in which Oracle is an initial equity funder alongside SoftBank, OpenAI and MGX, and a key technology partner.[^108]
+- **September 10, 2025:** Oracle shares jumped as much as 43%, their biggest one-day gain since 1992, after the company forecast sharply higher contract backlog; The Wall Street Journal reported that OpenAI had agreed to buy $300 billion of computing power from Oracle over about five years. Forbes estimated Ellison's net worth rose by about $100 billion to roughly $392.6 billion, mostly from his 41% Oracle stake, bringing him close to Elon Musk as the world's richest person.[^109]
+- **December 2025:** In a filing, Paramount Skydance said Ellison would personally and irrevocably guarantee $40.4 billion of equity financing for its hostile $30-per-share bid for Warner Bros. Discovery, responding to the Warner board's concerns about reliance on a revocable family trust.[^110]
+- **January 2026:** The TikTok USDS Joint Venture was finalized to run TikTok's U.S. business; Oracle holds a 15% stake and provides the secure U.S. cloud environment for American users' data.[^111]
+- **February 26, 2026:** Warner Bros. Discovery declared Paramount Skydance's raised $31-per-share offer superior, valuing the company at about $111 billion, after Netflix declined to raise its bid and withdrew.[^112]
+- **March 25, 2026:** President Donald Trump named Ellison to the President's Council of Advisors on Science and Technology.[^113]
+- **October 2026:** Paramount completed its acquisition of Warner Bros. Discovery, leaving David Ellison in control of the combined media company.[^114]
+
+---
+
 ## Timeline
 
 | Year | Event |
@@ -179,6 +191,8 @@ Some technology analysts argue that Ellison's tenure as CEO was ultimately harmf
 | 2021 | Oracle settles pay discrimination lawsuit for $25 million |
 | 2022 | Oracle completes transition to cloud infrastructure |
 | 2025 | Remains active as CTO and major shareholder of Oracle |
+| 2025 | Oracle named Stargate equity partner; OpenAI cloud deal sends Oracle shares to record; personally guarantees $40.4 billion for Paramount's Warner Bros. Discovery bid |
+| 2026 | Oracle takes 15% of TikTok U.S. joint venture; appointed to PCAST; Paramount completes Warner Bros. Discovery acquisition |
 
 ---
 
@@ -309,3 +323,10 @@ Some technology analysts argue that Ellison's tenure as CEO was ultimately harmf
 [^105]: Elkind, Peter. (2008). "Larry Ellison Wins (Again)." *Fortune*, June 23.
 [^106]: *The Wall Street Journal*. (2012). "Ellison on Business and Government." Interview, May 15.
 [^107]: Symonds, Matthew. (2003). *Softwar*, p. 203.
+[^108]: OpenAI. (2025). "Announcing The Stargate Project." January 21. https://openai.com/index/announcing-the-stargate-project/
+[^109]: RTE News / Reuters. (2025). "Oracle soars on AI cloud gains, Ellison closes in on Musk as world's richest." September 11. https://www.rte.ie/news/business/2025/0911/1532890-oracle-shares-surge
+[^110]: RTE News. (2025). "Ellison gives $40.4 billion guarantee for Paramount's Warner Bros bid." December 23. https://www.rte.ie/news/business/2025/1222/1550198-ellison-guarantee
+[^111]: Engadget. (2026). "TikTok finalizes deal for its US entity." January 23. https://www.engadget.com/big-tech/tiktok-finalizes-deal-for-its-us-entity-010543484.html
+[^112]: TechCrunch. (2026). "Netflix backs out of bid for Warner Bros. Discovery, giving studios, HBO, and CNN to Ellison-owned Paramount." February 26. https://techcrunch.com/2026/02/26/netflix-warner-bros-discovery-paramount-wbd-bid-studios-hbo-cnn-ellison/
+[^113]: The White House. (2026). "President Trump Announces Appointments to President's Council of Advisors on Science and Technology." March 25. https://www.whitehouse.gov/articles/2026/03/president-trump-announces-appointments-to-presidents-council-of-advisors-on-science-and-technology/
+[^114]: The Philadelphia Inquirer. (2026). "Paramount closes deal for Warner Bros. Discovery, creating media behemoth." October 6. https://www.inquirer.com/entertainment/paramount-warner-brothers-deal-closes-20261006.html

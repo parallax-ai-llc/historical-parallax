@@ -6,7 +6,7 @@ occupation: ["President of Russia", "Prime Minister", "Former KGB Officer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/06/Vladimir_Putin_-_2016-06-23_%28cropped%29.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vladimir_Putin"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -452,6 +452,17 @@ fi
 
 ---
 
+## Recent News
+
+- **August 15, 2025:** Putin met Donald Trump at Joint Base Elmendorf-Richardson in Anchorage, Alaska. The talks ended in under three hours without a ceasefire or deal on Ukraine; Putin said the war's "primary causes" must be eliminated for a lasting settlement and invited Trump to meet "next time, in Moscow."[^1]
+- **September 3, 2025:** Putin stood alongside Xi Jinping and Kim Jong Un at Beijing's parade marking the 80th anniversary of the end of World War II, one of 26 foreign leaders in attendance.[^2]
+- **December 2025:** After five hours of talks with U.S. envoys Steve Witkoff and Jared Kushner on a U.S. peace plan (originally 28 points), Putin said some U.S. proposals were unacceptable and declared that Russia would take all of Donetsk: "Either we take back these territories by force, or eventually Ukrainian troops withdraw."[^3]
+- **January 23-24, 2026:** Russian, Ukrainian and U.S. delegations held their first direct public talks on the U.S.-backed plan in Abu Dhabi. The Kremlin called Russia's demand that Ukraine yield all of the Donbas "a very important condition," and territory remained unresolved.[^4]
+- **September 18-20, 2026:** In the first State Duma election since the full-scale invasion, Putin's United Russia party won a record 349 of 450 seats with about 58% of the party-list vote; genuine opposition candidates were largely barred, the liberal Yabloko party was removed from the ballot, and no OSCE observers were invited.[^5]
+- **November 2026:** Putin received Witkoff and Kushner in Moscow, and Russian, Ukrainian and U.S. officials met in Abu Dhabi for the first time in nine months. Both sides reported some progress but no breakthrough on territory; the Kremlin said Europeans could join the talks only if they showed "readiness to contribute."[^6]
+
+---
+
 ## Timeline
 
 | Year | Event |
@@ -468,6 +479,8 @@ fi
 | 2020 | Constitutional changes (can rule to 2036) |
 | 2022 | Invaded Ukraine |
 | 2023 | ICC warrant for war crimes |
+| 2025 | Alaska summit with Trump (August); attended Beijing WWII parade (September) |
+| 2026 | First trilateral talks with Ukraine and U.S. in Abu Dhabi (January); United Russia wins record Duma supermajority (September) |
 
 ---
 
@@ -479,3 +492,10 @@ fi
 - Human rights organizations
 - Academic analyses
 - ICC documents
+
+[^1]: Al Jazeera, "'No deal' at Trump-Putin meeting: Key takeaways from Alaska summit" (2025). https://aljazeera.com/news/2025/8/16/no-deal-at-trump-putin-meeting-key-takeaways-from-alaska-summit
+[^2]: Al Jazeera, "China's Xi oversees massive military parade with Putin, Kim in attendance" (2025). https://www.aljazeera.com/news/2025/9/3/chinas-xi-oversees-massive-military-parade-with-putin-kim-in-attendance
+[^3]: PBS NewsHour, "Putin says there are points in the U.S. proposal on Ukraine war that he can't agree with" (2025). https://www.pbs.org/newshour/world/putin-says-there-are-points-in-the-u-s-proposal-on-ukraine-war-that-he-cant-agree-with
+[^4]: Al Jazeera, "Ukraine-Russia-US hold talks in Abu Dhabi with territory as key issue" (2026). https://aljazeera.com/news/2026/1/23/ukraine-russia-us-talks-open-in-abu-dhabi-with-territory-as-key-issue
+[^5]: Associated Press via NY1, "Final results of Russia's election show the Kremlin party won a record number of parliament seats" (2026). https://ny1.com/nyc/all-boroughs/ap-top-news/2026/09/25/final-results-of-russias-election-show-the-kremlin-party-won-a-record-number-of-parliament-seats
+[^6]: The Moscow Times, "Russia Says Europeans Can Join Ukraine Peace Talks if They Show 'Readiness to Contribute'" (2026). https://www.themoscowtimes.com/2026/11/12/kremlin-says-putins-talks-with-us-envoys-were-useful-ukraine-peace-talks-to-continue-a94236

@@ -8,7 +8,7 @@ occupation: ["Political Leader", "General Secretary of the Chinese Communist Par
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Xi_Jinping_2019.jpg/800px-Xi_Jinping_2019.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Xi_Jinping"
-lastUpdated: "2025-12-20"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -167,6 +167,17 @@ Western security analysts view Xi's military modernization and aggression, parti
 
 ---
 
+## Recent News
+
+- **September 3, 2025:** Xi presided over a military parade in Tiananmen Square marking the 80th anniversary of the end of World War II, attended by 26 foreign leaders including Vladimir Putin and Kim Jong Un. In his speech he said humanity faced a choice between "peace or war, dialogue or confrontation."[^179]
+- **October 30, 2025:** Meeting Donald Trump in Busan, South Korea, Xi agreed to a one-year trade truce: the U.S. halved its fentanyl-related tariff (cutting the overall rate on Chinese goods from about 57% to 47%), while China delayed newly announced rare-earth export controls and pledged to resume purchases of U.S. soybeans. Analysts described it as a partial freeze rather than a comprehensive trade deal.[^180]
+- **October 2025:** He Weidong, a vice chairman of the Central Military Commission, was expelled from the party and replaced by Zhang Shengmin.[^181]
+- **January 24, 2026:** China's Defense Ministry announced that Zhang Youxia, the senior CMC vice chairman and long regarded as Xi's closest military ally, and Liu Zhenli, chief of the CMC Joint Staff Department, were under investigation for "suspected serious violations of discipline and law," extending a purge that analysts see as aimed at ensuring loyalty to Xi.[^181]
+- **May 13-15, 2026:** Xi hosted Trump in Beijing for a summit covering trade, the U.S.-Iran war and U.S. arms sales to Taiwan; ahead of the talks a *People's Daily* editorial called Taiwan "the first red line that cannot be crossed" in U.S.-China relations.[^182]
+- **November 19, 2026:** Xi chaired the 33rd APEC Economic Leaders' Meeting in Shenzhen, which adopted the 2026 APEC Leaders' Declaration (the "Shenzhen Outlook" on building an Asia-Pacific community) and three outcome documents on trade, connectivity and innovation.[^183]
+
+---
+
 ## Timeline
 
 | Year | Event |
@@ -197,6 +208,8 @@ Western security analysts view Xi's military modernization and aggression, parti
 | 2021 | Third "historical resolution" adopted, elevating Xi's status to that of Mao and Deng |
 | 2022 | Secured unprecedented third term as General Secretary at 20th Party Congress |
 | 2023 | Secured third term as President |
+| 2025 | Hosted WWII victory parade with Putin and Kim Jong Un (September); agreed one-year trade truce with Trump in Busan (October) |
+| 2026 | Top general Zhang Youxia placed under investigation (January); hosted Trump in Beijing (May); chaired APEC summit in Shenzhen (November) |
 
 ---
 
@@ -396,3 +409,8 @@ Western security analysts view Xi's military modernization and aggression, parti
 [^176]: Central Commission for Discipline Inspection. "Xi Jinping on Anti-Corruption." Official Party Documents, 2015.
 [^177]: Wang, Jisi. "China's Search for a Grand Strategy." *Foreign Affairs*, March/April 2011.
 [^178]: PLA Daily. "Chairman Xi's Instructions on Military Modernization." People's Liberation Army official publication, 2019.
+[^179]: Al Jazeera. "China's Xi oversees massive military parade with Putin, Kim in attendance." September 3, 2025. https://www.aljazeera.com/news/2025/9/3/chinas-xi-oversees-massive-military-parade-with-putin-kim-in-attendance
+[^180]: Al Jazeera. "Trump-Xi meeting in Busan: Key takeaways from the summit." October 30, 2025. https://www.aljazeera.com/news/2025/10/30/trump-xi-meeting-in-busan-key-takeaways-from-the-summit
+[^181]: NPR via OPB. "China's top general under investigation in latest military purge." January 24, 2026. https://www.opb.org/article/2026/01/24/china-s-top-general-under-investigation-in-latest-military-purge/
+[^182]: NBC News via NBC New York. "Trump arrives in China for high-stakes Xi summit with trade and Iran on the agenda." May 13, 2026. https://www.nbcnewyork.com/news/national-international/trump-china-summit-trade-taiwan-iran-on-agenda/6501326/
+[^183]: Ministry of Foreign Affairs of the People's Republic of China. "President Xi Jinping Chairs the 33rd APEC Economic Leaders' Meeting and Delivers Important Remarks." November 19, 2026. https://www.mfa.gov.cn/eng/xw/zyxw/202611/t20261119_12063183.html

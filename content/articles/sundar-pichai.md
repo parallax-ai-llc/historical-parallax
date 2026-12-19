@@ -7,7 +7,7 @@ occupation: ["Business Executive", "CEO of Alphabet Inc.", "CEO of Google"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Sundar_Pichai_-_2023_%28cropped%29.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sundar_Pichai"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-19"
 ---
 
 ## Summary
@@ -180,6 +180,17 @@ Economic critics argue that Pichai's enormous compensation is unjustifiable and 
 
 ---
 
+## Recent News
+
+- **July 2025**: Pichai reached a net worth of about $1.1 billion on the Bloomberg Billionaires Index, a rare milestone for a non-founder CEO; Fortune noted his economic stake in Alphabet was only about 0.02%.[^97]
+- **2 September 2025**: In the remedies phase of the U.S. search antitrust case, Judge Amit Mehta declined to order Google to sell Chrome, saying prosecutors "overreached," but barred exclusive distribution contracts for Search, Chrome, Google Assistant, and the Gemini app and required Google to share some search data with competitors.[^98]
+- **18 November 2025**: Pichai opened Google's announcement of Gemini 3, co-authored with Demis Hassabis and Koray Kavukcuoglu, which launched Gemini 3 Pro in preview across Google products.[^99]
+- **12 January 2026**: Alphabet briefly reached a $4 trillion market value, the fourth company to do so, after passing Apple in market value the prior week; Alphabet said Apple's next generation of AI models would be "based on Google's Gemini" under a multi-year agreement.[^100]
+- **4 February 2026**: On Alphabet's fourth-quarter call, the company guided 2026 capital expenditures of $175 billion to $185 billion, roughly double the $91.4 billion spent in 2025, as full-year 2025 revenue exceeded $400 billion for the first time; Pichai said he expected Alphabet to "go through the year in a supply constrained way."[^101]
+- **5 August 2026**: Pichai announced that Demis Hassabis would hand over day-to-day leadership of Google DeepMind to become its Chair and Alphabet's Chief Scientist, with Koray Kavukcuoglu leading the unit as a senior vice president reporting to Pichai; Jeff Dean left Google to launch Discovery Loop, a public benefit corporation in which Google is an investor.[^102]
+
+---
+
 ## Timeline
 
 | Year | Event |
@@ -202,6 +213,12 @@ Economic critics argue that Pichai's enormous compensation is unjustifiable and 
 | 2023 | Announced layoffs of 12,000 employees (6% of workforce) |
 | 2024 | Google found guilty of maintaining illegal monopoly in search (August) |
 | 2025 | Continues to lead Alphabet and Google amid AI competition and regulatory challenges |
+| 2025 | Became a billionaire per the Bloomberg Billionaires Index (July) |
+| 2025 | Judge Amit Mehta declined to order a Chrome divestiture in the search remedies ruling (September 2) |
+| 2025 | Launched Gemini 3 (November 18) |
+| 2026 | Alphabet reached a $4 trillion market value (January 12) |
+| 2026 | Guided 2026 capital expenditures of $175-185 billion (February 4) |
+| 2026 | Reorganized Google DeepMind leadership; Koray Kavukcuoglu began reporting to Pichai (August 5) |
 
 ---
 
@@ -319,3 +336,9 @@ Economic critics argue that Pichai's enormous compensation is unjustifiable and 
 [^94]: Pichai, Sundar. Interview with NDTV, December 2015.
 [^95]: Pichai, Sundar. Keynote speech at World Economic Forum, January 2018.
 [^96]: Pichai, Sundar. Google I/O Conference keynote address, May 2016.
+[^97]: "Google's Sundar Pichai just became a billionaire—but could have been up an extra billion if he hadn't sold stock." Fortune, July 25, 2025. https://fortune.com/2025/07/25/google-sundar-pichai-billionaire-stock-sales-ai-rally/
+[^98]: "Google will not be forced to sell Chrome, federal judge rules." The Irish Times, September 3, 2025. https://www.irishtimes.com/business/2025/09/03/google-will-not-be-forced-to-sell-chrome-federal-judge-rules
+[^99]: Pichai, Sundar, Demis Hassabis, and Koray Kavukcuoglu. "A new era of intelligence with Gemini 3." Google Blog, November 18, 2025. https://blog.google/products/gemini/gemini-3/
+[^100]: "Alphabet hits US$4 trillion valuation as AI refocus lifts sentiment." BNN Bloomberg, January 12, 2026. https://www.bnnbloomberg.ca/business/2026/01/12/alphabet-hits-us4-trillion-valuation-as-ai-refocus-lifts-sentiment/
+[^101]: "Alphabet's AI spending and supply constraints." Fortune, February 4, 2026. https://fortune.com/2026/02/04/alphabet-google-ai-spending-supply-constraints/
+[^102]: "Google DeepMind leadership changes: Demis Hassabis, Koray Kavukcuoglu, Jeff Dean." 9to5Google, August 5, 2026. https://9to5google.com/2026/08/05/demis-hassabis-deepmind/
