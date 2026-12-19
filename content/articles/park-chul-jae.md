@@ -5,9 +5,7 @@ birth: "1930-01-01"
 death: "2008-01-01"
 nationality: "Korean"
 occupation: ["Physicist", "Nuclear scientist"]
-image: "https://upload.wikimedia.org/wikipedia/commons/d/dd/Park_Chul-min.jpg"
-imageSource: "https://commons.wikimedia.org/wiki/File%3APark_Chul-min.jpg"
-imageCredit: "K-POPIT 케이팝잇, CC BY 3.0"
+image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Park_Chul-jae"
 lastUpdated: "2026-02-21"

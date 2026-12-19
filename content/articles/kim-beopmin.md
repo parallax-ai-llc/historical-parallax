@@ -5,9 +5,7 @@ birth: "1898-01-01"
 death: "1964-01-01"
 nationality: "Korean"
 occupation: ["Physicist", "Educator"]
-image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Portraits_of_kings_at_Tongiljeon.jpg/3840px-Portraits_of_kings_at_Tongiljeon.jpg"
-imageSource: "https://commons.wikimedia.org/wiki/File%3APortraits_of_kings_at_Tongiljeon.jpg"
-imageCredit: "Christophe95, CC BY-SA 4.0"
+image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Beopmin"
 lastUpdated: "2026-02-21"

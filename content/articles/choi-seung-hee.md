@@ -5,9 +5,7 @@ birth: "1928-01-01"
 death: "2013-01-01"
 nationality: "Korean"
 occupation: ["Microbiologist", "Food scientist"]
-image: "https://upload.wikimedia.org/wikipedia/commons/9/9d/Choi_Seung-hee.jpg"
-imageSource: "https://commons.wikimedia.org/wiki/File%3AChoi_Seung-hee.jpg"
-imageCredit: "Unknown authorUnknown author, Public domain"
+image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Choi_Seung-hee"
 lastUpdated: "2026-02-21"

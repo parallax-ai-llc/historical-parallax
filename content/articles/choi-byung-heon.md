@@ -5,9 +5,7 @@ birth: "1945-01-01"
 death: "Unknown"
 nationality: "Korean"
 occupation: ["Earthquake engineer"]
-image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Lee_Byung-hun_2025_Toronto_%28cropped%29.jpg"
-imageSource: "https://commons.wikimedia.org/wiki/File%3ALee_Byung-hun_2025_Toronto_(cropped).jpg"
-imageCredit: "Desmond Herzfelder, CC BY 4.0"
+image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Choi_Byung-heon"
 lastUpdated: "2026-02-21"

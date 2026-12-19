@@ -5,9 +5,7 @@ birth: "1942-01-01"
 death: "2020-01-01"
 nationality: "Korean"
 occupation: ["Polymer chemist", "Materials scientist"]
-image: "https://upload.wikimedia.org/wikipedia/commons/c/c2/Crystal_Clear_app_Login_Manager_2.png"
-imageSource: "https://commons.wikimedia.org/wiki/File%3ACrystal_Clear_app_Login_Manager_2.png"
-imageCredit: "Crystal Clear app Login Manager.svg: Everaldo Coelho and YellowIcon / derivative work: Quest for Truth, LGPL"
+image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Yong-wan"
 lastUpdated: "2026-02-21"

@@ -5,9 +5,7 @@ birth: "1376-01-01"
 death: "1451-01-01"
 nationality: "Korean"
 occupation: ["Pharmacologist", "Herbalist"]
-image: "https://upload.wikimedia.org/wikipedia/commons/6/65/Lee_Chun-hee_in_Dec_2018.png"
-imageSource: "https://commons.wikimedia.org/wiki/File%3ALee_Chun-hee_in_Dec_2018.png"
-imageCredit: "뉴스인스타, CC BY 3.0"
+image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lee_Cheon"
 lastUpdated: "2026-02-21"

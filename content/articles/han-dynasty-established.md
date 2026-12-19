@@ -5,9 +5,7 @@ birth: "0202-01-01"
 death: "0202-01-01"
 nationality: "China"
 occupation: ["Historical Event", "Empire", "Chinese History"]
-image: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Later_Han.png"
-imageSource: "https://commons.wikimedia.org/wiki/File%3ALater_Han.png"
-imageCredit: "SS, CC BY-SA 4.0"
+image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Han_Dynasty_Established"
 lastUpdated: "2026-02-21"

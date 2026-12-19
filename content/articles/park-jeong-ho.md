@@ -5,9 +5,7 @@ birth: "1962-01-01"
 death: "Unknown"
 nationality: "Korean"
 occupation: ["Battery scientist", "Materials engineer"]
-image: "https://upload.wikimedia.org/wikipedia/commons/4/49/Yunho_in_June_2025.png"
-imageSource: "https://commons.wikimedia.org/wiki/File%3AYunho_in_June_2025.png"
-imageCredit: "Marie Claire Korea, CC BY 3.0"
+image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Park_Jeong-ho"
 lastUpdated: "2026-02-21"

@@ -5,9 +5,7 @@ birth: "1953-01-01"
 death: "Unknown"
 nationality: "Korean"
 occupation: ["Geotechnical engineer"]
-image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Kim_Dae-jung_presidential_portrait.jpg/3840px-Kim_Dae-jung_presidential_portrait.jpg"
-imageSource: "https://commons.wikimedia.org/wiki/File%3AKim_Dae-jung_presidential_portrait.jpg"
-imageCredit: "대한민국 국가기록원, KOGL Type 1"
+image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Dae-joong"
 lastUpdated: "2026-02-21"
