@@ -8,7 +8,7 @@ occupation: ["Inventor", "Military Engineer"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yi_Cheon"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

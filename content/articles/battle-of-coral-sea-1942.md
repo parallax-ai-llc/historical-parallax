@@ -9,12 +9,12 @@ outcome: "Strategic Allied victory; First battle intended to be fought entirely 
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USS_Lexington_explodes.jpg/800px-USS_Lexington_explodes.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_the_Coral_Sea"
-lastUpdated: "2025-12-23"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
 
-The Battle of the Coral Sea (May 1942) was a historic naval engagement. It was the **first battle in history where the opposing ships never saw each other** or fired a gun at one another. All fighting was conducted by carrier-based aircraft. Imperial Japan attempted to capture Port Moresby (Papua New Guinea) to threaten Australia. The US Navy, having broken the Japanese code, intercepted them.
+The Battle of the Coral Sea (May 1942) was a historic naval engagement. It was the **first battle in history where the opposing ships never saw each other** or fired a gun at one another. All fighting was conducted by carrier-based aircraft. Imperial Japan attempted to capture Port Moresby (Papua New Guinea) to threaten Australia. The US Navy, having broken the Japanese code, intercepted them. It was the first check on Japan's advance in the Pacific War.
 
 ---
 
@@ -48,7 +48,20 @@ Workers labored 24/7 in a frantic haze of welding sparks and heat. The *Yorktown
 
 ---
 
+## Timeline
+
+| Date | Event |
+|------|-------|
+| May 4, 1942 | Battle begins |
+| May 7, 1942 | Light carrier *Shoho* sunk |
+| May 8, 1942 | Carrier forces exchange strikes; *Lexington* sunk, *Shokaku* damaged |
+| May 1942 | Port Moresby invasion called off |
+| June 1942 | *Shokaku* and *Zuikaku* miss the Battle of Midway |
+
+---
+
 ## References
 
 - **The First Team: Pacific Naval Air Combat from Pearl Harbor to Midway** (John B. Lundstrom)
 - **Shattered Sword** (Parshall & Tully)
+- Wikipedia, "Battle of the Coral Sea" - https://en.wikipedia.org/wiki/Battle_of_the_Coral_Sea

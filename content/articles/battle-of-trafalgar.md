@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File:The_Battle_of_Trafalgar_by
 imageCredit: "Clarkson Frederick Stanfield, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

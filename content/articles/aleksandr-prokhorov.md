@@ -5,28 +5,27 @@ birth: "1916-07-11"
 death: "2002-01-08"
 nationality: "Soviet-Russian"
 occupation: ["Physicist"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Aleksandr_Prokhorov.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAleksandr_Prokhorov.jpg"
+imageCredit: "Nobel foundation, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aleksandr_Prokhorov"
-lastUpdated: "2026-02-26"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
 
-Aleksandr Prokhorov shared the 1964 Nobel Prize for work on masers and lasers.
+Aleksandr Prokhorov shared the 1964 Nobel Prize in Physics for fundamental work in quantum electronics leading to masers and lasers. With Nikolay Basov, he independently developed the principles of the maser, and he also conducted research on ruby lasers and non-linear optics.[^1]
 
 ## Career Timeline
 
 | Year | Event |
 |------|-------|
-| 1916 | Born in Atherton, Australia |
+| 1916 | Born in Atherton, Australia (to Russian parents) |
+| 1939 | Graduated from Leningrad State University |
 | 1954 | Proposed laser principle with Basov |
 | 1964 | Nobel Prize |
-| 2002 | Died |
-
-
-
-[^1]: Wikipedia, "Aleksandr Prokhorov" - https://en.wikipedia.org/wiki/Aleksandr_Prokhorov
+| 2002 | Died in Moscow |
 
 ## Scientific Contributions
 
@@ -56,3 +55,5 @@ Beyond the Nobel Prize, Prokhorov’s name remains connected to the early histor
 
 
 ## References
+
+[^1]: Wikipedia, "Aleksandr Prokhorov" - https://en.wikipedia.org/wiki/Aleksandr_Prokhorov

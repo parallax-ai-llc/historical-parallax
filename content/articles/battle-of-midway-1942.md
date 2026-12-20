@@ -9,7 +9,7 @@ outcome: "Decisive US Victory; Japan loses 4 carriers (Akagi, Kaga, Sōryū, Hir
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Thach_Weave.jpg/800px-Thach_Weave.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Midway"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -120,8 +120,22 @@ Midway was the **turning point**.
 
 ---
 
+## Timeline
+
+| Date | Event |
+|------|-------|
+| May 1942 | U.S. codebreakers identify Midway ("AF") as the Japanese target |
+| June 4, 1942 | Japanese aircraft strike Midway Island |
+| June 4, 1942 | U.S. dive bombers hit *Akagi*, *Kaga* and *Sōryū* within minutes |
+| June 4–5, 1942 | *Hiryū* crippled and scuttled the next morning |
+| June 7, 1942 | *Yorktown* sinks |
+| 1942 | Japan forced onto the strategic defensive |
+
+---
+
 ## References
 
 - **Shattered Sword: The Untold Story of the Battle of Midway** (Jonathan Parshall & Anthony Tully) – *The definitive modern account.*
 - **Incredible Victory** (Walter Lord)
 - **Midway** (Mitsuo Fuchida) – *Japanese perspective (though some claims debunked).*
+- Wikipedia, "Battle of Midway" - https://en.wikipedia.org/wiki/Battle_of_Midway

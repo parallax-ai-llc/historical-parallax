@@ -9,7 +9,7 @@ outcome: "Death of President Lincoln; John Wilkes Booth killed; Reconstruction e
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Assassination_of_Abraham_Lincoln.jpg/800px-Assassination_of_Abraham_Lincoln.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Assassination_of_Abraham_Lincoln"
-lastUpdated: "2025-12-23"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -66,8 +66,28 @@ Four conspirators, including **Mary Surratt** (the first woman executed by the U
 
 ---
 
+## Legacy
+
+Lincoln's death transformed him into a martyred national hero, while Andrew Johnson's succession to the presidency complicated the course of Reconstruction.
+
+---
+
+## Timeline
+
+| Date | Event |
+|------|-------|
+| April 9, 1865 | Lee surrenders at Appomattox |
+| April 11, 1865 | Lincoln's last public speech; Booth resolves to kill him |
+| April 14, 1865 | Booth shoots Lincoln at Ford's Theatre; Seward attacked |
+| April 15, 1865 | Lincoln dies at 7:22 AM; Andrew Johnson becomes president |
+| April 26, 1865 | Booth killed at Garrett's Farm, Virginia |
+| July 7, 1865 | Four conspirators hanged |
+
+---
+
 ## References
 
 - **Manhunt: The 12-Day Chase for Lincoln's Killer** (James L. Swanson)
 - **Team of Rivals** (Doris Kearns Goodwin)
 - **Killing Lincoln** (Bill O'Reilly)
+- Wikipedia, "Assassination of Abraham Lincoln" - https://en.wikipedia.org/wiki/Assassination_of_Abraham_Lincoln

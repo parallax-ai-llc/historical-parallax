@@ -7,7 +7,7 @@ category: ["Historical Event", "Student Movement", "Pro-Democracy Revolution"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/April_19_revolution_1960.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/April_Revolution"
-lastUpdated: "2025-12-21"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
@@ -30,6 +30,7 @@ Syngman Rhee (이승만) ruled South Korea from 1948:
 - **Authoritarian consolidation:** Amended constitution to extend rule
 - **Korean War (1950-1953):** Survived with US support
 - **Political manipulation:** Opposition suppressed; elections managed
+- **Corruption and cronyism:** Growing corruption alongside economic stagnation eroded the regime's legitimacy[^15]
 - **Aging grip:** By 1960, Rhee was 85 and increasingly out of touch[^4]
 
 ### March 15, 1960 Election
@@ -44,6 +45,8 @@ Rhee's fourth term election was brazenly fraudulent:
 - Vote counts manipulated
 
 **Result:** Rhee claimed 88.7%; running mate Lee Ki-poong claimed 79%
+
+The vice-presidential contest pitted Lee Ki-poong of the ruling Liberal Party against Chang Myon of the Democratic Party; the fraud was aimed above all at securing Lee's victory.[^15]
 
 The public knew it was a lie. In Masan, protests began immediately.[^5]
 
@@ -82,6 +85,7 @@ Korea University students marched in Seoul; attacked by political thugs on their
 - 100,000+ students from universities and high schools marched in Seoul
 - Protesters headed toward the Blue House (presidential residence)
 - Police opened fire with live ammunition
+- Students from Korea University, Yonsei University and Seoul high schools were among the marchers
 - ~180 killed in Seoul; thousands wounded nationwide
 - Martial law declared
 - Protests continued despite curfew[^8]
@@ -89,6 +93,8 @@ Korea University students marched in Seoul; attacked by political thugs on their
 ### April 25-26: Rhee Falls
 
 **April 25:** University professors joined, marching in academic robes—a decisive symbolic shift
+
+The army, under martial law, declined to fire on the demonstrators, depriving Rhee of the means to suppress the protests.[^15]
 
 **April 26:**
 
@@ -108,6 +114,8 @@ Rhee flew to Hawaii, where he died in 1965.[^9]
 **April 19 alone:** ~180 in Seoul
 
 **Injured:** Thousands (estimates vary: 6,000+)
+
+**Arrested:** Thousands detained during the protests[^15]
 
 **Most victims:** High school and university students
 
@@ -247,3 +255,5 @@ The 4.19 Revolution established that Koreans would not accept authoritarian rule
 [^13]: [GGCF - 4.19 Memory](https://ggcf.kr/april-19-revolution/)
 
 [^14]: [Wikiwand - Overview](https://www.wikiwand.com/en/April_Revolution)
+
+[^15]: Korean historical archives; news archives (1960); academic studies on Korean democratization; April 19 Memorial Foundation

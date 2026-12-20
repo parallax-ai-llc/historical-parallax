@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3ARyu_Gwan-sun.jpg"
 imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Yu_Gwan-sun"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

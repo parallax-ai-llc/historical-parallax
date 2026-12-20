@@ -4,18 +4,18 @@ name: "Charles Richard Drew"
 birth: "1904-06-03"
 death: "1950-04-01"
 nationality: "American"
-occupation: ["Surgeon"]
+occupation: ["Surgeon", "Physician", "Medical Researcher"]
 image: "https://upload.wikimedia.org/wikipedia/commons/9/99/Portrait_of_Charles_Drew.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_Drew.jpg"
 imageCredit: "Associated Photographic Services, Inc, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Richard_Drew"
-lastUpdated: "2026-02-26"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
 
-Charles Richard Drew was an American surgeon and medical researcher who helped pioneer large-scale blood storage and blood-bank practices, including the separation and preservation of plasma.
+Charles Richard Drew was an American surgeon and medical researcher who helped pioneer large-scale blood storage and blood-bank practices, including the separation and preservation of plasma. An African-American physician, he founded large-scale blood banks during World War II and directed the first American Red Cross Blood Bank, but resigned in protest of racial segregation policies in blood donation.[^1]
 
 This entry overlaps with articles filed under "Charles Drew" in some datasets; the subject is the same person.
 
@@ -23,12 +23,12 @@ This entry overlaps with articles filed under "Charles Drew" in some datasets; t
 
 | Year | Event |
 |------|-------|
-| 1904 | Born |
-| 1950 | Died |
-
-
-
-[^1]: Wikipedia, "Charles Richard Drew" - https://en.wikipedia.org/wiki/Charles_Richard_Drew
+| 1904 | Born in Washington, D.C. |
+| 1933 | Received MD from McGill University |
+| 1940 | Received ScD from Columbia University |
+| 1941 | Directed the first American Red Cross Blood Bank |
+| 1941 | Resigned over racial segregation of blood |
+| 1950 | Died in a car accident in Burlington, North Carolina |
 
 ## Background
 
@@ -48,6 +48,7 @@ This entry overlaps with articles filed under "Charles Drew" in some datasets; t
 ## Segregation Controversy
 
 - Drew publicly criticized policies that segregated blood by race, arguing that such practices were not scientifically justified.
+- He resigned as director of the first American Red Cross Blood Bank in 1941 over the racial segregation of donated blood.[^1]
 - The controversy is frequently cited in discussions of how social prejudice can shape medical policy even when it conflicts with scientific evidence.
 
 ## Legacy
@@ -57,3 +58,5 @@ This entry overlaps with articles filed under "Charles Drew" in some datasets; t
 
 
 ## References
+
+[^1]: Wikipedia, "Charles Richard Drew" - https://en.wikipedia.org/wiki/Charles_Richard_Drew

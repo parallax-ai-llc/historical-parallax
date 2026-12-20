@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File:Park_Jiwon.JPG"
 imageCredit: "Park Ju-su, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bak_Jiwon_(born_1737)"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

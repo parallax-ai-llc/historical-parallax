@@ -8,7 +8,7 @@ occupation: ["Historical Event", "Discovery", "Space"]
 image: "https://upload.wikimedia.org/wikipedia/commons/e/e5/Yuri_Gagarin_%281961%29_-_Restoration.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vostok_1"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

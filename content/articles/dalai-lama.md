@@ -9,7 +9,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3ADalai_Lama_1430_Luca_Gal
 imageCredit: "cropped from photo by Luca Galuzzi (Lucag), CC BY-SA 2.5"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/14th_Dalai_Lama"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

@@ -10,21 +10,22 @@ imageSource: "https://commons.wikimedia.org/wiki/File:Armadaroute.jpg"
 imageCredit: "Robert Adams, Augustine Ryther, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Spanish_Armada"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
 
-The 1588 Armada was Philip II's failed invasion fleet. Fire ships and storms scattered 130 ships, marking Spain's decline and England's rise as a maritime power.
+The 1588 Armada was Philip II's failed invasion fleet. Fire ships and storms scattered 130 ships, marking Spain's decline and England's rise as a maritime power. The defeat preserved English independence and Protestant rule; after the fireship attack at Calais and the Battle of Gravelines, storms wrecked many ships off Scotland and Ireland on the return voyage.[^1]
 
 ## Career Timeline
 
 | Year | Event |
 |------|-------|
-| 1588-05 | Armada departs |
+| 1588-05-28 | Armada departs, sailing from Lisbon |
 | 1588-07 | Channel battles |
 | 1588-08-07 | Fire ships at Calais |
-| 1588 | Storms destroy ships |
+| 1588-08-08 | Battle of Gravelines |
+| 1588 | Storms destroy ships off Scotland and Ireland |
 | 1588 | Half returns |
 | 1588 | English supremacy begins |
 

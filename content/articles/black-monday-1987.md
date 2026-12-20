@@ -8,7 +8,7 @@ occupation: ["Historical Event", "Economic Crisis", "Financial"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Effectenbeurs_Amsterdam_na_koersval%2C_Bestanddeelnr_934-1094.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Black_Monday_(1987)"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

@@ -1,6 +1,6 @@
 ---
 id: "abolition-of-slavery-british"
-name: "Abolition of Slavery British"
+name: "Abolition of Slavery in the British Empire"
 birth: "1833-08-28"
 death: "1833-08-28"
 nationality: "United Kingdom"
@@ -8,7 +8,7 @@ occupation: ["Historical Event", "Social Movement", "Abolition"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Slaves_on_a_British_plantation_in_the_West_Indies_receiving_news_of_their_emancipation_following_the_passage_of_the_Slavery_Abolition_Act_of_1833.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

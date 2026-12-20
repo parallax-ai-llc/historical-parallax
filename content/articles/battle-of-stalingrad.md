@@ -9,7 +9,7 @@ outcome: "Decisive Soviet Victory; Destruction of German 6th Army; 800,000 Axis 
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Bundesarchiv_Bild_183-B28822%2C_Russland%2C_Kampf_um_Stalingrad%2C_Siegesflagge.jpg/800px-Bundesarchiv_Bild_183-B28822%2C_Russland%2C_Kampf_um_Stalingrad%2C_Siegesflagge.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Stalingrad"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -93,6 +93,8 @@ Jan 30: Hitler promoted Paulus to Field Marshal. (Implication: No German Field M
 **Surrender:**
 Jan 31/Feb 2: Paulus surrendered.
 
+In January 1943, before the final collapse, Paulus had refused Soviet demands to surrender.
+
 ---
 
 ## Casualties & Losses
@@ -102,6 +104,8 @@ Jan 31/Feb 2: Paulus surrendered.
 | **Total Casualties** | 800,000+ (killed/wounded/captured) | 1,100,000+ (478k killed) |
 | **Material** | 900 aircraft, 500 tanks, 6,000 guns | 4,300 tanks, 2,700 aircraft |
 | **Prisoners** | 91,000 captured at end | Only ~5,000 ever returned home (in 1955) |
+
+Combined casualties on both sides exceeded 2 million.
 
 ---
 
@@ -134,8 +138,23 @@ Jan 31/Feb 2: Paulus surrendered.
 
 ---
 
+## Timeline
+
+| Date | Event |
+|------|-------|
+| August 1942 | Germans reach Stalingrad |
+| August 23, 1942 | Luftwaffe bombing of the city |
+| November 19, 1942 | Operation Uranus: Soviet pincer attack |
+| November 23, 1942 | German 6th Army encircled |
+| January 1943 | Paulus refuses to surrender; Operation Ring |
+| January 30, 1943 | Paulus promoted to Field Marshal |
+| February 2, 1943 | Germans surrender |
+
+---
+
 ## References
 
 - **Stalingrad** (Antony Beevor) – *The masterpiece account.*
 - **Enemy at the Gates** (William Craig)
 - **Life and Fate** (Vasily Grossman) – *Soviet war correspondent's novel.*
+- Wikipedia, "Battle of Stalingrad" - https://en.wikipedia.org/wiki/Battle_of_Stalingrad

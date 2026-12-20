@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3AHand_colored_Emancipatio
 imageCredit: "Thomas Nast, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emancipation_Proclamation"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

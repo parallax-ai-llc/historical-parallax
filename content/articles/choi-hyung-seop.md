@@ -8,7 +8,7 @@ occupation: ["Metallurgical engineer", "Science administrator", "Government mini
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d8/%EC%B5%9C%ED%98%95%EC%84%AD_%EC%9E%A5%EA%B4%80.jpg"
 socialLinks:
   wikipedia: "https://ko.wikipedia.org/wiki/%EC%B5%9C%ED%98%95%EC%84%AD"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

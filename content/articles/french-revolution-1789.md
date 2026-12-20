@@ -11,7 +11,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3APrise_de_la_Bastille.jpg
 imageCredit: "Jean-Pierre Houël, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/French_Revolution"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -248,14 +248,18 @@ Liberty, equality, fraternity became universal aspirations.
 |------|-------|
 | May 5, 1789 | Estates-General convenes |
 | June 17, 1789 | National Assembly formed |
+| June 20, 1789 | Tennis Court Oath |
 | July 14, 1789 | Storming of the Bastille |
+| August 4, 1789 | August Decrees abolish feudal privileges |
 | August 26, 1789 | Declaration of Rights of Man |
+| October 5-6, 1789 | Women's March on Versailles |
 | June 1791 | Flight to Varennes |
+| 1791 | Constitution of 1791 establishes constitutional monarchy |
 | September 1792 | Republic declared |
 | January 21, 1793 | Louis XVI executed |
 | 1793-1794 | Reign of Terror |
-| July 27, 1794 | Robespierre falls |
-| November 1799 | Napoleon's coup |
+| July 27, 1794 | Robespierre falls (Thermidorian Reaction) |
+| November 9, 1799 | Napoleon's coup (18 Brumaire) |
 
 ---
 

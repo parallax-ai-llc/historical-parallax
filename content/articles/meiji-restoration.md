@@ -10,12 +10,12 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3AEmperor_Meiji_by_Takahas
 imageCredit: "Takahashi Yuichi (1828-1894), Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Meiji_Restoration"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
 
-The Meiji Restoration of 1868 ended the Tokugawa shogunate and restored imperial rule under Emperor Meiji. It launched Japan's rapid modernization and industrialization, transforming it from a feudal society into an industrial power within decades.
+The Meiji Restoration of 1868 ended the Tokugawa shogunate and restored imperial rule under Emperor Meiji. It launched Japan's rapid modernization and industrialization, transforming it from a feudal society into an industrial power within decades. The shogunate had ruled Japan for about 265 years; through industrialization, Western-style institutions and military reforms, Japan became a major world power, defeating Russia in 1905.
 
 ## Career Timeline
 
@@ -27,6 +27,7 @@ The Meiji Restoration of 1868 ended the Tokugawa shogunate and restored imperial
 | 1868 | Boshin War |
 | 1871 | Feudal domains abolished |
 | 1889 | Meiji Constitution |
+| 1905 | Japan defeats Russia |
 
 ## References
 

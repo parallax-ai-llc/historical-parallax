@@ -6,9 +6,11 @@ death: "1776-07-04"
 nationality: "United States"
 occupation: ["Historical Event", "Social Movement", "Independence"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_(1819)%2C_by_John_Trumbull.jpg"
+imageCredit: "John Trumbull, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
@@ -74,6 +76,7 @@ During the debate Congress deleted a 168-word passage in Jefferson's draft that 
 | 1776-07-19 | Congress orders the Declaration engrossed on parchment |
 | 1776-08-02 | Engrossed Declaration signed |
 | 1776 | 56 delegates sign |
+| 1783 | Independence recognized by Britain |
 | 1848 | Seneca Falls Declaration of Sentiments modelled on the Declaration |
 | 1852 | Frederick Douglass delivers "What to the Slave Is the Fourth of July?" |
 | 2026-07-04 | 250th anniversary (semiquincentennial) |

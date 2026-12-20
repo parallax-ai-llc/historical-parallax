@@ -8,7 +8,7 @@ occupation: ["Historical Event", "Science", "Technology"]
 image: "https://upload.wikimedia.org/wikipedia/commons/d/d0/Original_iPhone_docked.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/IPhone_(1st_generation)"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

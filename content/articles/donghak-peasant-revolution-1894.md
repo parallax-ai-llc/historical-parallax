@@ -7,7 +7,7 @@ coordinates: [126.8576, 35.5699]
 summary: "An anti-feudal and anti-foreign peasant uprising in Korea fueled by the Donghak religion. It was a catalyst for the First Sino-Japanese War."
 tags: ["Korea", "Revolution", "Peasant"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Donghak_Peasant_Revolution.jpg/800px-Donghak_Peasant_Revolution.jpg"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -156,6 +156,7 @@ Japanese and government forces killed thousands of peasants in retribution.
 
 **Korea:**
 - Weakened Joseon Dynasty
+- Spurred the Gabo Reforms (from 1894), the government's modernization program launched in the uprising's wake
 - Japanese dominance established
 - Seeds of future independence movement
 
@@ -203,6 +204,7 @@ Japanese and government forces killed thousands of peasants in retribution.
 | June 1894 | Treaty of Jeonju; ceasefire |
 | June 1894 | Chinese and Japanese troops arrive |
 | July 1894 | First Sino-Japanese War begins |
+| 1894 | Gabo Reforms begin |
 | October 1894 | Second uprising begins |
 | November 1894 | Defeat at Ugeumchi |
 | April 1895 | Jeon Bong-jun executed |
@@ -215,3 +217,4 @@ Japanese and government forces killed thousands of peasants in retribution.
 - Donghak Revolution Memorial Foundation
 - Academic studies on late Joseon history
 - Historical analyses of Korean peasant movements
+- Wikipedia, "Donghak Peasant Revolution" - https://en.wikipedia.org/wiki/Donghak_Peasant_Revolution

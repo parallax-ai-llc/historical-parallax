@@ -2,33 +2,32 @@
 id: "kim-woo-choong"
 name: "Kim Woo-choong"
 birth: "1936-12-19"
-death: "2019-12-19"
+death: "2019-12-09"
 nationality: "South Korea"
 occupation: ["Financial Criminal"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Kim-woo-choong.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Woo-choong"
-lastUpdated: "2026-02-26"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
 
-Founder of Daewoo Group who perpetrated a $43 billion accounting fraud, the largest in Korean history. Fled abroad for 6 years before returning and being convicted.
+Founder of Daewoo Group who perpetrated a $43 billion accounting fraud, the largest in Korean history. Fled abroad for 6 years before returning and being convicted. The group collapsed in 1999 with debts of around $80 billion.[^1]
 
 ## Career Timeline
 
 | Year | Event |
 |------|-------|
-| 1999 | Daewoo collapsed amid fraud |
-| 2006 | Convicted of embezzlement and fraud |
-
-
-
-[^1]: Wikipedia, "Kim Woo-choong" - https://en.wikipedia.org/wiki/Kim_Woo-choong
+| 1967 | Founded Daewoo |
+| 1999 | Daewoo collapsed amid fraud, with about $80 billion in debts |
+| 1999 | Left South Korea |
+| 2006 | Convicted of embezzlement and fraud; sentenced to 10 years in prison |
+| 2019 | Died |
 
 ## Daewoo Group and the Chaebol Model
 
-Kim Woo-choong founded **Daewoo Group**, which grew into one of South Korea's major conglomerates (chaebol). Daewoo expanded aggressively across manufacturing, shipbuilding, automobiles, and international trading, reflecting a broader South Korean development strategy that combined export-led growth with large, diversified corporate groups.
+Kim Woo-choong founded **Daewoo Group** in 1967, and it grew into one of South Korea's major conglomerates (chaebol). Daewoo expanded aggressively across manufacturing, shipbuilding, automobiles, and international trading, reflecting a broader South Korean development strategy that combined export-led growth with large, diversified corporate groups.
 
 ## Rapid Expansion and Risk Accumulation
 
@@ -42,7 +41,7 @@ Daewoo's collapse in 1999 became one of the defining corporate failures in moder
 - embezzlement and breach of trust,
 - improper financing practices.
 
-Kim Woo-choong left South Korea and later returned to face trial; he was convicted and sentenced, and later reports note subsequent reductions or pardons as part of South Korea's periodically debated approach to white-collar crime and economic policy.
+Kim Woo-choong left South Korea and later returned to face trial; he was convicted and sentenced to 10 years in prison in 2006, and later reports note subsequent reductions or pardons as part of South Korea's periodically debated approach to white-collar crime and economic policy.
 
 ## Historical Significance
 
@@ -52,5 +51,6 @@ The Daewoo case is often discussed in relation to:
 - governance reforms and transparency standards,
 - the economic and political influence of chaebol in South Korea.
 
-
 ## References
+
+[^1]: Wikipedia, "Kim Woo-choong" - https://en.wikipedia.org/wiki/Kim_Woo-choong

@@ -12,7 +12,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3ANasdaq_Composite_dot-com
 imageCredit: "Lalala666 at English Wikipedia, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dot-com_bubble"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -128,6 +128,10 @@ Hundreds of dot-coms folded.
 
 ## Aftermath
 
+### Recession
+
+The collapse fed into the U.S. recession of 2001, ending the 1990s internet "gold rush."
+
 ### Job Losses
 
 **Layoffs:**
@@ -220,6 +224,7 @@ Sound fundamentals eventually matter. Survivors had real business models.
 | January 2000 | Super Bowl: 17 dot-com ads |
 | March 10, 2000 | NASDAQ peaks at 5,048 |
 | April 2000 | Crash begins |
+| 2001 | U.S. economy falls into recession |
 | October 2002 | NASDAQ bottoms at 1,114 |
 | 2004 | Google IPO; recovery begins |
 
@@ -241,3 +246,4 @@ Sound fundamentals eventually matter. Survivors had real business models.
 - Michael Lewis, *The New New Thing*
 - News archives
 - SEC filings
+- Wikipedia, "Dot-com bubble" - https://en.wikipedia.org/wiki/Dot-com_bubble

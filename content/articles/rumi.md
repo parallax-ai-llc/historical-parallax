@@ -8,7 +8,7 @@ occupation: ["Poet", "Sufi Mystic", "Islamic Scholar", "Theologian"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/8b/Molana.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rumi"
-lastUpdated: "2025-12-29"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

@@ -8,22 +8,23 @@ occupation: ["Surgeon"]
 image: "https://upload.wikimedia.org/wikipedia/en/a/a6/Alfredblalock.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alfred_Blalock"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
 
-Alfred Blalock performed the first successful 'blue baby' operation in 1944 at Johns Hopkins, using the Blalock-Taussig shunt to redirect blood flow in cyanotic infants. Working with Helen Taussig and surgical technician Vivien Thomas, he pioneered cardiac surgery. His work opened the era of open-heart surgery and saved thousands of children's lives.
+Alfred Blalock performed the first Blalock-Taussig shunt in 1944 at Johns Hopkins, working with the cardiologist Helen Taussig, a surgery that saved 'blue babies' with tetralogy of Fallot. His surgical technician Vivien Thomas, an African American, developed the procedure but was largely unrecognized due to racial discrimination. Blalock's work opened the field of cardiac surgery and saved thousands of children's lives.[^1]
 
 ## Career Timeline
 
 | Year | Event |
 |------|-------|
 | 1899 | Born in Culloden, Georgia |
-| 1922 | Received MD from Johns Hopkins |
-| 1941 | Became chief of surgery at Johns Hopkins |
-| 1944 | Performed first blue baby operation on November 29 |
-| 1964 | Died in Baltimore |
+| 1922 | Graduated from Johns Hopkins Medical School |
+| 1941 | Became surgeon-in-chief at Johns Hopkins Hospital |
+| 1944 | Performed first Blalock-Taussig shunt on November 29 |
+| 1946 | Trained surgeons from around the world in cardiac surgery |
+| 1964 | Died in Baltimore, Maryland |
 
 ## References
 

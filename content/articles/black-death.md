@@ -8,7 +8,7 @@ occupation: ["Historical Event", "Disaster", "Pandemic"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Burying_Plague_Victims_of_Tournai.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Black_Death"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

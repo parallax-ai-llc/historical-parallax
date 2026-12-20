@@ -8,7 +8,7 @@ occupation: ["Monk", "Abbot", "Religious Reformer", "Founder of Western Monastic
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Sanbenedettoregola.jpg/1200px-Sanbenedettoregola.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Benedict_of_Nursia"
-lastUpdated: "2025-12-30"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

@@ -11,7 +11,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3AInto_the_Jaws_of_Death_2
 imageCredit: "Chief Photographer's Mate (CPHoM) Robert F. Sargent, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Normandy_landings"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -109,6 +109,7 @@ Field Marshal Rundstedt requested Panzer reserves. OKW (High Command) refused un
 - **The Longest Day:** Ended the Third Reich's dominance.
 - **Logistics Wonder:** By end of June, Allies landed 850,000 men and 150,000 vehicles.
 - **Soviet Relief:** Took pressure off Eastern Front.
+- **Liberation of France:** The Normandy foothold led to the liberation of Paris on August 25, 1944, and Germany surrendered in May 1945.
 
 ---
 

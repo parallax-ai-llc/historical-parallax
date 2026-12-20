@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3ATadao_Ando_2004_(4x5_cro
 imageCredit: "Christopher Schriner from Köln, Deutschland, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tadao_Ando"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

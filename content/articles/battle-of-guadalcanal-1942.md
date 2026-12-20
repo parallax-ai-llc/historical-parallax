@@ -9,7 +9,7 @@ outcome: "Allied Strategic Victory; Japan abandons island; Start of US 'Island H
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Marines_rest_Guadalcanal.jpg/800px-Marines_rest_Guadalcanal.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guadalcanal_campaign"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -79,6 +79,7 @@ Transports carrying 7,000 reinforcements sunk.
 **Operation Ke (Feb 1943):**
 Japan secretly engaged in a brilliant evacuation (Marines thought they were reinforcing).
 Japan withdrew 10,000 survivors (starving skeletons).
+The island was declared secured on February 9, 1943.
 
 ---
 
@@ -101,8 +102,23 @@ Japan withdrew 10,000 survivors (starving skeletons).
 
 ---
 
+## Timeline
+
+| Date | Event |
+|------|-------|
+| August 7, 1942 | Marines land on Guadalcanal |
+| August 1942 | Henderson Field captured; Battle of Savo Island |
+| August 21, 1942 | Battle of the Tenaru |
+| September 12-14, 1942 | Battle of Edson's Ridge |
+| November 12-15, 1942 | Naval Battle of Guadalcanal |
+| February 1943 | Operation Ke evacuation |
+| February 9, 1943 | Island declared secured; Japan turns to the defensive |
+
+---
+
 ## References
 
 - **Guadalcanal Diary** (Richard Tregaskis)
 - **Neptune's Inferno: The U.S. Navy at Guadalcanal** (James Hornfischer)
 - **The Pacific** (HBO Miniseries)
+- Wikipedia, "Guadalcanal campaign" - https://en.wikipedia.org/wiki/Guadalcanal_campaign

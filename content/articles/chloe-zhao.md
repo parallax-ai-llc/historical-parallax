@@ -1,11 +1,12 @@
 ---
+id: "chloe-zhao"
 name: "Chloe Zhao"
 birth: "1982-03-31"
 nationality: "American (Chinese-born)"
 occupation: ["Film Director", "Screenwriter", "Producer"]
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chlo%C3%A9_Zhao"
-lastUpdated: "2026-09-14"
+lastUpdated: "2026-12-20"
 image: "https://upload.wikimedia.org/wikipedia/commons/a/ac/Chlo%C3%A9_Zhao_at_the_2026_Berlin_International_Film_Festival-68507.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File:Chlo%C3%A9_Zhao_at_the_2026_Berlin_International_Film_Festival-68507.jpg"
 imageCredit: "Harald Krichel, CC BY-SA 4.0"

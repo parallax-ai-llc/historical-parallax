@@ -7,7 +7,7 @@ coordinates: [-82.3666, 23.1136]
 summary: "A 13-day confrontation between the United States and the Soviet Union concerning American ballistic missile deployment in Italy and Turkey with consequent Soviet ballistic missile deployment in Cuba."
 tags: ["Cold War", "Nuclear", "USA", "USSR", "Cuba"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Cuban_Missile_Crisis_map.jpg/800px-Cuban_Missile_Crisis_map.jpg"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview

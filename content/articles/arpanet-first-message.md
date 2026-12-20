@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File:ARPANET_first_router_2.jpg
 imageCredit: "Steve Jurvetson from Menlo Park, USA, CC BY 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/ARPANET"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

@@ -10,12 +10,12 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3AHarav_Ovadia_Yosef.JPG"
 imageCredit: "Alloni, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ovadia_Yosef"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
 
-Ovadia Yosef was an Iraqi-Israeli rabbi who served as Sephardi Chief Rabbi of Israel and was the founder and spiritual leader of the Shas political party. He was widely regarded as one of the greatest Talmudic scholars of his generation, producing landmark halakhic rulings. His rulings on the status of Ethiopian Jews and agunot (chained wives) were groundbreaking. His funeral in Jerusalem was attended by an estimated 800,000 people.
+Ovadia Yosef was an Iraqi-Israeli rabbi who served as Sephardi Chief Rabbi of Israel and was the founder and spiritual leader of the Shas political party. He was widely regarded as one of the greatest Talmudic scholars of his generation, producing landmark halakhic rulings. His rulings on the status of Ethiopian Jews and agunot (chained wives) were groundbreaking. His funeral in Jerusalem was attended by an estimated 800,000 people, making it one of the largest in Israeli history.
 
 ## Career Timeline
 

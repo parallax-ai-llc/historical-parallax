@@ -6,9 +6,11 @@ death: "0986-05-25"
 nationality: "Persian"
 occupation: ["Astronomer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/Al-Sufi_depicted_in_Albrecht_D%C3%BCrers_%27The_Northern_Celestial_Hemisphere%27_%281515%29.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AAl-Sufi_depicted_in_Albrecht_D%C3%BCrers_'The_Northern_Celestial_Hemisphere'_(1515).jpg"
+imageCredit: "Albrecht Dürer, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abdulrahman_Al-Sufi"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

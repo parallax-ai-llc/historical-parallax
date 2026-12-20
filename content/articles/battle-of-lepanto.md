@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File:Laureys_a_Castro_-_The_Bat
 imageCredit: "Laureys a Castro, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Lepanto"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
@@ -21,7 +21,7 @@ The battle was fought on 7 October 1571 off southwestern Greece, near the Echina
 
 ## Early Life
 
-**Background.** Venice had made a humiliating peace with Sultan Süleyman I after 1540; his successor Selim II was determined to acquire Venetian Cyprus and invaded it in 1570 when Venice refused to cede the island.[^2] Venice appealed to Pope Pius V, who had been trying since 1566 to form an alliance of Catholic states; France and the Holy Roman Empire were preoccupied, and Philip II of Spain faced an empty treasury and revolts in Andalusia and the Netherlands.[^2] The Ottomans took Nicosia on 9 September 1570 and besieged Famagusta.[^2]
+**Background.** Venice had made a humiliating peace with Sultan Süleyman I after 1540; his successor Selim II was determined to acquire Venetian Cyprus and invaded it in 1570 when Venice refused to cede the island.[^2] Venice appealed to Pope Pius V, who had been trying since 1566 to form an alliance of Catholic states; France and the Holy Roman Empire were preoccupied, and Philip II of Spain faced an empty treasury and revolts in Andalusia and the Netherlands.[^2] The Ottomans took Nicosia on 9 September 1570 and besieged Famagusta.[^2] After a prolonged Venetian defence, the commander Marco Antonio Bragadin surrendered Famagusta in August 1571 and was then flayed alive by the Ottomans; his fate galvanised opinion in Christian Europe on the eve of the battle.[^1]
 
 **The Holy League.** Only on 25 May 1571 did the pope persuade Spain and Venice to agree an offensive and defensive alliance, with Philip's young half-brother Don John of Austria as commander-in-chief and the papal general Marcantonio Colonna as his lieutenant.[^2] The allied fleets gathered at Messina, sailed on 16 September for Corfu, and there learned that Famagusta had fallen and that the Ottoman fleet lay in the Gulf of Patras near Lepanto (modern Nafpaktos).[^2]
 
@@ -80,6 +80,7 @@ The battle was fought on 7 October 1571 off southwestern Greece, near the Echina
 | 1566 | Pius V begins seeking an alliance of Catholic states |
 | 1570-09-09 | Ottomans take Nicosia |
 | 1571-05-25 | Spain, Venice and the papacy agree the Holy League |
+| 1571-08 | Famagusta surrenders; its commander Bragadin is flayed alive |
 | 1571-09-16 | Allied fleet sails from Messina |
 | 1572 | Rebuilt Ottoman fleet faces the League off Cerigo; Pius V dies (1 May) |
 | 1573-03-07 | Venice signs a separate peace, ceding Cyprus and paying 300,000 ducats |

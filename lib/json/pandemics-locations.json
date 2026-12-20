@@ -1,6 +1,5 @@
 [
   { "id": "black-death", "name": "Black Death", "coordinates": [15.0, 50.0] },
-  { "id": "black-death-pandemic", "name": "Black Death Pandemic", "coordinates": [12.5, 45.0] },
   { "id": "spanish-flu-1918", "name": "Spanish Flu 1918", "coordinates": [-97.86, 39.14] },
   { "id": "spanish-flu-pandemic", "name": "Spanish Flu Pandemic", "coordinates": [-96.77, 39.06] },
   { "id": "spanish-flu-pandemic-1918", "name": "Spanish Flu Pandemic 1918", "coordinates": [-97.86, 39.14] },

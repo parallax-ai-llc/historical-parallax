@@ -4,18 +4,18 @@ name: "Zhao Zhongyao"
 birth: "1902-06-27"
 death: "1998-05-28"
 nationality: "Chinese"
-occupation: ["Nuclear physicist"]
+occupation: ["Nuclear physicist", "Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/%E8%B6%99%E5%BF%A0%E5%A0%AF.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File:%E8%B6%99%E5%BF%A0%E5%A0%AF.jpg"
 imageCredit: "不詳, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zhao_Zhongyao"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
 
-Zhao Zhongyao was a Chinese nuclear physicist who was the first to observe the anomalous absorption of hard gamma rays by lead in 1930 at Caltech, which was later recognized as evidence of positron-electron pair production. Though he did not receive credit at the time, his observation predated Anderson's positron discovery. He helped found Chinese nuclear physics.
+Zhao Zhongyao (also romanized as Chung-Yao Chao) was a Chinese nuclear physicist who was the first to observe the anomalous absorption of hard gamma rays by lead in 1930 at Caltech, which was later recognized as evidence of positron-electron pair production. Though he did not receive credit at the time, his observation predated Anderson's positron discovery. He helped found Chinese nuclear physics.
 
 ## Career Timeline
 

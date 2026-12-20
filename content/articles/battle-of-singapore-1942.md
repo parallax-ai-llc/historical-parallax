@@ -11,7 +11,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3ASurrender_Singapore.jpg"
 imageCredit: "Photographer not identified. \"Official photograph\". Post-Work: User:W.wolny, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Singapore"
-lastUpdated: "2025-12-23"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -20,6 +20,7 @@ Churchill called it **"the worst disaster and largest capitulation in British hi
 Singapore was the "Gibraltar of the East," a fortress island considered impregnable.
 On February 15, 1942, Lieutenant-General **Arthur Percival** surrendered 80,000 British, Indian, and Australian troops to a Japanese force of only 35,000 led by General **Tomoyuki Yamashita** ("The Tiger of Malaya").
 The fall of Singapore signaled the beginning of the end of the British Empire.
+The decisive assault began on February 8, 1942, when Japanese troops crossed the Johor Strait; the "impregnable" fortress fell within a week, shattering British colonial prestige in Asia. Singapore remained under Japanese occupation until it was liberated in September 1945.
 
 ---
 
@@ -55,3 +56,4 @@ The Allied prisoners were marched to Changi Prison. Thousands were later sent to
 
 - **Singapore Burning** (Colin Smith)
 - **The Forgotten Army**
+- Wikipedia, "Fall of Singapore" - https://en.wikipedia.org/wiki/Fall_of_Singapore

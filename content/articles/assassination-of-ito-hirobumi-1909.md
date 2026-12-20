@@ -7,7 +7,7 @@ coordinates: [126.6212, 45.7594]
 summary: "Korean independence activist An Jung-geun assassinated Ito Hirobumi, the first Resident-General of Korea, at Harbin Railway Station."
 tags: ["Korea", "Independence", "Assassination"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/An_Jung-geun_shooting_Ito_Hirobumi.jpg/800px-An_Jung-geun_shooting_Ito_Hirobumi.jpg"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -190,7 +190,10 @@ China opened An Jung-geun Memorial Hall at Harbin Station (2014)—irritating Ja
 |------|-------|
 | September 2, 1879 | An Jung-geun born |
 | November 1905 | Eulsa Treaty forced |
+| 1905 | Ito becomes first Resident-General of Korea |
+| 1907 | An Jung-geun joins the armed resistance against Japan |
 | October 26, 1909 | Assassination at Harbin |
+| October 26, 1909 | An arrested by Russian police, later handed to Japanese custody |
 | February 1910 | Trial in Lüshun |
 | March 26, 1910 | An Jung-geun executed |
 | August 22, 1910 | Japan annexes Korea |
@@ -210,3 +213,4 @@ China opened An Jung-geun Memorial Hall at Harbin Station (2014)—irritating Ja
 - Korean independence movement archives
 - Trial records
 - Historical scholarship
+- Wikipedia, "An Jung-geun" - https://en.wikipedia.org/wiki/An_Jung-geun

@@ -8,7 +8,7 @@ occupation: ["Historical Event", "Discovery", "Physics"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Newton%27s_Principia_title_page.png"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

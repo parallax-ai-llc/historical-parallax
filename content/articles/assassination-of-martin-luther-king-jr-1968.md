@@ -7,7 +7,9 @@ coordinates: [-90.0573, 35.1345]
 summary: "The assassination of civil rights leader Martin Luther King Jr. at the Lorraine Motel in Memphis. His death sparked riots across the U.S. and marked a turning point in the Civil Rights Movement."
 tags: ["Assassination", "Civil Rights", "USA", "Protest"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Martin_Luther_King_Jr_and_Other_Civil_Rights_Leaders_March_on_Washington.jpg/800px-Martin_Luther_King_Jr_and_Other_Civil_Rights_Leaders_March_on_Washington.jpg"
-lastUpdated: "2025-12-22"
+socialLinks:
+  wikipedia: "https://en.wikipedia.org/wiki/Assassination_of_Martin_Luther_King_Jr."
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview

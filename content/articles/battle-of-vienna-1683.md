@@ -8,7 +8,7 @@ occupation: ["Historical Event", "Battle", "Early Modern War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Anonym_Entsatz_Wien_1683.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Vienna"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
@@ -69,6 +69,7 @@ Vienna 1683 saw Jan III Sobieski lead history's largest cavalry charge to break 
 | 1683-07 | Siege begins |
 | 1683-07-14 | Main Ottoman army reaches Vienna |
 | 1683-09-06 | Relief army crosses the Danube at Tulln |
+| 1683-09-11 | Relief army arrives on the heights above Vienna |
 | 1683-09 | Sobieski assembles force |
 | 1683-09-12 | Cavalry charge |
 | 1683-09-12 | Ottoman camp overrun |

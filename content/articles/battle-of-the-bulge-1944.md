@@ -9,7 +9,7 @@ outcome: "Allied victory; Last German offensive fails; Heavy US casualties"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Battle_of_the_Bulge_American_Soldiers.jpg/800px-Battle_of_the_Bulge_American_Soldiers.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_the_Bulge"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -83,7 +83,7 @@ Retreat back to starting lines.
 3.  **Resistance:** Critical delays at St. Vith and Bastogne (e.g. Sgt. Kinney's squad holding a road for a day) ruined the strict timetable.
 
 **Significance:**
-Exhausted Germany's last reserves. The road to Berlin was now open.
+Exhausted Germany's last reserves. The road to Berlin was now open. The Allies crossed the Rhine in March 1945, and Germany surrendered in May 1945.
 
 ---
 
@@ -92,3 +92,4 @@ Exhausted Germany's last reserves. The road to Berlin was now open.
 - **Battle: The Story of the Bulge** (John Toland)
 - **Band of Brothers** (Stephen Ambrose)
 - **A Time for Trumpets** (Charles B. MacDonald)
+- Wikipedia, "Battle of the Bulge" - https://en.wikipedia.org/wiki/Battle_of_the_Bulge

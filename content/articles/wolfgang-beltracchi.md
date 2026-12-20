@@ -9,12 +9,12 @@ imageSource: "https://commons.wikimedia.org/wiki/File:Wolfgang_Beltracchi_(2024)
 imageCredit: "Jindřich Nosek (NoJin), CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wolfgang_Beltracchi"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
 
-German art forger who created paintings attributed to major artists including Max Ernst, Fernand Léger, and Heinrich Campendonk. His forgeries fooled experts for decades and sold for millions. Convicted in 2011; sentenced to 6 years. Working with his wife Helene, he did not copy known pictures but invented "lost" works and backed them with a fabricated provenance, a scheme Der Spiegel called the largest forgery scandal in post-war German history.[^2] Since his release he has lived in Switzerland and sells paintings under his own name.[^1]
+German art forger who created paintings attributed to major artists including Max Ernst, Fernand Léger, Heinrich Campendonk and Kees van Dongen.[^1] His forgeries fooled experts for decades and sold for millions. Convicted in 2011; sentenced to 6 years. Working with his wife Helene, he did not copy known pictures but invented "lost" works and backed them with a fabricated provenance, a scheme Der Spiegel called the largest forgery scandal in post-war German history.[^2] Since his release he has lived in Switzerland and sells paintings under his own name.[^1]
 
 ## Early Life
 

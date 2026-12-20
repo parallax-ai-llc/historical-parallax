@@ -10,21 +10,26 @@ imageSource: "https://commons.wikimedia.org/wiki/File:Mottelson%2CBen_1963_Kopen
 imageCredit: "GFHund, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ben_Mottelson"
-lastUpdated: "2026-02-26"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
 
-Ben Mottelson shared the 1975 Nobel Prize for work on nuclear structure.
+Ben Mottelson shared the 1975 Nobel Prize for work on nuclear structure.[^1]
+
+Ben Roy Mottelson was honoured for discovering the connection between collective motion and particle motion in atomic nuclei. Working with Aage Bohr, he developed the collective model of the nucleus that explained nuclear deformation and rotation, and he spent his career at the Niels Bohr Institute in Copenhagen.[^2]
 
 ## Career Timeline
 
 | Year | Event |
 |------|-------|
-| 1926 | Born in Chicago |
+| 1926 | Born in Chicago, Illinois |
+| 1950 | Received PhD from Harvard[^2] |
 | 1952 | Developed nuclear collective model |
+| 1953 | Joined the Niels Bohr Institute in Copenhagen[^2] |
+| 1969 | Published *Nuclear Structure* with Aage Bohr[^2] |
 | 1975 | Nobel Prize |
-| 2022 | Died |
+| 2022 | Died in Copenhagen[^2] |
 
 ## Scientific Contribution (High Level)
 
@@ -51,3 +56,4 @@ The collective descriptions he helped develop are relevant not only for basic th
 ## References
 
 [^1]: Wikipedia, "Ben Mottelson" - https://en.wikipedia.org/wiki/Ben_Mottelson
+[^2]: Wikipedia, "Ben Roy Mottelson" - https://en.wikipedia.org/wiki/Ben_Roy_Mottelson

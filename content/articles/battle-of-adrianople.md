@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File:Battle_of_Adrianople_378_e
 imageCredit: "Bitva_u_Adrianopole.gif: Elias84 derivative work: Dipa_1965, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Adrianople"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

@@ -8,7 +8,7 @@ occupation: ["Historical Event", "Discovery", "Nuclear"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Trinity_Detonation_T%26B.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trinity_(nuclear_test)"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
@@ -65,6 +65,7 @@ The site was declared a National Historic Landmark district on December 21, 1965
 | Year | Event |
 |------|-------|
 | 1942 | Manhattan Project |
+| 1943 | Los Alamos Laboratory established under J. Robert Oppenheimer[^1] |
 | 1944-09-07 | Trinity site selected on the Alamogordo Bombing Range |
 | 1945-05-07 | 100-ton conventional explosive rehearsal test |
 | 1945-07-16 | Trinity test |

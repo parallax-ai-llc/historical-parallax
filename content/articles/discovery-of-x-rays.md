@@ -8,7 +8,7 @@ occupation: ["Historical Event", "Discovery", "Science"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/79/First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/X-ray"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
@@ -31,7 +31,7 @@ Röntgen investigated the rays systematically for several weeks. On 22 December 
 
 The discovery caused a sensation. Röntgen's biographer Otto Glasser estimated that 49 essays and 1,044 articles about the new rays appeared in 1896 alone.[^2] Thomas Edison quickly built his own fluoroscope and, in May 1896, demonstrated it in New York, where hundreds of visitors queued to see their own bones.[^5] Hospitals adopted the technique rapidly; at Milan's Ospedale Maggiore, Carlo Luraschi carried out X-ray experiments from April 1897 and used them on people wounded in the 1898 riots, and radiotherapy for skin conditions followed by 1904.[^8]
 
-The first Nobel Prize in Physics, in 1901, went to Röntgen "in recognition of the extraordinary services he has rendered by the discovery of the remarkable rays subsequently named after him".[^3] X-ray radiography became a standard tool in medicine and in materials science.[^2]
+The first Nobel Prize in Physics, in 1901, went to Röntgen "in recognition of the extraordinary services he has rendered by the discovery of the remarkable rays subsequently named after him".[^3] X-ray radiography became a standard tool in medicine and in materials science.[^2] Because the rays pass through soft tissue but are absorbed by denser material such as bone, clinicians used them within months to locate fractures and embedded foreign objects; over time X-ray imaging helped establish diagnostic radiology as a core medical discipline and influenced physics and crystallography.[^2]
 
 The hazards emerged just as quickly. Reports of burns and hair loss appeared in technical journals in 1896, and experimenters including Elihu Thomson and Tesla reported injuries.[^7] Edison's assistant Clarence Dally, who tested tubes on his own hands for years, developed lesions and cancer, lost both arms, and died in 1904; his is thought to be the first human death from X-ray exposure.[^5][^6] Edison abandoned X-ray work, saying he was "afraid of them".[^5] The first International Congress of Radiology in 1925 began discussing international protection standards, and the 1928 congress proposed the röntgen unit and set up the International X-ray and Radium Protection Committee.[^7]
 

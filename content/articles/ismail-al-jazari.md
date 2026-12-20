@@ -4,28 +4,27 @@ name: "Ismail al-Jazari"
 birth: "1136-01-01"
 death: "1206-01-01"
 nationality: "Arab"
-occupation: ["Engineer", "Inventor"]
+occupation: ["Engineer", "Inventor", "Polymath"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Ismail_al_jazari.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File%3AIsmail_al_jazari.jpg"
 imageCredit: "Fahads1982, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ismail_al-Jazari"
-lastUpdated: "2026-02-26"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
 
-Already covered - see Al-Jazari entry. Duplicate check.
+Ismail al-Jazari was the most outstanding mechanical engineer of the medieval Islamic world. His Book of Knowledge of Ingenious Mechanical Devices (1206) described over 50 mechanical devices including programmable automata, water clocks, and the crankshaft mechanism. His inventions anticipated many concepts in modern robotics and mechanical engineering.[^1][^2]
 
 ## Career Timeline
 
 | Year | Event |
 |------|-------|
 | 1136 | Born in Al-Jazira |
-
-
-
-[^1]: Wikipedia, "Ismail al-Jazari" - https://en.wikipedia.org/wiki/Ismail_al-Jazari
+| 1174 | Became chief engineer at Artuklu Palace in Diyarbakır |
+| 1198 | Began writing his Book of Ingenious Devices |
+| 1206 | Completed The Book of Knowledge of Ingenious Mechanical Devices |
 
 ## Historical Context
 
@@ -58,6 +57,9 @@ Already covered - see Al-Jazari entry. Duplicate check.
 |------|-------|
 | 1136 | Born in the Al-Jazira region (upper Mesopotamia). |
 | 12th c. | Associated with the Artuqid court; worked as an engineer and designer of mechanical devices. |
+| 1174 | Became chief engineer at the Artuklu Palace in Diyarbakır. |
+| 1198 | Began writing his Book of Ingenious Devices. |
+| 1206 | Completed *The Book of Knowledge of Ingenious Mechanical Devices*. |
 | c. 1206 | Died; legacy preserved primarily through the surviving treatise and later manuscript traditions. |
 
 ## Legacy
@@ -69,7 +71,7 @@ Already covered - see Al-Jazari entry. Duplicate check.
 
 - Donald R. Hill (translator/editor) is commonly referenced in English-language scholarship for work on al-Jazari’s treatise and its mechanical interpretations.
 
-[^2]: Encyclopaedia Britannica, "al-Jazarī" - https://www.britannica.com/biography/al-Jazari
-
-
 ## References
+
+[^1]: Wikipedia, "Ismail al-Jazari" - https://en.wikipedia.org/wiki/Ismail_al-Jazari
+[^2]: Encyclopaedia Britannica, "al-Jazarī" - https://www.britannica.com/biography/al-Jazari

@@ -8,7 +8,7 @@ occupation: ["Historical Event", "Economic Crisis", "Financial"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/28/Cacerolazo_Argentina_2001-2002.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/1998%E2%80%932002_Argentine_great_depression"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

@@ -11,7 +11,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File:Jim_Ratcliffe_PET_2013_03_
 imageCredit: "Staff photographer, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/James_Ratcliffe"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-20"
 ---
 
 ## Career Timeline

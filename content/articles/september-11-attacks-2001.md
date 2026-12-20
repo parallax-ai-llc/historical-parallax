@@ -9,7 +9,7 @@ casualties: "2,977 victims + 19 hijackers"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/World_Trade_Center_Sept_11_2001_hitting_south_tower.jpg/800px-World_Trade_Center_Sept_11_2001_hitting_south_tower.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/September_11_attacks"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -25,8 +25,11 @@ The September 11 attacks (9/11) were the deadliest terrorist act in world histor
 **Osama bin Laden:**
 Saudi-born leader of al-Qaeda. Motives included U.S. support for Israel, U.S. troops in Saudi Arabia, and sanctions on Iraq.
 
+**Origins and Earlier Attacks:**
+Bin Laden founded al-Qaeda in 1988 out of the network of Arab volunteers who had fought Soviet forces in Afghanistan. He issued declarations calling for attacks on Americans in 1996 and 1998 (including a February 23, 1998 fatwa declaring war on the United States and its allies). Al-Qaeda bombed the U.S. embassies in Kenya and Tanzania in 1998, killing 224 people, and attacked the USS Cole in Yemen in 2000.
+
 **Khalid Sheikh Mohammed (KSM):**
-The mastermind ("principal architect") who proposed the planes operation.
+The mastermind ("principal architect") who proposed the planes operation to bin Laden in 1996. Al-Qaeda leadership approved the plan in 1999 and selected the operatives. KSM was captured in Pakistan in 2003 and held at Guantánamo Bay.
 
 ### The Hijackers
 
@@ -89,9 +92,13 @@ Burned for 102 minutes. Collapsed.
 - **World Trade Center:** 2,606 (including 343 firefighters, 71 law enforcement)
 - **Pentagon:** 125
 - **Planes:** 246 (passengers and crew)
+- **Injured:** more than 6,000
+
+**First Responders:**
+343 New York City firefighters, 37 Port Authority police officers, and 23 NYPD officers died in the rescue effort, making 9/11 the deadliest single incident for firefighters and police officers in U.S. history.
 
 **Health Effects:**
-Thousands of first responders and survivors later diagnosed with cancer/illness from toxic dust.
+Thousands of first responders and survivors later diagnosed with cancer/illness from toxic dust. These illnesses and deaths were addressed by the James Zadroga 9/11 Health and Compensation Act of 2010.
 
 ---
 
@@ -102,10 +109,16 @@ Thousands of first responders and survivors later diagnosed with cancer/illness 
 **"We Are All Americans":**
 Le Monde headline. Global sympathy. Article 5 of NATO invoked for first time.
 
+**Immediate Shutdowns:**
+All civilian air traffic in the United States was grounded for the first time in history, and the New York Stock Exchange stayed closed until September 17.
+
 ### War on Terror
 
 **Afghanistan (October 2001):**
-U.S. invaded to oust Taliban (who hosted bin Laden). Longest U.S. war (ended 2021).
+U.S. invaded to oust Taliban (who hosted bin Laden). Military operations began October 7, 2001. Longest U.S. war (ended 2021).
+
+**Bin Laden Killed (May 2, 2011):**
+Osama bin Laden was killed by U.S. forces in Abbottabad, Pakistan.
 
 **Iraq (March 2003):**
 Bush administration linked 9/11 to Saddam Hussein (falsely) and WMDs. Invaded.
@@ -113,7 +126,7 @@ Bush administration linked 9/11 to Saddam Hussein (falsely) and WMDs. Invaded.
 ### Homeland Security
 
 **Department of Homeland Security (DHS):** Created 2002.
-**USA PATRIOT Act:** Expanded surveillance powers.
+**USA PATRIOT Act:** Passed October 2001. Expanded surveillance powers.
 **TSA:** Airport security transformed (shoes off, liquids restricted).
 
 ---
@@ -121,10 +134,10 @@ Bush administration linked 9/11 to Saddam Hussein (falsely) and WMDs. Invaded.
 ## Intelligence Failures
 
 **Signals Missed:**
-CIA and FBI had pieces of the puzzle (Phoenix memo, Moussaoui arrest) but didn't share info ("The Wall").
+CIA and FBI had pieces of the puzzle (Phoenix memo, Moussaoui arrest) but didn't share info ("The Wall"). Warnings included the August 6, 2001 presidential daily briefing titled "Bin Ladin Determined to Strike in US," but the plot was not identified.
 
 **9/11 Commission Report (2004):**
-Bestselling report detailing failures and recommendations.
+Bestselling report detailing failures and recommendations, published July 22, 2004. It concluded the attacks resulted from a "failure of imagination" and poor coordination between the CIA and FBI.
 
 ---
 
@@ -132,12 +145,12 @@ Bestselling report detailing failures and recommendations.
 
 ### Cleanup
 
-Took 9 months to clear debris ("The Pile").
+Took 9 months to clear debris ("The Pile"), continuing until May 2002. Rudolph Giuliani was mayor of New York City during the attacks and the early recovery.
 
 ### Rebuilding
 
 **One World Trade Center (Freedom Tower):** Opened 2014. 1,776 feet tall.
-**Memorial:** Two reflecting pools in footprints of towers.
+**Memorial:** Two reflecting pools in footprints of towers. The National September 11 Memorial Museum opened on May 21, 2014.
 
 ---
 
@@ -148,7 +161,7 @@ Took 9 months to clear debris ("The Pile").
 - Destabilized Middle East
 - Rise of ISIS (from Iraq power vacuum)
 - Drone warfare normalized
-- Guantanamo Bay established
+- Guantanamo Bay established (detention camp opened 2002)
 
 ### Culture
 
@@ -171,6 +184,27 @@ Took 9 months to clear debris ("The Pile").
 | 10:28 AM | North Tower Collapses |
 | 5:20 PM | WTC 7 Collapses |
 
+### Broader Timeline
+
+| Date | Event |
+|------|-------|
+| 1988 | Osama bin Laden founds al-Qaeda |
+| 1996 | Khalid Sheikh Mohammed proposes the planes operation |
+| 1998-02-23 | Bin Laden issues a fatwa declaring war on the United States and its allies |
+| 1999 | Al-Qaeda leadership approves the planes operation |
+| 2001-08-06 | Presidential briefing "Bin Ladin Determined to Strike in US" |
+| 2001-09-11 | The attacks |
+| 2001-10-07 | U.S. begins military operations in Afghanistan |
+| 2004-07-22 | 9/11 Commission publishes its final report |
+| 2011-05-02 | Osama bin Laden killed in Abbottabad, Pakistan |
+| 2014-05-21 | National September 11 Memorial Museum opens |
+
+---
+
+## Perspectives
+
+The 9/11 Commission attributed the attacks to a "failure of imagination" and poor coordination between U.S. intelligence agencies. Critics of the U.S. response argue the PATRIOT Act, enhanced interrogation, and the Iraq War undermined civil liberties and international law, while supporters credit expanded security measures with preventing further large-scale attacks on U.S. soil. Scholars of the Middle East debate the degree to which U.S. foreign policy contributed to al-Qaeda's rise. Conspiracy theories questioning the official account persist but have been rejected by engineering investigations, including the National Institute of Standards and Technology (NIST) reports on the towers' collapse.
+
 ---
 
 ## Famous Quotes
@@ -187,3 +221,7 @@ Took 9 months to clear debris ("The Pile").
 - 9/11 Memorial & Museum
 - Lawrence Wright, *The Looming Tower*
 - FDNY archives
+- Wikipedia, "September 11 attacks" - https://en.wikipedia.org/wiki/September_11_attacks
+- 9/11 Commission Report - https://www.9-11commission.gov/report/
+- National September 11 Memorial & Museum - https://www.911memorial.org/
+- NIST World Trade Center Investigation - https://www.nist.gov/world-trade-center-investigation

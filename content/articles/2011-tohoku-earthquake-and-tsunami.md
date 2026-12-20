@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3ASH-60B_helicopter_flies_
 imageCredit: "U.S. Navy photo, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2011_T%C5%8Dhoku_earthquake_and_tsunami"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

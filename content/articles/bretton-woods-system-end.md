@@ -6,9 +6,11 @@ death: "1971-08-15"
 nationality: "United States"
 occupation: ["Historical Event", "Economic", "Financial"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Nixon_30-0316a.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Nixon_30-0316a.jpg"
+imageCredit: "Oliver F. Atkins, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nixon_shock"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

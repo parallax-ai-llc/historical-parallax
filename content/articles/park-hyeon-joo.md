@@ -8,7 +8,7 @@ occupation: ["Entrepreneur", "Financier"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Park_Hyeon-joo"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

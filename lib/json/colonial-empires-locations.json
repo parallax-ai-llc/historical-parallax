@@ -1,7 +1,6 @@
 [
   { "id": "christopher-columbus", "name": "Christopher Columbus", "coordinates": [8.95, 44.41] },
   { "id": "columbus-reaches-americas", "name": "Columbus Reaches Americas", "coordinates": [-76.0, 18.0] },
-  { "id": "discovery-of-america-by-columbus", "name": "Discovery of America", "coordinates": [-76.0, 18.0] },
   { "id": "vasco-da-gama", "name": "Vasco da Gama", "coordinates": [-8.13, 37.95] },
   { "id": "vasco-da-gama-reaches-india", "name": "Vasco da Gama Reaches India", "coordinates": [75.78, 11.26] },
   { "id": "vasco-da-gama-india-1498", "name": "Vasco da Gama India 1498", "coordinates": [75.78, 11.26] },

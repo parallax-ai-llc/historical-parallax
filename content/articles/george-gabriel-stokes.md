@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File:Portrait_of_George_Gabriel
 imageCredit: "Smithsonian Institution from United States, No restrictions"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Gabriel_Stokes"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File:Georges_Gurdjieff.JPG"
 imageCredit: "Janet Flanner-Solita Solano papers., Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/George_Gurdjieff"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

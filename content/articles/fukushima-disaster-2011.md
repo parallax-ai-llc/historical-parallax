@@ -11,7 +11,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3AFukushima_I_by_Digital_G
 imageCredit: "Digital Globe, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fukushima_Daiichi_nuclear_disaster"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -61,7 +61,9 @@ The Fukushima Daiichi nuclear disaster was the worst nuclear accident since Cher
 **Seawall:** 5.7 meters
 **Actual tsunami:** 14+ meters
 
-Plant was woefully unprepared for tsunami of this magnitude despite warnings.
+Plant was woefully unprepared for tsunami of this magnitude despite warnings. TEPCO had ignored warnings about tsunami risk, and the plant's design basis assumed a much smaller tsunami.
+
+**Placement of emergency equipment:** Backup diesel generators and electrical switchgear were located where flooding could disable them together, leaving the plant exposed to a prolonged station blackout (a common-cause failure).
 
 ---
 
@@ -81,7 +83,7 @@ Plant was woefully unprepared for tsunami of this magnitude despite warnings.
 - Cooling pumps
 
 **Station Blackout:**
-All power lost. Cooling stopped. Decay heat from fuel rods began melting reactor cores.
+All power lost. Cooling stopped. Decay heat from fuel rods began melting reactor cores. As the fuel overheated, zirconium-steam reactions generated hydrogen, which accumulated in the reactor buildings.
 
 ### Meltdowns
 
@@ -121,6 +123,9 @@ Plant workers who stayed amid explosions, radiation. Rotated in small groups. Be
 
 **Water Injection:**
 Seawater (and later freshwater) pumped into reactors to cool melted fuel. Unprecedented, desperate measure.
+
+**Containment Venting:**
+Operators vented containment to relieve pressure, which released radioactive material.
 
 ### Military Helicopters
 
@@ -181,7 +186,7 @@ WHO projects small increase in cancer rates. Psychological impacts (stress, anxi
 ### Exclusion Zone
 
 **Some Areas Reopened:**
-Decontamination ongoing. Some former residents returned.
+Decontamination ongoing. Some former residents returned. Cleanup concentrated on populated areas and included removing contaminated topsoil, extensive monitoring, and controlling runoff. It produced large volumes of radioactive waste that must be stored and processed.
 
 **Ghost Towns:**
 Many zones remain empty; wildlife has returned.
@@ -190,6 +195,8 @@ Many zones remain empty; wildlife has returned.
 
 **Controversy (2021-2023):**
 Japan announced plans to release treated (but tritium-containing) water into Pacific. China, Korea protested.
+
+Cooling water and groundwater seeping into the site produce contaminated water continuously, and storage capacity became a long-running problem. Treatment systems remove many radionuclides, but tritium is hard to separate at scale. The release of treated water began in 2023. Operators and regulators say the releases meet discharge standards. They have still drawn public concern, regional political debate, and scrutiny from environmental groups.
 
 ---
 
@@ -200,11 +207,23 @@ Japan announced plans to release treated (but tritium-containing) water into Pac
 **All Reactors Shut Down:**
 54 reactors eventually stopped. Energy costs soared. Some have restarted under stricter rules.
 
+**Regulatory scrutiny:** Post-accident reviews criticized risk assessment, hazard communication, and preparedness. The disaster became a case study in governance failures and in the cost of underweighting low-probability, high-impact hazards.
+
 ### Global
 
 **Germany:** Announced phase-out of nuclear power
 **Switzerland, Belgium:** Similar decisions
 **China, India:** Continued expansion with enhanced safety
+
+Internationally, the accident prompted reactor stress tests and a reassessment of severe-accident management.
+
+---
+
+## Key Lessons
+
+- **Defense-in-depth:** Diverse, protected power and cooling pathways reduce the risk of common-cause failure.
+- **External hazards change:** Seismic and tsunami assumptions must be revisited as the science is updated.
+- **Crisis communication:** Clear, timely information is essential for public trust and for effective protective actions.
 
 ---
 
@@ -248,3 +267,4 @@ Japan announced plans to release treated (but tritium-containing) water into Pac
 - IAEA mission reports
 - World Health Organization studies
 - Eyewitness accounts
+- Wikipedia, "Fukushima nuclear disaster" - https://en.wikipedia.org/wiki/Fukushima_Daiichi_nuclear_disaster

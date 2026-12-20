@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File:Schlacht_bei_Chancellorsvi
 imageCredit: "Unknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Chancellorsville"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

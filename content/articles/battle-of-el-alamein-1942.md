@@ -9,7 +9,7 @@ outcome: "Decisive Allied victory; Axis forces retreating to Tunisia; Suez Canal
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/El_Alamein_1942.jpg/800px-El_Alamein_1942.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Second_Battle_of_El_Alamein"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -97,8 +97,24 @@ He ordered retreat.
 
 ---
 
+## Timeline
+
+| Date | Event |
+|------|-------|
+| July 1942 | First Battle of El Alamein halts Rommel's advance into Egypt |
+| Oct 23, 1942 | Montgomery opens the offensive (Operation Lightfoot) |
+| Nov 2, 1942 | Operation Supercharge, the break-out |
+| Nov 4, 1942 | Rommel's forces begin their retreat |
+| Nov 8, 1942 | Operation Torch landings in Morocco and Algeria |
+| Nov 11, 1942 | Battle ends in a decisive Allied victory |
+| May 1943 | Axis forces in North Africa surrender in Tunisia, clearing Africa of Axis troops |
+
+---
+
 ## References
 
 - **Alamein** (Jon Latimer)
 - **Pendulum of War** (Niall Barr)
 - **The Desert Fox** (Desmond Young)
+- Wikipedia, "Second Battle of El Alamein" - https://en.wikipedia.org/wiki/Second_Battle_of_El_Alamein
+- Wikipedia, "First Battle of El Alamein" - https://en.wikipedia.org/wiki/First_Battle_of_El_Alamein

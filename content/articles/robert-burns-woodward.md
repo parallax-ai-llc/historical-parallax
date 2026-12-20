@@ -8,7 +8,7 @@ occupation: ["Chemist"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robert_Burns_Woodward"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

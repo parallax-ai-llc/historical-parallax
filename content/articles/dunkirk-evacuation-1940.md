@@ -9,7 +9,7 @@ outcome: "338,226 Allied soldiers rescued; Heavy equipment abandoned; Fall of Fr
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Dunkirk_1940_-_The_beaches.jpg/800px-Dunkirk_1940_-_The_beaches.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dunkirk_evacuation"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview

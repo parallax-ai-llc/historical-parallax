@@ -4,11 +4,11 @@ name: "Gampopa Sonam Rinchen"
 birth: "1079"
 death: "1153"
 nationality: "Tibetan"
-occupation: ["Scholar", "Meditator", "Religious Founder"]
+occupation: ["Scholar", "Meditator", "Religious Founder", "Monk", "Physician"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/82/Gampopa_-_AMNH_-_DSC06217.JPG"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gampopa"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

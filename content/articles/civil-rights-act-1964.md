@@ -8,7 +8,7 @@ occupation: ["Historical Event", "Social Movement", "Civil Rights"]
 image: "https://upload.wikimedia.org/wikipedia/commons/a/a9/Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Civil_Rights_Act_1964"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
@@ -77,6 +77,7 @@ Title I did not abolish literacy tests. After violence against voting-rights act
 | 1964-07-02 | Civil Rights Act signed |
 | 1964 | Heart of Atlanta Motel v. United States upholds Title II |
 | 1965 | Voting Rights Act follows |
+| 1968 | Fair Housing Act extends federal protection to housing |
 | 1972 | Equal Employment Opportunity Act strengthens Title VII |
 | 2020 | Bostock v. Clayton County extends Title VII to LGBT workers |
 | 2024 | 60th anniversary commemorated at the LBJ Library |

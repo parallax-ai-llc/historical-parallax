@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File:Territorial_changes_of_the
 imageCredit: "The-, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fall_of_the_Ottoman_Empire"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

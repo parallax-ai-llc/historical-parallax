@@ -7,7 +7,7 @@ occupation: ["Sociologist", "Columnist", "Novelist"]
 image: ""
 socialLinks:
   wikipedia: ""
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

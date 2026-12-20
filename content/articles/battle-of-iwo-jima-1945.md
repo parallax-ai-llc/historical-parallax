@@ -11,7 +11,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3AWW2_Iwo_Jima_flag_raisin
 imageCredit: "Joe Rosenthal, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Iwo_Jima"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -72,8 +72,20 @@ Specific locations became killing zones: "The Amphitheater," "Turkey Knob."
 
 ---
 
+## Timeline
+
+| Date | Event |
+|------|-------|
+| February 19, 1945 | Marines land on Iwo Jima |
+| February 23, 1945 | Flag raised on Mount Suribachi |
+| March 1945 | Tunnel and cave fighting across the island |
+| March 26, 1945 | Island declared secured |
+
+---
+
 ## References
 
 - **Flags of Our Fathers** (James Bradley)
 - **Letters from Iwo Jima** (Film - Clint Eastwood)
 - **Iwo Jima** (Bill D. Ross)
+- Wikipedia, "Battle of Iwo Jima" - https://en.wikipedia.org/wiki/Battle_of_Iwo_Jima

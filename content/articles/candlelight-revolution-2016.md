@@ -8,7 +8,7 @@ occupation: ["Historical Event", "Revolution", "Korean History"]
 image: "https://upload.wikimedia.org/wikipedia/commons/4/49/Korea_Candlelight_Protest_05.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2016%E2%80%932017_South_Korean_protests"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

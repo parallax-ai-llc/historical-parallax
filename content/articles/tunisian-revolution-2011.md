@@ -3,11 +3,14 @@ id: "tunisian-revolution-2011"
 name: "Tunisian Revolution (2010-2011)"
 date: "2010-12-17"
 location: "Sidi Bouzid and nationwide, Tunisia"
+coordinates: [10.1815, 36.8065]
+aliases: ["arab-spring-tunisia-2010"]
 category: ["Historical Event", "Pro-Democracy Movement", "Arab Spring", "Revolution"]
+outcome: "Overthrow of Ben Ali; democratic transition"
 image: "https://upload.wikimedia.org/wikipedia/commons/5/5a/Tunisian_revolution_Tunis_14Jan2011.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tunisian_Revolution"
-lastUpdated: "2025-12-21"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
@@ -41,6 +44,7 @@ Zine El Abidine Ben Ali seized power in a 1987 "medical coup," deposing aging Pr
 **Social grievances:**
 - Large educated population unable to find jobs
 - Police brutality and humiliation routine
+- Widespread torture; political prisoners
 - No outlet for political expression[^4]
 
 ### Precursors
@@ -78,9 +82,11 @@ He died on January 4, 2011. His self-immolation became the symbol of the revolut
 
 - Mass street demonstrations
 - Strikes by lawyers, teachers, and unions
-- Social media coordination (Facebook, Twitter)
+- Social media coordination (Facebook, Twitter, YouTube); Al Jazeera broadcast protest footage across the region
 - Night protests in neighborhoods
 - Solidarity across regions (interior sparked; capital finished)
+- Escalating demands: after Ben Ali's televised promises of reforms and jobs, crowds chanted "Dégage!" ("Get out!")
+- The slogan "The people want the fall of the regime!" (الشعب يريد إسقاط النظام), which became the rallying cry of the Arab Spring
 
 The movement was largely nonviolent; violence came primarily from security forces.[^8]
 
@@ -128,6 +134,7 @@ The movement was largely nonviolent; violence came primarily from security force
 | Fouad Mebazaa | Interim President |
 | Rached Ghannouchi | Ennahda leader |
 | Béji Caïd Essebsi | Later President (2014-2019) |
+| Kais Saied | President from 2019; suspended parliament in 2021 |
 
 ---
 
@@ -165,6 +172,7 @@ Adopted January 26, 2014:
 - Peaceful transfers of power
 - Coalition governments; Ennahda remained major force
 - But economic problems persisted: unemployment, debt, corruption
+- Terrorism: 2015 Islamic State attacks on the Bardo Museum and a Sousse beach resort killed more than 60 people; the state of emergency was repeatedly extended
 
 ---
 
@@ -210,6 +218,7 @@ Tunisia's democratic transition effectively ended—a decade after it began.[^12
 
 - Showed peaceful revolution was possible
 - Inspired Egypt, Libya, Yemen, Syria, Bahrain protests
+- Contrasting outcomes: Mubarak fell in Egypt (February 2011) but the military later restored power; Gaddafi was killed in Libya (October 2011) amid lasting instability; Yemen's Saleh was ousted before civil war and humanitarian catastrophe; Syria's protests became a devastating civil war; Bahrain's protests were crushed
 - But also demonstrated how easily democratic gains can be reversed
 
 ### For Tunisia
@@ -245,6 +254,7 @@ Tunisia's democratic transition effectively ended—a decade after it began.[^12
 | 2013-2014 | National Dialogue saves transition |
 | January 26, 2014 | Constitution adopted |
 | 2014 | Nidaa Tounes wins; Essebsi president |
+| 2015 | Bardo Museum and Sousse terror attacks; National Dialogue Quartet awarded Nobel Peace Prize |
 | July 25, 2021 | Saied suspends parliament |
 | 2022 | New authoritarian constitution |
 

@@ -9,7 +9,7 @@ outcome: "Decisive Soviet strategic victory; German offensive capability in East
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Bundesarhiv_Bild_101III-King-055-32_Russland_bei_Belgorod_Panzer_VI_%28Tiger_I%29.jpg/800px-Bundesarhiv_Bild_101III-King-055-32_Russland_bei_Belgorod_Panzer_VI_%28Tiger_I%29.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Kursk"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -66,6 +66,7 @@ Made more progress. SS Panzer Corps breached formidable defenses but suffered hu
 **Operation Husky (July 10):**
 Allies invaded Sicily. Hitler cancelled Operation Citadel to move SS divisions to Italy.
 **First Time:** Germany stopped a major offensive before achieving objectives.
+**Aftermath:** Hitler called off Citadel on July 13, and Soviet counteroffensives followed within days. Germany permanently lost the strategic initiative in the East; from Kursk onward the Wehrmacht was in retreat until the fall of Berlin.
 
 ---
 
@@ -96,3 +97,4 @@ Allies invaded Sicily. Hitler cancelled Operation Citadel to move SS divisions t
 
 - **The Battle of Kursk** (David Glantz) – *Definitive scholarly work.*
 - **Citadel** (Robin Cross)
+- Wikipedia, "Battle of Kursk" - https://en.wikipedia.org/wiki/Battle_of_Kursk

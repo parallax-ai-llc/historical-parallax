@@ -10,12 +10,14 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3AJetsunma_Tenzin_Palmo.jp
 imageCredit: "DGL Nunnery, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tenzin_Palmo"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
 
 Tenzin Palmo (born Diane Perry) is a British-born Tibetan Buddhist nun who spent 12 years meditating in a remote cave in the Himalayas at an altitude of 13,000 feet. Her story, told in the book Cave in the Snow, inspired millions. She founded Dongyu Gatsal Ling Nunnery in India to provide education and training for women in the Drukpa Kagyu tradition. She is one of the most prominent advocates for the full ordination of Buddhist women.
+
+Known by the honorific Jetsunma, she has campaigned for the equal treatment of Buddhist nuns as well as their full ordination, and her nunnery serves young women from across the Himalayan region.[^2]
 
 ## Career Timeline
 
@@ -31,3 +33,4 @@ Tenzin Palmo (born Diane Perry) is a British-born Tibetan Buddhist nun who spent
 ## References
 
 [^1]: Wikipedia, "Tenzin Palmo" - https://en.wikipedia.org/wiki/Tenzin_Palmo
+[^2]: Wikipedia, "Jetsunma Tenzin Palmo" - https://en.wikipedia.org/wiki/Jetsunma_Tenzin_Palmo

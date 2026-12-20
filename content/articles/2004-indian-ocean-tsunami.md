@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3AUS_Navy_050102-N-9593M-0
 imageCredit: "U.S. Navy photo by Photographer's Mate 2nd Class Philip A. McDaniel, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/2004_Indian_Ocean_Tsunami"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

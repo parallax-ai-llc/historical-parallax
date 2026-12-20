@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File:Saint_Justin_Martyr_by_The
 imageCredit: "Theophanes the Cretan, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Justin_Martyr"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

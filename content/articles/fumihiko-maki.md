@@ -4,11 +4,11 @@ name: "Fumihiko Maki"
 birth: "1928-09-06"
 death: "2024-06-06"
 nationality: "Japanese"
-occupation: ["Architect"]
+occupation: ["Architect", "Urban planner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Fumihiko_Maki_2010.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fumihiko_Maki"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

@@ -8,7 +8,7 @@ occupation: ["Historical Event", "Religion", "Battle"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Battle_of_Poitiers_732.jpg/1280px-Battle_of_Poitiers_732.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Tours"
-lastUpdated: "2026-03-11"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

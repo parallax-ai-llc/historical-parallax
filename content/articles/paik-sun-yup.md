@@ -8,7 +8,7 @@ occupation: ["Military General", "Diplomat", "Government Minister"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Paik_Sun-yup_in_1951.jpg/800px-Paik_Sun-yup_in_1951.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paik_Sun-yup"
-lastUpdated: "2025-12-31"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
@@ -223,7 +223,7 @@ Finally, critics argue that the continued celebration of Paik by conservative po
 | 1971 | Retired from government service |
 | 2009 | Officially designated as chinilpa (pro-Japanese collaborator) by National Behavior Commission |
 | 2013 (June) | Named honorary Eighth Army commander at age 92 |
-| 2020 (July 10) | Died in South Korea at age 99 |
+| 2020 (July 10) | Died in Seoul, South Korea, at age 99 |
 | 2020 (July) | Buried at Daejeon National Cemetery amid controversy |
 
 ---

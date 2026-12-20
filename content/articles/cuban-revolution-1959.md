@@ -9,7 +9,7 @@ outcome: "Overthrow of Batista; Castro's socialist state"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Cienfuegos%2C_Fidel_Castro_and_Huber_Matos_in_1959.jpg/800px-Cienfuegos%2C_Fidel_Castro_and_Huber_Matos_in_1959.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cuban_Revolution"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview

@@ -9,7 +9,7 @@ outcome: "First humans on the Moon; USA wins Space Race"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Buzz_Aldrin_on_the_Moon.jpg/800px-Buzz_Aldrin_on_the_Moon.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Apollo_11"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -174,6 +174,7 @@ Persistent belief that landing was faked on soundstage. debunked by:
 | July 20, 10:56 PM | **First Step** |
 | July 21, 1:54 PM | Lift-off from Moon |
 | July 24, 12:50 PM | Splashdown |
+| 1972 | Apollo 17: last Moon mission of the Apollo program |
 
 ---
 

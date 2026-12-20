@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File:Pietro_da_Cortona_-_Battle
 imageCredit: "Pietro da Cortona, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Gaugamela"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
@@ -78,6 +78,7 @@ After Gaugamela, World History Encyclopedia notes, Alexander was "without questi
 | 330 BC | Darius murdered |
 | 330 BC | Darius given a royal burial at Persepolis |
 | 329 BC | Bessus captured and executed |
+| 323 BC | Alexander dies in Babylon |
 | 1602 | Jan Brueghel the Elder paints the battle |
 | 1938 | Aurel Stein proposes Karamlesh as the site |
 | 2024 | GIS study favours the Navkur Plain as the battlefield |

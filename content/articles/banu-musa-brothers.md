@@ -8,7 +8,7 @@ occupation: ["Engineers", "Mathematicians", "Inventors"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Banu_Musa_brothers"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

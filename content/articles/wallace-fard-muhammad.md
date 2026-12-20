@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File:Wallace_Fard_Muhammad.jpg"
 imageCredit: "Nation of Islam, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wallace_Fard_Muhammad"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

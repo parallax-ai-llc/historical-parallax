@@ -8,7 +8,7 @@ occupation: ["Historical Event", "Battle", "Ancient War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Cornelis_Cort_-_The_Battle_of_Zama_-_1990.563_-_Art_Institute_of_Chicago.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Zama"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

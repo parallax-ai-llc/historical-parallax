@@ -11,7 +11,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3ACharles_Darwin_seated_cr
 imageCredit: "Charles_Darwin_seated.jpg: Henry Maull (1829–1914) and John Fox (1832–1907) (Maull &amp; Fox) [3] derivative work: Beao, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/On_the_Origin_of_Species"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview

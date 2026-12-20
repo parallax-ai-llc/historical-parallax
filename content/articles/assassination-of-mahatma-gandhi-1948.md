@@ -7,7 +7,9 @@ coordinates: [77.2144, 28.6019]
 summary: "The assassination of Mohandas Karamchand Gandhi, the leader of the Indian independence movement, by Nathuram Godse in New Delhi."
 tags: ["Assassination", "India", "Peace", "Politics"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Mahatma-Gandhi%2C_studio_1931.jpg/800px-Mahatma-Gandhi%2C_studio_1931.jpg"
-lastUpdated: "2025-12-22"
+socialLinks:
+  wikipedia: "https://en.wikipedia.org/wiki/Assassination_of_Mahatma_Gandhi"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -96,6 +98,9 @@ Godse and co-conspirator Narayan Apte tried in Delhi.
 **Sentence:**
 Death by hanging.
 
+**Appeals:**
+The convictions were followed by appeals; the trial and appeals are often cited in discussions of early post-independence legal institutions and political violence.
+
 **Execution:**
 November 15, 1949, Ambala Jail.
 
@@ -168,7 +173,7 @@ Gandhi's assassination didn't diminish his influence; it enhanced it:
 Some Hindu nationalist groups continue to consider Godse a patriot. Temples to Godse have been proposed. Deeply controversial in India.
 
 **Debate:**
-Gandhi's legacy continues to be debated—celebrated globally, contested domestically by some.
+Gandhi's legacy continues to be debated—celebrated globally, contested domestically by some. His death intensified debates in the new republic about extremism, national identity, and the boundaries of political disagreement, and the shock of the killing spurred efforts at national unity.
 
 ---
 
@@ -210,6 +215,14 @@ Major pilgrimage destination.
 
 ---
 
+## Related Topics
+
+- Partition of India
+- Communal violence and reconciliation movements
+- Political assassinations in the 20th century
+
+---
+
 ## References
 
 - Gandhi Smriti archives
@@ -217,3 +230,4 @@ Major pilgrimage destination.
 - Manuben Gandhi's diary
 - Historical biographies
 - Government of India records
+- Wikipedia, "Assassination of Mahatma Gandhi" - https://en.wikipedia.org/wiki/Assassination_of_Mahatma_Gandhi

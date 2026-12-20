@@ -10,7 +10,7 @@ impact: "GDP collapse in affected countries; IMF bailouts"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Asian_Financial_Crisis_IMF.jpg/800px-Asian_Financial_Crisis_IMF.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/1997_Asian_financial_crisis"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -103,6 +103,9 @@ Investors panicked. Pulled money from entire region.
 **Defended Peg:**
 Government intervened massively in stock market. Maintained dollar peg. Required huge reserves.
 
+**Stock Market Crash (October 1997):**
+The Hong Kong stock market crashed in October 1997 as speculators attacked the currency peg.
+
 ---
 
 ## IMF Bailouts
@@ -112,6 +115,8 @@ Government intervened massively in stock market. Maintained dollar peg. Required
 - **Thailand:** $17 billion
 - **Indonesia:** $43 billion
 - **South Korea:** $58 billion
+
+In total, IMF-led rescue packages for the region amounted to about $118 billion.
 
 ### Conditions (Controversial)
 
@@ -225,7 +230,7 @@ Most countries recovered relatively quickly with restructured economies.
 |------|-------|
 | July 2, 1997 | Thailand floats baht |
 | August-October 1997 | Contagion spreads |
-| October 1997 | Hong Kong defends peg |
+| October 1997 | Hong Kong stock crash; Hong Kong defends peg |
 | November 1997 | South Korea seeks help |
 | December 1997 | $58B Korea bailout |
 | January 1998 | Indonesia crisis deepens |
@@ -248,3 +253,4 @@ Most countries recovered relatively quickly with restructured economies.
 - Joseph Stiglitz, *Globalization and Its Discontents*
 - IMF reports
 - Academic studies
+- Wikipedia, "1997 Asian financial crisis" - https://en.wikipedia.org/wiki/1997_Asian_financial_crisis

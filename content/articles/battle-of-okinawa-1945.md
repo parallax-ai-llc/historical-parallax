@@ -9,7 +9,7 @@ outcome: "Allied Victory; Massive casualties on both sides; Influenced decision 
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Okinawa_Surrender.jpg/800px-Okinawa_Surrender.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Okinawa"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -25,6 +25,8 @@ Japan launched 1,900 suicide missions (Kamikaze) and thousands of conventional a
 **The Picket Line:** US destroyers stationed as radar pickets bore the brunt.
 - **USS Laffey:** "The Ship That Would Not Die." Hit by 6 Kamikazes and 4 bombs. Survived.
 - **Casualties:** The US Navy suffered its worst losses of the war (4,907 sailors killed).
+- **Timing:** The first mass kamikaze attacks struck on April 6, 1945.
+- **Yamato:** The Japanese battleship *Yamato* was sunk on April 7, 1945.
 
 ---
 
@@ -77,3 +79,4 @@ The sheer horror of Okinawa (the "Okinawa Shock") convinced President Harry Trum
 - **With the Old Breed** (Eugene Sledge) – *Rawest memoir of the Pacific War.*
 - **Okinawa: The Last Battle** (US Army Official History)
 - **Hacksaw Ridge** (Film)
+- Wikipedia, "Battle of Okinawa" - https://en.wikipedia.org/wiki/Battle_of_Okinawa

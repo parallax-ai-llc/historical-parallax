@@ -5,9 +5,11 @@ birth: "1987-05-13"
 nationality: "Australian"
 occupation: ["Entrepreneur", "Technologist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/3/34/M_Perkins.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3AM_Perkins.jpg"
+imageCredit: "Melanie Perkins, CC BY-SA 2.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Melanie_Perkins"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
@@ -32,7 +34,7 @@ Perkins set annual company priorities to sequence Canva's expansion: internation
 
 ## Later Life
 
-From 2022 Canva expanded into workplace tools intended to compete with Adobe, Google and Microsoft, and in 2024 it acquired the design software maker Affinity and the AI image company Leonardo.Ai.[^1] In April 2025 Perkins introduced Canva Code and Canva Sheets; Fortune then reported 230 million users and annual revenue of US$3 billion.[^1] Forbes reports that Canva has 260 million monthly users and was valued at $42 billion in August 2025.[^2]
+From 2022 Canva expanded into workplace tools intended to compete with Adobe, Google and Microsoft, and in 2024 it acquired the design software maker Affinity and the AI image company Leonardo.Ai.[^1] In April 2025 Perkins introduced Canva Code and Canva Sheets; Fortune then reported 230 million users and annual revenue of US$3 billion.[^1] Forbes reports that Canva has 260 million monthly users and was valued at $42 billion in August 2025.[^2] Canva's rise made Perkins one of the world's youngest female self-made billionaires.[^2]
 
 Perkins and Obrecht married in January 2021 on Rottnest Island.[^1] They joined the Giving Pledge in 2021 and, according to Forbes, have pledged to transfer more than 80% of their stake to the Canva Foundation.[^1][^2] In October 2025 the founders announced a further US$100 million, four-year commitment to GiveDirectly's cash transfers in Malawi, on top of US$50 million donated since 2021.[^5]
 

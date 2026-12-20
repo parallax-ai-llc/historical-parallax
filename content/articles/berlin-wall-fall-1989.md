@@ -7,7 +7,7 @@ category: ["Historical Event", "Peaceful Revolution", "Cold War", "German Reunif
 image: "https://upload.wikimedia.org/wikipedia/commons/0/00/Berlin_Wall_1989.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall"
-lastUpdated: "2025-12-21"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

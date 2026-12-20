@@ -12,7 +12,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3ALehman_Brothers_Times_Sq
 imageCredit: "David Shankbone, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Financial_crisis_of_2007%E2%80%932008"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview

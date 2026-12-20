@@ -8,7 +8,7 @@ occupation: ["Buddhist Monk", "Philosopher", "Scholar", "Abbot"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Nagarjuna_at_Samye_Ling_Monastery.jpg/800px-Nagarjuna_at_Samye_Ling_Monastery.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nagarjuna"
-lastUpdated: "2025-12-29"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

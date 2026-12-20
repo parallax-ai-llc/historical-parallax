@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3ALord_Clive_meeting_with_
 imageCredit: "Francis Hayman, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Plassey"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
@@ -41,7 +41,7 @@ At the decisive moment Mir Jafar, together with Rai Durlabh and Yar Lutuf Khan, 
 
 ## Later Life
 
-**Aftermath.** Mir Jafar was installed as nawab but, in Britannica's words, was no more than a puppet ruler who ceded control of most of Bengal to the British through several treaties [^2]. After he encouraged the Dutch to challenge the Company, the British defeated the Dutch at Chinsura and later removed him; the French lost all their Bengal possessions except Chandernagore [^2].
+**Aftermath.** Mir Jafar was installed as nawab but, in Britannica's words, was no more than a puppet ruler who ceded control of most of Bengal to the British through several treaties [^2]. After he encouraged the Dutch to challenge the Company, the British defeated the Dutch at Chinsura and later removed him, replacing him in 1760 with his son-in-law Mir Qasim [^1]; the French lost all their Bengal possessions except Chandernagore [^2].
 
 Clive became governor of Bengal and in 1765 obtained from the Mughal emperor Shah Alam II the right to collect the revenues of Bengal (the diwani) [^2]. The Bengal revenues financed the Company's purchase of Indian goods for export and its further conquests, and it went on to defeat a coalition at Buxar (1764), Tipu Sultan in the Fourth Mysore War (1799) and the Sikhs in 1848–49 [^2]. Clive himself amassed a great fortune and a peerage, and his conduct, along with that of other "nabobs", drew criticism in Britain that contributed to the Regulating Act bringing the Company under tighter parliamentary oversight [^2][^4].
 
@@ -78,9 +78,11 @@ Clive became governor of Bengal and in 1765 obtained from the Mughal emperor Sha
 | 1757-06-23 | Battle of Plassey |
 | 1757 | Army collapses |
 | 1757 | British control Bengal |
+| 1760 | Mir Jafar replaced as nawab by Mir Qasim [^1] |
 | 1764 | Company victory at Buxar [^2] |
 | 1765 | Clive obtains the diwani of Bengal from Shah Alam II [^2] |
 | 1773 | Clive defends his conduct before the House of Commons [^1] |
+| 1773 | Regulating Act brings the Company under tighter parliamentary oversight [^2] |
 | 1799 | Company defeats Tipu Sultan in the Fourth Mysore War [^2] |
 | 1849 | Company victory in the Second Sikh War completes conquest of Punjab [^2] |
 | 1858 | Crown takes over |

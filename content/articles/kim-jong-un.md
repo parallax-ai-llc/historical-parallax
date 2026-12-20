@@ -14,7 +14,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3AKim_Jong-un_April_2019_(
 imageCredit: "Alexei Nikolsky, The Presidential Press and Information Office, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kim_Jong_Un"
-lastUpdated: "2025-12-21"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

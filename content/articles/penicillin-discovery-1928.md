@@ -9,7 +9,7 @@ outcome: "First antibiotic; saved 200 million+ lives"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Alexander_Fleming_1951.jpg/800px-Alexander_Fleming_1951.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Penicillin"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -128,7 +128,7 @@ Prophetic. Resistance is now global crisis.
 
 ### Pharmaceutical Industry
 
-Launched era of drug discovery.
+Launched era of drug discovery. Penicillin is widely considered one of the most important medical discoveries in history.
 
 ---
 
@@ -137,7 +137,9 @@ Launched era of drug discovery.
 | Date | Event |
 |------|-------|
 | Sept 1928 | Fleming discovers mold |
+| 1929 | Fleming publishes his findings |
 | 1939 | Oxford team begins work |
+| 1940 | Florey and Chain develop penicillin for clinical use |
 | 1941 | First human trial (Alexander) |
 | 1942 | US mass production begins |
 | 1944 | Available for D-Day |

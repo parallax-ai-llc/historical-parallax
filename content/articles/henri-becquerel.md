@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3APortrait_of_Antoine-Henr
 imageCredit: "Paul Nadar, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Henri_Becquerel"
-lastUpdated: "2025-12-28"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

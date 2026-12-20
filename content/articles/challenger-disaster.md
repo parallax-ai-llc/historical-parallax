@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3AChallenger_explosion.jpg
 imageCredit: "Kennedy Space Center, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Challenger_Disaster"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

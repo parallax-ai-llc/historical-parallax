@@ -8,7 +8,7 @@ occupation: ["Historical Event", "War", "Korean History"]
 image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Samjeondo_Monument.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Qing_invasion_of_Joseon"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

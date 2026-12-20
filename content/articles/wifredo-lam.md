@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3AWilfredo_Lam.jpg"
 imageCredit: "Original uploader was Mfoto at en.wikipedia, CC BY 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wifredo_Lam"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

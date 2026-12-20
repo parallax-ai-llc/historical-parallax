@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3AF.W._de_Klerk%2C_left%2C
 imageCredit: "Carol M. Highsmith, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/End_of_Apartheid"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

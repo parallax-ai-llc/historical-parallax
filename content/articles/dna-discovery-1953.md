@@ -11,7 +11,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3ADNA_orbit_animated.gif"
 imageCredit: "Original uploader was Richard Wheeler (Zephyris) at en.wikipedia, CC BY-SA 3.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/DNA"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -140,7 +140,7 @@ Understanding DNA structure led to:
 - Genetic code cracking (1960s)
 - Recombinant DNA / GMOs (1970s)
 - DNA sequencing (Sanger)
-- Human Genome Project (2003)
+- Human Genome Project (begun 1990, completed 2003)
 - CRISPR gene editing (2012)
 - Forensic DNA profiling
 - mRNA vaccines (COVID-19)
@@ -166,6 +166,8 @@ Opened Pandora's box:
 | April 25, 1953 | Published in *Nature* |
 | 1958 | Franklin dies |
 | 1962 | Nobel Prize awarded |
+| 1990 | Human Genome Project begins |
+| 2003 | Human Genome Project completed |
 
 ---
 

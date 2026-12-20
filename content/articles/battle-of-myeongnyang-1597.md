@@ -7,7 +7,9 @@ coordinates: [126.3039, 34.5675]
 summary: "A legendary naval battle where Admiral Yi Sun-sin, with only 13 ships, defeated a Japanese fleet of 133 warships during the Imjin War."
 tags: ["Korea", "War", "Naval Battle"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Myeongnyang_Battle.jpg/800px-Myeongnyang_Battle.jpg"
-lastUpdated: "2025-12-22"
+socialLinks:
+  wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Myeongnyang"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -224,3 +226,4 @@ Korean film depicting Battle of Myeongnyang. Became highest-grossing Korean film
 - Korean historical records
 - Japanese invasion chronicles
 - Naval warfare studies
+- Wikipedia, "Battle of Myeongnyang" - https://en.wikipedia.org/wiki/Battle_of_Myeongnyang

@@ -4,29 +4,28 @@ name: "Charles Wilson"
 birth: "1869-02-14"
 death: "1959-11-15"
 nationality: "Scottish"
-occupation: ["Physicist"]
-image: ""
+occupation: ["Physicist", "Meteorologist"]
+image: "https://upload.wikimedia.org/wikipedia/commons/2/20/CTR_Wilson.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File%3ACTR_Wilson.jpg"
+imageCredit: "The American Institute of Physics credits the photo [1] to AB Lagrelius &amp; Westphal, which is the Swedish company use, Public domain"
 socialLinks:
-  wikipedia: "https://en.wikipedia.org/wiki/Charles_Wilson"
-lastUpdated: "2026-02-26"
+  wikipedia: "https://en.wikipedia.org/wiki/C._T._R._Wilson"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
 
-C.T.R. Wilson invented the cloud chamber for detecting ionizing radiation and shared the 1927 Nobel Prize in Physics.
+C.T.R. Wilson invented the cloud chamber for detecting ionizing radiation and shared the 1927 Nobel Prize in Physics.[^1] His cloud chamber became an essential tool for nuclear and particle physics, allowing scientists to visualize the tracks of charged particles, and it led to the discovery of the positron and other fundamental particles.[^2]
 
 ## Career Timeline
 
 | Year | Event |
 |------|-------|
-| 1869 | Born in Midlothian |
+| 1869 | Born in Glencorse, Midlothian, Scotland[^2] |
+| 1895 | Developed cloud chamber concept at Cavendish Laboratory[^2] |
 | 1911 | Perfected cloud chamber |
 | 1927 | Nobel Prize |
-| 1959 | Died |
-
-
-
-[^1]: Wikipedia, "Charles Wilson" - https://en.wikipedia.org/wiki/Charles_Wilson
+| 1959 | Died in Carlops, Scotland[^2] |
 
 ## Background
 
@@ -54,3 +53,6 @@ Experimental visualization of particle tracks; cosmic-ray research; instrumentat
 
 
 ## References
+
+[^1]: Wikipedia, "C. T. R. Wilson" - https://en.wikipedia.org/wiki/C._T._R._Wilson
+[^2]: Wikipedia, "Charles Thomson Rees Wilson" - https://en.wikipedia.org/wiki/Charles_Thomson_Rees_Wilson

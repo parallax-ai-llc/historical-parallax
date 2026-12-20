@@ -1,6 +1,6 @@
 ---
 id: "battle-of-megiddo-thutmose"
-name: "Battle of Megiddo Thutmose"
+name: "Battle of Megiddo"
 birth: "1457-04-16"
 death: "1457-04-16"
 nationality: "Canaan"
@@ -8,7 +8,7 @@ occupation: ["Historical Event", "Battle", "Ancient War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/5/51/Thutmose_III_at_Karnak.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(15th_century_BC)"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

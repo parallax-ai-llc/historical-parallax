@@ -8,7 +8,7 @@ occupation: ["Historical Event", "Discovery", "Exploration"]
 image: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Landing_of_Columbus_%282%29.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

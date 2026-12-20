@@ -11,7 +11,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3AHeinkel_He_111_during_th
 imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Britain"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -85,7 +85,21 @@ Massive raids on:
 
 ## Famous Quotes
 
-> "Never in the field of human conflict was so much owed by so many to so few." — Winston Churchill
+> "Never in the field of human conflict was so much owed by so many to so few." — Winston Churchill, House of Commons, 20 August 1940
+
+---
+
+## Timeline
+
+| Date | Event |
+|------|-------|
+| July 10, 1940 | Battle begins with the Channel battles |
+| August 1940 | Luftwaffe targets RAF airfields and bases |
+| August 20, 1940 | Churchill's "The Few" speech |
+| September 7, 1940 | The Blitz begins: London bombed |
+| September 15, 1940 | Battle of Britain Day, the decisive daylight battle |
+| October 1940 | German invasion (Operation Sea Lion) postponed |
+| October 31, 1940 | Battle ends |
 
 ---
 
@@ -94,3 +108,4 @@ Massive raids on:
 - **The Most Dangerous Enemy** (Stephen Bungay)
 - **With Wings Like Eagles** (Michael Korda)
 - **Battle of Britain** (Richard Overy)
+- Wikipedia, "Battle of Britain" - https://en.wikipedia.org/wiki/Battle_of_Britain

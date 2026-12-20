@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3AS._V._Ivanov._Yuri's_Day
 imageCredit: "Sergey Ivanov, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emancipation_reform_of_1861"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

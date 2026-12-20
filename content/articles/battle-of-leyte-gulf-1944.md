@@ -9,12 +9,12 @@ outcome: "Decisive Allied victory; Imperial Japanese Navy ceases to exist as a f
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/USS_Princeton_afire.jpg/800px-USS_Princeton_afire.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Leyte_Gulf"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
 
-The Battle of Leyte Gulf (October 23–26, 1944) is widely considered the **largest naval battle in history**, involving over 200,000 naval personnel and hundreds of ships. It was precipitated by General Douglas MacArthur's return to the Philippines ("I have returned"). The Empire of Japan, knowing that losing the Philippines would cut off their oil supply from Southeast Asia, threw the entire remaining strength of their Combined Fleet into a desperate, complex plan (Sho-Go 1) to destroy the US landing fleet. The battle saw the end of the Japanese Navy as an effective force and the terrifying debut of the **Kamikaze** suicide corps.
+The Battle of Leyte Gulf (October 23–26, 1944) is widely considered the **largest naval battle in history**, involving over 200,000 naval personnel and hundreds of ships. It was precipitated by General Douglas MacArthur's return to the Philippines ("I have returned"), with the US landings on Leyte on October 20, 1944. The Empire of Japan, knowing that losing the Philippines would cut off their oil supply from Southeast Asia, threw the entire remaining strength of their Combined Fleet into a desperate, complex plan (Sho-Go 1) to destroy the US landing fleet. The battle saw the end of the Japanese Navy as an effective force and the terrifying debut of the **Kamikaze** suicide corps.
 
 ---
 
@@ -88,3 +88,4 @@ Targets: Escort carriers.
 
 - **The Last Stand of the Tin Can Sailors** (James Hornfischer) – *Focuses on heroism at Samar.*
 - **Sea of Thunder** (Evan Thomas)
+- Wikipedia, "Battle of Leyte Gulf" - https://en.wikipedia.org/wiki/Battle_of_Leyte_Gulf

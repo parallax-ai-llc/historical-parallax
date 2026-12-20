@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File:Scene_of_the_Battle_of_Mar
 imageCredit: "John Steeple Davis, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Marathon"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
@@ -49,9 +49,9 @@ The Battle of Marathon in 490 BC was a pivotal Greek victory over Persia. Miltia
 
 **The second invasion.** Darius began preparing a larger invasion, but a revolt in Egypt in 486 BC and his death delayed it. His son Xerxes I invaded in 480 BC; the Greeks won at Salamis that year and at Plataea in 479 BC [^1].
 
-**The Pheidippides legend.** The famous story that a runner raced from Marathon to Athens, announced the victory and died does not appear in Herodotus. It first appears in Plutarch in the 1st century AD, and Lucian later tells it with the runner named Philippides. It likely combines Pheidippides' real run to Sparta with the army's march back to Athens [^1][^2].
+**The Pheidippides legend.** The famous story that a runner raced from Marathon to Athens, announced the victory and died does not appear in Herodotus. It first appears in Plutarch in the 1st century AD, and Lucian later tells it with the runner named Philippides. In the legend the runner gasps "Nenikēkamen" ("We have won!") before dying [^2]. It likely combines Pheidippides' real run to Sparta with the army's march back to Athens [^1][^2].
 
-**The modern marathon.** Inspired by the legend and popularised by Robert Browning's 1879 poem, the French philologist Michel Bréal proposed a marathon race for the first modern Olympic Games in Athens in 1896, won by Spyridon Louis. The distance of 42.195 km was standardised in 1921 [^2].
+**The modern marathon.** Inspired by the legend and popularised by Robert Browning's 1879 poem, the French philologist Michel Bréal proposed a marathon race for the first modern Olympic Games in Athens in 1896, won by Spyridon Louis. The distance of 42.195 km (26.2 miles), first run at the 1908 London Olympics, was standardised in 1921 [^2].
 
 ## Positive Perspectives
 
@@ -90,6 +90,7 @@ The Battle of Marathon in 490 BC was a pivotal Greek victory over Persia. Miltia
 | 480 BC | Second invasion follows |
 | 1890 | Valerios Stais excavates the Athenian tumulus |
 | 1896 | First Olympic marathon in Athens |
+| 1908 | 42.195 km (26.2 mile) distance first run at the London Olympics |
 | 1921 | Marathon distance standardised |
 
 ## References

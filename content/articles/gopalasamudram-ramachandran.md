@@ -8,7 +8,7 @@ occupation: ["Biophysicist"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gopalasamudram_Ramachandran"
-lastUpdated: "2026-02-26"
+lastUpdated: "2026-12-20"
 editorialNote: "Already added."
 ---
 
@@ -29,6 +29,8 @@ Gopalasamudram Narayana Ramachandran (G. N. Ramachandran) was an Indian biophysi
 | 1952 | Moved to the University of Madras as professor and head of the Department of Physics. |
 | 1954 | Co-proposed a triple-helical model for collagen (the "Madras group" work with Gopinath Kartha). |
 | 1963 | Published the steric-constraint analysis underlying the Ramachandran plot in the Journal of Molecular Biology. |
+| 1970–1971 | Moved to the Indian Institute of Science, Bangalore, where he founded its molecular biophysics work. [^2][^3] |
+| 2001 | Died in Chennai. [^2][^3] |
 
 ## Key Contributions
 
@@ -55,3 +57,5 @@ Ramachandran is remembered as a leading figure in establishing structural biolog
 ## References
 
 [^1]: Wikipedia, "Gopalasamudram Ramachandran" - https://en.wikipedia.org/wiki/Gopalasamudram_Ramachandran
+[^2]: Wikipedia, "Gopalasamudram Narayanan Ramachandran" - https://en.wikipedia.org/wiki/Gopalasamudram_Narayanan_Ramachandran
+[^3]: Wikipedia, "G. N. Ramachandran" - https://en.wikipedia.org/wiki/G._N._Ramachandran

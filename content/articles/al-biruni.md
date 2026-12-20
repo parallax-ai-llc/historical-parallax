@@ -4,11 +4,11 @@ name: "Al-Biruni"
 birth: "973-09-04"
 death: "1048-12-09"
 nationality: "Persia"
-occupation: ["Mathematician", "Astronomer", "Geographer", "Historian", "Philosopher", "Polymath"]
+occupation: ["Mathematician", "Astronomer", "Geographer", "Physicist", "Historian", "Philosopher", "Polymath"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/62/Biruni-rus.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Al-Biruni"
-lastUpdated: "2025-12-27"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

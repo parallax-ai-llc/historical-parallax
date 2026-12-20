@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File:La_bataille_d'Austerlitz._
 imageCredit: "François Gérard, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Austerlitz"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

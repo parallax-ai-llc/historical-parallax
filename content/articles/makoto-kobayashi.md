@@ -9,7 +9,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File:Makoto_Kobayashi_20101223.
 imageCredit: "日本学士院, CC BY 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Makoto_Kobayashi"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

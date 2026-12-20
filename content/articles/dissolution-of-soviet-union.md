@@ -1,6 +1,6 @@
 ---
 id: "dissolution-of-soviet-union"
-name: "Dissolution of Soviet Union"
+name: "Dissolution of the Soviet Union"
 birth: "1991-12-26"
 death: "1991-12-26"
 nationality: "Soviet Union"
@@ -8,7 +8,7 @@ occupation: ["Historical Event", "Empire", "Cold War"]
 image: "https://upload.wikimedia.org/wikipedia/commons/1/14/T-72_tank_in_Moscow%2C_August_1991.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

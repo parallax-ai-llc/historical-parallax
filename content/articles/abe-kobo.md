@@ -8,7 +8,7 @@ occupation: ["Novelist", "Playwright", "Photographer", "Avant-garde Artist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Abe_Kobo_1970.jpg/220px-Abe_Kobo_1970.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/K%C5%8Db%C5%8D_Abe"
-lastUpdated: "2026-01-08"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

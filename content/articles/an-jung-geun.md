@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3AAn_Jung-geun.JPG"
 imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/An_Jung-geun"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 aliases: ["an-junggeun"]
 ---
 

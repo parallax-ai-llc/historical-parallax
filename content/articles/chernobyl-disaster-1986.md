@@ -9,7 +9,7 @@ casualties: "31 immediate deaths; 4,000-93,000+ long-term (disputed)"
 image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Chernobyl_nuclear_power_plant.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chernobyl_disaster"
-lastUpdated: "2025-12-22"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -137,7 +137,7 @@ Radiation destroyed even robots. Humans worked in 90-second shifts on reactor ro
 Concrete containment structure built over Reactor 4 (November 1986). Designed to last 30 years.
 
 **New Safe Confinement (2016):**
-Giant steel arch (35,000 tons) slid over crumbling sarcophagus. Cost €1.5 billion. Designed for 100 years.
+Giant steel arch (35,000 tons) slid over crumbling sarcophagus. Cost €1.5 billion. Designed for 100 years. The structure is meant to reduce further releases and allow safer decommissioning work on the damaged reactor.
 
 ---
 
@@ -146,7 +146,7 @@ Giant steel arch (35,000 tons) slid over crumbling sarcophagus. Cost €1.5 bill
 ### Contamination
 
 **Exclusion Zone:**
-30 km radius permanently evacuated.
+30 km radius permanently evacuated. Evacuation and resettlement were later expanded beyond Pripyat as contamination patterns became clearer. The zone remains a long-term restricted area managed for contamination control, monitoring, and limited industrial activity.
 
 **Fallout:**
 Contaminated much of Europe. Worst: Belarus, Ukraine, Russia, Scandinavia.
@@ -204,6 +204,10 @@ Gorbachev later said Chernobyl was "perhaps the real cause of the collapse of th
 
 Chernobyl strengthened global opposition to nuclear power. Many countries halted or reduced nuclear programs.
 
+### International Nuclear Safety
+
+The disaster spurred international nuclear safety cooperation, including incident reporting norms and a stronger focus on "safety culture." Chernobyl remains a reference case for how reactor design, operational decision-making, emergency preparedness, and government communication interact during a disaster, and it continues to shape public perception of nuclear power and risk.
+
 ---
 
 ## Pripyat Today
@@ -231,6 +235,7 @@ Still elevated; safe for short visits with precautions.
 | May 1 | May Day parades continue |
 | May 14 | Gorbachev addresses nation |
 | November 1986 | Sarcophagus completed |
+| December 2000 | Last operating reactor at the plant shut down |
 | 2016 | New Safe Confinement completed |
 
 ---
@@ -257,3 +262,4 @@ Still elevated; safe for short visits with precautions.
 - Soviet investigation reports
 - Liquidator testimonies
 - Scientific studies
+- Wikipedia, "Chernobyl disaster" - https://en.wikipedia.org/wiki/Chernobyl_disaster

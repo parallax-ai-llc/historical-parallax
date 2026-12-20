@@ -4,18 +4,18 @@ name: "Chicago Pile Nuclear Reactor"
 birth: "1942-12-02"
 death: "1942-12-02"
 nationality: "United States"
-occupation: ["Historical Event", "Discovery", "Nuclear"]
+occupation: ["Historical Event", "Discovery", "Nuclear", "Science"]
 image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Stagg_Field_reactor.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File:Stagg_Field_reactor.jpg"
 imageCredit: "Melvin A. Miller of the Argonne National Laboratory, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chicago_Pile-1"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
 
-Chicago Pile-1 achieved the first nuclear chain reaction on December 2, 1942, under Fermi's direction. 'The Italian navigator has landed' was the coded message. It proved nuclear energy could be harnessed. Built in a squash court beneath the west stands of the University of Chicago's Stagg Field as part of the Manhattan Project, the reactor was the first major technical achievement of the Allied atomic-bomb effort and the forerunner of Argonne National Laboratory.[^2][^7]
+Chicago Pile-1, the world's first nuclear reactor, achieved the first self-sustaining nuclear chain reaction on December 2, 1942, under Fermi's direction. 'The Italian navigator has landed' was the coded message. It proved nuclear energy could be harnessed. Built in a squash court beneath the west stands of the University of Chicago's Stagg Field as part of the Manhattan Project, the reactor was the first major technical achievement of the Allied atomic-bomb effort and the forerunner of Argonne National Laboratory.[^2][^7]
 
 ## Early Life
 

@@ -9,7 +9,7 @@ outcome: "Threatened the Eurozone's existence; Massive bailouts (IMF/EU); Severe
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/2011_Greek_protests_-_June_15_-_Syntagma02.jpg/800px-2011_Greek_protests_-_June_15_-_Syntagma02.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Greek_government-debt_crisis"
-lastUpdated: "2025-12-23"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -47,7 +47,32 @@ Facing a total banking collapse and exit from the Euro (Grexit), Tsipras ignored
 
 ---
 
+## Contagion and Exit
+
+**Wider Eurozone Crisis:**
+The crisis tested the whole Eurozone. Greece received its first bailout in 2010, and Ireland (2010) and Portugal (2011) also needed rescue packages. Austerity caused social unrest well beyond Greece.
+**"Whatever It Takes" (2012):**
+ECB President Mario Draghi's pledge to do "whatever it takes" to preserve the euro calmed the markets and is widely credited with saving the single currency.
+**Exit (2018):**
+Greece formally exited its bailout programme in 2018.
+
+---
+
+## Timeline
+
+| Year | Event |
+|------|-------|
+| 2009 | Greece reveals true deficit |
+| 2010 | First Greek bailout |
+| 2011 | Portugal bailout |
+| 2012 | Draghi: "whatever it takes" |
+| 2015 | Referendum (Oxi); crisis peaks |
+| 2018 | Greece exits bailout |
+
+---
+
 ## References
 
 - **Adults in the Room** (Yanis Varoufakis) – *Insider account by the finance minister.*
 - **The Full Catastrophe** (James Angelos)
+- Wikipedia, "Greek government-debt crisis" – https://en.wikipedia.org/wiki/Greek_government-debt_crisis

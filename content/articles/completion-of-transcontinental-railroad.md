@@ -8,7 +8,7 @@ occupation: ["Historical Event", "Discovery", "Engineering"]
 image: ""
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Completion_of_Transcontinental_Railroad"
-lastUpdated: "2026-02-21"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

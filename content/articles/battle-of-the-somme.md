@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File:Going_over_the_top_01.jpg"
 imageCredit: "Ivor Castle, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_the_Somme"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
@@ -97,10 +97,12 @@ The Somme became the central memory of the First World War in the United Kingdom
 | 1915-12 | Allies agree on a joint Somme offensive for 1916 |
 | 1916-02-21 | German attack at Verdun shifts the burden to Britain |
 | 1916-06-24 | Seven-day preliminary bombardment begins |
+| 1916-07-01 | Mines detonated beneath German lines, including at Hawthorn Ridge, just before the assault[^1] |
 | 1916-07-01 | 57,470 casualties day one |
 | 1916-07-14 | Dawn attack takes the German second line |
 | 1916-07-23 | Australians begin the fight for Pozières |
 | 1916-09-15 | First tanks |
+| 1916-10 | Rain turns the battlefield into a quagmire |
 | 1916-11-13 | Battle of the Ancre begins |
 | 1916-11-18 | Battle ends |
 | 1916 | 1 million+ casualties |

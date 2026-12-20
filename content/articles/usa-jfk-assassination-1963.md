@@ -4,13 +4,13 @@ aliases: ["jfk-assassination-1963"]
 name: "JFK Assassination (1963)"
 date: "1963-11-22"
 location: "Dallas, Texas, United States"
-category: ["Historical Mystery", "Assassination", "Conspiracy Theories", "Cold War"]
+category: ["Historical Mystery", "Assassination", "Conspiracy Theories", "Cold War", "American History"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/John_F._Kennedy%2C_White_House_color_photo_portrait.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File%3AJohn_F._Kennedy%2C_White_House_color_photo_portrait.jpg"
 imageCredit: "Cecil W. Stoughton, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Assassination_of_John_F._Kennedy"
-lastUpdated: "2025-12-21"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
@@ -25,6 +25,10 @@ The theories multiply like echoes: the CIA, the Mafia, Castro, anti-Castro Cuban
 
 ## The Event
 
+### Background
+
+Kennedy's 1963 trip to Texas came in a politically tense period marked by Cold War rivalry and domestic disputes over civil rights and foreign policy. The Dallas motorcade route and the open-air limousine were later closely scrutinized for their security planning and risk.[^1]
+
 ### November 22, 1963
 
 **The motorcade:**
@@ -36,7 +40,7 @@ The theories multiply like echoes: the CIA, the Mafia, Castro, anti-Castro Cuban
 **12:30 p.m.:**
 - Shots fired (officially 3)
 - Kennedy hit in back and head
-- Texas Governor John Connally also wounded
+- Texas Governor John Connally, riding in the same car, also wounded
 - Limousine raced to Parkland Hospital
 
 **1:00 p.m.:**
@@ -280,6 +284,7 @@ The theories multiply like echoes: the CIA, the Mafia, Castro, anti-Castro Cuban
 - Trump, Biden ordered more releases
 - Nothing game-changing has emerged
 - But: Continued withholding fuels suspicion
+- Because many records concern intelligence and law-enforcement work of the era, the pace and scope of disclosure have stayed politically sensitive
 
 ### 2023: 60th Anniversary
 

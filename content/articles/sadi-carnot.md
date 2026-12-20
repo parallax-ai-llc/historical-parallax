@@ -4,26 +4,28 @@ name: "Sadi Carnot"
 birth: "1796-06-01"
 death: "1832-08-24"
 nationality: "French"
-occupation: ["Physicist", "Engineer"]
+occupation: ["Physicist", "Engineer", "Military Engineer"]
 image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Sadi_Carnot.jpeg"
 imageSource: "https://commons.wikimedia.org/wiki/File%3ASadi_Carnot.jpeg"
 imageCredit: "Louis-Léopold Boilly, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sadi_Carnot"
-lastUpdated: "2026-02-26"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
 
-Sadi Carnot is considered the father of thermodynamics. He described the Carnot cycle and established that the efficiency of heat engines is limited by temperature differences.
+Sadi Carnot is considered the father of thermodynamics.[^1] He described the Carnot cycle and established that the efficiency of heat engines is limited by temperature differences. A French military engineer, he published only one work, 'Reflections on the Motive Power of Fire' (1824), which laid the foundations for the second law of thermodynamics.[^2]
 
 ## Career Timeline
 
 | Year | Event |
 |------|-------|
 | 1796 | Born in Paris |
+| 1812 | Entered École Polytechnique[^2] |
+| 1819 | Joined the General Staff Corps[^2] |
 | 1824 | Published Reflections on the Motive Power of Fire |
-| 1832 | Died of cholera at 36 |
+| 1832 | Died of cholera in Paris at 36[^2] |
 
 ## Core scientific contribution
 
@@ -53,3 +55,5 @@ Carnot’s early death limited his direct output, but the conceptual framework h
 
 
 ## References
+
+[^2]: Wikipedia, "Nicolas Léonard Sadi Carnot" - https://en.wikipedia.org/wiki/Nicolas_L%C3%A9onard_Sadi_Carnot

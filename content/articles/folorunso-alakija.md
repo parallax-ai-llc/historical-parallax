@@ -3,13 +3,13 @@ id: "folorunso-alakija"
 name: "Folorunso Alakija"
 birth: "1951-07-15"
 nationality: "Nigerian"
-occupation: ["Entrepreneur", "Oil Magnate"]
+occupation: ["Entrepreneur", "Oil Magnate", "Philanthropist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Folorunso_Alakija.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File:Folorunso_Alakija.jpg"
 imageCredit: "Kaizenify, CC BY-SA 4.0"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Folorunso_Alakija"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
@@ -69,6 +69,7 @@ Forbes listed her net worth at about $1 billion in its 2020 ranking of Africa's 
 | 2008 | Agbami field begins production |
 | 2012 | Became one of Africa's richest women |
 | 2012 | Supreme Court rules for Famfa in *NNPC v. Famfa Oil* |
+| 2014 | Ranked by Forbes as the world's richest Black woman[^1] |
 | 2016 | Becomes chancellor of Osun State University |
 | 2024 | Continued as Nigerian oil and business magnate |
 | 2025 | Donates teaching hospital to Osun State University |

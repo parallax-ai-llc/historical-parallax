@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File%3AMoshkovVI_SrazhLeypcigom
 imageCredit: "Vladimir Moshkov, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Battle_of_Leipzig"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

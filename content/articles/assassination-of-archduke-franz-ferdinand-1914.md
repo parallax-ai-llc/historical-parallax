@@ -9,7 +9,7 @@ outcome: "Triggered World War I; Collapse of four empires; Changed the modern wo
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Gavrilo_Princip_captured_in_Sarajevo%2C_1914.jpg/800px-Gavrilo_Princip_captured_in_Sarajevo%2C_1914.jpg"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand"
-lastUpdated: "2025-12-23"
+lastUpdated: "2026-12-20"
 ---
 
 ## Overview
@@ -48,10 +48,11 @@ The Archduke's last words were: *"Sophie, Sophie! Don't die! Live for our childr
 The assassination did not cause war immediately. It triggered the **July Crisis**:
 1.  Austria-Hungary issued an ultimatum to Serbia (designed to be rejected).
 2.  Germany gave Austria a "Blank Check" of support.
-3.  Russia mobilized to warn Austria.
-4.  Germany declared war on Russia and France.
-5.  Germany invaded neutral Belgium to get to France (Schlieffen Plan).
-6.  Britain declared war on Germany.
+3.  Austria-Hungary declared war on Serbia on July 28, 1914.
+4.  Russia mobilized to warn Austria.
+5.  Germany declared war on Russia and France.
+6.  Germany invaded neutral Belgium to get to France (Schlieffen Plan).
+7.  Britain declared war on Germany.
 By August 4, the world was at war.
 
 ---
@@ -67,3 +68,4 @@ He died in prison in 1918 of tuberculosis, weighing only 40kg and missing an arm
 
 - **The Sleepwalkers** (Christopher Clark)
 - **The Guns of August** (Barbara Tuchman)
+- Wikipedia, "Assassination of Archduke Franz Ferdinand" - https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand

@@ -4,30 +4,29 @@ name: "Charles Richter"
 birth: "1900-04-26"
 death: "1985-09-30"
 nationality: "American"
-occupation: ["Seismologist"]
+occupation: ["Seismologist", "Physicist"]
 image: "https://upload.wikimedia.org/wikipedia/commons/6/62/CharlesRichter.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File%3ACharlesRichter.jpg"
 imageCredit: "en:Caltech photograph, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Charles_Richter"
-lastUpdated: "2026-02-26"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
 
-Charles Richter developed the Richter scale for measuring earthquakes.
+Charles Richter developed the Richter scale for measuring earthquakes.[^1] Charles Francis Richter was an American seismologist who created the Richter magnitude scale in 1935 with Beno Gutenberg at Caltech; the scale became the standard worldwide measure of earthquake magnitude. His work helped establish seismology as a quantitative science and improved earthquake hazard assessment.[^2]
 
 ## Career Timeline
 
 | Year | Event |
 |------|-------|
-| 1900 | Born |
-| 1935 | Developed Richter scale |
-| 1985 | Died |
-
-
-
-[^1]: Wikipedia, "Charles Richter" - https://en.wikipedia.org/wiki/Charles_Richter
+| 1900 | Born in Hamilton, Ohio[^2] |
+| 1928 | Received PhD from Caltech[^2] |
+| 1935 | Developed Richter scale (with Beno Gutenberg)[^2] |
+| 1937 | Joined the Caltech faculty[^2] |
+| 1958 | Published *Elementary Seismology*[^2] |
+| 1985 | Died in Pasadena, California[^2] |
 
 ## The Richter Scale (High-Level)
 
@@ -56,6 +55,7 @@ Even when other scales are used in technical work, "Richter scale" remains a com
 - Earthquake intensity vs. magnitude (e.g., shaking felt vs. event size)
 - Seismic hazard assessment and building codes
 
-
-
 ## References
+
+[^1]: Wikipedia, "Charles Richter" - https://en.wikipedia.org/wiki/Charles_Richter
+[^2]: Wikipedia, "Charles Francis Richter" - https://en.wikipedia.org/wiki/Charles_Francis_Richter

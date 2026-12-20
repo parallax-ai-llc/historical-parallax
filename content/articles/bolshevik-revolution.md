@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File:After_the_capture_of_the_W
 imageCredit: "Pyotr Novitsky, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bolshevik_Revolution"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary

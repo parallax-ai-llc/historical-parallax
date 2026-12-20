@@ -10,7 +10,7 @@ imageSource: "https://commons.wikimedia.org/wiki/File:Qian_Weichang_1937.jpg"
 imageCredit: "Unknown authorUnknown author, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Chien_Wei-zang"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 ## Summary
