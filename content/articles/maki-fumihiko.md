@@ -2,14 +2,14 @@
 id: "maki-fumihiko"
 name: "Maki Fumihiko"
 birth: "1928-09-06"
-death: "Unknown"
+death: "2024-06-06"
 nationality: "Japanese"
 occupation: ["Architect", "Urban planner"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/cf/Fumihiko_Maki_2010_alt.jpg"
 imageSource: "https://commons.wikimedia.org/wiki/File:Fumihiko_Maki_2010_alt.jpg"
 imageCredit: "jeanbaptisteparis derivative work: aghith, CC BY-SA 2.0"
 socialLinks:
-  wikipedia: "https://en.wikipedia.org/wiki/Maki_Fumihiko"
+  wikipedia: "https://en.wikipedia.org/wiki/Fumihiko_Maki"
 lastUpdated: "2026-02-21"
 ---
 
@@ -30,4 +30,4 @@ Fumihiko Maki is a Japanese architect who won the 1993 Pritzker Prize for his sy
 
 ## References
 
-[^1]: Wikipedia, "Maki Fumihiko" - https://en.wikipedia.org/wiki/Maki_Fumihiko
+[^1]: Wikipedia, "Fumihiko Maki" - https://en.wikipedia.org/wiki/Fumihiko_Maki
